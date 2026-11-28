@@ -1,30 +1,30 @@
 {
  "encuestas": {
   "ok": true,
-  "hora": "2026-11-28T20:01:06+00:00",
+  "hora": "2026-11-28T21:00:59+00:00",
   "mensaje": "Veda electoral, no se leen ni se publican encuestas hasta el cierre de las urnas",
-  "ultima_buena": "2026-11-28T20:01:06+00:00",
+  "ultima_buena": "2026-11-28T21:00:59+00:00",
   "detalle": {}
  },
  "simulacion": {
   "ok": true,
-  "hora": "2026-11-28T20:01:06.882Z",
+  "hora": "2026-11-28T21:00:59.272Z",
   "mensaje": "Veda electoral, no se rehacen las probabilidades hasta el cierre de las urnas",
-  "ultima_buena": "2026-11-28T20:01:06.882Z",
+  "ultima_buena": "2026-11-28T21:00:59.272Z",
   "detalle": {}
  },
  "noticias": {
   "ok": true,
-  "hora": "2026-11-28T20:01:53+00:00",
-  "mensaje": "10 titulares del día, 79 por partido, 22 polémicas",
-  "ultima_buena": "2026-11-28T20:01:53+00:00",
+  "hora": "2026-11-28T21:01:49+00:00",
+  "mensaje": "10 titulares del día, 79 por partido, 19 polémicas",
+  "ultima_buena": "2026-11-28T21:01:49+00:00",
   "detalle": {
    "medios": 18
   }
  },
  "telegram": {
   "activo": true,
-  "hora": "2026-11-28T20:01:53+00:00"
+  "hora": "2026-11-28T21:01:50+00:00"
  },
  "avisado": {},
  "fiabilidad": {
