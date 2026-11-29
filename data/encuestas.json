@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-23T22:01:08+00:00",
+ "actualizado": "2026-11-29T19:01:05+00:00",
  "fuente": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2026_Spanish_general_election",
- "revision": 1387412820,
+ "revision": 1388681946,
  "partidos": [
   "PP",
   "PSOE",
@@ -21,6 +21,320 @@
  ],
  "columnas_ignoradas": [],
  "encuestas": [
+  {
+   "empresa": "PSOE",
+   "inicio": "2026-11-28",
+   "fin": "2026-11-28",
+   "muestra": null,
+   "participacion": null,
+   "pct": {
+    "PP": 31.1,
+    "PSOE": 33.2,
+    "Vox": 14.5,
+    "Sumar": 7.2
+   },
+   "escanos": {
+    "PP": 127.0,
+    "PSOE": 136.0,
+    "Vox": 42.0,
+    "Sumar": 10.0
+   },
+   "empresa_base": "PSOE",
+   "clave": "psoe",
+   "encargo": "",
+   "id": "psoe-2026-11-28-0",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "PSOE",
+   "inicio": "2026-11-27",
+   "fin": "2026-11-27",
+   "muestra": null,
+   "participacion": null,
+   "pct": {
+    "PP": 31.5,
+    "PSOE": 33.5,
+    "Vox": 14.1,
+    "Sumar": 6.9
+   },
+   "escanos": {
+    "PP": 129.0,
+    "PSOE": 137.0,
+    "Vox": 43.0,
+    "Sumar": 9.0
+   },
+   "empresa_base": "PSOE",
+   "clave": "psoe",
+   "encargo": "",
+   "id": "psoe-2026-11-27-0",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "GESOP/The Adelaide Review",
+   "inicio": "2026-11-25",
+   "fin": "2026-11-27",
+   "muestra": 900,
+   "participacion": 72.0,
+   "pct": {
+    "PP": 32.1,
+    "PSOE": 27.8,
+    "Vox": 16.6,
+    "Sumar": 8.7,
+    "ERC": 2.9,
+    "Junts": 1.1,
+    "Podemos": 0.7,
+    "SALF": 1.6
+   },
+   "escanos": {
+    "PP": 133.0,
+    "PSOE": 109.5,
+    "Vox": 54.5,
+    "Sumar": 16.0,
+    "ERC": 10.5,
+    "Junts": 3.5,
+    "Podemos": 0.0,
+    "SALF": 0.0
+   },
+   "empresa_base": "GESOP",
+   "clave": "gesop",
+   "encargo": "The Adelaide Review",
+   "id": "gesop-2026-11-27-900",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "PSOE",
+   "inicio": "2026-11-26",
+   "fin": "2026-11-26",
+   "muestra": null,
+   "participacion": null,
+   "pct": {
+    "PP": 31.9,
+    "PSOE": 33.2,
+    "Vox": 14.3,
+    "Sumar": 6.9
+   },
+   "escanos": {
+    "PP": 129.0,
+    "PSOE": 137.0,
+    "Vox": 43.0,
+    "Sumar": 9.0
+   },
+   "empresa_base": "PSOE",
+   "clave": "psoe",
+   "encargo": "",
+   "id": "psoe-2026-11-26-0",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "GESOP/The Adelaide Review",
+   "inicio": "2026-11-24",
+   "fin": "2026-11-26",
+   "muestra": 900,
+   "participacion": 72.0,
+   "pct": {
+    "PP": 33.0,
+    "PSOE": 28.0,
+    "Vox": 16.4,
+    "Sumar": 8.0,
+    "ERC": 2.7,
+    "Junts": 1.0,
+    "Podemos": 0.7,
+    "SALF": 1.8
+   },
+   "escanos": {
+    "PP": 135.0,
+    "PSOE": 110.5,
+    "Vox": 55.0,
+    "Sumar": 13.5,
+    "ERC": 10.5,
+    "Junts": 3.5,
+    "Podemos": 0.0,
+    "SALF": 0.0
+   },
+   "empresa_base": "GESOP",
+   "clave": "gesop",
+   "encargo": "The Adelaide Review",
+   "id": "gesop-2026-11-26-900",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "GESOP/The Adelaide Review",
+   "inicio": "2026-11-23",
+   "fin": "2026-11-25",
+   "muestra": 902,
+   "participacion": 70.0,
+   "pct": {
+    "PP": 32.8,
+    "PSOE": 28.1,
+    "Vox": 16.5,
+    "Sumar": 8.2,
+    "ERC": 2.5,
+    "Junts": 1.0,
+    "Podemos": 0.7,
+    "SALF": 1.5
+   },
+   "escanos": {
+    "PP": 134.0,
+    "PSOE": 110.5,
+    "Vox": 55.0,
+    "Sumar": 14.5,
+    "ERC": 10.5,
+    "Junts": 4.0,
+    "Podemos": 0.0,
+    "SALF": 0.0
+   },
+   "empresa_base": "GESOP",
+   "clave": "gesop",
+   "encargo": "The Adelaide Review",
+   "id": "gesop-2026-11-25-902",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "GESOP/The Adelaide Review",
+   "inicio": "2026-11-21",
+   "fin": "2026-11-24",
+   "muestra": 902,
+   "participacion": 70.0,
+   "pct": {
+    "PP": 31.9,
+    "PSOE": 28.4,
+    "Vox": 17.2,
+    "Sumar": 7.2,
+    "ERC": 2.6,
+    "Junts": 1.4,
+    "Podemos": 0.7,
+    "SALF": 1.8
+   },
+   "escanos": {
+    "PP": 131.5,
+    "PSOE": 113.0,
+    "Vox": 57.5,
+    "Sumar": 12.0,
+    "ERC": 10.5,
+    "Junts": 4.0,
+    "Podemos": 0.0,
+    "SALF": 0.0
+   },
+   "empresa_base": "GESOP",
+   "clave": "gesop",
+   "encargo": "The Adelaide Review",
+   "id": "gesop-2026-11-24-902",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "Data10/Okdiario",
+   "inicio": "2026-11-23",
+   "fin": "2026-11-23",
+   "muestra": 1500,
+   "participacion": 74.1,
+   "pct": {
+    "PP": 31.8,
+    "PSOE": 28.3,
+    "Vox": 18.4,
+    "Sumar": 6.3,
+    "ERC": 2.5,
+    "Junts": 1.4,
+    "Bildu": 1.5,
+    "PNV": 0.8,
+    "BNG": 0.9,
+    "CCa": 0.4,
+    "AA": 1.6,
+    "Podemos": 1.2,
+    "SALF": 1.8
+   },
+   "escanos": {
+    "PP": 131.0,
+    "PSOE": 117.0,
+    "Vox": 62.0,
+    "Sumar": 8.0,
+    "ERC": 9.0,
+    "Junts": 5.0,
+    "Bildu": 8.0,
+    "PNV": 4.0,
+    "BNG": 2.0,
+    "CCa": 1.0,
+    "AA": 3.0,
+    "Podemos": 0.0,
+    "SALF": 0.0
+   },
+   "empresa_base": "Data10",
+   "clave": "data10",
+   "encargo": "Okdiario",
+   "id": "data10-2026-11-23-1500",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "GESOP/The Adelaide Review",
+   "inicio": "2026-11-20",
+   "fin": "2026-11-23",
+   "muestra": 902,
+   "participacion": null,
+   "pct": {
+    "PP": 31.9,
+    "PSOE": 28.2,
+    "Vox": 18.3,
+    "Sumar": 7.6,
+    "ERC": 2.6,
+    "Junts": 1.4,
+    "Podemos": 0.5,
+    "SALF": 1.4
+   },
+   "escanos": {
+    "PP": 130.0,
+    "PSOE": 111.0,
+    "Vox": 61.0,
+    "Sumar": 11.0,
+    "ERC": 10.5,
+    "Junts": 4.0,
+    "Podemos": 0.0,
+    "SALF": 0.0
+   },
+   "empresa_base": "GESOP",
+   "clave": "gesop",
+   "encargo": "The Adelaide Review",
+   "id": "gesop-2026-11-23-902",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
+   "empresa": "AtlasIntel/PollsterGraph",
+   "inicio": "2026-11-20",
+   "fin": "2026-11-23",
+   "muestra": 1045,
+   "participacion": null,
+   "pct": {
+    "PP": 29.1,
+    "PSOE": 29.8,
+    "Vox": 17.8,
+    "Sumar": 7.4,
+    "ERC": 2.7,
+    "Junts": 1.3,
+    "Bildu": 1.4,
+    "PNV": 0.9,
+    "BNG": 0.9,
+    "CCa": 0.6,
+    "Podemos": 1.2,
+    "SALF": 2.1
+   },
+   "escanos": {
+    "PP": 121.0,
+    "PSOE": 120.0,
+    "Vox": 64.0,
+    "Sumar": 13.0,
+    "ERC": 11.0,
+    "Junts": 5.0,
+    "Bildu": 7.0,
+    "PNV": 4.0,
+    "BNG": 2.0,
+    "CCa": 3.0,
+    "Podemos": 0.0,
+    "SALF": 0.0
+   },
+   "empresa_base": "AtlasIntel",
+   "clave": "atlasintel",
+   "encargo": "PollsterGraph",
+   "id": "atlasintel-2026-11-23-1045",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
   {
    "empresa": "Sigma Dos/El Mundo",
    "inicio": "2026-11-16",
@@ -102,6 +416,48 @@
    "encargo": "Electomanía",
    "id": "electopanel-2026-11-23-9456",
    "primera_vez": "2026-11-23T15:01:07+00:00"
+  },
+  {
+   "empresa": "SW Demoscopia/La Séptima",
+   "inicio": "2026-10-26",
+   "fin": "2026-11-23",
+   "muestra": 13000,
+   "participacion": null,
+   "pct": {
+    "PP": 30.3,
+    "PSOE": 32.9,
+    "Vox": 15.3,
+    "Sumar": 6.8,
+    "ERC": 2.6,
+    "Junts": 1.2,
+    "Bildu": 1.3,
+    "PNV": 0.7,
+    "BNG": 1.0,
+    "CCa": 0.4,
+    "AA": 1.7,
+    "Podemos": 1.5,
+    "SALF": 2.1
+   },
+   "escanos": {
+    "PP": 126.0,
+    "PSOE": 135.0,
+    "Vox": 48.5,
+    "Sumar": 10.0,
+    "ERC": 11.0,
+    "Junts": 3.5,
+    "Bildu": 7.0,
+    "PNV": 3.0,
+    "BNG": 2.0,
+    "CCa": 1.0,
+    "AA": 3.0,
+    "Podemos": 0.5,
+    "SALF": 0.0
+   },
+   "empresa_base": "SW Demoscopia",
+   "clave": "swdemoscopia",
+   "encargo": "La Séptima",
+   "id": "swdemoscopia-2026-11-23-13000",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
   },
   {
    "empresa": "SocioMétrica/El Español",
@@ -201,39 +557,6 @@
    "encargo": "La Voz de Galicia",
    "id": "sondaxe-2026-11-22-1000",
    "primera_vez": "2026-11-23T20:01:02+00:00"
-  },
-  {
-   "empresa": "SW Demoscopia/La Séptima",
-   "inicio": "2026-10-26",
-   "fin": "2026-11-22",
-   "muestra": 12500,
-   "participacion": null,
-   "pct": {
-    "PP": 30.3,
-    "PSOE": 32.9,
-    "Vox": 15.3,
-    "Sumar": 6.8
-   },
-   "escanos": {
-    "PP": 126.0,
-    "PSOE": 135.0,
-    "Vox": 48.5,
-    "Sumar": 10.0,
-    "ERC": 11.0,
-    "Junts": 3.5,
-    "Bildu": 7.0,
-    "PNV": 3.0,
-    "BNG": 2.0,
-    "CCa": 1.0,
-    "AA": 3.0,
-    "Podemos": 0.0,
-    "SALF": 0.0
-   },
-   "empresa_base": "SW Demoscopia",
-   "clave": "swdemoscopia",
-   "encargo": "La Séptima",
-   "id": "swdemoscopia-2026-11-22-12500",
-   "primera_vez": "2026-11-23T21:01:03+00:00"
   },
   {
    "empresa": "SocioMétrica/El Español",
@@ -2696,6 +3019,39 @@
    "primera_vez": "2026-11-22T20:52:42+00:00"
   },
   {
+   "empresa": "Cluster17/El Grand Continent",
+   "inicio": "2026-11-10",
+   "fin": "2026-11-13",
+   "muestra": 1525,
+   "participacion": null,
+   "pct": {
+    "PP": 30.4,
+    "PSOE": 29.9,
+    "Vox": 18.4,
+    "Sumar": 5.8
+   },
+   "escanos": {
+    "PP": 125.0,
+    "PSOE": 120.0,
+    "Vox": 65.0,
+    "Sumar": 9.0,
+    "ERC": 10.0,
+    "Junts": 6.0,
+    "Bildu": 8.0,
+    "PNV": 3.0,
+    "BNG": 3.0,
+    "CCa": 1.0,
+    "AA": 0.0,
+    "Podemos": 0.0,
+    "SALF": 0.0
+   },
+   "empresa_base": "Cluster17",
+   "clave": "cluster17",
+   "encargo": "El Grand Continent",
+   "id": "cluster17-2026-11-13-1525",
+   "primera_vez": "2026-11-29T19:01:05+00:00"
+  },
+  {
    "empresa": "IMOP/El Confidencial",
    "inicio": "2026-11-10",
    "fin": "2026-11-13",
@@ -4302,29 +4658,6 @@
    "encargo": "El Español",
    "id": "sociometrica-2026-11-01-4893",
    "primera_vez": "2026-11-02T03:01:14+00:00"
-  },
-  {
-   "empresa": "Cluster17/El Grand Continent",
-   "inicio": "2026-10-31",
-   "fin": "2026-10-31",
-   "muestra": null,
-   "participacion": 69.0,
-   "pct": {
-    "PP": 30.4,
-    "PSOE": 29.9,
-    "Vox": 18.4,
-    "Sumar": 5.8
-   },
-   "escanos": {
-    "PP": 125.0,
-    "PSOE": 120.0,
-    "Vox": 65.0
-   },
-   "empresa_base": "Cluster17",
-   "clave": "cluster17",
-   "encargo": "El Grand Continent",
-   "id": "cluster17-2026-10-31-0",
-   "primera_vez": "2026-11-23T13:01:05+00:00"
   },
   {
    "empresa": "Sigma Dos/El Mundo",

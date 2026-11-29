@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-11-23T22:01:08.733Z",
+ "actualizado": "2026-11-29T19:01:07.108Z",
  "media_bruta": {
-  "PP": 31.430895704525103,
-  "PSOE": 29.387314055860642,
-  "Vox": 17.69188921415404,
-  "Sumar": 6.721389070411701,
-  "ERC": 2.6715001520175132,
-  "Junts": 1.2658179951042474,
-  "Bildu": 1.5139656403470603,
-  "PNV": 0.8420764859487565,
-  "BNG": 0.9240516833929839,
-  "CCa": 0.3716515091811528,
-  "AA": 1.7944992226860654,
-  "Podemos": 0.9860116885868291,
-  "SALF": 1.8959576471315012
+  "PP": 31.347608327982613,
+  "PSOE": 29.441682342439606,
+  "Vox": 17.531084177391648,
+  "Sumar": 6.872398142240365,
+  "ERC": 2.6750820235132333,
+  "Junts": 1.253281248535746,
+  "Podemos": 1.064247367971507,
+  "SALF": 1.9253971554210267,
+  "Bildu": 1.4683142902043962,
+  "PNV": 0.8158496419040779,
+  "BNG": 0.9365651264028544,
+  "CCa": 0.39127330460442267,
+  "AA": 1.7614980104083746
  },
  "principales": [
   "PP",
@@ -23,85 +23,97 @@
   "ERC"
  ],
  "sesgos": {
-  "sigmados": {
-   "empresa": "Sigma Dos",
-   "n": 28,
+  "gesop": {
+   "empresa": "GESOP",
+   "n": 10,
    "sesgo": {
-    "PP": 0.43,
-    "PSOE": -1.14,
-    "Vox": -0.01,
-    "Sumar": 0.94,
-    "ERC": 0.12
-   },
-   "sd": 0.7
-  },
-  "electopanel": {
-   "empresa": "EM-Analytics",
-   "n": 73,
-   "sesgo": {
-    "PP": -0.08,
-    "PSOE": 0.15,
-    "Vox": 0.88,
-    "Sumar": -0.4,
-    "ERC": -0.13
-   },
-   "sd": 0.7
-  },
-  "sociometrica": {
-   "empresa": "SocioMétrica",
-   "n": 20,
-   "sesgo": {
-    "PP": 1.19,
+    "PP": -0.42,
     "PSOE": -0.65,
-    "Vox": -0.35,
-    "Sumar": -0.37,
-    "ERC": 0.02
+    "Vox": -0.37,
+    "Sumar": 1.21,
+    "ERC": 0.07
    },
-   "sd": 0.54
+   "sd": 1.1
   },
   "data10": {
    "empresa": "Data10",
-   "n": 12,
+   "n": 13,
    "sesgo": {
-    "PP": 1.13,
-    "PSOE": -1.65,
-    "Vox": 0.85,
-    "Sumar": -0.29,
+    "PP": 1.03,
+    "PSOE": -1.56,
+    "Vox": 0.84,
+    "Sumar": -0.31,
     "ERC": -0.13
    },
    "sd": 0.5
   },
-  "sondaxe": {
-   "empresa": "Sondaxe",
-   "n": 12,
+  "sigmados": {
+   "empresa": "Sigma Dos",
+   "n": 27,
    "sesgo": {
-    "PP": -1.05,
-    "PSOE": -0.75,
-    "Vox": -0.08,
-    "Sumar": 0.69,
-    "ERC": 0.09
+    "PP": 0.31,
+    "PSOE": -1.12,
+    "Vox": 0.07,
+    "Sumar": 0.92,
+    "ERC": 0.14
    },
-   "sd": 0.67
+   "sd": 0.68
+  },
+  "electopanel": {
+   "empresa": "EM-Analytics",
+   "n": 72,
+   "sesgo": {
+    "PP": -0.16,
+    "PSOE": 0.19,
+    "Vox": 0.9,
+    "Sumar": -0.39,
+    "ERC": -0.12
+   },
+   "sd": 0.7
   },
   "swdemoscopia": {
    "empresa": "SW Demoscopia",
    "n": 19,
    "sesgo": {
-    "PP": -2.15,
-    "PSOE": 4.3,
-    "Vox": -2.15,
-    "Sumar": 0.37,
+    "PP": -2.22,
+    "PSOE": 4.34,
+    "Vox": -2.13,
+    "Sumar": 0.36,
     "ERC": 0.18
    },
    "sd": 0.5
+  },
+  "sociometrica": {
+   "empresa": "SocioMétrica",
+   "n": 20,
+   "sesgo": {
+    "PP": 1.13,
+    "PSOE": -0.61,
+    "Vox": -0.34,
+    "Sumar": -0.38,
+    "ERC": 0.03
+   },
+   "sd": 0.54
+  },
+  "sondaxe": {
+   "empresa": "Sondaxe",
+   "n": 12,
+   "sesgo": {
+    "PP": -1.11,
+    "PSOE": -0.75,
+    "Vox": -0.06,
+    "Sumar": 0.7,
+    "ERC": 0.1
+   },
+   "sd": 0.67
   },
   "targetpoint": {
    "empresa": "Target Point",
    "n": 12,
    "sesgo": {
-    "PP": -0.73,
-    "PSOE": -0.7,
-    "Vox": 0.53,
+    "PP": -0.8,
+    "PSOE": -0.67,
+    "Vox": 0.55,
     "Sumar": 0.28
    },
    "sd": 0.79
@@ -110,44 +122,32 @@
    "empresa": "Cluster17",
    "n": 4,
    "sesgo": {
-    "PP": -1.14,
-    "PSOE": 2.38,
-    "Vox": -0.79,
-    "Sumar": -1.04
+    "PP": -1.19,
+    "PSOE": 2.15,
+    "Vox": -0.64,
+    "Sumar": -1.06
    },
-   "sd": 0.93
-  },
-  "gesop": {
-   "empresa": "GESOP",
-   "n": 5,
-   "sesgo": {
-    "PP": -1.94,
-    "PSOE": -0.17,
-    "Vox": 0.05,
-    "Sumar": 1.28,
-    "ERC": 0.16
-   },
-   "sd": 1
+   "sd": 0.89
   },
   "40db": {
    "empresa": "40dB",
    "n": 24,
    "sesgo": {
-    "PP": 0.14,
-    "PSOE": 1.68,
-    "Vox": -0.58,
-    "Sumar": -1.08
+    "PP": 0.08,
+    "PSOE": 1.7,
+    "Vox": -0.56,
+    "Sumar": -1.07
    },
-   "sd": 0.83
+   "sd": 0.82
   },
   "ateneodeldato": {
    "empresa": "Ateneo del Dato",
    "n": 6,
    "sesgo": {
-    "PP": 0.02,
-    "PSOE": 1.05,
-    "Vox": 0.43,
-    "Sumar": -0.23
+    "PP": -0.05,
+    "PSOE": 1.1,
+    "Vox": 0.44,
+    "Sumar": -0.24
    },
    "sd": 0.88
   },
@@ -155,11 +155,11 @@
    "empresa": "Celeste-Tel",
    "n": 3,
    "sesgo": {
-    "PP": 1.09,
-    "PSOE": -0.77,
-    "Vox": -0.06,
-    "Sumar": 0.49,
-    "ERC": -0.18
+    "PP": 1,
+    "PSOE": -0.67,
+    "Vox": -0.07,
+    "Sumar": 0.47,
+    "ERC": -0.17
    },
    "sd": 0.5
   },
@@ -167,22 +167,22 @@
    "empresa": "InvyMark",
    "n": 9,
    "sesgo": {
-    "PP": 1.16,
-    "PSOE": 0.46,
-    "Vox": 0.15,
-    "Sumar": -0.66,
-    "ERC": -0.2
+    "PP": 1.09,
+    "PSOE": 0.47,
+    "Vox": 0.17,
+    "Sumar": -0.65,
+    "ERC": -0.19
    },
    "sd": 0.5
   },
   "ncreport": {
    "empresa": "NC Report",
-   "n": 15,
+   "n": 14,
    "sesgo": {
-    "PP": 1.96,
-    "PSOE": -1.47,
-    "Vox": -0.09,
-    "Sumar": -0.38,
+    "PP": 1.87,
+    "PSOE": -1.44,
+    "Vox": -0.01,
+    "Sumar": -0.3,
     "ERC": -0.2
    },
    "sd": 0.5
@@ -191,11 +191,11 @@
    "empresa": "Ipsos",
    "n": 3,
    "sesgo": {
-    "PP": -0.85,
-    "PSOE": 0.52,
-    "Vox": 0.35,
-    "Sumar": -0.25,
-    "ERC": 0.19
+    "PP": -0.92,
+    "PSOE": 0.54,
+    "Vox": 0.37,
+    "Sumar": -0.24,
+    "ERC": 0.2
    },
    "sd": 0.53
   },
@@ -203,11 +203,11 @@
    "empresa": "Hamalgama Métrica",
    "n": 6,
    "sesgo": {
-    "PP": 1.74,
-    "PSOE": -1.53,
-    "Vox": 1.11,
+    "PP": 1.67,
+    "PSOE": -1.5,
+    "Vox": 1.13,
     "Sumar": -0.76,
-    "ERC": -0.31
+    "ERC": -0.3
    },
    "sd": 0.6
   },
@@ -215,32 +215,32 @@
    "empresa": "IMOP",
    "n": 5,
    "sesgo": {
-    "PP": -1.05,
-    "PSOE": -0.51,
-    "Vox": 0.51,
+    "PP": -1.12,
+    "PSOE": -0.49,
+    "Vox": 0.53,
     "Sumar": 1.13,
-    "ERC": 0.13
+    "ERC": 0.14
    },
-   "sd": 0.94
+   "sd": 0.93
   },
   "winston": {
    "empresa": "Winston",
    "n": 4,
    "sesgo": {
-    "PP": -0.65,
-    "PSOE": -0.6,
-    "Vox": -0.07,
-    "Sumar": 0
+    "PP": -0.72,
+    "PSOE": -0.56,
+    "Vox": -0.06,
+    "Sumar": -0.01
    },
-   "sd": 0.83
+   "sd": 0.82
   },
   "dym": {
    "empresa": "DYM",
    "n": 10,
    "sesgo": {
-    "PP": 2.44,
-    "PSOE": 0.26,
-    "Vox": -1.35,
+    "PP": 2.37,
+    "PSOE": 0.3,
+    "Vox": -1.33,
     "Sumar": -1.49
    },
    "sd": 0.78
@@ -249,21 +249,21 @@
    "empresa": "GAD3",
    "n": 5,
    "sesgo": {
-    "PP": 0.03,
-    "PSOE": -0.44,
-    "Vox": -0.23,
-    "Sumar": 0.7,
-    "ERC": 0.22
+    "PP": -0.04,
+    "PSOE": -0.4,
+    "Vox": -0.22,
+    "Sumar": 0.69,
+    "ERC": 0.23
    },
-   "sd": 0.54
+   "sd": 0.53
   },
   "moreincommon": {
    "empresa": "More in Common",
    "n": 5,
    "sesgo": {
-    "PP": -2.22,
-    "PSOE": 0.03,
-    "Vox": 0.92,
+    "PP": -2.28,
+    "PSOE": 0.05,
+    "Vox": 0.94,
     "Sumar": 0.96
    },
    "sd": 0.95
@@ -272,11 +272,11 @@
    "empresa": "CIS",
    "n": 14,
    "sesgo": {
-    "PP": -8.12,
-    "PSOE": 5.89,
-    "Vox": -1.23,
+    "PP": -8.19,
+    "PSOE": 5.92,
+    "Vox": -1.21,
     "Sumar": 0.38,
-    "ERC": 0.52
+    "ERC": 0.53
    },
    "sd": 1.3
   },
@@ -284,11 +284,11 @@
    "empresa": "KeyData",
    "n": 4,
    "sesgo": {
-    "PP": 0.48,
-    "PSOE": -0.36,
-    "Vox": -0.1,
+    "PP": 0.41,
+    "PSOE": -0.33,
+    "Vox": -0.08,
     "Sumar": 0.2,
-    "ERC": -0.03
+    "ERC": -0.02
    },
    "sd": 0.5
   }
@@ -301,10 +301,10 @@
    "letra": "A",
    "texto": "error medio de 1,1 puntos en 3 elecciones",
    "sesgo": {
-    "PP": 0.14,
-    "PSOE": 1.68,
-    "Vox": -0.58,
-    "Sumar": -1.08
+    "PP": 0.08,
+    "PSOE": 1.7,
+    "Vox": -0.56,
+    "Sumar": -1.07
    }
   },
   {
@@ -314,11 +314,11 @@
    "letra": "A",
    "texto": "error medio de 1,1 puntos en 3 elecciones",
    "sesgo": {
-    "PP": 1.19,
-    "PSOE": -0.65,
-    "Vox": -0.35,
-    "Sumar": -0.37,
-    "ERC": 0.02
+    "PP": 1.13,
+    "PSOE": -0.61,
+    "Vox": -0.34,
+    "Sumar": -0.38,
+    "ERC": 0.03
    }
   },
   {
@@ -328,10 +328,10 @@
    "letra": "A",
    "texto": "error medio de 0,8 puntos en una elección",
    "sesgo": {
-    "PP": -2.15,
-    "PSOE": 4.3,
-    "Vox": -2.15,
-    "Sumar": 0.37,
+    "PP": -2.22,
+    "PSOE": 4.34,
+    "Vox": -2.13,
+    "Sumar": 0.36,
     "ERC": 0.18
    }
   },
@@ -342,11 +342,11 @@
    "letra": "B",
    "texto": "error medio de 1,2 puntos en 3 elecciones",
    "sesgo": {
-    "PP": -0.08,
-    "PSOE": 0.15,
-    "Vox": 0.88,
-    "Sumar": -0.4,
-    "ERC": -0.13
+    "PP": -0.16,
+    "PSOE": 0.19,
+    "Vox": 0.9,
+    "Sumar": -0.39,
+    "ERC": -0.12
    }
   },
   {
@@ -356,11 +356,11 @@
    "letra": "B",
    "texto": "error medio de 1,8 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 0.43,
-    "PSOE": -1.14,
-    "Vox": -0.01,
-    "Sumar": 0.94,
-    "ERC": 0.12
+    "PP": 0.31,
+    "PSOE": -1.12,
+    "Vox": 0.07,
+    "Sumar": 0.92,
+    "ERC": 0.14
    }
   },
   {
@@ -370,11 +370,11 @@
    "letra": "B",
    "texto": "error medio de 1,4 puntos en 3 elecciones",
    "sesgo": {
-    "PP": 0.48,
-    "PSOE": -0.36,
-    "Vox": -0.1,
+    "PP": 0.41,
+    "PSOE": -0.33,
+    "Vox": -0.08,
     "Sumar": 0.2,
-    "ERC": -0.03
+    "ERC": -0.02
    }
   },
   {
@@ -384,9 +384,9 @@
    "letra": "B",
    "texto": "error medio de 1,8 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 2.44,
-    "PSOE": 0.26,
-    "Vox": -1.35,
+    "PP": 2.37,
+    "PSOE": 0.3,
+    "Vox": -1.33,
     "Sumar": -1.49
    }
   },
@@ -397,11 +397,11 @@
    "letra": "B",
    "texto": "error medio de 1,7 puntos en 4 elecciones",
    "sesgo": {
-    "PP": -1.05,
+    "PP": -1.11,
     "PSOE": -0.75,
-    "Vox": -0.08,
-    "Sumar": 0.69,
-    "ERC": 0.09
+    "Vox": -0.06,
+    "Sumar": 0.7,
+    "ERC": 0.1
    }
   },
   {
@@ -419,11 +419,11 @@
    "letra": "B",
    "texto": "error medio de 1,4 puntos en 2 elecciones",
    "sesgo": {
-    "PP": -0.85,
-    "PSOE": 0.52,
-    "Vox": 0.35,
-    "Sumar": -0.25,
-    "ERC": 0.19
+    "PP": -0.92,
+    "PSOE": 0.54,
+    "Vox": 0.37,
+    "Sumar": -0.24,
+    "ERC": 0.2
    }
   },
   {
@@ -433,11 +433,11 @@
    "letra": "B",
    "texto": "error medio de 1,3 puntos en 3 elecciones",
    "sesgo": {
-    "PP": -1.05,
-    "PSOE": -0.51,
-    "Vox": 0.51,
+    "PP": -1.12,
+    "PSOE": -0.49,
+    "Vox": 0.53,
     "Sumar": 1.13,
-    "ERC": 0.13
+    "ERC": 0.14
    }
   },
   {
@@ -447,10 +447,10 @@
    "letra": "B",
    "texto": "error medio de 1,4 puntos en una elección",
    "sesgo": {
-    "PP": -1.14,
-    "PSOE": 2.38,
-    "Vox": -0.79,
-    "Sumar": -1.04
+    "PP": -1.19,
+    "PSOE": 2.15,
+    "Vox": -0.64,
+    "Sumar": -1.06
    }
   },
   {
@@ -468,11 +468,11 @@
    "letra": "C",
    "texto": "error medio de 2,4 puntos en 4 elecciones",
    "sesgo": {
-    "PP": -8.12,
-    "PSOE": 5.89,
-    "Vox": -1.23,
+    "PP": -8.19,
+    "PSOE": 5.92,
+    "Vox": -1.21,
     "Sumar": 0.38,
-    "ERC": 0.52
+    "ERC": 0.53
    }
   },
   {
@@ -482,10 +482,10 @@
    "letra": "C",
    "texto": "error medio de 2,1 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 1.96,
-    "PSOE": -1.47,
-    "Vox": -0.09,
-    "Sumar": -0.38,
+    "PP": 1.87,
+    "PSOE": -1.44,
+    "Vox": -0.01,
+    "Sumar": -0.3,
     "ERC": -0.2
    }
   },
@@ -496,11 +496,11 @@
    "letra": "C",
    "texto": "error medio de 2,2 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 1.74,
-    "PSOE": -1.53,
-    "Vox": 1.11,
+    "PP": 1.67,
+    "PSOE": -1.5,
+    "Vox": 1.13,
     "Sumar": -0.76,
-    "ERC": -0.31
+    "ERC": -0.3
    }
   },
   {
@@ -510,11 +510,25 @@
    "letra": "C",
    "texto": "error medio de 2,1 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 1.16,
-    "PSOE": 0.46,
-    "Vox": 0.15,
-    "Sumar": -0.66,
-    "ERC": -0.2
+    "PP": 1.09,
+    "PSOE": 0.47,
+    "Vox": 0.17,
+    "Sumar": -0.65,
+    "ERC": -0.19
+   }
+  },
+  {
+   "clave": "gesop",
+   "empresa": "GESOP",
+   "encuestas": 17,
+   "letra": "C",
+   "texto": "error medio de 2,0 puntos en 4 elecciones",
+   "sesgo": {
+    "PP": -0.42,
+    "PSOE": -0.65,
+    "Vox": -0.37,
+    "Sumar": 1.21,
+    "ERC": 0.07
    }
   },
   {
@@ -524,11 +538,25 @@
    "letra": "C",
    "texto": "error medio de 1,8 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 1.09,
-    "PSOE": -0.77,
-    "Vox": -0.06,
-    "Sumar": 0.49,
-    "ERC": -0.18
+    "PP": 1,
+    "PSOE": -0.67,
+    "Vox": -0.07,
+    "Sumar": 0.47,
+    "ERC": -0.17
+   }
+  },
+  {
+   "clave": "data10",
+   "empresa": "Data10",
+   "encuestas": 14,
+   "letra": "C",
+   "texto": "error medio de 1,9 puntos en una elección",
+   "sesgo": {
+    "PP": 1.03,
+    "PSOE": -1.56,
+    "Vox": 0.84,
+    "Sumar": -0.31,
+    "ERC": -0.13
    }
   },
   {
@@ -538,40 +566,20 @@
    "letra": "C",
    "texto": "error medio de 1,9 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 0.03,
-    "PSOE": -0.44,
-    "Vox": -0.23,
-    "Sumar": 0.7,
-    "ERC": 0.22
+    "PP": -0.04,
+    "PSOE": -0.4,
+    "Vox": -0.22,
+    "Sumar": 0.69,
+    "ERC": 0.23
    }
   },
   {
-   "clave": "data10",
-   "empresa": "Data10",
-   "encuestas": 13,
+   "clave": "psoe",
+   "empresa": "PSOE",
+   "encuestas": 4,
    "letra": "C",
-   "texto": "error medio de 1,9 puntos en una elección",
-   "sesgo": {
-    "PP": 1.13,
-    "PSOE": -1.65,
-    "Vox": 0.85,
-    "Sumar": -0.29,
-    "ERC": -0.13
-   }
-  },
-  {
-   "clave": "gesop",
-   "empresa": "GESOP",
-   "encuestas": 12,
-   "letra": "C",
-   "texto": "error medio de 2,0 puntos en 4 elecciones",
-   "sesgo": {
-    "PP": -1.94,
-    "PSOE": -0.17,
-    "Vox": 0.05,
-    "Sumar": 1.28,
-    "ERC": 0.16
-   }
+   "texto": "error medio de 2,2 puntos en una elección",
+   "sesgo": null
   },
   {
    "clave": "metroscopia",
@@ -590,25 +598,25 @@
    "sesgo": null
   },
   {
-   "clave": "psoe",
-   "empresa": "PSOE",
-   "encuestas": 1,
-   "letra": "C",
-   "texto": "error medio de 2,2 puntos en una elección",
-   "sesgo": null
-  },
-  {
    "clave": "targetpoint",
    "empresa": "Target Point",
    "encuestas": 28,
    "letra": "D",
    "texto": "error medio de 3,1 puntos en 2 elecciones",
    "sesgo": {
-    "PP": -0.73,
-    "PSOE": -0.7,
-    "Vox": 0.53,
+    "PP": -0.8,
+    "PSOE": -0.67,
+    "Vox": 0.55,
     "Sumar": 0.28
    }
+  },
+  {
+   "clave": "atlasintel",
+   "empresa": "AtlasIntel",
+   "encuestas": 1,
+   "letra": "D",
+   "texto": "error medio de 3,3 puntos en una elección",
+   "sesgo": null
   },
   {
    "clave": "ateneodeldato",
@@ -617,10 +625,10 @@
    "letra": "–",
    "texto": "sin historial en elecciones anteriores",
    "sesgo": {
-    "PP": 0.02,
-    "PSOE": 1.05,
-    "Vox": 0.43,
-    "Sumar": -0.23
+    "PP": -0.05,
+    "PSOE": 1.1,
+    "Vox": 0.44,
+    "Sumar": -0.24
    }
   },
   {
@@ -630,9 +638,9 @@
    "letra": "–",
    "texto": "sin historial en elecciones anteriores",
    "sesgo": {
-    "PP": -2.22,
-    "PSOE": 0.03,
-    "Vox": 0.92,
+    "PP": -2.28,
+    "PSOE": 0.05,
+    "Vox": 0.94,
     "Sumar": 0.96
    }
   },
@@ -643,10 +651,10 @@
    "letra": "–",
    "texto": "sin historial en elecciones anteriores",
    "sesgo": {
-    "PP": -0.65,
-    "PSOE": -0.6,
-    "Vox": -0.07,
-    "Sumar": 0
+    "PP": -0.72,
+    "PSOE": -0.56,
+    "Vox": -0.06,
+    "Sumar": -0.01
    }
   },
   {
@@ -700,6 +708,408 @@
  ],
  "ultimas": [
   {
+   "id": "psoe-2026-11-28-0",
+   "empresa": "PSOE",
+   "encargo": "",
+   "fin": "2026-11-28",
+   "veredicto": "leve",
+   "texto": "Algo fuera de lo habitual: PSOE sube 4.1 puntos respecto a lo esperado de esta empresa.",
+   "nota": "C",
+   "margen": 3.1,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 31.1,
+     "esperado": 31.3,
+     "diferencia": -0.2
+    },
+    {
+     "partido": "PSOE",
+     "dado": 33.2,
+     "esperado": 29.1,
+     "diferencia": 4.1
+    },
+    {
+     "partido": "Vox",
+     "dado": 14.5,
+     "esperado": 17.8,
+     "diferencia": -3.3
+    },
+    {
+     "partido": "Sumar",
+     "dado": 7.2,
+     "esperado": 6.8,
+     "diferencia": 0.4
+    }
+   ]
+  },
+  {
+   "id": "psoe-2026-11-27-0",
+   "empresa": "PSOE",
+   "encargo": "",
+   "fin": "2026-11-27",
+   "veredicto": "movimiento",
+   "texto": "Movimiento real: PSOE sale 4.4 puntos por encima de lo que cabía esperar de esta empresa.",
+   "nota": "C",
+   "margen": 3.1,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 31.5,
+     "esperado": 31.3,
+     "diferencia": 0.2
+    },
+    {
+     "partido": "PSOE",
+     "dado": 33.5,
+     "esperado": 29.1,
+     "diferencia": 4.4
+    },
+    {
+     "partido": "Vox",
+     "dado": 14.1,
+     "esperado": 17.8,
+     "diferencia": -3.7
+    },
+    {
+     "partido": "Sumar",
+     "dado": 6.9,
+     "esperado": 6.8,
+     "diferencia": 0.1
+    }
+   ]
+  },
+  {
+   "id": "gesop-2026-11-27-900",
+   "empresa": "GESOP",
+   "encargo": "The Adelaide Review",
+   "fin": "2026-11-27",
+   "veredicto": "ruido",
+   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
+   "nota": "C",
+   "margen": 3.3,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 32.1,
+     "esperado": 30.8,
+     "diferencia": 1.3
+    },
+    {
+     "partido": "PSOE",
+     "dado": 27.8,
+     "esperado": 28.5,
+     "diferencia": -0.7
+    },
+    {
+     "partido": "Vox",
+     "dado": 16.6,
+     "esperado": 17.5,
+     "diferencia": -0.9
+    },
+    {
+     "partido": "Sumar",
+     "dado": 8.7,
+     "esperado": 8,
+     "diferencia": 0.7
+    },
+    {
+     "partido": "ERC",
+     "dado": 2.9,
+     "esperado": 2.8,
+     "diferencia": 0.1
+    }
+   ]
+  },
+  {
+   "id": "psoe-2026-11-26-0",
+   "empresa": "PSOE",
+   "encargo": "",
+   "fin": "2026-11-26",
+   "veredicto": "leve",
+   "texto": "Algo fuera de lo habitual: PSOE sube 4.1 puntos respecto a lo esperado de esta empresa.",
+   "nota": "C",
+   "margen": 3.1,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 31.9,
+     "esperado": 31.3,
+     "diferencia": 0.6
+    },
+    {
+     "partido": "PSOE",
+     "dado": 33.2,
+     "esperado": 29.1,
+     "diferencia": 4.1
+    },
+    {
+     "partido": "Vox",
+     "dado": 14.3,
+     "esperado": 17.8,
+     "diferencia": -3.5
+    },
+    {
+     "partido": "Sumar",
+     "dado": 6.9,
+     "esperado": 6.8,
+     "diferencia": 0.1
+    }
+   ]
+  },
+  {
+   "id": "gesop-2026-11-26-900",
+   "empresa": "GESOP",
+   "encargo": "The Adelaide Review",
+   "fin": "2026-11-26",
+   "veredicto": "ruido",
+   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
+   "nota": "C",
+   "margen": 3.3,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 33,
+     "esperado": 30.8,
+     "diferencia": 2.2
+    },
+    {
+     "partido": "PSOE",
+     "dado": 28,
+     "esperado": 28.5,
+     "diferencia": -0.5
+    },
+    {
+     "partido": "Vox",
+     "dado": 16.4,
+     "esperado": 17.5,
+     "diferencia": -1.1
+    },
+    {
+     "partido": "Sumar",
+     "dado": 8,
+     "esperado": 8,
+     "diferencia": 0
+    },
+    {
+     "partido": "ERC",
+     "dado": 2.7,
+     "esperado": 2.8,
+     "diferencia": -0.1
+    }
+   ]
+  },
+  {
+   "id": "gesop-2026-11-25-902",
+   "empresa": "GESOP",
+   "encargo": "The Adelaide Review",
+   "fin": "2026-11-25",
+   "veredicto": "ruido",
+   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
+   "nota": "C",
+   "margen": 3.3,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 32.8,
+     "esperado": 30.8,
+     "diferencia": 2
+    },
+    {
+     "partido": "PSOE",
+     "dado": 28.1,
+     "esperado": 28.5,
+     "diferencia": -0.4
+    },
+    {
+     "partido": "Vox",
+     "dado": 16.5,
+     "esperado": 17.5,
+     "diferencia": -1
+    },
+    {
+     "partido": "Sumar",
+     "dado": 8.2,
+     "esperado": 8,
+     "diferencia": 0.2
+    },
+    {
+     "partido": "ERC",
+     "dado": 2.5,
+     "esperado": 2.8,
+     "diferencia": -0.3
+    }
+   ]
+  },
+  {
+   "id": "gesop-2026-11-24-902",
+   "empresa": "GESOP",
+   "encargo": "The Adelaide Review",
+   "fin": "2026-11-24",
+   "veredicto": "ruido",
+   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
+   "nota": "C",
+   "margen": 3.3,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 31.9,
+     "esperado": 30.8,
+     "diferencia": 1.1
+    },
+    {
+     "partido": "PSOE",
+     "dado": 28.4,
+     "esperado": 28.5,
+     "diferencia": -0.1
+    },
+    {
+     "partido": "Vox",
+     "dado": 17.2,
+     "esperado": 17.5,
+     "diferencia": -0.3
+    },
+    {
+     "partido": "Sumar",
+     "dado": 7.2,
+     "esperado": 8,
+     "diferencia": -0.8
+    },
+    {
+     "partido": "ERC",
+     "dado": 2.6,
+     "esperado": 2.8,
+     "diferencia": -0.2
+    }
+   ]
+  },
+  {
+   "id": "data10-2026-11-23-1500",
+   "empresa": "Data10",
+   "encargo": "Okdiario",
+   "fin": "2026-11-23",
+   "veredicto": "ruido",
+   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
+   "nota": "C",
+   "margen": 2.5,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 31.8,
+     "esperado": 32.3,
+     "diferencia": -0.5
+    },
+    {
+     "partido": "PSOE",
+     "dado": 28.3,
+     "esperado": 27.6,
+     "diferencia": 0.7
+    },
+    {
+     "partido": "Vox",
+     "dado": 18.4,
+     "esperado": 18.7,
+     "diferencia": -0.3
+    },
+    {
+     "partido": "Sumar",
+     "dado": 6.3,
+     "esperado": 6.5,
+     "diferencia": -0.2
+    },
+    {
+     "partido": "ERC",
+     "dado": 2.5,
+     "esperado": 2.6,
+     "diferencia": -0.1
+    }
+   ]
+  },
+  {
+   "id": "gesop-2026-11-23-902",
+   "empresa": "GESOP",
+   "encargo": "The Adelaide Review",
+   "fin": "2026-11-23",
+   "veredicto": "ruido",
+   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
+   "nota": "C",
+   "margen": 3.3,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 31.9,
+     "esperado": 30.8,
+     "diferencia": 1.1
+    },
+    {
+     "partido": "PSOE",
+     "dado": 28.2,
+     "esperado": 28.5,
+     "diferencia": -0.3
+    },
+    {
+     "partido": "Vox",
+     "dado": 18.3,
+     "esperado": 17.5,
+     "diferencia": 0.8
+    },
+    {
+     "partido": "Sumar",
+     "dado": 7.6,
+     "esperado": 8,
+     "diferencia": -0.4
+    },
+    {
+     "partido": "ERC",
+     "dado": 2.6,
+     "esperado": 2.8,
+     "diferencia": -0.2
+    }
+   ]
+  },
+  {
+   "id": "atlasintel-2026-11-23-1045",
+   "empresa": "AtlasIntel",
+   "encargo": "PollsterGraph",
+   "fin": "2026-11-23",
+   "veredicto": "ruido",
+   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
+   "nota": "D",
+   "margen": 3,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 29.1,
+     "esperado": 31.3,
+     "diferencia": -2.2
+    },
+    {
+     "partido": "PSOE",
+     "dado": 29.8,
+     "esperado": 29.1,
+     "diferencia": 0.7
+    },
+    {
+     "partido": "Vox",
+     "dado": 17.8,
+     "esperado": 17.9,
+     "diferencia": -0.1
+    },
+    {
+     "partido": "Sumar",
+     "dado": 7.4,
+     "esperado": 6.8,
+     "diferencia": 0.6
+    },
+    {
+     "partido": "ERC",
+     "dado": 2.7,
+     "esperado": 2.7,
+     "diferencia": 0
+    }
+   ]
+  },
+  {
    "id": "sigmados-2026-11-23-5252",
    "empresa": "Sigma Dos",
    "encargo": "El Mundo",
@@ -712,20 +1122,20 @@
     {
      "partido": "PP",
      "dado": 31.9,
-     "esperado": 31.8,
-     "diferencia": 0.1
+     "esperado": 31.5,
+     "diferencia": 0.4
     },
     {
      "partido": "PSOE",
      "dado": 28.6,
-     "esperado": 28,
-     "diferencia": 0.6
+     "esperado": 28.1,
+     "diferencia": 0.5
     },
     {
      "partido": "Vox",
      "dado": 17.8,
-     "esperado": 17.9,
-     "diferencia": -0.1
+     "esperado": 18,
+     "diferencia": -0.2
     },
     {
      "partido": "Sumar",
@@ -754,14 +1164,14 @@
     {
      "partido": "PP",
      "dado": 31.5,
-     "esperado": 31.3,
-     "diferencia": 0.2
+     "esperado": 31.1,
+     "diferencia": 0.4
     },
     {
      "partido": "PSOE",
      "dado": 28.9,
-     "esperado": 29.2,
-     "diferencia": -0.3
+     "esperado": 29.3,
+     "diferencia": -0.4
     },
     {
      "partido": "Vox",
@@ -780,390 +1190,6 @@
      "dado": 2.7,
      "esperado": 2.6,
      "diferencia": 0.1
-    }
-   ]
-  },
-  {
-   "id": "sociometrica-2026-11-23-7781",
-   "empresa": "SocioMétrica",
-   "encargo": "El Español",
-   "fin": "2026-11-23",
-   "veredicto": "ruido",
-   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
-   "nota": "A",
-   "margen": 1.1,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 32.4,
-     "esperado": 32.5,
-     "diferencia": -0.1
-    },
-    {
-     "partido": "PSOE",
-     "dado": 29,
-     "esperado": 28.4,
-     "diferencia": 0.6
-    },
-    {
-     "partido": "Vox",
-     "dado": 18.1,
-     "esperado": 17.6,
-     "diferencia": 0.5
-    },
-    {
-     "partido": "Sumar",
-     "dado": 6.1,
-     "esperado": 6.4,
-     "diferencia": -0.3
-    },
-    {
-     "partido": "ERC",
-     "dado": 2.4,
-     "esperado": 2.8,
-     "diferencia": -0.4
-    }
-   ]
-  },
-  {
-   "id": "data10-2026-11-22-3000",
-   "empresa": "Data10",
-   "encargo": "Okdiario",
-   "fin": "2026-11-22",
-   "veredicto": "ruido",
-   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
-   "nota": "C",
-   "margen": 1.8,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 31.7,
-     "esperado": 32.4,
-     "diferencia": -0.7
-    },
-    {
-     "partido": "PSOE",
-     "dado": 27.3,
-     "esperado": 27.4,
-     "diferencia": -0.1
-    },
-    {
-     "partido": "Vox",
-     "dado": 19.1,
-     "esperado": 18.8,
-     "diferencia": 0.3
-    },
-    {
-     "partido": "Sumar",
-     "dado": 6.5,
-     "esperado": 6.4,
-     "diferencia": 0.1
-    }
-   ]
-  },
-  {
-   "id": "sondaxe-2026-11-22-1000",
-   "empresa": "Sondaxe",
-   "encargo": "La Voz de Galicia",
-   "fin": "2026-11-22",
-   "veredicto": "leve",
-   "texto": "Algo fuera de lo habitual: Sumar sube 1.6 puntos respecto a lo esperado de esta empresa.",
-   "nota": "B",
-   "margen": 3.1,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 31.8,
-     "esperado": 30.2,
-     "diferencia": 1.6
-    },
-    {
-     "partido": "PSOE",
-     "dado": 27.8,
-     "esperado": 28.3,
-     "diferencia": -0.5
-    },
-    {
-     "partido": "Vox",
-     "dado": 16.4,
-     "esperado": 18,
-     "diferencia": -1.6
-    },
-    {
-     "partido": "Sumar",
-     "dado": 8.9,
-     "esperado": 7.3,
-     "diferencia": 1.6
-    }
-   ]
-  },
-  {
-   "id": "swdemoscopia-2026-11-22-12500",
-   "empresa": "SW Demoscopia",
-   "encargo": "La Séptima",
-   "fin": "2026-11-22",
-   "veredicto": "leve",
-   "texto": "Algo fuera de lo habitual: PP sube 1.1 puntos respecto a lo esperado de esta empresa.",
-   "nota": "A",
-   "margen": 0.9,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 30.3,
-     "esperado": 29.2,
-     "diferencia": 1.1
-    },
-    {
-     "partido": "PSOE",
-     "dado": 32.9,
-     "esperado": 33,
-     "diferencia": -0.1
-    },
-    {
-     "partido": "Vox",
-     "dado": 15.3,
-     "esperado": 16.1,
-     "diferencia": -0.8
-    },
-    {
-     "partido": "Sumar",
-     "dado": 6.8,
-     "esperado": 7.1,
-     "diferencia": -0.3
-    }
-   ]
-  },
-  {
-   "id": "sociometrica-2026-11-22-7266",
-   "empresa": "SocioMétrica",
-   "encargo": "El Español",
-   "fin": "2026-11-22",
-   "veredicto": "ruido",
-   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
-   "nota": "A",
-   "margen": 1.1,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 32.1,
-     "esperado": 32.4,
-     "diferencia": -0.3
-    },
-    {
-     "partido": "PSOE",
-     "dado": 28.7,
-     "esperado": 28.4,
-     "diferencia": 0.3
-    },
-    {
-     "partido": "Vox",
-     "dado": 18.4,
-     "esperado": 17.6,
-     "diferencia": 0.8
-    },
-    {
-     "partido": "Sumar",
-     "dado": 5.9,
-     "esperado": 6.4,
-     "diferencia": -0.5
-    },
-    {
-     "partido": "ERC",
-     "dado": 2.5,
-     "esperado": 2.8,
-     "diferencia": -0.3
-    }
-   ]
-  },
-  {
-   "id": "targetpoint-2026-11-21-1206",
-   "empresa": "Target Point",
-   "encargo": "El Debate",
-   "fin": "2026-11-21",
-   "veredicto": "ruido",
-   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
-   "nota": "D",
-   "margen": 2.8,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 31.5,
-     "esperado": 30.6,
-     "diferencia": 0.9
-    },
-    {
-     "partido": "PSOE",
-     "dado": 28.8,
-     "esperado": 28.2,
-     "diferencia": 0.6
-    },
-    {
-     "partido": "Vox",
-     "dado": 17.4,
-     "esperado": 18.6,
-     "diferencia": -1.2
-    },
-    {
-     "partido": "Sumar",
-     "dado": 7.3,
-     "esperado": 6.9,
-     "diferencia": 0.4
-    }
-   ]
-  },
-  {
-   "id": "cluster17-2026-11-21-1358",
-   "empresa": "Cluster17",
-   "encargo": "Agenda Pública",
-   "fin": "2026-11-21",
-   "veredicto": "ruido",
-   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
-   "nota": "B",
-   "margen": 2.7,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 30.2,
-     "esperado": 30.2,
-     "diferencia": 0
-    },
-    {
-     "partido": "PSOE",
-     "dado": 32.6,
-     "esperado": 31.2,
-     "diferencia": 1.4
-    },
-    {
-     "partido": "Vox",
-     "dado": 16.9,
-     "esperado": 17.3,
-     "diferencia": -0.4
-    },
-    {
-     "partido": "Sumar",
-     "dado": 5.2,
-     "esperado": 5.7,
-     "diferencia": -0.5
-    }
-   ]
-  },
-  {
-   "id": "gesop-2026-11-21-905",
-   "empresa": "GESOP",
-   "encargo": "Prensa Ibérica",
-   "fin": "2026-11-21",
-   "veredicto": "leve",
-   "texto": "Algo fuera de lo habitual: PP sube 3.6 puntos respecto a lo esperado de esta empresa.",
-   "nota": "C",
-   "margen": 3.3,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 32.9,
-     "esperado": 29.3,
-     "diferencia": 3.6
-    },
-    {
-     "partido": "PSOE",
-     "dado": 29,
-     "esperado": 28.8,
-     "diferencia": 0.2
-    },
-    {
-     "partido": "Vox",
-     "dado": 17.5,
-     "esperado": 18.2,
-     "diferencia": -0.7
-    },
-    {
-     "partido": "Sumar",
-     "dado": 6.7,
-     "esperado": 8,
-     "diferencia": -1.3
-    },
-    {
-     "partido": "ERC",
-     "dado": 2.5,
-     "esperado": 2.9,
-     "diferencia": -0.4
-    }
-   ]
-  },
-  {
-   "id": "data10-2026-11-21-3000",
-   "empresa": "Data10",
-   "encargo": "Okdiario",
-   "fin": "2026-11-21",
-   "veredicto": "ruido",
-   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
-   "nota": "C",
-   "margen": 1.8,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 32.1,
-     "esperado": 32.4,
-     "diferencia": -0.3
-    },
-    {
-     "partido": "PSOE",
-     "dado": 27,
-     "esperado": 27.4,
-     "diferencia": -0.4
-    },
-    {
-     "partido": "Vox",
-     "dado": 19,
-     "esperado": 18.9,
-     "diferencia": 0.1
-    },
-    {
-     "partido": "Sumar",
-     "dado": 6.6,
-     "esperado": 6.4,
-     "diferencia": 0.2
-    }
-   ]
-  },
-  {
-   "id": "sondaxe-2026-11-21-1000",
-   "empresa": "Sondaxe",
-   "encargo": "La Voz de Galicia",
-   "fin": "2026-11-21",
-   "veredicto": "ruido",
-   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
-   "nota": "B",
-   "margen": 3.1,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 31.1,
-     "esperado": 30.2,
-     "diferencia": 0.9
-    },
-    {
-     "partido": "PSOE",
-     "dado": 28.2,
-     "esperado": 28.2,
-     "diferencia": 0
-    },
-    {
-     "partido": "Vox",
-     "dado": 17.3,
-     "esperado": 18,
-     "diferencia": -0.7
-    },
-    {
-     "partido": "Sumar",
-     "dado": 7.4,
-     "esperado": 7.3,
-     "diferencia": 0.1
-    },
-    {
-     "partido": "ERC",
-     "dado": 2.7,
-     "esperado": 2.8,
-     "diferencia": -0.1
     }
    ]
   }
