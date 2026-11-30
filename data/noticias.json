@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:01:47+00:00",
+ "actualizado": "2026-11-30T00:09:07+00:00",
  "generales": [
   {
    "titulo": "Los mejores memes del triunfo electoral de Alberto Nuñez Feijóo: «ANOTOP AT ha derrotado a Perro Sánchez»",
@@ -16,6 +16,13 @@
    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/30/C998CA5C-E14B-4F1F-9549-D087AA0B4436/fernandez-manueco-celebra-victoria-sede-salamanca_96.jpg?crop=2890,1626,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
+   "titulo": "El PP derrota al PSOE en Sevilla por primera vez en Democracia y hace pleno en Andalucía",
+   "enlace": "https://www.elespanol.com/espana/andalucia/20261130/pp-derrota-psoe-sevilla-primera-vez-democracia-hace-pleno-andalucia/1003744476979_0.html",
+   "fuente": "El Español",
+   "fecha": "2026-11-30T00:56:30+01:00",
+   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413837.jpg?p=c:1599:899:nowe:0:88/w:1706/h:960&h=n9h8jO9o"
+  },
+  {
    "titulo": "Compromís-Front Valencia logra tres escaños y asegura que irá al Congreso a \"defender a los valencianos de la mayoría del odio\"",
    "enlace": "https://www.20minutos.es/nacional/compromis-front-valencia-logra-tres-escanos-asegura-que-ira-congreso-defender-los-valencianos-mayoria-odio_7067370_0.html",
    "fuente": "20minutos",
@@ -28,13 +35,6 @@
    "fuente": "El Confidencial",
    "fecha": "2026-11-30T00:49:00+01:00",
    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/d83/c38/d83c38e2add5ab6a0319f7886ad08a79/espana-vota-en-masa-contra-el-sanchismo-y-encarga-a-feijoo-y-abascal-el-fin-de-la-politica-del-muro.jpg?mtime=1795987969"
-  },
-  {
-   "titulo": "Velázquez celebra «una aventura maravillosa que ha hecho feliz a millones de españoles»",
-   "enlace": "https://www.abc.es/espana/castilla-la-mancha/velazquez-celebra-aventura-maravillosa-feliz-millones-espanoles-20261130004710-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T00:48:11+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/PP-RD8bNox2hRT8MDU5NtHywTP-1200x840@diario_abc.jpg"
   },
   {
    "titulo": "La soledad de Rufián y la tempestad que viene con la ultraderecha",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Debacle de Diana Morant: el PSOE se hunde también en su feudo de Gandía (Valencia) donde gana el PP",
-    "enlace": "https://okdiario.com/comunidad-valenciana/debacle-diana-morant-psoe-hunde-tambien-feudo-gandia-valencia-donde-gana-pp-21304450",
-    "fuente": "OKdiario",
-    "fecha": "2026-11-30T01:01:01+01:00",
-    "imagen": "https://okdiario.com/img/2026/11/29/diana-morant.jpg"
+    "titulo": "El PP se mantiene y Vox afianza el bloque de la derecha en la Comunitat Valenciana",
+    "enlace": "https://www.larazon.es/comunidad-valenciana/mantiene-vox-afianza-bloque-derecha-comunitat-valenciana_202611306b0cbe675cb1082f89b84b44.html",
+    "fuente": "La Razón",
+    "fecha": "2026-11-30T01:08:07+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/30/0D64BBAA-D5F4-4840-82EC-80E1FBEFB849/populares-celebraron-sede-valencia-victoria_96.jpg?crop=2560,1440,x0,y132&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "La broma de Feijóo desde el balcón de Génova tras ganar las elecciones: \"De esta campaña se rodará una serie y se llamará... ¡Anotop At!\"",
@@ -89,38 +89,38 @@
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/29/6b0cab711f3548-20026556.jpeg"
    },
    {
+    "titulo": "El Partido Popular gana las elecciones generales",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk9Gb2Q0bjB1cDZHUzk4YkgxRHRHM2YxOG11UmJGNDRzYnNIOG5LR0ZzbzhuOWgydEM5VGJBclBlaERjUVZVdHJSbThRX2ZWekJTNzRiQlJZTnZLQUtDcG5GRVlfazlLRmZTZU02QXVJM3JNeWQzSFowa3p1bEtDdERqZlp1TE44?oc=5",
+    "fuente": "Benavente Digital",
+    "fecha": "2026-11-30T00:07:16+00:00"
+   },
+   {
+    "titulo": "Feijóo: \"Sobre esta campaña electoral se va a rodar una serie que se va a llamar \"Anotop at\"",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdUQ5TmFod012ek9Fc0tPSDVOZzlDdkJ4UFNMbGp0V05xNXI1R0cyUFp4emhJMnhXU29zZy1ydkhaRldlQWg3ZllwMGdCYm56TUd6SUplMy1fYXhGSkpDdF9KZ09DRWdEcGFpS1MxTllVSjBMSVAtb0lhaXpvUm1aTXItc250ODhMT2xNV0VaZXlUUDdDQmFzbjVseFZ4Y21oV2diYkMyWmtSMkRCbVhkTnVUVlZTbnBkdWdGU1pYcWp1V1hLZ3FSdUZoQ1NOamU3TmM4dklZbEo1Z9IB2gFBVV95cUxQY21fX2YyQ3ZuUW1CVnhEakJRbGJwV05vUEZXVUxfYTBZSWdJZGQ0eFFZWnJmM1RfQ0ZCekpMYUM1QUZnLTZwaUUyTXdjU01UX0hUejNNS3N4YmpPd1ZtR2w5bkhRaU4xMVJPUkw0VmpLUkxUQ0tOb1Y4R2ZCWmpoWjZxRkhnV1FDcjM0aEhHbWhzbjVsanQ0cnY0SVdjUnVBVG9VYUN6ZXpzcGVMRW8zekFHcXVrQ3FIX1RveWNPZURVb1dtVWVNYWxubGlZdkkxbTJ3MDZhd0R5Zw?oc=5",
+    "fuente": "LaSexta",
+    "fecha": "2026-11-30T00:00:49+00:00"
+   },
+   {
+    "titulo": "Resultados de las elecciones en España: con más del 95% escrutado, el conservador PP y la extrema derecha de Vox superan la mayoría absoluta para gobernar",
+    "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wOFpDNUU3QjNjNnVXWk5raTRzblNLZDFON21pdm5PMC1ia3l4SGNQc0JmS2UteXozSkcyNEk1eWRHSF9BQkY5RHI2dEdqeDNHQXFOdGJidVZRVG5q0gFiQVVfeXFMTUNnVmpJeTRzcThhSmlyRjRJT2tiam1NekNoT25IdFpSdDcxRHZXRmxudWNSZF9FWTAzY2xOTDhUeHhXTGVhdlM0RVBzRi1iTks3dlBaUmF5NnVwWWpLVHBQdXc?oc=5",
+    "fuente": "BBC",
+    "fecha": "2026-11-30T00:00:00+00:00"
+   },
+   {
     "titulo": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
     "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
     "fuente": "El País",
     "fecha": "2026-11-29T23:48:28+00:00",
     "imagen": "https://imagenes.elpais.com/resizer/v2/7G3OCU5IUJEHVF62QA55CDS4VU.jpg?auth=c20806f96eafcf124b767f4d65aeaae13b27b27ccbac3691c630381bd1ab1003"
-   },
-   {
-    "titulo": "Conservador Partido Popular gana las elecciones en España y se dispone a gobernar junto con Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdkJTUlNMbHltQjBaUEpSTGkxT3VLZkJjajA5Ny1jZkNLQ1N0MlN3WVFvbGdEODJRYUNEVmxla3Y4cWVLZzZGb1A1TDFnUjdMU0NsYzN3ako4aDhEUEpKM1FhY3NUbFlUeEhNc2xfclNWRWwxQjlIc3k0LXdIYUhQaTdXV3A5SzNZMkROYUk0S0FhU3J6dGd2Vm50aDhUZ3dzMXI5bTllOVZUWVN2T2xlSU4xczJBbHdiMFhJS2NNYk1TdS1UWGxxSkNmcllkQdIB4gFBVV95cUxOb2FEN2haVFdKNE1hU1M0M2pNRzM0azJEaG5iVjd5RWg4OVg0ZlBwLXZpVHFCd2p3SWp2YjdKQklWNFlBNko4aVh1Zlo5UG4tcElhRGVQclJsTDFXT2VzOE9WRk1iSzJDYXlVSjRpZm9uSnZSWlNOMGxYNjNsZlI4NnZWMFU2YzFXNkRhbHBRN1IzdTR3ZVVhcWlkRGxydFpOVmxnZ2NrdDQ5aXRvck5WeGh0UlZXa3phRE9jSXM2V2JYZFNuaTdaUzFqcmV6SjRYREZKY1NmR3h3WVc3T3pWX2lR?oc=5",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-29T23:47:17+00:00"
-   },
-   {
-    "titulo": "Feijóo tras triunfo en elecciones: España ha pedido un cambio contundente",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdG41NlF5UkswclJHcE8ybVBWQVFzY004dUhuWVhOMTJrV1dUamVTZERMTTU5Vm9QT2JCVm44ZkkwTlVJTXhYTklMRlRvTGQtSWFoQlFaWjBYaHlGaXJYaU1NVHdVTm5rSXNUMWM1VWhpVG5xSjRBVVl0MGxrS2F0OGRmZUU3ZXVXYk8ydEJYWFd1XzU5Y0Q0M0lNZUI4Tlc5UFdaSVRCYlhwTks3?oc=5",
-    "fuente": "El Nacional",
-    "fecha": "2026-11-29T23:46:22+00:00"
-   },
-   {
-    "titulo": "Ayuso sale con Feijóo a celebrar el resultado de las elecciones y una experta en lenguaje no verbal se fija en los gestos de su cara",
-    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS0dZalJ6Y3h1WTY5MzllUFB3Q1RNUk9DVXpQLVpUSkszVkFFODVBRXYweGhzQm9hQUhlTERPV3hucFlGWnR2QnUtcV9yZG1BbDR2bng4T25FMG5HdnMzbVFoX2NQNHJOSVJxaFdxYk5QR0xJYk5PVGV1dWlqWk1Mdk13cG9lMHpfOXVvSUhjUl94MWM0TlNWT0Rrbl9VbkNJSGVoNUlvRXdoNjZtUjNwOGJaVTMxREtQc2JQWkRfYmR4VlNsU0Jya0wyUnVHMlnSAeMBQVVfeXFMUEdWY252VUxLYm5RSHNiZkk5REdGMUlFc0h0UGhianFOQ2lKVDlSX1k4al9jZGhPQ2x3R2lTOGxCTmtKVURCcXVxSklhZ0lER2NUWjEyXzUtcm00UGZFZUIxalhpV2tSOEdycU5FS3RxeXRqM3o2eWtISXdxUkJldXlzTVI5RmU2dmFabnotcE1uNkRVcEkweEkwQ2h2dDJXc1dIU21xRjI4a0duVkZveWlobE9vZlNZMHNlcXJWRklTTkFnZExtRDQ5VFQ5V2pmSzlMR2pveDljc2JRTHFxTUJ0aWs?oc=5",
-    "fuente": "El HuffPost",
-    "fecha": "2026-11-29T23:45:06+00:00"
    }
   ],
   "PSOE": [
    {
-    "titulo": "Debacle de Diana Morant: el PSOE se hunde también en su feudo de Gandía (Valencia) donde gana el PP",
-    "enlace": "https://okdiario.com/comunidad-valenciana/debacle-diana-morant-psoe-hunde-tambien-feudo-gandia-valencia-donde-gana-pp-21304450",
-    "fuente": "OKdiario",
-    "fecha": "2026-11-30T01:01:01+01:00",
-    "imagen": "https://okdiario.com/img/2026/11/29/diana-morant.jpg"
+    "titulo": "Bieito Rubido: «Lo importante es el futuro, gobernar una España golpeada por Pedro Sánchez»",
+    "enlace": "https://www.eldebate.com/espana/20261130/bieito-rubido-importante-futuro-gobernar-espana-golpeada-pedro-sanchez_486605.html",
+    "fuente": "El Debate",
+    "fecha": "2026-11-30T01:04:23+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/11/30/6b0cbd5fd0600.jpeg"
    },
    {
     "titulo": "Sánchez transmite ánimo al PSOE tras la derrota electoral: “Este final será un nuevo principio”",
@@ -128,6 +128,12 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-11-30T00:31:09+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/30/6b0cb1a1262a8.jpeg"
+   },
+   {
+    "titulo": "Dos diputados para PSN-PSOE, dos para UPN-PP y otro para EH Bildu, con el 100% escrutado en Navarra",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZFdqQzU3OVpBNkFMeGFZd0JHTEduNmstUHN0clpUeEZnblRzM05Zc0J4ME1KckpRSUZqN3RCYnV3cTdpU01hNzVKZ0RjTktZblVrTVYxNG9GaE5MZmM3cG4wZ09CeUY2anpsVFd3QVR2MFZaZHpXbUtUczhTZjdpbjczR3FYMGZRLTZaQ2U5LXZrb3A1dTh5UXNHbDIwWmVhUUVzdE1ac0Q5UzRJYXNzZF9nR0JWMmxpc3ZITUMxRmZPSHo4YmVoS2g5WmNqQ0xaSzVjSlVXcw?oc=5",
+    "fuente": "Diario de Navarra",
+    "fecha": "2026-11-29T23:52:45+00:00"
    },
    {
     "titulo": "Elecciones en España: Pedro Sánchez deja el poder y marca el fin de una era para la izquierda",
@@ -147,21 +153,15 @@
     "fuente": "elDiario.es",
     "fecha": "2026-11-29T23:45:16+00:00",
     "imagen": "https://static.eldiario.es/clip/e05c3ee1-fa39-4168-91a8-a58a1451d073_16-9-discover-aspect-ratio_default_0.jpg"
-   },
-   {
-    "titulo": "Sánchez se marcha de la Moncloa a un millón de votos del PP",
-    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWV90Uk9peG1oOGRfVmVhM2ItbW9GZmNEanZ4SzB1bE5zRkc2N19sajBFTnptcG1NcE9pa3NiT0ZlTHp2N01lODRYLWpVQ1pESkplaFZrUkloRm83QWdkWjVKaUZXeFhyd1FrUnB1UC1NYXFWamgwWTdpdEk4WTZCSE9yMDN5ZVc0Tm8wTlQ5NWo0SWJVSTZveVA4Ml9xamdFdk1Gbg?oc=5",
-    "fuente": "Diari ARA",
-    "fecha": "2026-11-29T23:44:50+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "Resultados de las Elecciones Generales 29N en España, en directo: Feijóo será presidente del Gobierno tras lograr la mayoría absoluta con Vox",
-    "enlace": "https://www.larazon.es/espana/elecciones-generales-29n-espana-directo-datos-participacion-resultados-ultima-hora-feijoo-sanchez-abascal_202611296b0c3ca65cb1082f89b7f267.html",
+    "titulo": "El PP se mantiene y Vox afianza el bloque de la derecha en la Comunitat Valenciana",
+    "enlace": "https://www.larazon.es/comunidad-valenciana/mantiene-vox-afianza-bloque-derecha-comunitat-valenciana_202611306b0cbe675cb1082f89b84b44.html",
     "fuente": "La Razón",
-    "fecha": "2026-11-30T00:58:47+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/29/D8C56389-2471-4C0A-8E04-04F3A72A7E1E/resultados-elecciones-generales-29n-espana-directo-escrutinio-70-mayoria-absoluta-vox_96.jpg?crop=1600,900,x0,y84&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "fecha": "2026-11-30T01:08:07+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/30/0D64BBAA-D5F4-4840-82EC-80E1FBEFB849/populares-celebraron-sede-valencia-victoria_96.jpg?crop=2560,1440,x0,y132&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Vox logra ser determinante en la gobernabilidad de España y marcar a Feijóo",
@@ -169,6 +169,18 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-11-30T00:34:14+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0cae758e798.r_d.1888-1087-0.jpeg"
+   },
+   {
+    "titulo": "El PP gana las elecciones, PSOE pierde, Vox la llave del gobierno: ¿Y ahora qué?",
+    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblkyR010OENnMTIxVjFVREV0YmtfM3NiRmJpcFhFbjVpTTZaNnNzN0dNNTJZQ0lTUmtxLTU3MEZGTXZkbEN0WW5qdVlBYjFDdFo5WDd2S0ZIcU1VbHl3a3k4d1dLRnJKMW9vaFR0SlFYa3o1RFN4YkZkaF83VlRzTHpDX2ZON2F4Q2pFYXVsc2NSVlZ0SlZUMTQzeE44THVGaDJTb04yOWNkRUNucy1yVHBzSEdLTkFNVkxN?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-11-30T00:01:00+00:00"
+   },
+   {
+    "titulo": "Resultados de las elecciones en España: con más del 95% escrutado, el conservador PP y la extrema derecha de Vox superan la mayoría absoluta para gobernar",
+    "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wOFpDNUU3QjNjNnVXWk5raTRzblNLZDFON21pdm5PMC1ia3l4SGNQc0JmS2UteXozSkcyNEk1eWRHSF9BQkY5RHI2dEdqeDNHQXFOdGJidVZRVG5q0gFiQVVfeXFMTUNnVmpJeTRzcThhSmlyRjRJT2tiam1NekNoT25IdFpSdDcxRHZXRmxudWNSZF9FWTAzY2xOTDhUeHhXTGVhdlM0RVBzRi1iTks3dlBaUmF5NnVwWWpLVHBQdXc?oc=5",
+    "fuente": "BBC",
+    "fecha": "2026-11-30T00:00:00+00:00"
    },
    {
     "titulo": "El PP gana las elecciones en España y logra junto con Vox la mayoría absoluta; Pedro Sánchez pierde el poder parlamentario",
@@ -181,18 +193,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMVJsV2xNRVp2NVZOX01sUXMzcThLSmtPX0NYX01yTEtCOHJDb0pvNmozbHFMVW5KQmd4RDlMTnNUaHZJeXhtcWFhUnhrZUNnVXlvLXNiT040dFFsUVo2OEtRaDdRRXdrMTMxZnFWSGV6bTMteXNzZ1NDMml4amdZbm5WdDdDVEF5b0NfaHRZNmJfM0Y2emlMMjNqQnFwc0xkQWZicnBUaTZQajNQUWVIS0VVZFh3VDNHSDBOOVV0NFRmRDY1N2N3Z1NfZW9JY085TGdaaU1UOGV1ajRC0gHwAUFVX3lxTE5uUngzX2UySnZSQ2FrMnNLb29fcVhDWVRWVm5YZXhwSDVaRlF4ZWI1UlQtTXFoU1QtRHZRM2dyYXRlLVJPTWtqR3EwSUZzR3RqNGxSN0c3eG5zd0dVRUZwNjhzUGxaT1J4ZkNxSFAtMUFnZ2N0eVBYLUFSdlFEVHVhYXRvWjVjY0JHbXAxZmVycm5FMzZmZFZIbzlPMTNhbzNYbkxSdGRBc3UyZWVmaE1CMjI1RnhmNzZsOFlud095bnBSUW0wOTBmZnI5RHp1dDlGNUJTZlVaRnV2WVhHaUFKX2J0VWNTT1JqdE1YMGJjMQ?oc=5",
     "fuente": "EL PAÍS",
     "fecha": "2026-11-29T23:37:11+00:00"
-   },
-   {
-    "titulo": "Abascal decidirá el rumbo político de España por primera vez y coloca la \"prioridad nacional\" en el horizonte del país",
-    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbjNVckF3c0F1MFRPdkZHM21zSklPUDRuSGoyQkdVb1BWSXdya2lKXzlLZ2hfY0wxd1FpTmt1VDVXRUhpM1lrSWVfMTgtUXBxaXNYQm10M1hHeW1mV3JkQVM1SU9PYjN3bHFVUWFfRkZ5SXNoUDExNWlpdUFGMlRDTjR6cUsyeFlSTlczeXJCOWFYNlB2N2VieDVaMNIBmwFBVV95cUxNUnpYMlZKSkJhWEFFX0hUMXV1UUlYT3NaempIVTVIdDNFVDNBUV9sTnptc1lSckNvZXVSd1E1ZjRhN1ZBQWNaV1lob2NPYUJydWZobXE2QS12b055VE1lQkVwRXZ1eG5EaGRhaDVWSWFCNTVCLWMycm9vd29GRlBHTUJKdDdFTjNPTEw4aXliU1REQ2tpeDBrb1lNNA?oc=5",
-    "fuente": "El Mundo",
-    "fecha": "2026-11-29T23:36:00+00:00"
-   },
-   {
-    "titulo": "El PP gana las Elecciones en Alcantarilla y Vox se convierte en la segunda fuerza, por delante del PSOE",
-    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMEx1UXN6d0R0X0pLTUJKWWQxUDhhYWNuaDQwZW5YcUJudUo1YVdlS3c0RTdfVjRIWGhJWkYtaDVIT1VGM1VKQjRFbUZZNHZkT1Nqc2c1cVFlY3RVWDJDckZOR001dXl0Y3dPT3hWaUpsU1BpRUZhbHhacU5pZDZVaGJmYUpTbEZDSXRRYnBmNl81R2V2M21WV3ZVYXVJakhFd3ZrNFVRRDh1bDUtWllPSmExTWkzNlFTS1lxMDhNRWNWMUxXV0dGTDJqSERLVU13VlNTQ2NpcUN4bWdidzhV?oc=5",
-    "fuente": "Alcantarilla Digital",
-    "fecha": "2026-11-29T23:35:57+00:00"
    }
   ],
   "Sumar": [
@@ -210,14 +210,14 @@
     "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/02/20/C1140919-D0D1-4BCE-B797-5E570651118B/alcaldesa-barcelona-ada-colau-llegada-aeropuerto-prat_96.jpg?crop=6493,3652,x0,y404&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Frente Amplio, heredera del proyecto de Yolanda Díaz, se queda sin representación en Galicia",
-    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWktkTDM3Tmhwb0pBbjZNdm5VQ0xPZW9QbVFySjU0bzM5aDc3NmRSUUk0QXp0QWZzMW1BdVJzS3dENlBIZmV1TnFUcUhSeFhvemxlS3NCY1RWTVZjQ0FWdVVISEJ1TTI5N1RVZVQ1cFo5OE1Wb05OdDdmSWZ4QWhadWVIOXBuQUh2NGtEOUJqYlFyU1dfNDY2blBXNmthMDRjM2Z6UTlDMnhtMDFHUnN6RUhDMzRrZFpfWkZJcnhiYXh2UlFzb3N3YjA2d9IBywFBVV95cUxNWktkTDM3Tmhwb0pBbjZNdm5VQ0xPZW9QbVFySjU0bzM5aDc3NmRSUUk0QXp0QWZzMW1BdVJzS3dENlBIZmV1TnFUcUhSeFhvemxlS3NCY1RWTVZjQ0FWdVVISEJ1TTI5N1RVZVQ1cFo5OE1Wb05OdDdmSWZ4QWhadWVIOXBuQUh2NGtEOUJqYlFyU1dfNDY2blBXNmthMDRjM2Z6UTlDMnhtMDFHUnN6RUhDMzRrZFpfWkZJcnhiYXh2UlFzb3N3YjA2dw?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-11-29T22:55:11+00:00"
+    "titulo": "Maíllo hace desaparecer a Izquierda Unida del mapa andaluz",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZEM2bC1MRTlzbHNQZF9jNXMyaTRzSWFkd1oyTmg0Y29Ic3Ntaml4UmVnN3BNR2hiSFRBOFdsanZpcnRUZy1kYnZ4anVEQy1TNHJRVTFJNl9Yamx1ZGl5S0xJUllCbXZWSU1qdDNhX05aOXFlb1dLblJwTGJLMHBoeUZwQ0lxb0RiNXdnbU1HYTdUY2VlaTdlNk9rUWRQeGJ2VTFPajB5WnRlOWPSAbABQVVfeXFMUGo1RE5lckpBaXpFWUtwQW81THRydEgxTlJRM1BPZV9sblVrSzRycHVIVVNhY1RBZjBlWkdvdnJmV2hpUzloTWM3WWtpNW1Pa0NYNGJHdEs4czgwS2FKTUo3Nzg3MzZ6OGgwWjdDb3hnaWgyMFpfTFhmUUp4dDBNSmFveHVqNm1BMWtJN1h5X2FhWEluemRWV0taaE05RWZpT2V3ckFMVjJkMGxIY1Z3U2M?oc=5",
+    "fuente": "ABC",
+    "fecha": "2026-11-29T22:59:51+00:00"
    },
    {
     "titulo": "La extrema izquierda queda derruida: el Frente Amplio de Colau queda en 10 escaños tras el colapso de Yolanda Díaz",
-    "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc1BjOG1OSzFveDhvNW5yRGw1TlhNUWVrcHhHVGJWNnYxaExoVDRnQ0VSZXFiRUx1OVQyeUNDNnNZcEVzalJzZVNDYktzUERiU0E5NGtMOXFhRUE4a0thUjJDTXVuWDRKa0c1R0hhdXdsczZVRkpKUmdMNGZKbVBvR0RhcmItXzJsT1FpZlVqM2pzSEp5QlpvVVBUZUw5QVVuR0tpdzdpZVVZTlZ0YnYtMkFjcVNsX3RaQTJQb1pDQ3VVTUtBdGVwTVJPYXdGbjl2UmE5VFVWNWJEbjN2WVI3TWhSd2RYR0Zja0VteHR1b1lTZ9IB9wFBVV95cUxOUThJeWo1bkNaRjd4Vl9aY2dFRTVRSUpKZG1jT0VZa2V6OGJoT2VGRk9hZEdTV2drR0NNTUFubG90d2R5NUJ3cG5mS0V5SmhOaVpGQWhLSmVNQ2htWDU3VHJHVU1kVDZrUEswZG5RcHlMRFJSQVFvV1plUmMyY0tkNG1KUkcybnNTamJJVzBzeW5FUW9qOUs1YjZSM3pMU0FQek1kdnBjNkNrRmFxR19lR0tFWS1lUVZ5RHFCY196Y2JxRVRWemtBTk5MOHVOMVJLUGozazB4SlJiMkJLWi05cUJ4UHdueHdvR3lfZGU4c3U5VTdqLUlB?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUThJeWo1bkNaRjd4Vl9aY2dFRTVRSUpKZG1jT0VZa2V6OGJoT2VGRk9hZEdTV2drR0NNTUFubG90d2R5NUJ3cG5mS0V5SmhOaVpGQWhLSmVNQ2htWDU3VHJHVU1kVDZrUEswZG5RcHlMRFJSQVFvV1plUmMyY0tkNG1KUkcybnNTamJJVzBzeW5FUW9qOUs1YjZSM3pMU0FQek1kdnBjNkNrRmFxR19lR0tFWS1lUVZ5RHFCY196Y2JxRVRWemtBTk5MOHVOMVJLUGozazB4SlJiMkJLWi05cUJ4UHdueHdvR3lfZGU4c3U5VTdqLUlB0gH3AUFVX3lxTE5ROEl5ajVuQ1pGN3hWX1pjZ0VFNVFJSkpkbWNPRVlrZXo4YmhPZUZGT2FkR1NXZ2tHQ01NQW5sb3R3ZHk1QndwbmZLRXlKaE5pWkZBaEtKZU1DaG1YNTdUckdVTWRUNmtQSzBkblFweUxEUlJBUW9XWmVSYzJjS2Q0bUpSRzJuc1NqYklXMHN5bkVRb2o5SzViNlIzekxTQVB6TWR2cGM2Q2tGYXFHX2VHS0VZLWVRVnlEcUJjX3pjYnFFVFZ6a0FOTkw4dU4xUktQajNrMHhKUmIyQktaLTlxQnhQd254d29HeV9kZThzdTlVN2otSUE?oc=5",
     "fuente": "Vozpopuli",
     "fecha": "2026-11-29T22:53:46+00:00"
    },
@@ -248,7 +248,14 @@
     "enlace": "https://www.elconfidencial.com/espana/2026-11-30/1qrt-pablo-iglesias-irene-montero-retirada-politica-podemos-trincheras_4475322/",
     "fuente": "El Confidencial",
     "fecha": "2026-11-30T00:07:00+01:00",
-    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1795996855&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1795997162&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   },
+   {
+    "titulo": "Irene Montero abandona la política institucional y su escaño en Europa tras sus malos resultados electorales",
+    "enlace": "https://www.europapress.es/nacional/noticia-irene-montero-deja-politica-institucional-escano-europarlamento-malos-resultados-29n-20261129233720.html",
+    "fuente": "Europa Press",
+    "fecha": "2026-11-30T00:02:19+00:00",
+    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261129233720_120_v2.jpg"
    },
    {
     "titulo": "Los fracasos del 29N: de Democracia 21 a Iustitia Europa, pasando por Irene Montero y Alvise Pérez",
@@ -268,12 +275,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGF5amJvd21DV3RsOHY3SmNOdWlOWlRtUnFETzdKZ1NlX0FOdTFKMHo1ektKTVZMUER2YmJYV3VFZnlPQndTOU0yZmQxUnhnTmg5Zl9KUnF5VXpNX1BxMk93U3dsSWtDeTZzYWlKVWdveFZCSjl4NzVTZktTRW8wNmFYU3JmdzhjbVVjeEhPZXpDeXRyQXRBWFZtNnBVbjdjVXIycUljQkI1UVh6OXc?oc=5",
     "fuente": "Heraldo de Aragón",
     "fecha": "2026-11-29T23:30:29+00:00"
-   },
-   {
-    "titulo": "Irene Montero deja la política y escaño en Europa tras fracaso de su partido en elecciones",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUhIaFl0SVdOZG8xZlhtQ1lkQ3JtaXJGakY0aUR1T3JRMzM2UGhsUl96RVhncEh3dlJINzNpcHJqWVI2T201OXhkdUFtQ3BqUC1GNXU0MU9nTXlvVEdPQ1hLOWhnbV9Wd0F4MEt4STBUNjY1QlV0c2gzVVJFUDFDNXUxLUtGT2xfMXRXOUcxTWtqOWdOSklTUlJpSDhnYnpJS0I4TkFWay1mUUFrYkHSAbMBQVVfeXFMTVY1a1Nwc29SSWp2OThDZ2NrQ0xNRWM1a0lsNkI4UXFDQjF2b1VzTlEwb1ZtRUQ3S0Y3ajVIdkJONzgydkJiLUZhZkRzbzhiXzlVWW1ld3hPb1dDV1pvSWUtaHp3alkwclZQY3VIWjR0Nks2LUI0dHBpTHBjNDVGM0J0MDRTYTcyb1p3Rlp0S0hFY3IyZVdCQm1EdEhTLVpDUjhueU1mbHVpbDB4ZUVRSW10SUE?oc=5",
-    "fuente": "ABC",
-    "fecha": "2026-11-29T23:28:26+00:00"
    }
   ],
   "SALF": [
@@ -340,22 +341,22 @@
     "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/06/17/1F9130D5-2800-4FB4-8BC9-40027035A53A/portavoz-erc-congreso-gabriel-rufian_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
+    "titulo": "La izquierda soberanista gana espacio en el Congreso con ERC, Bildu, Adelante Andalucía y BNG, y bajan PNV y Junts",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSVMtbDhxWWZLdnJKdUh0S2RYWmMzTHh0bWJtWV8wbktXMnVBak1pQ2ZTZGt4SkNNWWpKbHl2UmxteEZjTThKLVhHQjhrSEEtSGpzYjBuWW1obElmcFdiTFVONTF6UFM0TlRXa3JjSlN4OTFNendfTUxQN0NpWDFmUkU0RXdwMWJkVFhFSTMxNnRfOXJFMnJTU09fVDdRRGJueG5HMFRoQml3ckVPVV9OOTBycG5WTE9mVzAtUnhQbTlDSU53YW5odjNrRmZmYWpxaHFRcGdKc3UwUkV4Nnk3WFlLejJEQ0Q3cFVnbHhn?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-11-30T00:03:00+00:00"
+   },
+   {
     "titulo": "El efecto Rufián coloca a ERC como la cuarta fuerza en el Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHZDSDBqenJjZGg3MnBYT21zb2JiOGRZMlBmc1cyanF5YTFZODBRUUpwM2RZVmgtTUZVZkw4WGJkQXgtQ0RzR2FXZTVGdEk0X0FvNTlkU2t4VXZqNXluTHQxMWRMTXVUeVJJaWhWYzN0Tmh5SVg1T25TNjZxZk9BWTdqQnpieTY1d0hwYUxTaHRKdzFOb2x1R0FTQmk0eUE?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYUNQeGFKeTVlWkN6YklmOFI3Uk0zNEN2bWdLNjJTcUt5YVRnX3FoSkVGZksycU94WS05elNnN3lWdDBrcFlqSGkyMTFGV051S0tBeW9DNkZBVGE5NEZJQ0Y4c2lwYjZUN0FhVE9Yc0ZKczlLTDJ6QmlLMVZXMmhCUUpXLTNIUmlIdEg2TmktY2txcTY0VFVJS08ycWYyWms?oc=5",
     "fuente": "Diario de Sevilla",
-    "fecha": "2026-11-29T23:47:28+00:00"
+    "fecha": "2026-11-30T00:00:30+00:00"
    },
    {
-    "titulo": "El PSC gana las elecciones del 29N en Barcelona con ERC como segundo partido más votado",
-    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObXQxZFQ4VzhvUzVQTGE4NmExMDlKUTcwQ3BXRGhNWDlhZkNYckZMRWlKTXctbjhpak5EaTJMeFd5M3RvdmdIbTA1bDNodzQ0TGNZU0NJVTN6UHdkbnpxQjlNcW9wZU40di1FTmlmVjlQVGl2YmV0NlB3TnJTcVA3QWtNdjdUTEJybkQ3VzhqeXdiU2hIYzQyQ0ItUjMtckhBQXptb19hb3BDRUNJRkE5aUJ1Vlk5T3NkaGNlcVJlTVBfVzJFQUhFMUM3YUdVcFFoUFhLa2w5YThfbkwwMktUOS02cTNNN0XSAecBQVVfeXFMUEM1THQ1cTRISGdVUWNPVmlZbzVuVmI0blhkSXVYeWFRWGNna2N6OFFwVkViNnotamFtMVd4eVo1TWh5Y0kyOTZJX2V0VEg1LV91LTNPT3Q3R2ZkZGZrMzEzYkY2RXN4YmZlcVl6UjBMVDd6bzF0VnA1ODBnVXhBXzlmWjBwTHFIZUJ2TTdFOTZPclVjb0FrTlJTbTgtajVXcEFqUG5uQ3F2ZktFaG1Rc1hlR3FOLThtaEtRNWUyamd3bDBpYzN1WHdRMjZpTExDR1JTU2NVVjZLZmFVU2RTN0NfRWlwbXAw?oc=5",
-    "fuente": "LaSexta",
-    "fecha": "2026-11-29T23:47:14+00:00"
-   },
-   {
-    "titulo": "PSC gana las elecciones en Cataluña seguida de ERC, PP y Vox al alza y Junts en descenso",
-    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnVuMTlxMVlCRDFmRXNTN3N2VmRjSHhLS1RXa0dFejd0Y0Q1VU5xQlpUM1lYc1NMamctM05uUlZxbDJBaFp6YkZTMzUtaW80WWcxckJYUWZia1ZJTW81bUFWeW1ONnlNbEZUSFRlektpWW9GQkxwcG10emZyVzhQTktfT0FaeGRXQnRqa2cwWXJMam16OWVMN0hSV2NuUzk2aDJxN3F3dGZ6cnBFTlc3OUpmZkNtQUVQRVJ3WVY0T0F4bmRJZDBZNVNpeGMtSF80b2tOWS1B0gHwAUFVX3lxTE8zcW5FZm54VG5UZmNSRHFTTElyOGpGQ0pnODJJbGZFcmJGUjBEVmZjSWprUXp2S1FVMlZLTTQ0SEdLOW84a1UyelJsVVp3RWFwMUN5dUk3ZW9OTDhwSm9NMTRCSWNNZDVYLXgwRGlqejRrYjNsb09Ga0N0Q2piU0lzV0c3NmlLMlRiMHduSDNnaDdVOGpwOEs0YTdqY2FkS0xQQkFRbExpSDVrSmY4MUt5RnRacElzM3llbmM3b043UG85S1lOc0w0UjdpWmIzV2NkY01wdEdPQ3RFZlU3SmlSR2drUV9NbjdDS1BMS1gycw?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-11-29T23:46:00+00:00"
+    "titulo": "Rufián y Junqueras, condenados a entenderse tras una amarga victoria de ERC",
+    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS1MycUI5VjVJSDExazl5WkhhY1ZsRlpsZUY0NXNueXplQkYyalBZZU16ZkdWNWd4elpkZ3dhWXRNUFFUM0QtY3AtWFdVdmJvNDlRMk5TdlotVWtnV201azRzcTJXYkpXdGJyZXdYc0VKWTVLU2VfUmFHR1ZaQmZOU0JJT29VaU9ILWJTN0d2T1c4dUVvRVI0d3d1ZnkzaGYxR29UNm5tTVBvdzlQYnowRXI0a2xtUkpTMzkxUnUzd0I2UmVJa2lzT1Azd0hwQdIB0wFBVV95cUxNeHZZWGpJbUppQ3B6T0pEWWd1eTF3NmRWODQtOUtYSldXbUtWNWtHVjNxVGVQQTZZeFNnNEZOM3lfSHJMRFY2eFVYWmZHWHZsUUtOWlpoNC10TlctRXptcm5hM2ZvZlNpNGhBS1RieTd2RjJDRFV4Z2tHcHJ2X3dvZzh6YTRPRXNYRFdiWjJzSERqWFpkUVZrSDR3QU9FbTB2cGhycXYzV2hnR01DYTR2Z2VfZGE2dW8wUXRwbHp4anJsMzcwclRHWW1fT3p5bVhkU2NR?oc=5",
+    "fuente": "Crónica Global",
+    "fecha": "2026-11-29T23:49:22+00:00"
    }
   ],
   "Junts": [
@@ -365,6 +366,12 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-11-30T00:11:05+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/29/6b0caa7269d05.jpeg"
+   },
+   {
+    "titulo": "Junts obtiene el peor resultado en las generales pero salva el grupo propio",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmRoeURMelNaQkpnWFFLbEtnaGZUMGN4Wi1UaFRyZWo1WmUwQUJIc1dENXV6ZlFPRVF4RnhzdGlvQjY3cC1VWHRrQVFSc3ktRnlMWDg3eVVfNVBiYVZMcEF6NmktZEdVc2FTdFVSUzVvSlpieV9qWTI2VjNhY0JEWFB1a1VKdVo1M2dTM01abU5EOUdFZmNTOUNOTkYyaVdxR2NvTmFNZmo?oc=5",
+    "fuente": "Diario de Sevilla",
+    "fecha": "2026-11-30T00:01:57+00:00"
    },
    {
     "titulo": "PSC gana las elecciones en Cataluña seguida de ERC, PP y Vox al alza y Junts en descenso",
@@ -390,12 +397,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRlVpeVpVNDd4RnJIYU1rVFdBVDRSNThVRE91bS1FcExLS3NQanRGdnNGNklHNkVKcWpWdDRsUUdOZTdzS2VEckkwYjZRcXdqRF9aWVpGbDlzckxDeWVoR05rNzYtd2FlNG5xLUNoNWstVzRJMWZGYUluVWt4TXdkXzk0d1BnenVrZXBwREVJaGZRTGNwLWRxbW4xdVAwR3dfTTVSTHd2NDZmeW5hWlVYLUpSdmRhUUE1YndZc2VqWlBCMHdkWEh1aUhaaDREUllQQ3VOUk5FcEZneEVQV3fSAeMBQVVfeXFMT0lGTlFXTjlRZXZfc29jVnh2V2I2X2ZHUm9pTEhhNHBUMEhSQW5fVG1jN3BacU9odW56RWpZX2YtU1d3SkhJZ05lbTlLSXVvTUxOQVZfQTc1M1JUNml5M1I5cHVoQ3I2dldQeUE5NGpfcUlMbU9rdElKOE1PcUoyT1NQb3NpOEZQWTR6WG5oRm9IVDlndDNvOHpGOS1OdFVQVXVUVmJ3US1jVGpYOVJaaUEzdHBiRWVreEw4SUlVSGVjYkJkMTFNOXZCeHp3X21IRlhwaWkzNjg1dkMxYTdJc05rMG8?oc=5",
     "fuente": "Heraldo de Aragón",
     "fecha": "2026-11-29T23:24:49+00:00"
-   },
-   {
-    "titulo": "Junts naufraga pese a “la capitana” Nogueras y baja hasta la quinta posición en Cataluña, por detrás de Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3hubDRoN0ZCSlVaYWdscHpJSEs5WkhTTWVnMG1RWkNxS05XVFNXWXl4TTdTZkNQVGI4Q0NZZTY0ZDFnRF9JT3NoNHE2Z3lQUnFuNUNJaFVTZFc3Q3licUdxQVJmQTVtZmJqR0Z5WWFTZGp6cXdiX3ZxZWdKX0NmbE5lN3hsXzJ0VUo0X0ZRN3FYTV9pcDVjNVZBNFBYUmZ0NG9vYW1QWWtsVHMyZDBuT1pCVkgxNVdvTk12TC0ya3d1QlJmMTJSRU1EaXZHdlpmNzh1OHdFWQ?oc=5",
-    "fuente": "Servimedia",
-    "fecha": "2026-11-29T23:11:00+00:00"
    }
   ],
   "Bildu": [
@@ -404,6 +405,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMUpJak4xWVNoUnNobUtaNDliaHNqS2JsZFNEVENaTk5JWjBkZHhnODBzc3ZUZ1V4ekh1VmZHblZwSU1SeE5mN3V5RzVkU3FheWJpRG9BM2R5TnBkMXNKVmh6NHJPZFAxbmZ2UGpINlZueE9jcVAzX0NENmVCZ1lyMU5jdHRGelNodlBRSnZuUC1vMXBaZDBpTUlub041dFBoWERpUFR3M2dYdjBtR25lQ0ZTUjJWcmxTUl9yQmkxTnVrbVJYWDh6V1JJM3JsOFVJbVlvcjBvUmxuN0RYdVl0S1VR?oc=5",
     "fuente": "PressDigital",
     "fecha": "2026-11-29T23:54:00+00:00"
+   },
+   {
+    "titulo": "Dos diputados para PSN-PSOE, dos para UPN-PP y otro para EH Bildu, con el 100% escrutado en Navarra",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZFdqQzU3OVpBNkFMeGFZd0JHTEduNmstUHN0clpUeEZnblRzM05Zc0J4ME1KckpRSUZqN3RCYnV3cTdpU01hNzVKZ0RjTktZblVrTVYxNG9GaE5MZmM3cG4wZ09CeUY2anpsVFd3QVR2MFZaZHpXbUtUczhTZjdpbjczR3FYMGZRLTZaQ2U5LXZrb3A1dTh5UXNHbDIwWmVhUUVzdE1ac0Q5UzRJYXNzZF9nR0JWMmxpc3ZITUMxRmZPSHo4YmVoS2g5WmNqQ0xaSzVjSlVXcw?oc=5",
+    "fuente": "Diario de Navarra",
+    "fecha": "2026-11-29T23:52:45+00:00"
    },
    {
     "titulo": "Eneka Maiz celebra su escaño y los más de 85.000 votos de EH Bildu en Navarra",
@@ -424,16 +431,10 @@
     "fecha": "2026-11-29T23:44:49+00:00"
    },
    {
-    "titulo": "En Euskadi, con el 100% escrutado, el PSE gana en escaños, EH Bildu lidera en votos y el PNV pierde su grupo propio",
-    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbGZGaE1kU0RTM2Y1d25OZFlUU1ZuQ0NqajVwdXRmVk9JSE42S2t6d1FzU0xjVUhOX09LSmRfS2dOWXQ0blFlMlFpT0t1czRaWkYzcFJvUXJ5UGhzemgyRjd0c2dINnotUGUwQ2xTRXlQN0JTMW1TbHZ5X2hmMFdfUWZzdDYzdUtobjlTcFNVTlFJWEZWNXJXOW5PWFBDOEtZdDlBS0RzcU9uUG1oWlBDWkRKUHJNdXZINzExT0o1dmdpNWMtMG5VZDhJaXZEUGt0VzhoVjE2LXBFOXE2ZXfSAeMBQVVfeXFMT09sWGU5RUZERVA0ajVBZjQ0RlFQclpPMjNJai01aTM3NDd0SjJITkRNZHh2WUphcnFud25kTUVGeXFDLW5heG1MV3YteXpLc3dCazB4VW96TFItTXBVeWVldzZtcXl3RGQwY0RicWZTV19LaV80cEl0NXQwSjNaY0RHaDh3RWJDUENOaTNucUUxRkJvYWx2ZG04emNoYWdDQkVqbTh5UURHTERERnlTdm9IY3BaX3pZeldYZHI1Mm9kREQ1UDc0YmlleXZJc3BjQV9Nbm1zazlpS3RQZVUzNGdVejg?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-11-29T23:42:43+00:00"
-   },
-   {
-    "titulo": "EH Bildu rompe su techo de votos y encara eufórico las municipales y forales de mayo",
-    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHRfaGFDNWxXMERGcFRvVlZNUHhBZVJuNmVtQVRCOV9IU0M1UjdTMVVaNk9zd3JJWnJqZFNqblo2d2JxaWI0UG12dmdjTVZUMVgxbFNvaUlFNFNKbWI5eE96eDZ0SjJzYk9RNldnc19sZjVzbDQ4YTMzSnQ2RmttZFU1UmRkQnZlSW53N1M2YkdrWGdpbjRYZUNUWkdfdmFGa3VoVXB4QU5ocnNHbjhNVU5kLVJ0NWZUb2djd9IBwgFBVV95cUxOX0lvOTMwandBR3FVVzVwLWc4UHY1MzZ6bHRhV0tMM3cyX1F2X3pvLVQzVTNyTW9pbDM0T1Q2ZFhhT3pCdVV1ZTdDVmxGN3FmaDF2bEN4M2dFVXQxNWtCckJkek9vdzVPV2RFMmhCa01CVGhQVjhSZmpYamlEMHh3UzFvYXBHSU9FY3c5SDhYbFhPSU1zUVdzNml4dE5ZX0V3ZTBqaGwzZnlJeW5KY0ZhNk44S1VkNWU4VGw1cHpBcWpOQQ?oc=5",
+    "titulo": "El PSE gana en Bizkaia 18 años después y EH Bildu supera al PNV por primera vez en la historia",
+    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQblEwSkttQ1hjejM1bnhRQ2g0c0xZUFRWZmgzSjBqRG5GYVA3WlFlXzZiNkpPdFBvbExqaDdqVlZXRU5zdTZZdlVxY1EyaEtqZ192NGlwTFpDQ0F5QS1ZeU9SX01jZi1jbXBGSjU3OGI0QmcxZFU0Sm11c05ubXFMZHR5RDBTbjlyZGNYUm81ZUNselJ0c2ZIZV9mejl6WFJzaS1FakJsUmk0OHI1dC1VaNIBtgFBVV95cUxQamFadnlyTTJkdzNnaE51ZjJHVWpzS1ZWbklmSkdmS1pOUFhmeWkxUEM5YmhTQ3huR3Nnd29HenAyNk0wNlc2Q0V5Ujk5WkRGd3lxd3dfN0ZPVGtBYUphSDhTbzl6NVBzUzk4ZGhZTEhmRzA3bTIyX1EyZUdhdk1pM3NLSWpjdmtxeTZhS2ZON2ZFNFp4cWMxb3NFbUdMWXRraXloMG5VZHVWbmdSRmNWNWJIaDMxdw?oc=5",
     "fuente": "El Correo",
-    "fecha": "2026-11-29T23:41:06+00:00"
+    "fecha": "2026-11-29T23:43:18+00:00"
    }
   ],
   "PNV": [
@@ -445,34 +446,34 @@
     "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959935319046.jpg"
    },
    {
+    "titulo": "(AM) PNV reconoce sus \"malos\" resultados \"sin paliativos\" pero defenderá Euskadi de un Gobierno \"duro\" de PP y Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdkJ3emVYdlpEWjV6N2ZCcVpKa2xRNGZPajhOV2oyaXA2SDlKcGo3TXZhSHkwa3BUTFozMmxSbTF1Z3R6REVFd3piRkFNTWs1VVBrZGc4aFU5T0QzVXhxeFZrSVNTSGkyRVNyUmsxUXRyczhrX1J6REFsTnlIUG90ckFERTVmV05WOFNwTUIxWW04ZU0xR1h5LTZTTEcwQks3YjVEN1BoWmJpTEUyZW1XSC1TZ2ZhZFkwbHNWX0JIM2NwR3lDU1loMER5SkJQWEs3VFRlRG41aktNUVVSSDQ1WjZPTlNGdzA?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-11-30T00:03:00+00:00"
+   },
+   {
+    "titulo": "El PNV se queda en 3 diputados y pierde su grupo parlamentario propio: \"Ha sido un resultado malo, sin paliativos\"",
+    "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSWxRSEFocXZ4NHRPZHBVRnpNWDhMRkRBQWs5VVdMZjhReEhocWpGNFd4clNrN1dUYm5FMHZSRnhTUGtZakFwYnJZMktMdmxkRW1OU0xPd3Q5MW9PSjZaOXZHbE11Wmw3UlJkNzhaYlNjMnNCdXFuX2RRdHFieFVEUklVOFBtOUV3blJzOTVZbzllT3dGQnRubUhQWDNCeGdMUWNmVmtMXzNxWVJKUWVJakV0QlpJSmNUX2Y1WFJpRVlYSkd6OGkyRkJFY0tjY2xTR3RmZE1CMjF5M2RxT0lMa21KaTZOQWtpWmRXcHVTVjd0WE0tTFNyQTR1SXQtaFlnRWl1RV9SQ0hvczZO0gGSAkFVX3lxTE0tRWd1U3NFLWFBTDB2TEY4dXFHcHJkYklXN1VNYkZ5LWdPZHh5cnJWc3VrUjlEc2lTR1Uyd3BFR3ZSclR0bUtJOERKeW5lQWgteXlGV1dwYzE3N25EeW5xM3htc1lnRDVVS1JUZFBhM21PWUxRU1pWZDRRell5T2ptUHR5RTZKdjlRaGtnZTU3dE9rQmdHNVRmSm1qWVROaW15ZzlKcEdpSUVMa1pRVm5PVDE3Zl9DbWF0RnVjZVlZaFhNZS1PX3lEdTRVZVNoNExLU244MjQwaTN3ZUNqeVJ0SHRYazYzejdDQS1mN3BFQXVFRWVtUFdSNWgzb3o2YVNUbTdZcS1qZlFYaGVEaDluQlE?oc=5",
+    "fuente": "COPE",
+    "fecha": "2026-11-29T23:56:58+00:00"
+   },
+   {
+    "titulo": "Bizkaia da un respiro al PSOE con un PNV que amarra sus dos diputados y EH Bildu al alza",
+    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUi16N3NxaEk4b1pTdTJJUVEzWFlVU245RG9LMnV0aGNYSnRuQTlfdGQzVlpZYmdDZGNVRF8wc0stVTMwdV8xRW5xcmEtUXFJc2dqZTZ6SWh4NzItNHczN1VjY2tYb3o0WlliX1RWN0Y2bFhoNUhFdmw5cUYwNmh3aUV5R3A4aGtpTHllS3M0dkRlU0NDclF3dWFjWdIBoAFBVV95cUxPRWFnUkJ3bUF3M0I5ZzhPNzgycEFLcTI0R0JVMUV0UFhibUQ3MkREQmxBWEhtTlN6WnI5OTBka1BNeXJUMkUwai1GaW1GY0VGbnQyVHo2LXZmbHhkV0tkcng1YjFpRHJQRmxoLUlSU1NFSEV4Q2RydXFJS3gtYlpCRDU3NnZHamF4bV9JcGRjRGhUcmxwaUpoLTJ1Z1NsRWZq?oc=5",
+    "fuente": "Noticias de Navarra",
+    "fecha": "2026-11-29T23:54:25+00:00"
+   },
+   {
+    "titulo": "EH Bildu arrasa en Gipuzkoa, el PSE se mantiene y el PNV retrocede",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU9lMEpZV3hVZ2FRWG1NdGItNl9tQm85aXVGVHVldG1jcXV0c2RCR21vRFBLbFE2cTRjeW1qNFpLcllLS3pRekt4NWcwUW9qdTFpNmRUcjlBMjQ5d0dmRWxJaHJDZkdOMWwyNE5aZ2pTZmtCdmVZN0ZrZ1VXazI4cTBTRWphMjFsajhjS3N5OFk2SXl6dWJhSDIwSE4?oc=5",
+    "fuente": "Noticias de Navarra",
+    "fecha": "2026-11-29T23:52:08+00:00"
+   },
+   {
     "titulo": "La pérdida de la hegemonía en Bizkaia deja al PNV sin senadores",
     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHZ2clF0SERtMXpMd1NaZjJianFBdXlLeDdPMkpVc19WUVMzdW9jS3FRdTZnOHB5cEhTZWE3T3R6M3dTWXdYT0pFbGctcV83QXJLWDVWR2c5MnJ5STNuZC1xTXplSmlXRm81bjdQalBkZTY1TmRaNmRoYXlna214QmdSbkY2eWFQNnV0emV2azBaalF6WVNTSHIwa3F0YV95d244SWM5dDVYV1dJaDFtUV9oTdIBuAFBVV95cUxPRnNYZThmcnJVREdjLXZzLThBeC1IZmJiQTJ0cGlUZHZNWi1QVTk0cTdybmhDVm1nR3hYM2VrY3F6VDhZckxNWklNUFNyNEY1TkxfdURTWk5lNkxIYzVWa0Q1bG9Iem1FQjFhNzNkQnVDeTZaNjdmVG5rTXc3SUM4Q0ZBRlRwX2VPQ1J5UzRrRGV1clQ4ZFpLRTRIQlZUZlBHS1lHY3JEMDNxb1M2SHhkQVpSY084ZElF?oc=5",
     "fuente": "El Correo",
     "fecha": "2026-11-29T23:50:44+00:00"
-   },
-   {
-    "titulo": "El PNV consuma su debacle en Álava, el PSOE consigue dos escaños y EH Bildu se dispara",
-    "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VR0RuSWlMdUxUVFpiMWlPNWx1MER3Z0tvMU1qMTRhWGhqNWZid0JtVWd4QllpYURWaWFqZlpjQ2k5azJUUlVVeC16VkxHMV9WZXRnM3dQQ2wwUXdzSmx3VHk5UzY0SW1VU1VwaTRKbnhTRmU1b0dqcmRR?oc=5",
-    "fuente": "Gasteiz Hoy",
-    "fecha": "2026-11-29T23:44:49+00:00"
-   },
-   {
-    "titulo": "(AM) PNV reconoce sus \"malos\" resultados \"sin paliativos\" pero defenderá Euskadi de un Gobierno \"duro\" de PP y Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQzh6VU8yYl95MHBoSlVzUzJXSENrWnU0TjBySmJ6Qm5KS1hIdS1XbExMUUVVN3N4cDFIcDBSVk5aaTQ4VnJHWl9nUF81N044TmN3bGpWeE1hU1hLS18xQkJ2OHVWdEgzTFl2TUhzbXI4djM4MTlYb1RnSmdhazE4VFFya3dQNXgzOXNoN05ldThEVV96cWRWYWRNU0xUcDRGaVR1RXYzeW42dWhGaXc5MzZ4QXZ1ZmZrVEJxTlVrc3RHNEx2Wjd3T05yWGFyNzV1VmtWWHBIcm9ib0RNVFhyMUF6RGQ?oc=5",
-    "fuente": "Diario Siglo XXI",
-    "fecha": "2026-11-29T23:38:00+00:00"
-   },
-   {
-    "titulo": "El PNV pierde el grupo propio en el Congreso y firma sus peores resultados",
-    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMnk0T3JoTnhLaUd5N3pBNmNLbzd3WkxvX0hVUDkxQ3V4bEdZT1Y1Q3liLVJhX2FUSVNuVDFsMWk4d0VqazVVUGM5VGswUVR0QnRjaHp0NmlRQzR1YWxZY2dZSDc3cXM4T0lFNUJUM0NEZDRKZVotTkR0M0dWbjJtd21JVDlOR0MzMlByN1ZOM3BtT1RhczloOTl2Wk1xTjk1eHfSAacBQVVfeXFMTzNaZmRTaWx4RGEwalJ3SzZUajlBQnlfS3NmOEFsUHJndGFOSGNleGx6SUlzVkNZZWk5Ykowblh0QmdnLXNYVDdlc29kbXBWS3FfVlZVYTRJTUZfaDhSMkFWeUZ1WmE1TUloTFhyQjZsdUtlaDNNTHZOcEVhbEg1eFA3N2JBSzJTYm5MeHR1TlBpZy10ejJ6WXNZT0N1Um5wcF96LUZQSHc?oc=5",
-    "fuente": "Noticias de Navarra",
-    "fecha": "2026-11-29T23:29:10+00:00"
-   },
-   {
-    "titulo": "Elecciones 29N en Euskadi: EH Bildu gana y el PNV cae",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEJhUmkxR1RaZmZaSlJfX2dkcEtQREJoZlJJcjdrcHdKdHRWX0x5bTRQLWttYlo5clZTanR0aHVOOXd4S2tMd09IaVJBbGREbm9HampvV19vcUNwbFhKV2dIZFpJWVc5b29MUHJKTl9uTER5azR3bzFvcXZaaFJxNkhVWWRCMWdiQXhRc3FCdEQ0NHo1TEdxMEdYTWtlR183eHJaNk5TOXB6cGM3Y0E?oc=5",
-    "fuente": "Radio Popular de Bilbao",
-    "fecha": "2026-11-29T23:28:17+00:00"
    }
   ],
   "BNG": [
@@ -491,6 +492,18 @@
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0cb3796a75d4-87415376.jpeg"
    },
    {
+    "titulo": "La izquierda soberanista gana espacio en el Congreso con ERC, Bildu, Adelante Andalucía y BNG, y bajan PNV y Junts",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSVMtbDhxWWZLdnJKdUh0S2RYWmMzTHh0bWJtWV8wbktXMnVBak1pQ2ZTZGt4SkNNWWpKbHl2UmxteEZjTThKLVhHQjhrSEEtSGpzYjBuWW1obElmcFdiTFVONTF6UFM0TlRXa3JjSlN4OTFNendfTUxQN0NpWDFmUkU0RXdwMWJkVFhFSTMxNnRfOXJFMnJTU09fVDdRRGJueG5HMFRoQml3ckVPVV9OOTBycG5WTE9mVzAtUnhQbTlDSU53YW5odjNrRmZmYWpxaHFRcGdKc3UwUkV4Nnk3WFlLejJEQ0Q3cFVnbHhn?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-11-30T00:03:00+00:00"
+   },
+   {
+    "titulo": "Pontón celebra un BNG \"con más fuerza\" pero muestra su \"preocupación\" por un Gobierno PP-Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3Bac1hOeXJ4ZDF6cFJHWlZNV1dScG92eGVodjQ1M2dBRTJ3WmJvcGZFYUh2N0xtVnBiUGxtNkR4RWRoOF84ZWJabHFvRXZKMDBGLTYzV0ZZeF9UYldTcWtUb2MtY053dHEzdGpKNVdqSjRURm5XWEVFWEJxaEhmclBOUW1iMVpwMDlXSnJ4dVZDQzF0MzhHOGlkQ0w5T2JzUVpCVVRfUFM0ZWpWTXBGTXhjQdIBuAFBVV95cUxNWldNejZRUFlnQUljTVpnOGk0UGp1SmhOREhJcjZWNTM4SThFemtVc1J1SUVPOHFZbVB1Q2tBV2lDTVFmd1pOM25sQWo4OGdEMVNFbHo3aVY2YVRmSHE2Q3JMcTBvTGVlODdfSVJtU0xSTkNnVXdKdGc3UlFkdFlTR3Z6dEJvOS10V2I3OTRMS2ZTX0lEUGJKcHIwdHNOT3E2OXRJOHdkLU5NbmlaSGVKSlR3UENzTWlR?oc=5",
+    "fuente": "Canarias7",
+    "fecha": "2026-11-29T23:55:05+00:00"
+   },
+   {
     "titulo": "El BNG iguala su techo histórico con tres diputados y Galicia sigue vetando la entrada de Vox",
     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHpPMzEtSURfSUtkN0pYdnJ1Vi03ZXF2dHBMalp5eXR5UGhvVUU1Yk92WkJnTUo2NzR6S3NkR0JqbVR3dG1lanZSTV8wcm94bjRDdUdwVkRwVXI5Q2tFbHZvZ2tBdl9KLVUtc3N0WEVCVnc3dE5Lczd1eW54X2NRVGctMmFLMEhoYmtzZU56TUlKTjJHUE1keTVTREhrcnV6ZmJFUlRTNDBmc3gwVVF4T0otWDc1WkJ0WWowQ0lWTmI2THF0Y3dr0gHMAUFVX3lxTE1peEYtTmhHZzZiMExVMnM2NnliNTJoRGRTWWZkb25QWVNyQmxMSG12VkdsU0FsWXQxLU9mSFFQb01WMmk1Um9zZ2FWZldOZFpxNkV3dnV6WW14VXRNQVNReVRrRDFUSGZfZEVJZHRCbE9uemFmMWwyRmVVdHdyNlV4OS1wUHBLQzY2TUVRamRON2E3RWg0djZhT2Z4bjE4dFZ3RGM4eWpTT3ZLRzNaM25oRVNuRW43TFJUNHdNYXphSkZ5b0VnYzVZUTFqYg?oc=5",
     "fuente": "Demócrata",
@@ -501,18 +514,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRUd6ZjhZeHR1RmRrS29ZRngyY3NzbUpwU2liaWdCdkNCbHk0Z0EyaXBsSXdnTkp3YXF0MnZQMmZxUXVVN2E1b3Ixa3ViZGdNNF9yb0Q5dGtGNlcxbWJVTEVFTlIxZXQ1aDFoa1pDNllPeUFwRC1NWUZNZU9qWmIyQkw0S0d0SGh2dHRSUlZZOXVKQlNoZ2pmZ3EwVjF0RXdEM1RjSlFKRVh3aXpSWmdaRUdsSHlWaUhQYUJPT3NNd3hnNW1WeHp6TVcwaF9zdG83MzNRZVVxd2o0WE9HVzFCZm1KbDU4ci1Danh4SEVMRdIB9AFBVV95cUxPdU9hb3E2VHJ5cW5lV2llcUNWQXh0eWdjcmpvODZEZVh2QVhOLUY0RHlWWmZUbFMzM3JhVExLSGlqS2NWV1laZEdHT0tWRk9PSnN5eXNadHYwV3lrNTk1akw4dEd1MS1zUlRVZkVoSDV5V0w1LTBTR3VyUkx6Rzk4andQWUpHcUhydzMtSFBSWUY1bnN0ejdWTHRvN0NCUUwyOHBlSXp3WlNjWUc1eC1NNTFPTlE2THRkNktKbWJ6NlRPcGc4ajA3ejEyUm9wNEtVWC01UEtqSnJSVFZidWVsbTgyNEl0WmZRa3hnWS1ZbldMbklj?oc=5",
     "fuente": "El Español",
     "fecha": "2026-11-29T23:44:58+00:00"
-   },
-   {
-    "titulo": "El PP se fortalece en Pontevedra y el BNG ocupa el hueco de Fronte Ampla",
-    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0hDS3FEMTdKbjhSRkFKemZOczg0WnNsdUEzSDN6N0RRb3cyRThvWWhVVkNPbnlDb0loVVVmZmp5b2tUVEhUWDRhSms1a1NGUng0NVlMRUdaLTMxMHpTNlE3OTI4T2x2TkZYTzZlRXZlNVdRNWw3U2VnTGhLVXlLWW9oeDNjTDNKNk1sNkRXdGtCQnBzZU94R2txYnrSAaIBQVVfeXFMUDdVakcwaTJRWjlWVGlKUXRMZTQwa3Utc1BDcUlSdUVtODlpZkwtYnFFUHBIR1RwSmNNQW45OF9ENEJIay13bnVWN2pMUlFJcXI2TVp4OVFhM2NiaVprN0Q3T0gtUl82SXMyUG5tOU5fYnZRM05uR3otMXJkU0ZCcjltTWlVMnJDSmJQNlhVd2RUb0o1RVBWZEZVUFMwWWxZNkVB?oc=5",
-    "fuente": "Faro de Vigo",
-    "fecha": "2026-11-29T23:42:34+00:00"
-   },
-   {
-    "titulo": "Hito histórico del BNG al lograr tres escaños en Madrid 26 años después",
-    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNE5mWWY5ZV9PeHNKU2ZfZlVPaG53Rlg3aEc4a21nall2SFd2WE9KRjJQN0htSnFSczhEbE9qa1RGSDh4dmRWZEx6MDV2YkZYU2R3NGFwMFN6bkM3ZVVBTEhadm1pSVdXUEhiUjYzbEhIM3VRWk1acWRHc0x0YS1iYXRvbU9qU29XaHNaaXVtMUZTRVZW0gGaAUFVX3lxTE5vXzAwVWhVYU1GdTBjLUFHVXRaZ2NqZ1hOTVM1RkRyd3dmQmFCSVNyeUJFcE9xTWdSWVBjRDlhVGwtRmZKU2o2SmE5djdMR3E4bDE2eGlGZ2NLSG9LNmN6azRVbkkxNTh1Q2ZVUXliWUtkaXVzOThMTFJBbzlyTE4xSmJ1bi1KNzJTclBreWpMdkRsaDZxOWV1ZFE?oc=5",
-    "fuente": "Faro de Vigo",
-    "fecha": "2026-11-29T23:36:10+00:00"
    }
   ],
   "CCa": [
@@ -549,6 +550,12 @@
     "fecha": "2026-11-29T23:56:47+00:00"
    },
    {
+    "titulo": "Dos diputados para PSN-PSOE, dos para UPN-PP y otro para EH Bildu, con el 100% escrutado en Navarra",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZFdqQzU3OVpBNkFMeGFZd0JHTEduNmstUHN0clpUeEZnblRzM05Zc0J4ME1KckpRSUZqN3RCYnV3cTdpU01hNzVKZ0RjTktZblVrTVYxNG9GaE5MZmM3cG4wZ09CeUY2anpsVFd3QVR2MFZaZHpXbUtUczhTZjdpbjczR3FYMGZRLTZaQ2U5LXZrb3A1dTh5UXNHbDIwWmVhUUVzdE1ac0Q5UzRJYXNzZF9nR0JWMmxpc3ZITUMxRmZPSHo4YmVoS2g5WmNqQ0xaSzVjSlVXcw?oc=5",
+    "fuente": "Diario de Navarra",
+    "fecha": "2026-11-29T23:52:45+00:00"
+   },
+   {
     "titulo": "UPN-PP celebran que Sánchez \"esté fuera de la Moncloa\"",
     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTnB4ZllfeGhGeTlaNGFWdS1KMHJSblZvWEtrYVRWLUVJTW9wZVZjcDdPS2E3SklJdmt6M01NTWpEU3FsU2VOUXc3akpobGFrMnVXRVJIREZGcGF0VmRUdTBiNDZnZUdmc2N0RVVHMDBTSGplZ3B1ZjF0eDk4NUl2ZnFVYWMxSXEydnRITjZsa0duRi03VkN1dVVUUDU0V25fMFdxdktKVmpaV0JtYnBLUEJPUjZuTXE0bGNrYVZOTHh1UmZENm5jQzFWUnFwRTUyY0Yw?oc=5",
     "fuente": "navarratelevision.es",
@@ -572,12 +579,6 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-11-29T23:39:08+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/16/6afb622112eae.jpeg"
-   },
-   {
-    "titulo": "UPN y PP celebran la victoria de Feijóo y ya ven a Chivite fuera del Palacio de Navarra en mayo",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ2p5UzUxWmJTWmRldWxPNmlmSmZUY2NNbkF2SGs4Tl8zMW9GT3VCOWtzc0ExSEF1LUdnS2lybjVtNlRrLWpXMExNZm1oZHRYMHM1X3ZmV2VzaHlIZXVqNDZPSDlYUkhjV0dIamtUcVExV0ptMVhDV2hoVk5wTVV0SG5wTjA5bi02aTBldVRCMXlHWWpjTHU5UmRCaU9uQ3IzMU9zcVIzanhDOHliTExyRTk1bjh3MXo2T3lVLXZ4NjZLbWN3VUwxdjRWZ0NkblNOU3B3Vw?oc=5",
-    "fuente": "Pamplona Actual",
-    "fecha": "2026-11-29T23:36:02+00:00"
    }
   ],
   "AC": [
@@ -613,10 +614,10 @@
     "fecha": "2026-11-29T21:20:00+00:00"
    },
    {
-    "titulo": "PP y VOX se disparan en Ripoll ante la ausencia de Aliança Catalana",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMFlCM2JsSVVkZndWajNPQ1Y1UnBsMVc5TExsb2s2NGJhTGM4MTNyUW5hc0g1cU11UE56WVpHd1FITWpqcjZxcGhBZUpJempqUTdzZ1ROMFZPVlI0QkhwNUdYOWZZSEhWM0RSS2ZoN2RobEpmWlNfT25nVUlHclpPX0JLbGtzZnpRNl9EaTBOZ3dKMENxWjBIbExvZFBYQ1pBaGl5SGJLZnpSYnBuaElzVTJaQm91Mm1EQzdBQjI5aGHSAcYBQVVfeXFMTWxCN0hKS0RTZGNTZndVdkVBdGo2OWlwQy1uX2lHS050Z3RCdnZhanRoT1lwZHNsN1ltTU9HN1lIWGtlTHI0RVAwaU5jY1pNWVBERmU3VTVQWmdTMFo4UWloU3FjSGdJZ0locUg3YldQdVZOWHl3aWFtU3ZTdGxPcGJfMHlGZUk0Z3pnSmtoUTRzLVhlRmZVWkN0OVdJR2ZmdFFpQ2c2MEVWTDYwSV9HS0NDWmFEWmw3X0N6UUdQU3lSWjlLWEV3?oc=5",
-    "fuente": "Crónica Global",
-    "fecha": "2026-11-29T20:40:16+00:00"
+    "titulo": "El PSC gana en Ripoll (Girona), feudo de Orriols, seguido de ERC y Junts, con subida de Vox y PP",
+    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDRFdnhlRTZoUi1yVVNCaHpZdV9odmZhbHVwQXJoWXE2OTdZb0VSazBSZm5XQW92R3BkaXYyM2pMc09mYXpZbHlyTV9jMktfaUJZeGFzVndtQy1MeG85YlhFRXpXMUY4V2lBNmlTZkw4TjdzYkpOWHF6WFFWYmNGZG1QSTVpblNfNmUxcndrazFPLXVIUDlLc1hMNER6TW1ZMnd6c0xUTnI3djd0WndrUTU1QjZDc3hDODJGQTVmSUN2eGxESzdFWFhFdw?oc=5",
+    "fuente": "Diario Siglo XXI",
+    "fecha": "2026-11-29T21:19:00+00:00"
    }
   ],
   "AA": [
@@ -626,6 +627,12 @@
     "fuente": "ABC",
     "fecha": "2026-11-30T00:36:21+01:00",
     "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/elecciones-generales-andalucia-resultado2_20261129191042-R9rkUcfvoFykpGceztXrtJK-1200x840@diario_abc.jpeg"
+   },
+   {
+    "titulo": "La izquierda soberanista gana espacio en el Congreso con ERC, Bildu, Adelante Andalucía y BNG, y bajan PNV y Junts",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSVMtbDhxWWZLdnJKdUh0S2RYWmMzTHh0bWJtWV8wbktXMnVBak1pQ2ZTZGt4SkNNWWpKbHl2UmxteEZjTThKLVhHQjhrSEEtSGpzYjBuWW1obElmcFdiTFVONTF6UFM0TlRXa3JjSlN4OTFNendfTUxQN0NpWDFmUkU0RXdwMWJkVFhFSTMxNnRfOXJFMnJTU09fVDdRRGJueG5HMFRoQml3ckVPVV9OOTBycG5WTE9mVzAtUnhQbTlDSU53YW5odjNrRmZmYWpxaHFRcGdKc3UwUkV4Nnk3WFlLejJEQ0Q3cFVnbHhn?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-11-30T00:03:00+00:00"
    },
    {
     "titulo": "El PP gana las elecciones generales en Málaga con cuatro diputados, el PSOE mantiene tres, VOX suma uno y Adelante Andalucía logra representación",
@@ -647,15 +654,9 @@
    },
    {
     "titulo": "Adelante Andalucía irrumpe en el Congreso con cuatro diputados y lleva la voz del andalucismo a Madrid",
-    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTk9LVncwYWdZUVQ1MkJsTW9pVlQ0eDE1cFJiTV9GMHd3RGVjeV95bWNVVlM0N0RVaEhPa19FNURmVzNjeTVpWWlINlkwcUp5SVpSQzJQUDlKSE5yZlRhNVFlYVBsXzRBd3htajE3b1RjR1R1RkQteTZuSng0VTZib05rQWhCTjlTVW8yc29GeVdXNFJ4UXNzOW1XQmxlRHJKNWNXdkdUX0I1c1RMb1dXYVNWbzVNSWxWTGU0bG5COXRMekpIU2U5eVNDdXBRZXdJNHh6TWdnUXNrcUhpVkN6Y1dpeEMzbUV6cllZ?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTk9LVncwYWdZUVQ1MkJsTW9pVlQ0eDE1cFJiTV9GMHd3RGVjeV95bWNVVlM0N0RVaEhPa19FNURmVzNjeTVpWWlINlkwcUp5SVpSQzJQUDlKSE5yZlRhNVFlYVBsXzRBd3htajE3b1RjR1R1RkQteTZuSng0VTZib05rQWhCTjlTVW8yc29GeVdXNFJ4UXNzOW1XQmxlRHJKNWNXdkdUX0I1c1RMb1dXYVNWbzVNSWxWTGU0bG5COXRMekpIU2U5eVNDdXBRZXdJNHh6TWdnUXNrcUhpVkN6Y1dpeEMzbUV6cllZ0gHrAUFVX3lxTE41d1J5MXlxSHUtbW5yNFdlMFRZMWYtWUtUMnlWa1EtR21oLVVpYjQ1X0dZUWFsdWJlYk9PVHVudDZmR1lZc3d1X2VWZlhKdTd1VVM5NFV0TWlFZkhWWngwaE5seDYtczNNdkJfY3VodWEwYXhaWHRYYVAxRy1HbWlYLVFRcDE3Y3hGd2tCbDBPWTc1cDZmS3p2OENtdlFOT2ZTTDl1bzRrSVY5Y1p0bG9oQmlDZzlmVFlDc2ZnOUU5U2paZUY1N0pTZVN5YWRfNFJXVzE3d1NBU25SX3BVajlXTFZFSXRieXFRcDA?oc=5",
     "fuente": "Expansión",
     "fecha": "2026-11-29T23:33:00+00:00"
-   },
-   {
-    "titulo": "Resultados en Andalucía en las elecciones generales: el PP logra 24 escaños, 19 el PSOE, Vox consigue 14 y Adelante Andalucía suma 4",
-    "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUHE0TFF2WEJRQ3hJOXR0WE5HZXZrR1ZibkJIbzU5ellxdTBuQkNLNGEzdXBzZlZXVkh4UHl1TmQ3azdnNzlDYUx4SWM3eU9fUHRNRmZBUFlvWkZVOVJueXUyZTR3WnctdEI4akpjbE5IZC1BY1V5LXVJbVR4OEdSdnhJNENRMVdqazlMbllwaWIxdGNJeDJjQXdVdkM2SHVDU21Vd2IxN2ROallwTmRpcG9QckcwSTVUR3VYM2g4Z19BUUE3T29nS2hsSGhyRGJiUUQ1bWppWDEyMGk4ZnBWZHhJZGNCdERLMDFIMVQyTndqRjI1SGw1NTFjQUtCRjh6VTRNeEZ3dTN1U1ZNZGl1RjdPb9IBrgJBVV95cUxQX1ZXNVFNSVp4dl8xMUtvWmtIQjdFN1Z3N0NBMzludG9JTmdWcW9Pam4xNUZOYU9zTTYzRzNsakZRNFp1amc1SEtXUFdjVklNTVJXZGZBVkhJVHFNVm1Zd0xJa0ljdUpCbnByeGR4VmZ3QjItYk9LMnl5U29aUC1GbVdZajRLM283cUhSaWY5eU5YMk9tbl9Xci1NT2NKMUhJLU5pb1lPWVlWNy1FV1dtd2trRGkzSVlNQnFSVWt0VUlsZ3libFA1OEV1MTgxTlNfOF9MX2FkaGpOak9KdFpLTlVnMDYxOFBnMWVRTTl1N0JBSzRONkhKMHAwblNSZ1R1bjd2a2lnUkxHVFAtTU5sM2RTbzBfVlFET05aOXRhUnc5S2JJUDNNNXhfRVhudw?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-11-29T23:28:00+00:00"
    }
   ]
  },
@@ -668,6 +669,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCd0JWVlZwZ1pGeWpxQmRaT2pjSDZDV0R5bWEwai1sOUJJSGRQWno1MzktWEJnS0RvS1l6QnlwRkQ2X2hKRmJBRUlPdXVlcHRPTTF2X20wRW52N0F4aGRFNUVJXzE0NTM0T202ajhCY1hOaW8?oc=5",
     "fuente": "Newtral",
     "fecha": "2026-11-29T23:08:11+00:00"
+   },
+   {
+    "titulo": "Sondeos 29N | Los sondeos apuntan a una victoria del PP pero no aclaran si suma mayoría con Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Qi1kTi0xVVp3NnhESWNVZVNZQXpkYjFoaUFWXzRRWklhU0E0X0h2TkdnaDVQdF9qZUIyWWdocWhhbVk3S1Y1ZHE3VHdGeDVESl9QbFYtT0dDRXl1YnFxUWk4UVk?oc=5",
+    "fuente": "Newtral",
+    "fecha": "2026-11-29T19:48:38+00:00"
    }
   ],
   "Sumar": [],
@@ -773,16 +780,16 @@
    "fecha": "2026-11-29T19:48:38+00:00"
   },
   {
-   "titulo": "DIRECTO | Con el 91% escrutado, el PP gana las elecciones y obtendría con Vox la mayoría absoluta con 187 escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYUXoyRHJmSmJZdnhlNGZnUVd1NmR5X3RVTHBxM1J1T2gwNWdLQzFPai1JcVJFVGx5V2JzX21aSUdQdTZsMTVqNjBNM0daVFo2NDIzeG1TcmV2RXpQNDJlZVJmdzJIeWRkVG0wRmtQN1Vmb2hwYnpKV3hucw?oc=5",
+   "titulo": "DIRECTO | La participación en las elecciones generales del 29N sube 15 puntos respecto a 2023",
+   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV3VkNHQ5QkZyenUyX3BHUFVFcGRneWdSeXp6V184bGd2NmFsUlRWbmNpeXNMczNtT2VHaUN2SVBZZXFxZ1NBdzZJYkQ2U0tqek5tNUV5andyMmJOc2ZDU0JPUm5rMlQ2d1k0UnRrd3R3cU9NVnBVNnFTRG5BYU9GcHFxMGtSQQ?oc=5",
    "fuente": "Newtral",
    "fecha": "2026-11-29T19:13:17+00:00"
   },
   {
-   "titulo": "MAPA | ¿Qué ha votado mi vecino? Los resultados del 29N, calle a calle",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDBERHRMTUhlbGlzby1sNFp1YkUwUHg1eXhMb1FOWW9kQVdBWVlnQ0Nwb0pRVnlGWjZ0Y3lHaWJPd0dPVWtyTERrbXdmOFVMLVVWZ0ZhUmg2cVVMRExnNFBMQXBsbUY2aDh5NnlHNFhMb0puNDNISlFvTjE2Wk1QaDZHYWwzZlQ4WHViaDZacWwxSC05S3QtMUtMMjJJYVk?oc=5",
+   "titulo": "DIRECTO | Con casi el 99% escrutado, el PP gana las elecciones y obtendría con Vox la mayoría absoluta con 187 escaños",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYUXoyRHJmSmJZdnhlNGZnUVd1NmR5X3RVTHBxM1J1T2gwNWdLQzFPai1JcVJFVGx5V2JzX21aSUdQdTZsMTVqNjBNM0daVFo2NDIzeG1TcmV2RXpQNDJlZVJmdzJIeWRkVG0wRmtQN1Vmb2hwYnpKV3hucw?oc=5",
    "fuente": "Newtral",
-   "fecha": "2026-11-29T18:10:25+00:00"
+   "fecha": "2026-11-29T19:13:17+00:00"
   }
  ],
  "polemicas": [
@@ -813,6 +820,13 @@
    "fuente": "El Mundo",
    "fecha": "2026-11-29T00:36:47+00:00",
    "partido": "PP"
+  },
+  {
+   "titulo": "EH Bildu mantiene su veto de prensa a El Diario Vasco y niega la entrevista a Oihana Etxebarrieta en campaña",
+   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZG9idDNEUEdxZC1sRmhZRmNBcVgwNXVwLU8yaW5fb3FGQjk5dFVHYTExZXpnUU84YS12b1FFZ2FiMmtENWQxSmNCQ1hNQWhRU2lzdFppdE45eFF3VEtJanFpSTUtTTk4Tm5ibG1GVzEybm1vbXpScDZ0TDZ4NlBrYklMbw?oc=5",
+   "fuente": "MONCLOA.COM",
+   "fecha": "2026-11-28T19:27:26+00:00",
+   "partido": "Bildu"
   },
   {
    "titulo": "Manu Sánchez confiesa el \"veto\" que ha sufrido en la Canal Sur de PP-Vox por aceptar presentar 'El Perro Andaluz' en RTVE: \"Me han echado de mi casa\"",
@@ -892,13 +906,6 @@
    "partido": "PSOE"
   },
   {
-   "titulo": "Tenso enfrentamiento en el pleno de Zaragoza por la violencia política y EH-Bildu: \"Quedará para la posteridad como una vergüenza\"",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORXpZMTZWMXQxT09haV95aktQRTgzcmtqOGVLRE14QW1pZlZUOU9ycm43VXVBdlVjYUlPRk5KOTcxak9qbXZGX3FNZ1RZQThMVWJTLUR6TXUyUmozSGFOSjlDMlhmTFEtaEtNQlFnSmJzMTJ1dkJnMWMxako5MHBidE1BZk9iWW5YeW1tWVVJeldrZC1ySUtvVkYyYnhWZWRzSXFyVUY4WnRIdmJ5VUZsWjdZQTFBTXBmalIyRHl2cy1kSm9tMEhJdjA4VFB2VkczbEFTTEhhci05amJIV1FkUVJpcC05MUNjak5JUEFHNFpjaXJ5MG1XN0Z5WkhNbklKNWpRd3F6cjBaaFk2MmRfTw?oc=5",
-   "fuente": "Heraldo de Aragón",
-   "fecha": "2026-11-26T12:45:52+00:00",
-   "partido": "Bildu"
-  },
-  {
    "titulo": "Gabriel Rufián, sobre su polémica con Figo: \"Era de mis jugadores favoritos cuando era chaval, era buenísimo, pero es más facha que la hostia\"",
    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlZtaFNqekZZZ1BTdmMzQUc3dHlYMk4xUzVzZE9zYXVWVFg0U29QS3VKZ1ZqcVZnVDdTVE5UWjMwY1RxSS01MkZmOGx4bi0tX0hxc3dQaEVsUjdCRmFadE1xWU1xTVpLVjc4ek5Cc1RUX2FnSS1hajEzM0R6V2hnXzFqMDdfSUw3My1rU01RNEltR2puMkFkOHdsU09MczAxZDc4VG1TMmJQcDdmbWJ5bEVwU0xnTkllLXlaNHhPLXNILWdDeWxzYWxPYS1PUQ?oc=5",
    "fuente": "El Confidencial",
@@ -911,13 +918,6 @@
    "fuente": "eldiariocantabria.es",
    "fecha": "2026-11-25T10:58:30+00:00",
    "partido": "Podemos"
-  },
-  {
-   "titulo": "Pepa Millán (Vox), sobre EH Bildu: \"Su política de vivienda consistía hasta hace bien poco en volar casas cuartel de la Guardia Civil\"",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON1laSzU5OXlGVHRmVEVOTW55UFhvSk9QTDlIdEdsSExvODVpRjdsTURzcTMxZWF0UjZLYnhHUlBIb1FSaHJ2SzQ2LTVMOEJuclBpS0s2U1NhRW1jQkJRWWdWaWdqU1NCdUtXbjJpWXFldnFMaHdtZS1zaml0RUtiTUttSWVxMm1QR3VvTkhCaG90bk9uS0Vtcnl6RGE0dkx5cnRYcUpJdERpdGdYdVVmNktGbFJwQnoxY19lTXRGYXdwelk5bjNyTmpB?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-24T06:55:00+00:00",
-   "partido": "Bildu"
   },
   {
    "titulo": "Irene Montero defiende al candidato de Podemos en Huesca tras la polémica: \"Es una persona trabajadora que no se dedica a la política\"",
