@@ -1,39 +1,43 @@
 {
  "encuestas": {
   "ok": true,
-  "hora": "2026-11-30T11:01:07+00:00",
-  "mensaje": "664 encuestas leídas, 0 nuevas",
-  "ultima_buena": "2026-11-30T11:01:07+00:00",
+  "hora": "2026-11-30T12:01:22+00:00",
+  "mensaje": "664 encuestas leídas, 3 nuevas",
+  "ultima_buena": "2026-11-30T12:01:22+00:00",
   "detalle": {
    "ignoradas": [],
    "apartadas": [],
    "corregidas": [],
    "conservadas": 222,
    "desdobladas": [],
-   "nuevas": []
+   "nuevas": [
+    "NC Report/La Razón 2026-11-29",
+    "Sigma Dos/El Mundo 2026-11-28",
+    "SW Demoscopia/La Séptima 2026-11-28"
+   ]
   }
  },
  "simulacion": {
   "ok": true,
-  "hora": "2026-11-30T11:01:43.661Z",
+  "hora": "2026-11-30T12:01:55.503Z",
   "mensaje": "10000 repeticiones, faltan -1 días",
-  "ultima_buena": "2026-11-30T11:01:43.661Z",
+  "ultima_buena": "2026-11-30T12:01:55.503Z",
   "detalle": {
    "partidos": 13
   }
  },
  "noticias": {
   "ok": true,
-  "hora": "2026-11-30T11:02:40+00:00",
-  "mensaje": "10 titulares del día, 90 por partido, 19 polémicas",
-  "ultima_buena": "2026-11-30T11:02:40+00:00",
+  "hora": "2026-11-30T12:02:20+00:00",
+  "mensaje": "10 titulares del día, 90 por partido, 17 polémicas",
+  "ultima_buena": "2026-11-30T12:02:20+00:00",
   "detalle": {
-   "medios": 18
+   "medios": 17
   }
  },
  "telegram": {
   "activo": true,
-  "hora": "2026-11-30T11:02:40+00:00"
+  "hora": "2026-11-30T12:02:20+00:00"
  },
  "avisado": {},
  "fiabilidad": {
