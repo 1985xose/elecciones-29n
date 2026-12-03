@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T11:30:58.685Z",
+ "actualizado": "2026-12-03T12:01:24.529Z",
  "media_bruta": {
   "PP": 31.96295096895113,
   "PSOE": 29.881605422898943,
@@ -27,35 +27,35 @@
    "empresa": "NC Report",
    "n": 15,
    "sesgo": {
-    "PP": 1.82,
+    "PP": 1.81,
     "PSOE": -1.37,
-    "Vox": 0.11,
+    "Vox": 0.12,
     "Sumar": -0.36,
-    "ERC": -0.2
+    "ERC": -0.19
    },
    "sd": 0.52
   },
   "gesop": {
    "empresa": "GESOP",
-   "n": 11,
+   "n": 10,
    "sesgo": {
-    "PP": -0.25,
-    "PSOE": -0.58,
-    "Vox": -0.5,
-    "Sumar": 1.29,
-    "ERC": 0.07
+    "PP": 0.08,
+    "PSOE": -0.64,
+    "Vox": -0.69,
+    "Sumar": 1.22,
+    "ERC": 0.06
    },
-   "sd": 1.12
+   "sd": 1.01
   },
   "sigmados": {
    "empresa": "Sigma Dos",
    "n": 28,
    "sesgo": {
-    "PP": 0.33,
+    "PP": 0.32,
     "PSOE": -1.12,
-    "Vox": 0.02,
+    "Vox": 0.03,
     "Sumar": 0.91,
-    "ERC": 0.13
+    "ERC": 0.14
    },
    "sd": 0.68
   },
@@ -63,11 +63,11 @@
    "empresa": "SW Demoscopia",
    "n": 20,
    "sesgo": {
-    "PP": -2.18,
+    "PP": -2.19,
     "PSOE": 4.31,
-    "Vox": -2.14,
+    "Vox": -2.13,
     "Sumar": 0.34,
-    "ERC": 0.18
+    "ERC": 0.19
    },
    "sd": 0.5
   },
@@ -75,11 +75,11 @@
    "empresa": "SocioMétrica",
    "n": 21,
    "sesgo": {
-    "PP": 1.17,
+    "PP": 1.16,
     "PSOE": -0.62,
-    "Vox": -0.35,
+    "Vox": -0.34,
     "Sumar": -0.39,
-    "ERC": 0.02
+    "ERC": 0.03
    },
    "sd": 0.54
   },
@@ -87,11 +87,11 @@
    "empresa": "Data10",
    "n": 13,
    "sesgo": {
-    "PP": 1.02,
+    "PP": 1.01,
     "PSOE": -1.57,
-    "Vox": 0.84,
+    "Vox": 0.85,
     "Sumar": -0.31,
-    "ERC": -0.13
+    "ERC": -0.12
    },
    "sd": 0.5
   },
@@ -99,11 +99,11 @@
    "empresa": "EM-Analytics",
    "n": 72,
    "sesgo": {
-    "PP": -0.17,
+    "PP": -0.18,
     "PSOE": 0.18,
-    "Vox": 0.9,
+    "Vox": 0.91,
     "Sumar": -0.39,
-    "ERC": -0.12
+    "ERC": -0.11
    },
    "sd": 0.7
   },
@@ -111,11 +111,11 @@
    "empresa": "Sondaxe",
    "n": 12,
    "sesgo": {
-    "PP": -1.12,
+    "PP": -1.13,
     "PSOE": -0.76,
-    "Vox": -0.06,
+    "Vox": -0.05,
     "Sumar": 0.7,
-    "ERC": 0.1
+    "ERC": 0.11
    },
    "sd": 0.67
   },
@@ -123,9 +123,9 @@
    "empresa": "Target Point",
    "n": 12,
    "sesgo": {
-    "PP": -0.81,
+    "PP": -0.82,
     "PSOE": -0.68,
-    "Vox": 0.55,
+    "Vox": 0.56,
     "Sumar": 0.28
    },
    "sd": 0.79
@@ -134,9 +134,9 @@
    "empresa": "Cluster17",
    "n": 4,
    "sesgo": {
-    "PP": -1.2,
+    "PP": -1.21,
     "PSOE": 2.14,
-    "Vox": -0.64,
+    "Vox": -0.63,
     "Sumar": -1.06
    },
    "sd": 0.89
@@ -145,9 +145,9 @@
    "empresa": "40dB",
    "n": 24,
    "sesgo": {
-    "PP": 0.07,
+    "PP": 0.06,
     "PSOE": 1.69,
-    "Vox": -0.56,
+    "Vox": -0.55,
     "Sumar": -1.07
    },
    "sd": 0.82
@@ -156,9 +156,9 @@
    "empresa": "Ateneo del Dato",
    "n": 6,
    "sesgo": {
-    "PP": -0.06,
+    "PP": -0.07,
     "PSOE": 1.09,
-    "Vox": 0.44,
+    "Vox": 0.45,
     "Sumar": -0.24
    },
    "sd": 0.88
@@ -167,11 +167,11 @@
    "empresa": "Celeste-Tel",
    "n": 3,
    "sesgo": {
-    "PP": 0.99,
+    "PP": 0.98,
     "PSOE": -0.68,
-    "Vox": -0.07,
+    "Vox": -0.06,
     "Sumar": 0.47,
-    "ERC": -0.17
+    "ERC": -0.16
    },
    "sd": 0.5
   },
@@ -179,11 +179,11 @@
    "empresa": "InvyMark",
    "n": 9,
    "sesgo": {
-    "PP": 1.08,
+    "PP": 1.07,
     "PSOE": 0.46,
-    "Vox": 0.17,
+    "Vox": 0.18,
     "Sumar": -0.65,
-    "ERC": -0.19
+    "ERC": -0.18
    },
    "sd": 0.5
   },
@@ -191,11 +191,11 @@
    "empresa": "Ipsos",
    "n": 3,
    "sesgo": {
-    "PP": -0.93,
+    "PP": -0.94,
     "PSOE": 0.53,
-    "Vox": 0.37,
+    "Vox": 0.38,
     "Sumar": -0.24,
-    "ERC": 0.2
+    "ERC": 0.21
    },
    "sd": 0.53
   },
@@ -203,11 +203,11 @@
    "empresa": "Hamalgama Métrica",
    "n": 6,
    "sesgo": {
-    "PP": 1.66,
+    "PP": 1.65,
     "PSOE": -1.51,
-    "Vox": 1.13,
+    "Vox": 1.14,
     "Sumar": -0.76,
-    "ERC": -0.3
+    "ERC": -0.29
    },
    "sd": 0.6
   },
@@ -215,11 +215,11 @@
    "empresa": "IMOP",
    "n": 5,
    "sesgo": {
-    "PP": -1.13,
+    "PP": -1.14,
     "PSOE": -0.5,
-    "Vox": 0.53,
+    "Vox": 0.54,
     "Sumar": 1.13,
-    "ERC": 0.14
+    "ERC": 0.15
    },
    "sd": 0.93
   },
@@ -227,9 +227,9 @@
    "empresa": "Winston",
    "n": 4,
    "sesgo": {
-    "PP": -0.73,
+    "PP": -0.74,
     "PSOE": -0.57,
-    "Vox": -0.06,
+    "Vox": -0.05,
     "Sumar": -0.01
    },
    "sd": 0.82
@@ -238,9 +238,9 @@
    "empresa": "DYM",
    "n": 10,
    "sesgo": {
-    "PP": 2.36,
+    "PP": 2.35,
     "PSOE": 0.29,
-    "Vox": -1.33,
+    "Vox": -1.32,
     "Sumar": -1.49
    },
    "sd": 0.78
@@ -249,11 +249,11 @@
    "empresa": "GAD3",
    "n": 5,
    "sesgo": {
-    "PP": -0.05,
+    "PP": -0.06,
     "PSOE": -0.41,
-    "Vox": -0.22,
+    "Vox": -0.21,
     "Sumar": 0.69,
-    "ERC": 0.23
+    "ERC": 0.24
    },
    "sd": 0.53
   },
@@ -261,9 +261,9 @@
    "empresa": "More in Common",
    "n": 5,
    "sesgo": {
-    "PP": -2.29,
+    "PP": -2.3,
     "PSOE": 0.04,
-    "Vox": 0.94,
+    "Vox": 0.95,
     "Sumar": 0.96
    },
    "sd": 0.95
@@ -272,11 +272,11 @@
    "empresa": "CIS",
    "n": 13,
    "sesgo": {
-    "PP": -7.85,
+    "PP": -7.86,
     "PSOE": 5.83,
-    "Vox": -1.36,
+    "Vox": -1.35,
     "Sumar": 0.28,
-    "ERC": 0.55
+    "ERC": 0.56
    },
    "sd": 1.17
   },
@@ -284,11 +284,11 @@
    "empresa": "KeyData",
    "n": 4,
    "sesgo": {
-    "PP": 0.4,
+    "PP": 0.39,
     "PSOE": -0.34,
-    "Vox": -0.08,
+    "Vox": -0.07,
     "Sumar": 0.2,
-    "ERC": -0.02
+    "ERC": -0.01
    },
    "sd": 0.5
   }
@@ -301,9 +301,9 @@
    "letra": "A",
    "texto": "error medio de 1,1 puntos en 3 elecciones",
    "sesgo": {
-    "PP": 0.07,
+    "PP": 0.06,
     "PSOE": 1.69,
-    "Vox": -0.56,
+    "Vox": -0.55,
     "Sumar": -1.07
    }
   },
@@ -314,11 +314,11 @@
    "letra": "A",
    "texto": "error medio de 1,1 puntos en 3 elecciones",
    "sesgo": {
-    "PP": 1.17,
+    "PP": 1.16,
     "PSOE": -0.62,
-    "Vox": -0.35,
+    "Vox": -0.34,
     "Sumar": -0.39,
-    "ERC": 0.02
+    "ERC": 0.03
    }
   },
   {
@@ -328,11 +328,11 @@
    "letra": "A",
    "texto": "error medio de 0,8 puntos en una elección",
    "sesgo": {
-    "PP": -2.18,
+    "PP": -2.19,
     "PSOE": 4.31,
-    "Vox": -2.14,
+    "Vox": -2.13,
     "Sumar": 0.34,
-    "ERC": 0.18
+    "ERC": 0.19
    }
   },
   {
@@ -342,11 +342,11 @@
    "letra": "B",
    "texto": "error medio de 1,2 puntos en 3 elecciones",
    "sesgo": {
-    "PP": -0.17,
+    "PP": -0.18,
     "PSOE": 0.18,
-    "Vox": 0.9,
+    "Vox": 0.91,
     "Sumar": -0.39,
-    "ERC": -0.12
+    "ERC": -0.11
    }
   },
   {
@@ -356,11 +356,11 @@
    "letra": "B",
    "texto": "error medio de 1,8 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 0.33,
+    "PP": 0.32,
     "PSOE": -1.12,
-    "Vox": 0.02,
+    "Vox": 0.03,
     "Sumar": 0.91,
-    "ERC": 0.13
+    "ERC": 0.14
    }
   },
   {
@@ -370,11 +370,11 @@
    "letra": "B",
    "texto": "error medio de 1,4 puntos en 3 elecciones",
    "sesgo": {
-    "PP": 0.4,
+    "PP": 0.39,
     "PSOE": -0.34,
-    "Vox": -0.08,
+    "Vox": -0.07,
     "Sumar": 0.2,
-    "ERC": -0.02
+    "ERC": -0.01
    }
   },
   {
@@ -384,9 +384,9 @@
    "letra": "B",
    "texto": "error medio de 1,8 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 2.36,
+    "PP": 2.35,
     "PSOE": 0.29,
-    "Vox": -1.33,
+    "Vox": -1.32,
     "Sumar": -1.49
    }
   },
@@ -397,11 +397,11 @@
    "letra": "B",
    "texto": "error medio de 1,7 puntos en 4 elecciones",
    "sesgo": {
-    "PP": -1.12,
+    "PP": -1.13,
     "PSOE": -0.76,
-    "Vox": -0.06,
+    "Vox": -0.05,
     "Sumar": 0.7,
-    "ERC": 0.1
+    "ERC": 0.11
    }
   },
   {
@@ -419,11 +419,11 @@
    "letra": "B",
    "texto": "error medio de 1,4 puntos en 2 elecciones",
    "sesgo": {
-    "PP": -0.93,
+    "PP": -0.94,
     "PSOE": 0.53,
-    "Vox": 0.37,
+    "Vox": 0.38,
     "Sumar": -0.24,
-    "ERC": 0.2
+    "ERC": 0.21
    }
   },
   {
@@ -433,11 +433,11 @@
    "letra": "B",
    "texto": "error medio de 1,3 puntos en 3 elecciones",
    "sesgo": {
-    "PP": -1.13,
+    "PP": -1.14,
     "PSOE": -0.5,
-    "Vox": 0.53,
+    "Vox": 0.54,
     "Sumar": 1.13,
-    "ERC": 0.14
+    "ERC": 0.15
    }
   },
   {
@@ -447,9 +447,9 @@
    "letra": "B",
    "texto": "error medio de 1,4 puntos en una elección",
    "sesgo": {
-    "PP": -1.2,
+    "PP": -1.21,
     "PSOE": 2.14,
-    "Vox": -0.64,
+    "Vox": -0.63,
     "Sumar": -1.06
    }
   },
@@ -468,11 +468,11 @@
    "letra": "C",
    "texto": "error medio de 2,4 puntos en 4 elecciones",
    "sesgo": {
-    "PP": -7.85,
+    "PP": -7.86,
     "PSOE": 5.83,
-    "Vox": -1.36,
+    "Vox": -1.35,
     "Sumar": 0.28,
-    "ERC": 0.55
+    "ERC": 0.56
    }
   },
   {
@@ -482,11 +482,11 @@
    "letra": "C",
    "texto": "error medio de 2,1 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 1.82,
+    "PP": 1.81,
     "PSOE": -1.37,
-    "Vox": 0.11,
+    "Vox": 0.12,
     "Sumar": -0.36,
-    "ERC": -0.2
+    "ERC": -0.19
    }
   },
   {
@@ -496,11 +496,11 @@
    "letra": "C",
    "texto": "error medio de 2,2 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 1.66,
+    "PP": 1.65,
     "PSOE": -1.51,
-    "Vox": 1.13,
+    "Vox": 1.14,
     "Sumar": -0.76,
-    "ERC": -0.3
+    "ERC": -0.29
    }
   },
   {
@@ -510,11 +510,11 @@
    "letra": "C",
    "texto": "error medio de 2,1 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 1.08,
+    "PP": 1.07,
     "PSOE": 0.46,
-    "Vox": 0.17,
+    "Vox": 0.18,
     "Sumar": -0.65,
-    "ERC": -0.19
+    "ERC": -0.18
    }
   },
   {
@@ -524,11 +524,11 @@
    "letra": "C",
    "texto": "error medio de 2,0 puntos en 4 elecciones",
    "sesgo": {
-    "PP": -0.25,
-    "PSOE": -0.58,
-    "Vox": -0.5,
-    "Sumar": 1.29,
-    "ERC": 0.07
+    "PP": 0.08,
+    "PSOE": -0.64,
+    "Vox": -0.69,
+    "Sumar": 1.22,
+    "ERC": 0.06
    }
   },
   {
@@ -538,11 +538,11 @@
    "letra": "C",
    "texto": "error medio de 1,8 puntos en 4 elecciones",
    "sesgo": {
-    "PP": 0.99,
+    "PP": 0.98,
     "PSOE": -0.68,
-    "Vox": -0.07,
+    "Vox": -0.06,
     "Sumar": 0.47,
-    "ERC": -0.17
+    "ERC": -0.16
    }
   },
   {
@@ -552,11 +552,11 @@
    "letra": "C",
    "texto": "error medio de 1,9 puntos en una elección",
    "sesgo": {
-    "PP": 1.02,
+    "PP": 1.01,
     "PSOE": -1.57,
-    "Vox": 0.84,
+    "Vox": 0.85,
     "Sumar": -0.31,
-    "ERC": -0.13
+    "ERC": -0.12
    }
   },
   {
@@ -566,11 +566,11 @@
    "letra": "C",
    "texto": "error medio de 1,9 puntos en 4 elecciones",
    "sesgo": {
-    "PP": -0.05,
+    "PP": -0.06,
     "PSOE": -0.41,
-    "Vox": -0.22,
+    "Vox": -0.21,
     "Sumar": 0.69,
-    "ERC": 0.23
+    "ERC": 0.24
    }
   },
   {
@@ -604,9 +604,9 @@
    "letra": "D",
    "texto": "error medio de 3,1 puntos en 2 elecciones",
    "sesgo": {
-    "PP": -0.81,
+    "PP": -0.82,
     "PSOE": -0.68,
-    "Vox": 0.55,
+    "Vox": 0.56,
     "Sumar": 0.28
    }
   },
@@ -625,9 +625,9 @@
    "letra": "–",
    "texto": "sin historial en elecciones anteriores",
    "sesgo": {
-    "PP": -0.06,
+    "PP": -0.07,
     "PSOE": 1.09,
-    "Vox": 0.44,
+    "Vox": 0.45,
     "Sumar": -0.24
    }
   },
@@ -638,9 +638,9 @@
    "letra": "–",
    "texto": "sin historial en elecciones anteriores",
    "sesgo": {
-    "PP": -2.29,
+    "PP": -2.3,
     "PSOE": 0.04,
-    "Vox": 0.94,
+    "Vox": 0.95,
     "Sumar": 0.96
    }
   },
@@ -651,9 +651,9 @@
    "letra": "–",
    "texto": "sin historial en elecciones anteriores",
    "sesgo": {
-    "PP": -0.73,
+    "PP": -0.74,
     "PSOE": -0.57,
-    "Vox": -0.06,
+    "Vox": -0.05,
     "Sumar": -0.01
    }
   },
@@ -762,8 +762,8 @@
     {
      "partido": "PP",
      "dado": 32.9,
-     "esperado": 33.5,
-     "diferencia": -0.6
+     "esperado": 33.4,
+     "diferencia": -0.5
     },
     {
      "partido": "PSOE",
@@ -826,34 +826,34 @@
    "empresa": "GESOP",
    "encargo": "Prensa Ibérica",
    "fin": "2026-11-28",
-   "veredicto": "leve",
-   "texto": "Algo fuera de lo habitual: PP sube 1.8 puntos respecto a lo esperado de esta empresa.",
+   "veredicto": "ruido",
+   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
    "nota": "C",
    "margen": 1.8,
    "detalle": [
     {
      "partido": "PP",
      "dado": 33,
-     "esperado": 31.2,
-     "diferencia": 1.8
+     "esperado": 31.6,
+     "diferencia": 1.4
     },
     {
      "partido": "PSOE",
      "dado": 29.6,
-     "esperado": 28.7,
-     "diferencia": 0.9
+     "esperado": 28.6,
+     "diferencia": 1
     },
     {
      "partido": "Vox",
      "dado": 15.7,
-     "esperado": 17,
-     "diferencia": -1.3
+     "esperado": 16.8,
+     "diferencia": -1.1
     },
     {
      "partido": "Sumar",
      "dado": 9,
-     "esperado": 8.2,
-     "diferencia": 0.8
+     "esperado": 8.1,
+     "diferencia": 0.9
     }
    ]
   },
@@ -1026,32 +1026,32 @@
     {
      "partido": "PP",
      "dado": 32.1,
-     "esperado": 31,
-     "diferencia": 1.1
+     "esperado": 31.3,
+     "diferencia": 0.8
     },
     {
      "partido": "PSOE",
      "dado": 27.8,
-     "esperado": 28.6,
-     "diferencia": -0.8
+     "esperado": 28.5,
+     "diferencia": -0.7
     },
     {
      "partido": "Vox",
      "dado": 16.6,
-     "esperado": 17.4,
-     "diferencia": -0.8
+     "esperado": 17.2,
+     "diferencia": -0.6
     },
     {
      "partido": "Sumar",
      "dado": 8.7,
-     "esperado": 8.1,
-     "diferencia": 0.6
+     "esperado": 8,
+     "diferencia": 0.7
     },
     {
      "partido": "ERC",
      "dado": 2.9,
-     "esperado": 2.8,
-     "diferencia": 0.1
+     "esperado": 2.7,
+     "diferencia": 0.2
     }
    ]
   },
@@ -1104,32 +1104,32 @@
     {
      "partido": "PP",
      "dado": 33,
-     "esperado": 31,
-     "diferencia": 2
+     "esperado": 31.3,
+     "diferencia": 1.7
     },
     {
      "partido": "PSOE",
      "dado": 28,
-     "esperado": 28.6,
-     "diferencia": -0.6
+     "esperado": 28.5,
+     "diferencia": -0.5
     },
     {
      "partido": "Vox",
      "dado": 16.4,
-     "esperado": 17.4,
-     "diferencia": -1
+     "esperado": 17.2,
+     "diferencia": -0.8
     },
     {
      "partido": "Sumar",
      "dado": 8,
-     "esperado": 8.1,
-     "diferencia": -0.1
+     "esperado": 8,
+     "diferencia": 0
     },
     {
      "partido": "ERC",
      "dado": 2.7,
-     "esperado": 2.8,
-     "diferencia": -0.1
+     "esperado": 2.7,
+     "diferencia": 0
     }
    ]
   },
@@ -1146,32 +1146,32 @@
     {
      "partido": "PP",
      "dado": 32.8,
-     "esperado": 31,
-     "diferencia": 1.8
+     "esperado": 31.3,
+     "diferencia": 1.5
     },
     {
      "partido": "PSOE",
      "dado": 28.1,
-     "esperado": 28.6,
-     "diferencia": -0.5
+     "esperado": 28.5,
+     "diferencia": -0.4
     },
     {
      "partido": "Vox",
      "dado": 16.5,
-     "esperado": 17.4,
-     "diferencia": -0.9
+     "esperado": 17.2,
+     "diferencia": -0.7
     },
     {
      "partido": "Sumar",
      "dado": 8.2,
-     "esperado": 8.1,
-     "diferencia": 0.1
+     "esperado": 8,
+     "diferencia": 0.2
     },
     {
      "partido": "ERC",
      "dado": 2.5,
-     "esperado": 2.8,
-     "diferencia": -0.3
+     "esperado": 2.7,
+     "diferencia": -0.2
     }
    ]
   }
