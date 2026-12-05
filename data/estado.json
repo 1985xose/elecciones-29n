@@ -1,9 +1,9 @@
 {
  "encuestas": {
   "ok": true,
-  "hora": "2026-12-05T03:01:03+00:00",
+  "hora": "2026-12-05T04:01:01+00:00",
   "mensaje": "664 encuestas leídas, 0 nuevas",
-  "ultima_buena": "2026-12-05T03:01:03+00:00",
+  "ultima_buena": "2026-12-05T04:01:01+00:00",
   "detalle": {
    "ignoradas": [],
    "apartadas": [],
@@ -15,32 +15,32 @@
  },
  "simulacion": {
   "ok": true,
-  "hora": "2026-12-05T03:01:47.201Z",
+  "hora": "2026-12-05T04:01:39.889Z",
   "mensaje": "10000 repeticiones, faltan -6 días",
-  "ultima_buena": "2026-12-05T03:01:47.201Z",
+  "ultima_buena": "2026-12-05T04:01:39.889Z",
   "detalle": {
    "partidos": 13
   }
  },
  "noticias": {
   "ok": true,
-  "hora": "2026-12-05T03:02:20+00:00",
-  "mensaje": "10 titulares del día, 82 por partido, 13 polémicas",
-  "ultima_buena": "2026-12-05T03:02:20+00:00",
+  "hora": "2026-12-05T04:02:17+00:00",
+  "mensaje": "10 titulares del día, 83 por partido, 13 polémicas",
+  "ultima_buena": "2026-12-05T04:02:17+00:00",
   "detalle": {
    "medios": 18
   }
  },
  "telegram": {
   "activo": true,
-  "hora": "2026-12-05T03:02:20+00:00"
+  "hora": "2026-12-05T04:02:17+00:00"
  },
  "avisado": {},
  "fiabilidad": {
   "ok": true,
-  "hora": "2026-12-04T04:01:10+00:00",
+  "hora": "2026-12-05T04:01:05+00:00",
   "mensaje": "43 empresas con nota, 4 elecciones pasadas",
-  "ultima_buena": "2026-12-04T04:01:10+00:00",
+  "ultima_buena": "2026-12-05T04:01:05+00:00",
   "detalle": {}
  }
 }
