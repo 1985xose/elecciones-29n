@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-05T23:01:42+00:00",
+ "actualizado": "2026-12-05T23:14:37+00:00",
  "generales": [
+  {
+   "titulo": "Día de la Constitución, en directo | Sánchez y Feijóo, presentes en la recepción institucional con Abascal ausente",
+   "enlace": "https://www.lasexta.com/noticias/nacional/dia-constitucion-directo_202612066b1498a9d5ef9f61f4bae335.html",
+   "fuente": "laSexta",
+   "fecha": "2026-12-06T00:05:19+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/CEEC1123-5CAE-47F8-AFEF-C652623E880A/izado-bandera-frente-congreso-diputados_96.jpg?crop=1920,1080,x0,y145&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
   {
    "titulo": "Canal Sur defiende que la sustitución del audio de Feijóo es «intachable» porque él pidió enmendar su error",
    "enlace": "https://www.abc.es/espana/andalucia/canal-sur-defiende-sustitucion-audio-feijoo-intachable-20261205221518-nts.html",
@@ -21,13 +28,6 @@
    "fuente": "elDiario.es",
    "fecha": "2026-12-05T20:51:47+00:00",
    "imagen": "https://static.eldiario.es/clip/bfd8708b-ea15-4f83-88c2-161f84d70603_16-9-discover-aspect-ratio_default_0.jpg"
-  },
-  {
-   "titulo": "Los deberes de la gestora del PSOE: de nombrar un secretario general a designar portavoces al Congreso y Senado",
-   "enlace": "https://www.lasexta.com/noticias/nacional/deberes-gestora-psoe-nombrar-secretario-general-designar-portavoces-congreso-senado_202612056b1463ce1a01822aa0b76762.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-05T20:19:42+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/F315C368-6EF2-42D6-B3FC-0A2035CC3C54/francina-armengol-rebeca-torro-comite-federal-psoe_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "El PP refuerza su victoria electoral en Asturias con el voto exterior y el PSOE arrebata un escaño a Frente Amplio",
@@ -75,6 +75,20 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Día de la Constitución, en directo | Sánchez y Feijóo, presentes en la recepción institucional con Abascal ausente",
+    "enlace": "https://www.lasexta.com/noticias/nacional/dia-constitucion-directo_202612066b1498a9d5ef9f61f4bae335.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-06T00:05:19+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/CEEC1123-5CAE-47F8-AFEF-C652623E880A/izado-bandera-frente-congreso-diputados_96.jpg?crop=1920,1080,x0,y145&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Xavier García Albiol: \"Hemos logrado un vuelco histórico, el PP ya lidera la derecha catalana\"",
+    "enlace": "https://www.elmundo.es/cataluna/2026/12/06/6b145f1fe9cf4a5c468b45a4.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-06T00:00:05+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964977893541.jpg"
+   },
+   {
     "titulo": "Canal Sur defiende que la sustitución del audio de Feijóo es «intachable» porque él pidió enmendar su error",
     "enlace": "https://www.abc.es/espana/andalucia/canal-sur-defiende-sustitucion-audio-feijoo-intachable-20261205221518-nts.html",
     "fuente": "ABC",
@@ -99,21 +113,23 @@
     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQmNUN2hEQkYwU3VVWkNBbGVOaXNEVVNKbWg1cnc2cmhrQXQ4RmhKYk1SekpFZ2ppblFjUVNLQXdFeEtUQ3M4NjUzZzQ5UGxQdEVfQkFIZGtDenNTYVJKVXhOSGprU1k2WW1xZmpTbnpCZmptSXpTTG4tcEREUUNrZTN6b2RVc1E1Qk5OWEtSaHViOF9vTDJaMEo4OUlyUlNBckN1d0FQclBHQnJZZ1E3UUpZYkUyQ0RPcE43TVdITFZpbzZPZmI2cDNvakZGVklKa1VUUC1JZHpJT2pGR3Z4OUNGSi1QQ2l2Umc?oc=5",
     "fuente": "Enfoque Judío",
     "fecha": "2026-12-05T18:08:20+00:00"
-   },
-   {
-    "titulo": "El PP habría ofrecido a Vox cuatro ministerios y una vicepresidencia a Santiago Abascal",
-    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVjYzS2otRElpcDkyRGZLYXFTbEkyQ3g5UERmMEIxVjVWbXpvUkxVcVEtS1JRRmFKcGdpLXZGemdMdGFWcWg3OHV1ZGIxc1g2a3R3UzJUaERtbU9LOFZTSmoyeVdHeC1HWjcyTUJyNkw5RjlQMGJwNlcyMmFuUWR3anYzTW5yU3dBV2RJOTNCV28yN0k4LWFGV1IyaDVsc3ZzeXNXSE4yTFlnTlRRYXV1ZXFqX3VKd0F4ZncxSlFJNFpGY1RRLThMVUxhVTBqZ9IB0wFBVV95cUxORjdpT1NlLTVRbVhJVDJyNFNXY3NFRUJYZlNwczZCWmlfWDBpNHdONzBaRVlGQlQzSmJHNEhjeHB3NDV0VUhVcWRXcDY2RGItOGVBNG9TN2RvQVhJT25ZeGdCZzVNSUFGUWltR3JoZzVPVE85MFJ2LV9KOXllRFZ4aXI0c0ZZazJNWVNXeENWZTU2OUZ1cVIxb1V6M0pBUVJhcEdvcXRQTzBROFdteWpDV0FhRzVMWjE0X1U2T3drZWh6UEJXQ0REbHNNLUo2MXlOOVpn?oc=5",
-    "fuente": "Diario de Pontevedra",
-    "fecha": "2026-12-05T17:51:35+00:00"
-   },
-   {
-    "titulo": "La 'oferta' viral de Manu Sánchez a Feijóo para seguir en TVE tras el 29N",
-    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON01BdWNkWl9FeFpfYW9EbzhJTVZWbnBGMDdoc2dHbDdVWlgzMXVnNDVaN1pXSWRDdVpxdldnRmtXUFdzQ05ocUxjUHN5V1QtcFFvRVhyV3dZVXN0cC02VUgxNTZhYVBsbUV4LXU1UDdBTEV1Rm9sbGlVWk1XWDZsMTRycThoaVRPSjBtdGJFMDZBcklPMkg1dW1xTWh1cTR5YU0wZHd3bkl1RzlFU0tzZHdfbG5JNF94blVBaA?oc=5",
-    "fuente": "lavozdelsur.es",
-    "fecha": "2026-12-05T16:48:31+00:00"
    }
   ],
   "PSOE": [
+   {
+    "titulo": "Día de la Constitución, en directo | Sánchez y Feijóo, presentes en la recepción institucional con Abascal ausente",
+    "enlace": "https://www.lasexta.com/noticias/nacional/dia-constitucion-directo_202612066b1498a9d5ef9f61f4bae335.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-06T00:05:19+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/CEEC1123-5CAE-47F8-AFEF-C652623E880A/izado-bandera-frente-congreso-diputados_96.jpg?crop=1920,1080,x0,y145&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "La marcha de Sánchez echa abajo el manto de silencio en el PSOE andaluz, que da por amortizado el liderazgo de María Jesús Montero: \"Su tiempo ha pasado\"",
+    "enlace": "https://www.elmundo.es/andalucia/2026/12/06/6b13e0afe85ece4e278b4592.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-06T00:00:04+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964969952162.jpg"
+   },
    {
     "titulo": "La gestora del PSOE echa andar con Armengol al frente: quién es quién en la comisión de 22 miembros que pilotará a los socialistas",
     "enlace": "https://www.20minutos.es/nacional/gestora-psoe-echa-andar-con-armengol-frente-quien-es-quien-comision-22-miembros-que-pilotara-los-socialistas_7070212_0.html",
@@ -138,21 +154,23 @@
     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ1FuSVNFWEkxZHRhaXJvbDcwcEYtZ2xPS1cxbGxVejM4N3REN1N3TVJPb3BJREhnWXRZbkhQYkJ2TTVnZ3N6eXRyb19aWVBDSmlPWkpoRUZ1N3JUY2Q2QVV0MkJjWjVhaWp3M2FBWVN5OThEdmNFVFN6MWFUMnNoQ0J4bGhYLVd5MHhuYzM4LTRJcURUd190aWVlNVJ2ZWRZLTVDa0RqOA?oc=5",
     "fuente": "PressDigital",
     "fecha": "2026-12-05T21:55:00+00:00"
-   },
-   {
-    "titulo": "Barbón pide autocrítica en el PSOE tras las elecciones",
-    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTUM4MnlHZXJaZThDb0YxRUQ5aDdQMEpGX2xObHVhajlwN0lXTmpLaXVWenpMR0wxZ0JQQjNTNGhGUW00MDI2NlEtYUZvV0h1TFAzR3lVREdsMGQyX3g2UktrWG1rdGdsWXZGOEh4WXV2cjZDZmNLQ1VnaDJlRlo1QzZDVFZEb3ZGNWMwb2V3ZmhjZWxtUkpPb0xGaTVtVU9BSWZjYzhnTQ?oc=5",
-    "fuente": "PressDigital",
-    "fecha": "2026-12-05T21:53:00+00:00"
-   },
-   {
-    "titulo": "Chivite respalda a Armengol al frente de la gestora del PSOE",
-    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVd6c29ENGkxRnJLNlRocWcxbDIxQVY5X1ZDRHJqUzhwLVB0RnZ3blRrMTl2UUFCSzMwRUU2TmhBNmN4LU5kbkMtcTZva1NiOVVKWDhoQlZjazQ2bi1kclNpVU50Q24tWTluSHRtakFoZmVQM09jMno0X25OeGUyNzNyT3NRdW8wUm9MNldaOFo5ZmxtbmFxWW9meEhOb1lFcGladTNFN1VmOU9TR0Ew?oc=5",
-    "fuente": "PressDigital",
-    "fecha": "2026-12-05T21:48:00+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "Día de la Constitución, en directo | Sánchez y Feijóo, presentes en la recepción institucional con Abascal ausente",
+    "enlace": "https://www.lasexta.com/noticias/nacional/dia-constitucion-directo_202612066b1498a9d5ef9f61f4bae335.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-06T00:05:19+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/CEEC1123-5CAE-47F8-AFEF-C652623E880A/izado-bandera-frente-congreso-diputados_96.jpg?crop=1920,1080,x0,y145&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
+    "enlace": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-05T22:50:59+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964848976404.jpg"
+   },
    {
     "titulo": "Abascal afirma que Vox impidió que Sánchez ganara el 29N",
     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JmRHJTOTBZUHcyZUJPNGhwaVd5UTVSSkV3bm1nUnlNWmRsMDhrUjdJdTE1dGk5ank3YjF2YW1HV2I2UlNuTzYyNVNNV1VFenU4YklhUjZ1bFVNMkd6bGRZNGJ3eGNZd19wWlN5TzZvSzlXZjBFMWEtczFPdEZZWEtPam92VWVMZDI5bzYtTVZfaWJWcGVzOG5KNHJfd0hRR3padVFKN1BuclRTbDM0?oc=5",
@@ -177,19 +195,6 @@
     "fuente": "The Objective",
     "fecha": "2026-12-05T20:39:05+00:00",
     "imagen": "https://theobjective.com/wp-content/uploads/2026/11/salvador-illa-parera.jpg"
-   },
-   {
-    "titulo": "Revilla afirma que era \"previsible\" un Gobierno PP-Vox y augura que el PSOE \"va a tener una travesía dura por el desierto\"",
-    "enlace": "https://www.lasexta.com/noticias/nacional/revilla-afirma-que-era-previsible-hace-anos-gobierno-ppvox-augura-que-psoe-tener-travesia-desierto-dura_202612056b146484cbdd9a279d92fb4b.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-05T20:22:43+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/4E845D46-A89E-49F2-8E04-6E29850F4CA6/miguel-angel-revilla_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Vox pide que se anulen los comicios del 29N en mesas de barrios de mayoría musulmana de Melilla",
-    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeXZnVXhHNWdFYkpPSTNyaThtUTRUbWRpN0JFbW9keEd2RG94anJZV19Tc21ZejdRajQ4SWc3NVFLMVdpbURFZ3ZFT3laQjI2cWdNejNMcjRPclYwTmpCR2h2MEJKdWxqWGViTGphdjVPLUhYZ1F6QXZjMEFDbUxjZjVhNzIwU2dUTl9oYkh4RllaakVIcG5YX2xJYWNISFRTcUgyZ1ZLV3FuYWktTUNycTFySEt3ZGVpby0zVVdzZUU2bngzWWJmX3p3?oc=5",
-    "fuente": "El Nacional.cat",
-    "fecha": "2026-12-05T19:24:05+00:00"
    }
   ],
   "Sumar": [
