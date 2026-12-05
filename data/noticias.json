@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T05:01:39+00:00",
+ "actualizado": "2026-12-05T06:01:49+00:00",
  "generales": [
   {
    "titulo": "La ‘paguita’ de los 4.000 marroquíes que propiciaron el vuelco electoral en Melilla cuesta 15 millones al año",
@@ -7,6 +7,13 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-05T05:48:53+01:00",
    "imagen": "https://okdiario.com/img/2026/12/04/delegada-gobierno-melilla.jpg"
+  },
+  {
+   "titulo": "Cuidémonos los unos a los otros",
+   "enlace": "https://www.infolibre.es/club-infolibre/librepensadores/cuidemonos_129_2241903.html",
+   "fuente": "infoLibre",
+   "fecha": "2026-12-05T05:01:24+00:00",
+   "imagen": "https://static.infolibre.es/clip/90480a9a-f9b9-4f84-859e-34085534c418_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
    "titulo": "El PP de Melilla presenta un escrito ante la Junta Electoral para esclarecer \"todas las anomalías\" detectadas el 29-N",
@@ -30,6 +37,13 @@
    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/abercha-n-mohamed-belkasen-ep-1200x675.jpg"
   },
   {
+   "titulo": "Claves del 29N: el paulatino aumento de Vox entre las rentas bajas y la hegemonía del PP entre las altas",
+   "enlace": "https://www.elsaltodiario.com/politica/analisis-datos-elecciones-29-noviembre-2026?utm_source=feed",
+   "fuente": "El Salto",
+   "fecha": "2026-12-05T04:02:00+00:00",
+   "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/9099b928/DFS_9110copia.jpg?v=63963253824"
+  },
+  {
    "titulo": "¿Quién votó como tú en las elecciones? Así se comportaron las personas de tu misma edad, comunidad o sexo",
    "enlace": "https://www.eldiario.es/politica/voto-elecciones-comportaron-personas-edad-comunidad-sexo_1_13716685.html",
    "fuente": "elDiario.es",
@@ -37,25 +51,11 @@
    "imagen": "https://static.eldiario.es/clip/c5d22889-0fea-4746-9353-064623220603_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
-   "titulo": "PSOE y BNG abandonan el pleno en Ourense después de que Jácome los llamara \"puteros\" y \"etarras de mierda\"",
-   "enlace": "https://www.lasexta.com/noticias/nacional/psoe-bng-abandonan-pleno-ourense-despues-que-jacome-llamara-puteros-etarras-mierda_202612046b1316da7de908406e51ee93.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-04T20:39:06+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/04/23D89666-ACFD-4D19-A485-316970D9F0C2/psoe-bng-abandonan-pleno-ourense-despues-que-jacome-llamara-puteros-etarras-mierda_96.jpg?crop=1920,1080,x0,y179&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
    "titulo": "Vox exige que el cambio del 29-N llegue también a Madrid: “Ayuso tiene mucho que cambiar”",
    "enlace": "https://www.lavanguardia.com/local/madrid/20261204/11701024/vox-exige-cambio-29-n-llegue-madrid-ayuso-cambiar.html",
    "fuente": "La Vanguardia",
    "fecha": "2026-12-04T14:20:36+01:00",
    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/04/6b12bd94e0c20.jpeg"
-  },
-  {
-   "titulo": "España ante su propio problema de credibilidad",
-   "enlace": "https://www.nuevatribuna.es/global/geopolitica-espana-propio-problema-credibilidad/20261204133928256944.html",
-   "fuente": "Nueva Tribuna",
-   "fecha": "2026-12-04T13:39:28+01:00",
-   "imagen": "https://www.nuevatribuna.es/media/nuevatribuna/images/2026/12/04/2026120413332994420.jpg"
   },
   {
    "titulo": "Belarra convoca asamblea ciudadana extraordinaria de Podemos en marzo y dejará el liderazgo del partido",
@@ -75,11 +75,31 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "El PSOE pide a la UCO rastrear 17 meses de comunicaciones del PP e Inda para sostener la versión del delincuente Koldo",
-    "enlace": "https://okdiario.com/espana/psoe-pide-uco-rastrear-17-meses-comunicaciones-del-pp-inda-sostener-version-del-delincuente-koldo-21347789",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-05T05:53:25+01:00",
-    "imagen": "https://okdiario.com/img/2026/11/13/montaje-koldo-psoe-y-la-captura-interior-1.jpg"
+    "titulo": "El PP quiere un acuerdo de estabilidad para cuatro años y aprobar cinco presupuestos",
+    "enlace": "https://www.larazon.es/espana/quiere-acuerdo-estabilidad-cuatro-anos-aprobar-cinco-presupuestos_202612056b139fe9cbdd9a279d929679.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-05T06:24:21+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/30/F0012E8D-25D0-4714-BD4C-CF7DD57132AC/96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "PP y Vox definen las bases para iniciar la negociación y pactar el nuevo Gobierno",
+    "enlace": "https://www.lavanguardia.com/politica/20261205/11701250/pp-vox-definen-bases-iniciar-negociacion-pactar-nuevo-gobierno.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-05T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/03/6b11477c3e68c.jpeg"
+   },
+   {
+    "titulo": "Vicente Vallés: «Feijóo ha enviado a Vox un mensaje implícito al decir que quiere conformar un gobierno estable. Esta es la negociación que se va a abrir más pronto que tarde»",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWRUNnN6VEZoVGpUaVg1ZzdEV21wUEd2bmdUdjJWNUd6M3FjV21KeGVxQjlia3I0em1wOEVJemd4MEJEbUJrZU5TT2FKZGR5QkdDSm9vdmc2VWhKMG53ckJOcXRkUGY2TmtXRWJYdFo0QXk4di1aeWdEWUYwMjhXaElXRE90VVQtYzVYOFQ1QkpSZDBHeEdsM3NwUnBJcFVRSThqNFFYT0txcXBoTmNqa0tHTV9rZnNQOXfSAb8BQVVfeXFMTmlJb2VLb3YtUE5WZno4ZF95N0dmNGc0MXVBSW1TUHZXU0VLVmNqZHI5YU1DZ0tBRnI5SkQ3dFpLU0ZfYndUc2RKa2tiRThaNmVHbE5yYUhLUFBrdmoycUtmQ2FVNkhYYTR6bjRzNWxJTlIxVndoN3Zfa0YwRklGRjZsX1g3MDlyUDNKSE5ob3VCcHdwT2ZWODFtMW9zcFVKTEV1M3BtYUpXSFVBX3A2cVNWQy1YOVY0TlN4bTVGMnM?oc=5",
+    "fuente": "ABC",
+    "fecha": "2026-12-05T05:34:56+00:00"
+   },
+   {
+    "titulo": "Claves del 29N: el paulatino aumento de Vox entre las rentas bajas y la hegemonía del PP entre las altas",
+    "enlace": "https://www.elsaltodiario.com/politica/analisis-datos-elecciones-29-noviembre-2026?utm_source=feed",
+    "fuente": "El Salto",
+    "fecha": "2026-12-05T04:02:00+00:00",
+    "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/9099b928/DFS_9110copia.jpg?v=63963253824"
    },
    {
     "titulo": "El primer muro de Feijóo está en el Senado",
@@ -92,25 +112,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWhNUURuVC1qa19xWHpCVTBnSXpuT2w1Y3hJd1BfMG1KRFJPc1ZQLXZDQ3VYSUxjMHUxeVhwbElUeTBVa0NjdDZsckt3bmhDLTZ6OTI0dEdxT1hFb2FFLVhjMXhCRWgwYVY4ZWlrTWJPbVoyT3ZjQmJENG9UbjN2RFREMVNGNHN1enBidmpQc1l0bHNWbURtVlNud3A4TEwzTW9pOHUwX0pieF9RRDA5eHN3cmkxWFNsUHE5SWFOSE84YWtLdUx5RDRfSnI5UQ?oc=5",
     "fuente": "El Confidencial",
     "fecha": "2026-12-05T04:00:00+00:00"
-   },
-   {
-    "titulo": "Vicente Vallés: «Feijóo ha enviado a Vox un mensaje implícito al decir que quiere conformar un gobierno estable. Esta es la negociación que se va a abrir más pronto que tarde»",
-    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWRUNnN6VEZoVGpUaVg1ZzdEV21wUEd2bmdUdjJWNUd6M3FjV21KeGVxQjlia3I0em1wOEVJemd4MEJEbUJrZU5TT2FKZGR5QkdDSm9vdmc2VWhKMG53ckJOcXRkUGY2TmtXRWJYdFo0QXk4di1aeWdEWUYwMjhXaElXRE90VVQtYzVYOFQ1QkpSZDBHeEdsM3NwUnBJcFVRSThqNFFYT0txcXBoTmNqa0tHTV9rZnNQOXfSAb8BQVVfeXFMTmlJb2VLb3YtUE5WZno4ZF95N0dmNGc0MXVBSW1TUHZXU0VLVmNqZHI5YU1DZ0tBRnI5SkQ3dFpLU0ZfYndUc2RKa2tiRThaNmVHbE5yYUhLUFBrdmoycUtmQ2FVNkhYYTR6bjRzNWxJTlIxVndoN3Zfa0YwRklGRjZsX1g3MDlyUDNKSE5ob3VCcHdwT2ZWODFtMW9zcFVKTEV1M3BtYUpXSFVBX3A2cVNWQy1YOVY0TlN4bTVGMnM?oc=5",
-    "fuente": "ABC",
-    "fecha": "2026-12-05T02:34:03+00:00"
-   },
-   {
-    "titulo": "Así pretende Feijóo cambiar RTVE tras ganar las elecciones: un decreto ley para destituir a José Pablo López",
-    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbm8wUEhialpfamNaY1hGVXpuVW9IaHdVTDBpa0sxUmVMUXpjR1ZiS3VOcjhsdWdiT0NmdXpPb2ZLZzJKRGRPUTF0cXhVbGJsWTF5cjVJanRheVdhXzBLRHRfY0FRSDl2aXluYTROT2lSMGt5bVZ2YTJJMHQ3bXJzSWJaUXFGNFdXaGJZaFB1VHNTczBCcm1JQk9pQWRjRGsxUWZWdVdVZXlxQlRQX3ZFZGNPcWHSAboBQVVfeXFMTjQ4d1ZTd1I3a2FIRmlZTU5sSS1xcFVDMG8wTkZlSDBYRHIyNVd3V3c5RzY2V2FBekhZUzRqV254QnpWWTg5czY0bW5DdlFYSTczRjV1RWg4WHZTeWlBd2c1eEVXVi11X0VhVm9VSWtqSWxNUjRZREVXM1cxOV9EU3U3Z0dQcEhJb1haX3BvTWp2WWVHQXhLRHJvaF9VNkhXQ2VTYmZBQzhIbDRDdlVGazBfdnl1MDFlQ0d3?oc=5",
-    "fuente": "Las Provincias",
-    "fecha": "2026-12-04T23:39:38+00:00"
-   },
-   {
-    "titulo": "PP y Vox reclaman ahora discreción en sus negociaciones mientras antes exigían al PSOE \"luz y taquígrafos\"",
-    "enlace": "https://www.lasexta.com/noticias/nacional/vox-reclaman-ahora-discrecion-sus-negociaciones-mientras-antes-exigian-psoe-luz-taquigrafos_202612046b1325213ff32874f90c967d.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-04T21:40:01+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/11/30/00C9B6CF-31AA-4D86-8EB7-5378FC49A5B2/alberto-nunez-feijoo-santiago-abascal_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    }
   ],
   "PSOE": [
@@ -118,15 +119,34 @@
     "titulo": "Comité Federal del PSOE, en directo | Los socialistas ratifican la gestora que llevará adelante el partido tras la salida de Sánchez",
     "enlace": "https://www.lasexta.com/noticias/nacional/comite-federal-psoe-directo-socialistas-ratifican-gestora-que-llevara-adelante-partido-salida-sanchez_202612056b1345ff7de908406e5218bb.html",
     "fuente": "laSexta",
-    "fecha": "2026-12-05T06:00:57+01:00",
+    "fecha": "2026-12-05T07:00:33+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/04/53C02B9A-F366-4F24-946B-C3686A41C7B2/francina-armengol-junto-pedro-sanchez-campana-electoral-29n_96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "El PSOE pide a la UCO rastrear 17 meses de comunicaciones del PP e Inda para sostener la versión del delincuente Koldo",
-    "enlace": "https://okdiario.com/espana/psoe-pide-uco-rastrear-17-meses-comunicaciones-del-pp-inda-sostener-version-del-delincuente-koldo-21347789",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-05T05:53:25+01:00",
-    "imagen": "https://okdiario.com/img/2026/11/13/montaje-koldo-psoe-y-la-captura-interior-1.jpg"
+    "titulo": "Quién es Pilar Sánchez Acera (52 años), la exasesora de Moncloa y mano derecha de Óscar López que entra en la gestora del PSOE",
+    "enlace": "https://www.larazon.es/espana/quien-pilar-sanchez-acera-52-anos-exasesora-moncloa-mano-derecha-oscar-lopez-que-entra-gestora-psoe_202612056b13a4e93ff32874f90ce0a8.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-05T06:45:13+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2025/02/17/6A5180A7-5F9A-41E2-8052-AE01D5D1BBC1/pilar-sanchez-acera_96.jpg?crop=6541,3679,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "La política vasca ante un nuevo ciclo: el pulso entre el PNV y EH Bildu tras la era Sánchez",
+    "enlace": "https://www.lavanguardia.com/politica/20261205/11701330/politica-vasca-nuevo-ciclo-pulso-pnv-eh-bildu-sanchez.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-05T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b1311b2248e5.r_d.836-470-2685.jpeg"
+   },
+   {
+    "titulo": "Los líderes territoriales intentar reflotar el PSOE para no hundirse en las elecciones municipales de mayo",
+    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFkydV9fVXF5MFk2MG1kc1JSNklQbEdKQWtYenRyX3BBeExBS1dDcXBuTGwyQ3RjOHdITnR6OGtoMUdJT0lIZ3lnd3A1LTVsLWlsb1lGX3d6YS1SdUJuZzFveDd0T2xEMGdtd1E1RlRqOXg4RkgxUV9MVHBKVXBLNThmdzNsVU1DZU8za3pYWmlmNHpjWmpkbnA5WlJMZTRjVG1CbVNn0gGmAUFVX3lxTE1lNjRxSW8tbURQb3dXa1BwdXpUX0tsWEtTRXU1Vmg2VXIxSzZnekFjSGNfMFNaN2RnUm5Wek53bnNiLXVqUzZtWHN0LTMtYW1xMHNFUThYM204RF9rSTczYWM4N3JRTGZCZU4yUnBSTzh2dlljc3AyYjBGVEl4cmllc3FDWEk0OEFxLV9YaHhLR2NpOUU0VHprdUFJSnYwTFFONEpIZ3c?oc=5",
+    "fuente": "El Periódico",
+    "fecha": "2026-12-05T05:00:51+00:00"
+   },
+   {
+    "titulo": "Así se reparte el poder en la gestora del PSOE tras Pedro Sánchez, en tres gráficos",
+    "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUXpScU50aDAxaUl3OWxUa0h6NUF4VXMxSnZ4dFZIWEV0bG5wUUh4MjliNjViREE2ejlTYUtHbThtNjNiR0VfanM1UUJveWZCMHl1ZTByQnNmYndpQkFoaG9yMGI5bWlTNUR0SmFtVEt3VDJLeUwzSVY1Qi0?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-05T04:43:14+00:00"
    },
    {
     "titulo": "El PSOE busca una tregua en la era del ‘postsanchismo’",
@@ -134,27 +154,16 @@
     "fuente": "EL PAÍS",
     "fecha": "2026-12-05T04:30:01+00:00",
     "imagen": "https://imagenes.elpais.com/resizer/v2/CQWLPW53BBCSDFZQ5EMSP443JI.jpg?auth=aabbf28ddef749999aff681288a13044630253e852f3bc37296a6ecfc3a09c1b"
-   },
-   {
-    "titulo": "El nuevo resultado del 29N tras el voto CERA: 132 escaños del PP, 117 del PSOE y 52 de Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEpISG0tb1gwRHdwZ25Ua0xGZlRjSExmNzlIaDUtbWhvOEdlbTV2aTlzdDlLNGlBSzFoSEVtZWZZZmlrcHd0a3BwVllrVFp1c0hoX3F0VXdhTmZDNTBBMk5sc011RjhpenBuU2NnS1FfSkxrbE5qNXZLNWF4RDhHOVI2SFhET195Nk1JeUtyQ0R6RExQSTJYNC1n0gGfAUFVX3lxTE05cVlLNlh1SFhkR3FXX0JLVGlBWUxhSWxJYTNPNTVLbmFLUlZXM2JULUoxMXI3QzByV1RKX3VkWXpQWFdrS3NQMzBSTjZnWk1Sc2g2VW9pNFN4Um42NUVSY0JRUldPMG9RQTEtQnBuQXA4Qm1JZmZ3RlpLX3pxU3cyTFlVZm1XMzFpbmo5c2xGMlVsNThCb2RHWXdKcHRsWQ?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-05T04:05:24+00:00"
-   },
-   {
-    "titulo": "José María Olmo, periodista de investigación, sobre las cloacas del PSOE: \"Todo converge en una única persona: Pedro Sánchez\"",
-    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGtMaTRVNHlKblZQMEVqLXdoOWNXLWgzR1FPUVl2dG1tVXFUam1PUkVtLWNNZmtmZUgzNjdKVzZKT3lZRl9iUWdhOEN3S1U2dHlQaUhNcDRfQlpMZFdFZWZwSTV6dE83cFBhVUFEV3NvUFdSTlc4SFg1ZnZDYjNNY2QzX2xCNjl4Rk5Kb2w0ZFZLNURJVWZZVGxQeXgwb01Dd1E?oc=5",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-05T04:00:00+00:00"
-   },
-   {
-    "titulo": "Los barones del PSOE pactan que ningún candidato a suceder a Sánchez \"se lance\" a la carrera antes de las elecciones",
-    "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNlBteXZsZ1JpdXJqOGlnVG41OXVkZkRTdFA3cGQyQlBoLXlXQmVmamNOWDdDajhtSWYtajVza0lBY0VRNnJIWVI4SVdfTlRSTDlydy1nNWxfSDlxc2oxbzItU2FkWURGSnZjRVEweF9EWmI1RWhVSWcwaW1feTFMeUlqU1hLREVESTFabFdmSFVyTEFoaXVIU0RwNkl2UGNlZzlQUTljZW5XaVZoVTFzZU5FcXZHa3k1VFNOUXp6V1ltY1ZIMWRWWkxkbUY5Unp4bDJSYmZZYkV4VTY5VlVDUVBhNmFCUkROeUtka2hBUm8zbDTSAfgBQVVfeXFMTjE3Wkh1cHRLNGJkak9Fck80YlVBT01aSi0zMFlsSHBwbTFaMGFaTWppaVVRTFQySzA3Y3BBY1V5dldFdFVzbnEzemI5NV9RVFd1NjYxT1V5di1qVXdUTFJvNmdRX01WbGpqNWZZNV9wd2JraDlQUTdFdlNtR3p2NE5YR1ppRS1uMFp0bmFhbTBpMGZQeHV6RGFhQ3FnYUdRdEgxdzN6MktkbjEzRThOTks2eDM4d0NfUG45WDZtQWU0RnAtUGxmcDhmaVZmU2lVaW1RUTFOVlp6Smd0Z2F5clR6Z2VBVWlzM3pDTnF6eThtdHBwRWhvY0o?oc=5",
-    "fuente": "Vozpopuli",
-    "fecha": "2026-12-05T03:45:00+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "PP y Vox definen las bases para iniciar la negociación y pactar el nuevo Gobierno",
+    "enlace": "https://www.lavanguardia.com/politica/20261205/11701250/pp-vox-definen-bases-iniciar-negociacion-pactar-nuevo-gobierno.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-05T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/03/6b11477c3e68c.jpeg"
+   },
    {
     "titulo": "Vox se opone a la candidatura de Planas a la FAO y amenaza con hacer descarrilar su retiro dorado",
     "enlace": "https://okdiario.com/economia/vox-opone-candidatura-planas-fao-amenaza-hacer-descarrilar-retiro-dorado-21347249",
@@ -163,8 +172,20 @@
     "imagen": "https://okdiario.com/img/2026/12/04/imagen_recortada-93-1.jpg"
    },
    {
+    "titulo": "Vicente Vallés: «Feijóo ha enviado a Vox un mensaje implícito al decir que quiere conformar un gobierno estable. Esta es la negociación que se va a abrir más pronto que tarde»",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWRUNnN6VEZoVGpUaVg1ZzdEV21wUEd2bmdUdjJWNUd6M3FjV21KeGVxQjlia3I0em1wOEVJemd4MEJEbUJrZU5TT2FKZGR5QkdDSm9vdmc2VWhKMG53ckJOcXRkUGY2TmtXRWJYdFo0QXk4di1aeWdEWUYwMjhXaElXRE90VVQtYzVYOFQ1QkpSZDBHeEdsM3NwUnBJcFVRSThqNFFYT0txcXBoTmNqa0tHTV9rZnNQOXfSAb8BQVVfeXFMTmlJb2VLb3YtUE5WZno4ZF95N0dmNGc0MXVBSW1TUHZXU0VLVmNqZHI5YU1DZ0tBRnI5SkQ3dFpLU0ZfYndUc2RKa2tiRThaNmVHbE5yYUhLUFBrdmoycUtmQ2FVNkhYYTR6bjRzNWxJTlIxVndoN3Zfa0YwRklGRjZsX1g3MDlyUDNKSE5ob3VCcHdwT2ZWODFtMW9zcFVKTEV1M3BtYUpXSFVBX3A2cVNWQy1YOVY0TlN4bTVGMnM?oc=5",
+    "fuente": "ABC",
+    "fecha": "2026-12-05T05:34:56+00:00"
+   },
+   {
+    "titulo": "Los arquitectos del puente entre Vox e Israel: los nombres propios del acercamiento a Netanyahu",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0ZMTno0OUtweDU3bFhUM2VKX292SWZ2NVJRcmplek1WRXZSUlhEN3EtcnJ6VzVSWFVxX19lbmFyQUdLVWI0SzlXd0lnaHRkWEVQLVV4eEpzTmZmbTB0QnQ2X2dyZFRuLS1FLUFJc05DV3ZsaWFFZk5BQ0sxd1UyRUhKSlFEdVc5Mnd5N1VtWkhlYTFRNndiSHhFNjk1RU5xa1A1YjNxcjVCc2cwb1pEdUxKS3VNalRZZWVhaFMxb1F0TGtCZDBSNdIByAFBVV95cUxNa0ZMTno0OUtweDU3bFhUM2VKX292SWZ2NVJRcmplek1WRXZSUlhEN3EtcnJ6VzVSWFVxX19lbmFyQUdLVWI0SzlXd0lnaHRkWEVQLVV4eEpzTmZmbTB0QnQ2X2dyZFRuLS1FLUFJc05DV3ZsaWFFZk5BQ0sxd1UyRUhKSlFEdVc5Mnd5N1VtWkhlYTFRNndiSHhFNjk1RU5xa1A1YjNxcjVCc2cwb1pEdUxKS3VNalRZZWVhaFMxb1F0TGtCZDBSNQ?oc=5",
+    "fuente": "Elplural.com",
+    "fecha": "2026-12-05T05:00:00+00:00"
+   },
+   {
     "titulo": "La tregua entre Vox y PP, a punto de saltar por los aires en Madrid: \"Ayuso se tiene que dar cuenta de que la situación ha cambiado\"",
-    "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORkNTTHVOTkVMYTFRUXYzNUtHN05jNmVabW5vQnJaak5HZjhFRjVBakV6WXJycWN4SmhjTDduNDZGYXF3NW5iYlZmTmNaUFFPU1JCT1Y3dVF4YXN5VEY3ZU1pbEttT3pZeXhTbF95NjZDMEEycDdnMDZ3UG5IZTlDVV9jeTY5N3dtcVRPR3Y0b19yYU5VWi1nek04WWtya2V0NHdfcFgxLUVTc1YtTUJTY1pyY1Z6SFBKTERWbkx2WENYazktLXA5MmctYWNCQzc2ZERXa3hCSkYybXhlUHRRNHkzdWl5X2xlX3pRMElJY296OFgzVWI2TWs4T1A5UU5pUGowZTR5NE5qOTZncmYwRGwxR3pjZ9IBoAJBVV95cUxOME5GVFZ4elE4TmU5TG9sZ1JiZmZGNWIwVXdjaF80aGhtYlJvZlNSS1Rjd3U0cE93ZHpJRUo2SWc4ekNVSlNCZ1VIV29NQ28xYTRnNzNNak50YXVFb2lFd0VnMDhDc1hGUU9WRklCUTRyRExfLTVSbDloVnJaRjVFQkRiMkdxZE42R1hISFo1a3lXVXpvRVAwSXlVMmFuS0RRb3FtXzBVMHR4NXNoTFRnUGNESlhUQVFnSzZ0ZnNyMHY3NGpwSWZYLWNWOGhNV0t5ZG1DSGc3ZU5ZUHZlZVpDQWd2azRJVEdQLUpVc21Sakx0R0tUOGxFZ1RwMlhhNjE4YTNaYnZQWi16ay1ZUVk4OWNPeEo2aVgwZ05tVGN0UkM?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOME5GVFZ4elE4TmU5TG9sZ1JiZmZGNWIwVXdjaF80aGhtYlJvZlNSS1Rjd3U0cE93ZHpJRUo2SWc4ekNVSlNCZ1VIV29NQ28xYTRnNzNNak50YXVFb2lFd0VnMDhDc1hGUU9WRklCUTRyRExfLTVSbDloVnJaRjVFQkRiMkdxZE42R1hISFo1a3lXVXpvRVAwSXlVMmFuS0RRb3FtXzBVMHR4NXNoTFRnUGNESlhUQVFnSzZ0ZnNyMHY3NGpwSWZYLWNWOGhNV0t5ZG1DSGc3ZU5ZUHZlZVpDQWd2azRJVEdQLUpVc21Sakx0R0tUOGxFZ1RwMlhhNjE4YTNaYnZQWi16ay1ZUVk4OWNPeEo2aVgwZ05tVGN0UkPSAaACQVVfeXFMTjBORlRWeHpROE5lOUxvbGdSYmZmRjViMFV3Y2hfNGhobWJSb2ZTUktUY3d1NHBPd2R6SUVKNklnOHpDVUpTQmdVSFdvTUNvMWE0ZzczTWpOdGF1RW9pRXdFZzA4Q3NYRlFPVkZJQlE0ckRMXy01Umw5aFZyWkY1RUJEYjJHcWRONkdYSEhaNWt5V1V6b0VQMEl5VTJhbktEUW9xbV8wVTB0eDVzaExUZ1BjREpYVEFRZ0s2dGZzcjB2NzRqcElmWC1jVjhoTVdLeWRtQ0hnN2VOWVB2ZWVaQ0Fndms0SVRHUC1KVXNtUmpMdEdLVDhsRWdUcDJYYTYxOGEzWmJ2UFotemstWVFZODljT3hKNmlYMGdObVRjdFJD?oc=5",
     "fuente": "Libertad Digital",
     "fecha": "2026-12-05T04:30:11+00:00"
    },
@@ -173,26 +194,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEpISG0tb1gwRHdwZ25Ua0xGZlRjSExmNzlIaDUtbWhvOEdlbTV2aTlzdDlLNGlBSzFoSEVtZWZZZmlrcHd0a3BwVllrVFp1c0hoX3F0VXdhTmZDNTBBMk5sc011RjhpenBuU2NnS1FfSkxrbE5qNXZLNWF4RDhHOVI2SFhET195Nk1JeUtyQ0R6RExQSTJYNC1n0gGfAUFVX3lxTE05cVlLNlh1SFhkR3FXX0JLVGlBWUxhSWxJYTNPNTVLbmFLUlZXM2JULUoxMXI3QzByV1RKX3VkWXpQWFdrS3NQMzBSTjZnWk1Sc2g2VW9pNFN4Um42NUVSY0JRUldPMG9RQTEtQnBuQXA4Qm1JZmZ3RlpLX3pxU3cyTFlVZm1XMzFpbmo5c2xGMlVsNThCb2RHWXdKcHRsWQ?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-05T04:05:24+00:00"
-   },
-   {
-    "titulo": "Vicente Vallés: «Feijóo ha enviado a Vox un mensaje implícito al decir que quiere conformar un gobierno estable. Esta es la negociación que se va a abrir más pronto que tarde»",
-    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWRUNnN6VEZoVGpUaVg1ZzdEV21wUEd2bmdUdjJWNUd6M3FjV21KeGVxQjlia3I0em1wOEVJemd4MEJEbUJrZU5TT2FKZGR5QkdDSm9vdmc2VWhKMG53ckJOcXRkUGY2TmtXRWJYdFo0QXk4di1aeWdEWUYwMjhXaElXRE90VVQtYzVYOFQ1QkpSZDBHeEdsM3NwUnBJcFVRSThqNFFYT0txcXBoTmNqa0tHTV9rZnNQOXfSAb8BQVVfeXFMTmlJb2VLb3YtUE5WZno4ZF95N0dmNGc0MXVBSW1TUHZXU0VLVmNqZHI5YU1DZ0tBRnI5SkQ3dFpLU0ZfYndUc2RKa2tiRThaNmVHbE5yYUhLUFBrdmoycUtmQ2FVNkhYYTR6bjRzNWxJTlIxVndoN3Zfa0YwRklGRjZsX1g3MDlyUDNKSE5ob3VCcHdwT2ZWODFtMW9zcFVKTEV1M3BtYUpXSFVBX3A2cVNWQy1YOVY0TlN4bTVGMnM?oc=5",
-    "fuente": "ABC",
-    "fecha": "2026-12-05T02:34:03+00:00"
-   },
-   {
-    "titulo": "¿Adiós a los “arrumacos” entre Orriols y Vox?",
-    "enlace": "https://www.lavanguardia.com/politica/20261205/11701295/adios-arrumacos-orriols-vox.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-05T00:05:00+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b1302694b89f.r_d.1017-908-0.jpeg"
-   },
-   {
-    "titulo": "Un diputado de Vox de La Rioja niega que Franco diera un golpe de Estado para decir después que \"fue un alzamiento militar\"",
-    "enlace": "https://www.lasexta.com/noticias/nacional/diputado-vox-rioja-niega-que-franco-diera-golpe-estado-decir-despues-que-fue-alzamiento-militar_202612046b1345957de908406e521857.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-04T23:58:29+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/04/E8B9C0FF-9A5C-4DAC-8D63-9CB6C1B66EAC/diputado-vox-rioja-niega-que-franco-diera-golpe-estado-decir-despues-que-fue-alzamiento-militar_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    }
   ],
   "Sumar": [
@@ -368,6 +369,13 @@
   ],
   "Bildu": [
    {
+    "titulo": "La política vasca ante un nuevo ciclo: el pulso entre el PNV y EH Bildu tras la era Sánchez",
+    "enlace": "https://www.lavanguardia.com/politica/20261205/11701330/politica-vasca-nuevo-ciclo-pulso-pnv-eh-bildu-sanchez.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-05T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b1311b2248e5.r_d.836-470-2685.jpeg"
+   },
+   {
     "titulo": "Bildu aprovecha sus resultados del 29N y pretende liderar un bloque a la izquierda del PSOE",
     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUTFyeTFxWTVNdTdoT19lTEJ3VzNDZnRkVGlBdW9aV2xuYlZBMVJfZGdnWGZuQUlTOVJwV20yUU54c3dlRU1pWmR4Tkx1R1p2VklaUUs4S1lua3k5d081dGlVVWY0OV9Mb0xOcV9hY19FOU95NU9BVEhteU5PQWVSU0FRN0NvOEQyV2pVZ2t3a1FZcDNDdkltZ3g2ZjlDZ3lMSlNxNnh3UTV3cTFMWWlQMTRMOEcyUFF6OVIxWmRCQ2g2eXZLc0N1TE9oOXXSAdIBQVVfeXFMTWg5eHpfTlJVX2RUaWdKOElkcHk2NU8yampWVWZkTHZUVVN6cmxmUEpRMWRIczVDUFBFRE52Qmxuc0Ntc2NweXhjQ3oza3l0MmNtWnBzSkxzWDB2UkRFNEdtN05aNXJ3WThfcHI5X1dBVk5iNzdBb1pRZWs2TUxFNWJoMHVoQy1PSVlvVDlETFBIU3ZCUHB1cnVWTllSdk5MRFVwOGpHLVp5VGhqNDliVnRLSXpfT3pTUl9ha0dfS0RzN09yNV9OaUZKVERBa1ZOODhB?oc=5",
     "fuente": "Crónica Vasca",
@@ -380,6 +388,12 @@
     "fecha": "2026-12-04T23:18:12+00:00"
    },
    {
+    "titulo": "El PSE-EE gana el voto extranjero de las generales en Euskadi con el PP muy fuerte y por delante de EH Bildu y PNV",
+    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTFpkal8tUDM5Vldibnh5Y2Nydnl1VG80ck9xTU1JVThfS2FJVmxUU1ZKRDhJZjlzRzNHaUJqWHJuVHF2eVN4aG96aHh0cl9JNlRUUHZrMUFTOTN5Rm9uTERRbmthR2VIb3ltcDJVQ0lGNGtJTUEwenJpbEJsSTBZeTJ4X01YWU1WWnhRUTNEdFhkcnBmaVVYUWgwZkJqWkFXT3ZyS1JSeEp6eGdqZXh6RFRWeG93RWVpaXBPdUhDSS12Z9IBxwFBVV95cUxQakNsdEdvb0pxNnRyQXRhMlZCTElmZUFINTd5SElvT2Q5bUhEUTM0djVpcFBETkd1VFFVeVdKRGJDRE9iN0FDM1haR2x5ZExjWU9pRTRSc3hlUWdjRHdJYlBHY3hRb0hnWFRNTC1fSWx5d19ueGF0WjJEazNkUWR1d0JtYUtXaVNQRi1Nd3dibGlJLU9UdTRURkxHRVhuREVKeGdoNHRGbjlINUw5RjNWUWdrazBQSF9idkVyN2o2Y2pOb0s4cm9J?oc=5",
+    "fuente": "elDiario.es",
+    "fecha": "2026-12-04T20:32:14+00:00"
+   },
+   {
     "titulo": "El PP arrasa en el centro de Bilbao con más del 40% y multiplica por seis a EH Bildu",
     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdjJYNzV3dHVmeEtheUxIbGlwV0paQXNmaDlMMFRNcEZOSnpSX0hVT1RBcklJb2RLREU1TUlCQm9sTHVCUHBDY0FqYXFZOF84cFF4bXpkVEE3VUpYSzlKNFNEeWRSYUF3b1BCMThkMXVmRkhTSG9mM2JmN3F6dFBPOFh1Y2tiTENMc3c?oc=5",
     "fuente": "BilbaoHiria",
@@ -390,22 +404,16 @@
     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWxJTmZqZU1ocVlKLXZfMmJNeTB3OHp6enpYYjRoOXk5MDNjOTZsaGF3akdYeHV2UlZGN1FPeXdnbkxxNlFuS18wQWZPTllRb3RORTJibDFlb2dNdWdERkV6ZXFjYzRyRzFBTEVobDViWUJiWEhnVFBJMnYtTE1yYU8ta3FDVXNiR3FDM2NPZWZQM1YySXZzVERFaDdDVUt6M0kyVzZB0gGrAUFVX3lxTFAwYk1MQnJVVzJOQ2pfSTdnVWE5M25jdlNtTTFaMkRIcE9rc3d0aUx3T3pTNmdKazF0eGdtOEFKUF9KaFBvVmN0TWgxVXdMSXNMZ0FCeEZvZm11am9hZEw2azV6TldYQTVQYlBVM3h3TDBJY2o0bU9yNldpMWl0YUs5UjZTOW53WHViQXVaYWdqTEV5MEFmUm1wcWwwTWFFcWJxQWJFMHpIQk5rTQ?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-04T17:23:40+00:00"
-   },
-   {
-    "titulo": "El voto exterior confirma al PSOE y EH Bildu como las principales fuerzas de Álava",
-    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44LWwyejdRejJ2QklWN2hqZ2E4ZFBINjVBTjJXQ2dTOHl1NlNMU0pwSEhTQUppcXRaaVVQOW5RUHc2V0QxMWotUHQ0SWliTERDWUswd2NXNThuNmVXXzJYbV91aUNFT081T1dSOUJiSGVBQU0?oc=5",
-    "fuente": "GasteizBerri.com",
-    "fecha": "2026-12-04T12:07:24+00:00"
-   },
-   {
-    "titulo": "El partido de Ada Colau acudirá a la cumbre de Otegi para crear un bloque de las izquierdas contra el futuro Gobierno de PP y Vox",
-    "enlace": "https://www.elmundo.es/espana/2026/12/04/6b128711e9cf4a26128b4582.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-04T10:33:13+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963767430884.jpg"
    }
   ],
   "PNV": [
+   {
+    "titulo": "La política vasca ante un nuevo ciclo: el pulso entre el PNV y EH Bildu tras la era Sánchez",
+    "enlace": "https://www.lavanguardia.com/politica/20261205/11701330/politica-vasca-nuevo-ciclo-pulso-pnv-eh-bildu-sanchez.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-05T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b1311b2248e5.r_d.836-470-2685.jpeg"
+   },
    {
     "titulo": "El PNV de Esteban entra en parálisis tras la debacle del 29N",
     "enlace": "https://www.abc.es/espana/pais-vasco/pnv-esteban-entra-paralisis-tras-debacle-electoral-20261205012718-nt.html",
@@ -436,15 +444,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbzNHMTBJRmh4NDYtSTRDbFJEcEFoX3o2WGU5bS1jOUtzTDJQWHNQQjVnYlhrbU80MUFPZHZ4d1ZNWWZLV3RpVVd0a2JTWkZHX3pucTg5V0RnbERRV3JNRHJ5eWRfUUNwaXQ5cEZLcUVmSG5XWTFqOXllT0xJc2lpSnhJNGgxZXNaendnOXFLZHUxNnNYdlNfUA?oc=5",
     "fuente": "EAJ-PNV",
     "fecha": "2026-12-04T11:38:51+00:00"
-   },
-   {
-    "titulo": "Esteban advierte que el PNV \"no ha desaparecido\", está \"unido\" y seguirá \"marcando la pauta del país\"",
-    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMEVMOG4wWXdNdGY1MW9hd1NHbC1nTnRSaDYtay1OTEJKUmdKQTJmZ3VLQ1RYVUxqOGVFSTN6bERiTUpad05Mb0x4anc1c3VIVjhpbi1lblgtdGdGSTlOd2FEYy1sUExybURMS0s3aktwZFRhQkk2c2lNekN6ODhqR3R1eV8zMVF4VktKYTRzWnFWZTdEVWFaeTEtWnZRR2RGY1prV1pkbE5LTGU1ZXRQZTExNmEtS2daYXBFS3hjQzlRX0RPb3BvSmJ3?oc=5",
-    "fuente": "ORAIN",
-    "fecha": "2026-12-04T10:13:13+00:00"
    }
   ],
   "BNG": [
+   {
+    "titulo": "La música del BNG",
+    "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40S09LMTdSR1RETk5LZERmQTlEVXBKZVk5UUwxWUs3UXk1NG9fdHVCME5ibWR6akIxcm41YVQ2cUY1enpJcld3dnp3NDluVERuYmEtVnVrREREbERacm5Zb3IzTUs5WU1Ic3NsT2FGUW9KLVdw?oc=5",
+    "fuente": "La Región",
+    "fecha": "2026-12-05T05:10:00+00:00"
+   },
    {
     "titulo": "El PSOE arrebata al BNG el último escaño de A Coruña tras el recuento del voto CERA",
     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdjlTN2xiS3JfRm1lR3dsV3N6X25VZEU1ZXJkTUh0cDN5a3RxR2Z1NGtkdzNXc25HYkVMTkpYTHozcGtDNy1neE5IMWYwbFR2QU96ZzJhVFNCZlBVdXN0aVdLMngxa3VXS29mZFk0b3pHSm9fYkxYYkpibVQwWTZ0UGlwazRZc2VDdC1vb1B3S1l2UFpvNFVycTU4NjVDbE1nei10LWNiWTdBVk1YeUY2Y0RtX3d1WDBFLUN2OTJEUTlJbGxlNzNQQVpEYzdyRkZFcFFsc1JCRzlzTEo2MmZ4Smk3NmV3Sk8tZUHSAYYCQVVfeXFMTTVtU2Uwa0U1S1hEcG11dmRCbWljVC0zLUgyS3dkaC10SUJTYTM5dzA3RkltclV2OG5KX3VIRU1KcEZQZkhpWkZudDU5UVdvWkMwc1NPRTFSR0F5WnBoRXhETm1LZ0IxTWpfT1ltQWNSS2hmMWNRUkpVOWNQSm9ndE1LTzVIVnRpWnlnZVBNSmpIZnBpZkNwVS1EVUw2bDR5TV9KX3RobXRBMExaWDN2eEgyVXNvMi1xOFAyTllRaVR1aWpPWTlvMGl4TXJ2elN2MG9xNGFRX3c0Slk1M3ozOW1VZzFKVjItQV83Ni12OWtQbG9yaE9vX1NSU21iN3lodXlCVDBSdw?oc=5",
@@ -452,18 +460,18 @@
     "fecha": "2026-12-05T00:26:36+00:00"
    },
    {
-    "titulo": "El PP gana el voto CERA en La Coruña pero el PSOE le roba un escaño al BNG",
-    "enlace": "https://okdiario.com/espana/pp-gana-voto-cera-coruna-pero-psoe-roba-escano-bng-21347705",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-04T23:02:58+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/04/imagen_recortada-2026-12-04t225536.851.jpg"
-   },
-   {
     "titulo": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña gracias al voto CERA",
     "enlace": "https://www.elconfidencial.com/espana/2026-12-04/psdeg-psoe-arrebata-escano-bng-1tps_4479342/",
     "fuente": "El Confidencial",
     "fecha": "2026-12-04T22:45:00+01:00",
-    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1796446649&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1796450157&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   },
+   {
+    "titulo": "El voto CERA le da un escaño más al PSOE por La Coruña y sube a 117: se lo arrebata al BNG, que se queda con dos diputados",
+    "enlace": "https://www.elespanol.com/espana/20261204/voto-cera-da-escano-psoe-coruna-sube-arrebata-bng-queda-diputados/1003744485020_0.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-04T22:41:39+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11409229.jpg?p=c:1918:1079:nowe:0:76/w:1706/h:960&h=6nAu48AG"
    },
    {
     "titulo": "El voto exterior da al PSOE un escaño más a costa del BNG",
@@ -472,16 +480,10 @@
     "fecha": "2026-12-04T22:15:38+00:00"
    },
    {
-    "titulo": "El PSOE gana un escaño al BNG tras el voto CERA en A Coruña",
-    "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzODJETFpSSWp1bVFvdDNRX0pvQzFQMkFhVVlJaENpOWtQQ0ZUcjdtSVBFTFN5VmtXTFdHZEpSSjh6V2xlNk44Vm93OVFrVDR1dTc4LTFuLU5oRVJmd1VxT0hxcXU3SG9jVndv?oc=5",
-    "fuente": "BeritaJejaring.co.id",
-    "fecha": "2026-12-04T22:02:00+00:00"
-   },
-   {
-    "titulo": "El PSOE le arrebata al BNG el último escaño en A Coruña gracias al voto CERA",
-    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWZNeHkwZU1wUFBvMlE2akdld183SFIyc0wwRFJRcnhBZmFBZlFQbmRwaFJlbTlaVmhXNVNRT29TZ0JmZ2V5eDBUcy1sSU9rNXZqZUw2WDV0dHdVbUQ2Wnk3MTltQl9PZW53LWU4UG9NZFZvTjJEWk1HblFwT3NLVkNTeUhnbDdMNXBLZ05FNUp3TGlRMThiZHg3OWVxWnEyWWdZYlgzZGNCa0ltaFhVb0RNOWbSAcgBQVVfeXFMTWg0bTJ0S3F6RndMS0xnbm9jYnFzYXQ4S290cXhiR3IweUV1OFdnVUJ4UkRwTkFDUzYzOUhnMkxwMGtqYWdkakd3aGdzQl9jRk1KVHJWQ1Zud2c1VHIxS0dMYXhNOUQxVjhuUTBiVTJmQWxsci1PY3JyTnM0VmsyMHBJajdPZzlwZ3oxMWMxN3RkeXdKVF96djZ4aENXVXFzd2RhN2V4a2c4RWJ3cDZCdGdhdFBGTHZkd1hmOUFSNW1kUHE5OUV6b1g?oc=5",
-    "fuente": "El HuffPost",
-    "fecha": "2026-12-04T21:53:49+00:00"
+    "titulo": "El PP gana el voto CERA en La Coruña pero el PSOE le roba un escaño al BNG",
+    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHZ0Nm1CWkthRm5Kd0hDaHJNZUVZdklCWkhWVlRZSExJWnBsLVk0YVRGV3p2X2tGcEdzWkpKNWgwRWpVVkd6dVJqU21zLWtHaldaWUkxeWhKSmlxNUFMY2ZVcWhxMTYyUVVjRUJPXy1ja1NJcFZvbjdkaC1qbDA5WEFidGlLd3o2UFNMNjBGWXTSAZYBQVVfeXFMTm1VZWlabF90c2F6VGdHeFhrcTE0bm9hUF9uWXVoY0lVQ3VFSnp3RmxPTU1Wa2RGZ1dfS0ZuVS1odDNNY19vcUo4c0JJUExwZ1ZMRGRZX1pENHZ0VGRkbzBTOVpiVGxWM3ZTcXJkYW9BTHBRblpkdjRiYWtZbDFjM2hvUU9nTWIydjRDRVhlRjFLYWQyRml3?oc=5",
+    "fuente": "OkDiario",
+    "fecha": "2026-12-04T22:02:58+00:00"
    }
   ],
   "CCa": [
@@ -613,10 +615,10 @@
     "fecha": "2026-12-04T09:02:55+00:00"
    },
    {
-    "titulo": "Adelante Andalucía y Chunta no asistirán a la reunión de las izquierdas convocada por Otegi, mientras los partidos del Frente Amplio mantienen reservas.",
-    "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNbEhMNVgyR2dZZG5CUmF0eC11MFpCUEVyVGNUeWZZUEpUOXdLTjlQeExKc2RNaFpaMDJGT3lhYWs3cFVHZ0xQUFltUG50Tm9PY3NWdTJjMXUtVW1mQlh0NndBRHZSXzFFVFVQaTFqRnZhVEZBbDRLUDZlRlJRT2JiS2VVZUxKYWtNRTZSc3BUVXh4M2w5S0tITXJYMjBaVFIxRWhfTzJydlVSOVVfdzdocThKOC13RzVYc0ZZblhOVE9ibGVSXzg0RHhXSE1WVXZzZHRQdHh1OXVybkZzUzVOcmtqNHBXQXl6NkRZU1FZRmtCYXlPcGRWdnNwOXBoOTF0VWRjemlCUXRmdWczM19DaGRDemZSXzlD?oc=5",
-    "fuente": "Nuevaradio",
-    "fecha": "2026-12-04T00:52:11+00:00"
+    "titulo": "Rojas-Marcos responde a las críticas de Puente a Adelante Andalucía",
+    "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56cDJERDJrMFpxTGJNd0ZLQXp1RFppZU5FZ1pUWFp3VEtCamZ3V2p6SHJLSkh5djFxbTBWWDBZOHFaLUpHUzJyWTJiU1FheV82bF9yczg0bFRrdEpXd2lfakhOaktMN3FSaHBGUFFxWGdtVnNsQVplSw?oc=5",
+    "fuente": "BeritaJejaring.co.id",
+    "fecha": "2026-12-04T05:25:37+00:00"
    }
   ]
  },
@@ -880,10 +882,10 @@
    "partido": "PSOE"
   },
   {
-   "titulo": "Rufián (ERC) muestra su \"respeto\" a Sánchez tras su dimisión: \"La política española lo echará de menos\"",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS1cxUF9LbmdSaVhfUUVkX0h3WjlSanZ0NW1uTHk2MW1Kc1pUeG1YaXBHUndnSEtyMlRhbDBpekU0Xy0tZUVxZ29sd1YyaTQ4bC1UYU9iQnBxMUdwREkwMGlnQjZvb01HeUQyeHJBX3ZIM09tMGViaU1fa0dNYzc1d3BlV0VoeHdLb3VxQzVaOVE5MzJUaS1lR0poYVRLV0Rya3Noczc3VG5tRTF4Ql94WnNnSnhBU2trcmVjMnpmekoxSjJsSUpiRGNrem93NnhnWTNkemxwRnA3bHJDQmpSa2Iyd2JPUldyNGFmWUYzSzjSAfYBQVVfeXFMTUpLYS1yMzc5VWxCaFRXVEZhMGxMRVJXeUphcnUzejBQSC1CMHpDY3FYQmloYU16akEzZm5wWm5iYTNfcHBDZEl3bXBZZ1lscmVCQnBSTWtPc3ZzWWl2QzgxVkpndnpBMndnZC1Gdk1VczNtSFFCek5FZ0RMN2dCTmRUOXRGZmk1OGl0OENVZk92U2VmZ0dPU1ozWXhXR3FLZ1YtODh2Zmd5UGxXSlQzbDFFVjRfLWNfTl9oaDFKV3NaWUlQRDZKUmFFUnFOTG1SRGEzUGN0c1pVLWVKdlA3aDdYVzI2YU91dmpzSFlyVy1EM3FJdGRR?oc=5",
-   "fuente": "Metrópoli Abierta",
-   "fecha": "2026-11-30T16:22:07+00:00",
+   "titulo": "Gabriel Rufián (ERC), sobre la dimisión de Pedro Sánchez: \"Ha sido un animal político señalado hasta lo insoportable; la política le echará de menos\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLU5uQnNTVVYtNU9lNDBiX0hUYTk3QVdHb2pUUW1VUHlhTHJ1cVhGVkEzRXJ3NTBGZFVIWVlpaXlYUXpmZmZ0TWFKaXN6ZTUxLXpBMHJTT0w1XzZ0cGVoc3FObDBPSWlvMXRRVFB0X1JMeVd5ZmxSZm82YVNBOGhlQnVFTFhLXy1MdmQ5RTRjaWtQcThoOGthZ0MzbHJmUlpQbVB0YWJ6QUhvdTA1NkJnYjZ0eFpjM2o4UE9yYnVkZFE?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-11-30T16:15:00+00:00",
    "partido": "ERC"
   },
   {
