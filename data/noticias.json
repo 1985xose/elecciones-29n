@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-05T07:01:46+00:00",
+ "actualizado": "2026-12-05T07:40:59+00:00",
  "generales": [
+  {
+   "titulo": "Los primeros escrutinios del voto CERA confirman que el PSOE gana al PP en varias provincias",
+   "enlace": "https://www.abc.es/espana/primeros-escrutinios-voto-cera-confirman-psoe-gana-20261205012844-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-05T08:20:28+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/1521215600-ROtMjSBTgJCfjjqZSdHHt4L-1200x840@diario_abc.JPG"
+  },
   {
    "titulo": "Del adiós de Irene Montero a la renuncia de Ione Belarra: la semana que ha sacudido los cimientos de Podemos tras el batacazo el 29N",
    "enlace": "https://www.20minutos.es/nacional/adios-irene-montero-renuncia-ione-belarra-semana-que-ha-sacudido-los-cimientos-podemos-tras-batacazo-29n_7070010_0.html",
    "fuente": "20minutos",
    "fecha": "2026-12-05T07:44:11+01:00",
    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/11/30/6b0d417f6d5ac3-83391059.r_d.875-565-10000.jpeg"
-  },
-  {
-   "titulo": "PSOE y Adelante pelean por liderar una oposición aún más crispada en Andalucía",
-   "enlace": "https://www.abc.es/espana/andalucia/psoe-adelante-pelean-liderar-oposicion-crispada-andalucia-20261205113004-nts.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-05T07:11:20+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/04/montero-garcia-ReTRkvPEGTfaNuISOVKpMQJ-1200x840@diario_abc.png"
   },
   {
    "titulo": "La ‘paguita’ de los 4.000 marroquíes que propiciaron el vuelco electoral en Melilla cuesta 15 millones al año",
@@ -51,11 +51,11 @@
    "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/9099b928/DFS_9110copia.jpg?v=63963253824"
   },
   {
-   "titulo": "¿Quién votó como tú en las elecciones? Así se comportaron las personas de tu misma edad, comunidad o sexo",
-   "enlace": "https://www.eldiario.es/politica/voto-elecciones-comportaron-personas-edad-comunidad-sexo_1_13716685.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-04T21:14:50+00:00",
-   "imagen": "https://static.eldiario.es/clip/c5d22889-0fea-4746-9353-064623220603_16-9-discover-aspect-ratio_default_0.jpg"
+   "titulo": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña gracias al voto CERA",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-04/psdeg-psoe-arrebata-escano-bng-1tps_4479342/",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-04T22:45:00+01:00",
+   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1796456423&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
   },
   {
    "titulo": "Vox exige que el cambio del 29-N llegue también a Madrid: “Ayuso tiene mucho que cambiar”",
@@ -75,11 +75,17 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "El PP quiere un acuerdo de estabilidad para cuatro años y aprobar cinco presupuestos",
-    "enlace": "https://www.larazon.es/espana/quiere-acuerdo-estabilidad-cuatro-anos-aprobar-cinco-presupuestos_202612056b139fe9cbdd9a279d929679.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-05T06:24:21+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/30/F0012E8D-25D0-4714-BD4C-CF7DD57132AC/96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Los primeros escrutinios del voto CERA confirman que el PSOE gana al PP en varias provincias",
+    "enlace": "https://www.abc.es/espana/primeros-escrutinios-voto-cera-confirman-psoe-gana-20261205012844-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-05T08:20:28+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/1521215600-ROtMjSBTgJCfjjqZSdHHt4L-1200x840@diario_abc.JPG"
+   },
+   {
+    "titulo": "El PP y Feijóo lo confirman tras el resultado electoral: prometen 300.000 millones para infraestructuras, revertir el deterioro de las carreteras y habilitar carriles de adelantamiento seguros",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUstSUhqNFlXd05VaWw0eXdEMU5QQUI5UmdQWmN2LUVfX2oyRVJfWExjUGM1LVZ0bEF0TUtMYUs2VEd6YmdiTHVjRDhISXJiYWwweTIwY25OWHMwRkdTWFFBMXp6dHN5NjU1WGRkcU9Ec0VDa2UzVnI1RE5PdjZ3bWhQX085a3o5dVpET043U0NOUHBQNkp6bUR3WHNCV1lTNDFBVnozbXN0aWtJU19DTk5fU2_SAbQBQVVfeXFMUHVLLUlIajRZV3dOVWlsNHl3RDFOUEFCOVJnUFpjdi1FX19qMkVSX1hMY1BjNS1WdGxBdE1LTGFLNlRHemJnYkx1Y0Q4SElyYmFsMHkyMGNuTlhzMEZHU1hRQTF6enRzeTY1NVhkZHFPRHNFQ2tlM1ZyNUROT3Y2d21oUF9POWt6OXVaRE9ON1NDTlBwUDZKem1Ed1hzQldZUzQxQVZ6M21zdGlrSVNfQ05OX1Nv?oc=5",
+    "fuente": "Eldía",
+    "fecha": "2026-12-05T07:00:00+00:00"
    },
    {
     "titulo": "PP y Vox definen las bases para iniciar la negociación y pactar el nuevo Gobierno",
@@ -95,26 +101,27 @@
     "fecha": "2026-12-05T05:34:56+00:00"
    },
    {
+    "titulo": "🇪🇸 Alberto Núñez Feijóo llega al gobierno gracias a un acuerdo con el ultraconservador Vox🇪🇸 Aznar, Rajoy y Núñez Feijoo: tres estilos de gobernar en la derecha española https://mile.io/4910Zcg",
+    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQY2Z1ZFVHV3NuNE9PZHpiSm1VQmEzbHNlbE5hbXhWbnhfRmljOUFtSGdvWjZVeEJRZkNyaW53cEQzV1dUeVNISHVaV0Y1c3RoRWE1a2sxWEhMam5xN3VwUnNmR0xvTGZpeVFyOXl2UjFVLXJDSXhQcWdUX21mOGVhVXRraDZ2dG5tMDNsUVU1ME0zTy1URVZBT3poSlNfQ2JEZGoxbXBQcGRfb0Q2QmZGWGlWOVE4RXBCcS0yTGdkODI5VU5weENqQ1RhUHJqV2FOTTZ3VmVRMFRkVUg3bWVnVHAzbFZXSEFUbnFXVWdSc2Y?oc=5",
+    "fuente": "Facebook",
+    "fecha": "2026-12-05T04:38:45+00:00"
+   },
+   {
     "titulo": "Claves del 29N: el paulatino aumento de Vox entre las rentas bajas y la hegemonía del PP entre las altas",
     "enlace": "https://www.elsaltodiario.com/politica/analisis-datos-elecciones-29-noviembre-2026?utm_source=feed",
     "fuente": "El Salto",
     "fecha": "2026-12-05T04:02:00+00:00",
     "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/9099b928/DFS_9110copia.jpg?v=63963253824"
-   },
-   {
-    "titulo": "Conde, Castro, De la Serna o Ezcurra: los nombres que suenan para el Gobierno de \"tecnócratas\" de Feijóo",
-    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWhNUURuVC1qa19xWHpCVTBnSXpuT2w1Y3hJd1BfMG1KRFJPc1ZQLXZDQ3VYSUxjMHUxeVhwbElUeTBVa0NjdDZsckt3bmhDLTZ6OTI0dEdxT1hFb2FFLVhjMXhCRWgwYVY4ZWlrTWJPbVoyT3ZjQmJENG9UbjN2RFREMVNGNHN1enBidmpQc1l0bHNWbURtVlNud3A4TEwzTW9pOHUwX0pieF9RRDA5eHN3cmkxWFNsUHE5SWFOSE84YWtLdUx5RDRfSnI5UQ?oc=5",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-05T04:00:00+00:00"
-   },
-   {
-    "titulo": "El primer muro de Feijóo está en el Senado",
-    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1RDRC1pMFV0ZE93bWlNb3VCbTR6OVZyRkFRR1ZkdC1mTGhFUlJUMGY3R2VOMTdaSlFKdGdUTTM4ZUo2RjBqb3ZYNVNoeHRRMmN1TXFZWjQwUGhFcEkycFZsNlhMSFNmQ0N3NGoyczROVmxjY1FxV09nYVY4bHRfSUUwYlJETGJ6d2JQQVZ1aGVqcEVGYlBsazdOeW0xMk1fU2h4Nks0Ul8wMU5TNHJtSlVnTm1sTHc?oc=5",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-05T04:00:00+00:00"
    }
   ],
   "PSOE": [
+   {
+    "titulo": "Última hora política, en directo | El PSOE celebra su Comité Federal para ratificar la gestora presidida por Armengol",
+    "enlace": "https://www.elespanol.com/espana/politica/20261205/ultima-hora-politica-directo-psoe-celebra-comite-federal-ratificar-gestora-presidida-armengol/1003744485051_10.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-05T08:26:29+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11418645.jpg?p=c:2839:1599:nowe:614:1055/w:1706/h:960&h=KZ_BA6Xt"
+   },
    {
     "titulo": "Comité Federal del PSOE, en directo | Los socialistas ratifican la gestora que llevará adelante el partido tras la salida de Sánchez",
     "enlace": "https://www.lasexta.com/noticias/nacional/comite-federal-psoe-directo-socialistas-ratifican-gestora-que-llevara-adelante-partido-salida-sanchez_202612056b1345ff7de908406e5218bb.html",
@@ -123,18 +130,17 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/04/53C02B9A-F366-4F24-946B-C3686A41C7B2/francina-armengol-junto-pedro-sanchez-campana-electoral-29n_96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Quién es Francina Armengol (55 años), la mujer que presidirá la gestora del PSOE tras la dimisión de Sánchez",
-    "enlace": "https://www.larazon.es/espana/quien-francina-armengol-55-anos-mujer-que-presidira-gestora-psoe-dimision-sanchez_202612056b12df077de908406e51b37a.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-05T08:00:27+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2024/04/01/443BD7BE-C531-45C0-8FD3-A40086448C1B/francina-armengol-pleno-congreso-que-vota-amnistia_96.jpg?crop=4608,2592,x0,y239&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
     "titulo": "El PSOE dispara el voto CERA: así van los resultados y el recuento del voto extranjero más abultado de la historia",
     "enlace": "https://www.20minutos.es/nacional/psoe-dispara-voto-cera-asi-van-resultados-recuento-voto-extranjero-mas-abultado-historia_7070069_0.html",
     "fuente": "20minutos",
     "fecha": "2026-12-05T07:40:10+01:00",
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/22/6b02b66b59bca1-84369998.webp"
+   },
+   {
+    "titulo": "El voto de los españoles en el extranjero da al PSOE un último escaño en Galicia: el BNG se queda sin él en la provincia de A Coruña",
+    "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOc0FhU2FEVE9EOFlsZE5LS1h1SXYyeElLcDBOckU2V1dzNHZQUE5yc0ZhVFljc3NDVGs1Z2Y5azRxWG5IV3pjZ3lTNEs4R0VoRFZjZktBdWl4MlNkUzJRTW1KeTJBZkhyRVN2VW1RMjhSMmluTzhYUDZJaENPY0xzUHF1TS1Oc19HOEMwd2JEQXBjdzRuTDNpdWcwQnRXRWs0b3pMbnBNMnlVdzhSYjRwYnZKeS16eE9YdU5vQUh5Q0NMVUpwbmQtSWo3VU5CU0phQy0wN05kRmxLWXI4SU83dThCUm1UeDVPX2lLa20zSWlqQ2pHQThiT3VVVXc3dWVvRC1iMdIBnwJBVV95cUxNZGgxem9pY1NaX2dManp1MVkyZDI5OWVpV2RWa3dTMWNnSEZpel9VQTVkUkE5d09qX01GU2Ryd1JJUEZKN1FXbkJpTFNOR2RxdzY1c2JmVENCWUUwdDNnX1AxbENJd3ZYX1A3NFM5dkdZR0JaTzVYNTVGOW1IRXhEcVhYYnN1LVN6QVZ1Umc2SGsxZXJtOS0tbHdvWGlVTzJ1TGtfbzV4VENMalY5UjJaWFJRajJRRWZrUWJrcWdQaV9vQkREUlpya3ZQNHJjUF9HNXlYdW5MVFctWU5TYVhBdThhRTQ3dHFKZmZUaWFTVkJIX2dnbkdQQlNBYVU1YUVBdFBhRHFxS0FPZDd3eHp5SjI2Q19IVDV0M1l2X29KYw?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-05T07:24:00+00:00"
    },
    {
     "titulo": "El último error de Pedro Sánchez: creer que llegar al 75% de participación le haría ganar",
@@ -147,20 +153,14 @@
     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmg5ZDdHR2lzM0NXajJVdkFWZjU5THpUSS1zcExfV2o3VEtsRzhRTjM4S2FiV2czRHpsbEcxS0tuVU8yUGVITm5lVmZhZE13cjNCN2pBZ0R3RmNsOXNlTVFQcXlPRTVzQXh2S2lLMThhdlBrRjRXd2hYTVBXRkJHMERCLWhvNUNTZlpNc25Dai1NckVsT09JazRmX1RyRmlpSGpKRNIBqgFBVV95cUxPb1ZxckhibW5HcGVVenNKczZXUzE5UHZZMXpfWXc1RjhSN3FWaWQxZjlZbjk4am5HajBJVm1iaTc0ejM5ZE15c1UycXhia2R3dE9icldMVmJSQkFpZXAzTGM5X1hkWmN2eVB4X3NkVzI3YXc5MTF0dy0wSjNMTGRJa0NUVHdUUExrbEk3SEM1cF9OLThta1BwUV9UNkRmZUY4blpER1lLTFBhUQ?oc=5",
     "fuente": "Elplural.com",
     "fecha": "2026-12-05T06:20:14+00:00"
-   },
-   {
-    "titulo": "Los líderes territoriales intentan reflotar el PSOE para no hundirse en las elecciones municipales de mayo",
-    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFkydV9fVXF5MFk2MG1kc1JSNklQbEdKQWtYenRyX3BBeExBS1dDcXBuTGwyQ3RjOHdITnR6OGtoMUdJT0lIZ3lnd3A1LTVsLWlsb1lGX3d6YS1SdUJuZzFveDd0T2xEMGdtd1E1RlRqOXg4RkgxUV9MVHBKVXBLNThmdzNsVU1DZU8za3pYWmlmNHpjWmpkbnA5WlJMZTRjVG1CbVNn0gGmAUFVX3lxTE1lNjRxSW8tbURQb3dXa1BwdXpUX0tsWEtTRXU1Vmg2VXIxSzZnekFjSGNfMFNaN2RnUm5Wek53bnNiLXVqUzZtWHN0LTMtYW1xMHNFUThYM204RF9rSTczYWM4N3JRTGZCZU4yUnBSTzh2dlljc3AyYjBGVEl4cmllc3FDWEk0OEFxLV9YaHhLR2NpOUU0VHprdUFJSnYwTFFONEpIZ3c?oc=5",
-    "fuente": "El Periódico",
-    "fecha": "2026-12-05T06:08:39+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "Así disputa Vox el voto obrero: el sueldo y el alquiler entran en la pelea con la CEOE",
-    "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85X0NEQlhNY2NpR1BJQnBRTHdjQU02cVVrUnZ2c3lXQUVGU0hlYmRGcXExTF9jZzdHTThVOUIzQVFIU1ZqMzZaWWtjT1J6WEU0eDFFVkxrNGN0cTliNUxhcVNCaWtqQdIBa0FVX3lxTE9lSHQ2VEtQYkdtLS0zMVFkemcwV2MwdHZGOVJvWVN5OGlXbFdCX1FfZzZvbzMyWmx1U3BZVGFjZEEtRkstSmxNYW5ZT3FSblZsYktSU2xoX3phMnVHMWhhTFdsc1hTLWxVX3hj?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-05T06:20:16+00:00"
+    "titulo": "Vox, ante su disyuntiva estratégica",
+    "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xVUdRTVczSXhrSV9SSGE2M2xZTkw2dnRyTnBHSGV4QmdXUW4tcHlxRGk5cUNHQ1lxeG1QeHd4X1V1QW9JMk43SXZvcUptb1M4YTJLV1RVY3A1akZRY1RnMkZhOEN0UVZwcXBqeE16MA?oc=5",
+    "fuente": "Descifrando la Guerra",
+    "fecha": "2026-12-05T07:25:15+00:00"
    },
    {
     "titulo": "PP y Vox definen las bases para iniciar la negociación y pactar el nuevo Gobierno",
@@ -183,7 +183,7 @@
    },
    {
     "titulo": "La tregua entre Vox y PP, a punto de saltar por los aires en Madrid: \"Ayuso se tiene que dar cuenta de que la situación ha cambiado\"",
-    "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOME5GVFZ4elE4TmU5TG9sZ1JiZmZGNWIwVXdjaF80aGhtYlJvZlNSS1Rjd3U0cE93ZHpJRUo2SWc4ekNVSlNCZ1VIV29NQ28xYTRnNzNNak50YXVFb2lFd0VnMDhDc1hGUU9WRklCUTRyRExfLTVSbDloVnJaRjVFQkRiMkdxZE42R1hISFo1a3lXVXpvRVAwSXlVMmFuS0RRb3FtXzBVMHR4NXNoTFRnUGNESlhUQVFnSzZ0ZnNyMHY3NGpwSWZYLWNWOGhNV0t5ZG1DSGc3ZU5ZUHZlZVpDQWd2azRJVEdQLUpVc21Sakx0R0tUOGxFZ1RwMlhhNjE4YTNaYnZQWi16ay1ZUVk4OWNPeEo2aVgwZ05tVGN0UkPSAaACQVVfeXFMTjBORlRWeHpROE5lOUxvbGdSYmZmRjViMFV3Y2hfNGhobWJSb2ZTUktUY3d1NHBPd2R6SUVKNklnOHpDVUpTQmdVSFdvTUNvMWE0ZzczTWpOdGF1RW9pRXdFZzA4Q3NYRlFPVkZJQlE0ckRMXy01Umw5aFZyWkY1RUJEYjJHcWRONkdYSEhaNWt5V1V6b0VQMEl5VTJhbktEUW9xbV8wVTB0eDVzaExUZ1BjREpYVEFRZ0s2dGZzcjB2NzRqcElmWC1jVjhoTVdLeWRtQ0hnN2VOWVB2ZWVaQ0Fndms0SVRHUC1KVXNtUmpMdEdLVDhsRWdUcDJYYTYxOGEzWmJ2UFotemstWVFZODljT3hKNmlYMGdObVRjdFJD?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORkNTTHVOTkVMYTFRUXYzNUtHN05jNmVabW5vQnJaak5HZjhFRjVBakV6WXJycWN4SmhjTDduNDZGYXF3NW5iYlZmTmNaUFFPU1JCT1Y3dVF4YXN5VEY3ZU1pbEttT3pZeXhTbF95NjZDMEEycDdnMDZ3UG5IZTlDVV9jeTY5N3dtcVRPR3Y0b19yYU5VWi1nek04WWtya2V0NHdfcFgxLUVTc1YtTUJTY1pyY1Z6SFBKTERWbkx2WENYazktLXA5MmctYWNCQzc2ZERXa3hCSkYybXhlUHRRNHkzdWl5X2xlX3pRMElJY296OFgzVWI2TWs4T1A5UU5pUGowZTR5NE5qOTZncmYwRGwxR3pjZ9IBoAJBVV95cUxOME5GVFZ4elE4TmU5TG9sZ1JiZmZGNWIwVXdjaF80aGhtYlJvZlNSS1Rjd3U0cE93ZHpJRUo2SWc4ekNVSlNCZ1VIV29NQ28xYTRnNzNNak50YXVFb2lFd0VnMDhDc1hGUU9WRklCUTRyRExfLTVSbDloVnJaRjVFQkRiMkdxZE42R1hISFo1a3lXVXpvRVAwSXlVMmFuS0RRb3FtXzBVMHR4NXNoTFRnUGNESlhUQVFnSzZ0ZnNyMHY3NGpwSWZYLWNWOGhNV0t5ZG1DSGc3ZU5ZUHZlZVpDQWd2azRJVEdQLUpVc21Sakx0R0tUOGxFZ1RwMlhhNjE4YTNaYnZQWi16ay1ZUVk4OWNPeEo2aVgwZ05tVGN0UkM?oc=5",
     "fuente": "Libertad Digital",
     "fecha": "2026-12-05T04:30:11+00:00"
    },
@@ -249,12 +249,6 @@
     "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/04/6D41FFFD-F527-44C8-8F99-784F4700B4BC/96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Ione Belarra también se marcha: ¿qué pasará en Podemos?",
-    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSmVnbzBNbjJoVmxBbmpvSzNOaTBRMXRsNm50bWZiQUxrNjRGdWVjUkJJR19BTzBxOWkxUWVzOXVldk8yRG1yY2w4X1R2bktQLTZsTDFfNW9sNHV3T24yZzd2NHVUU0ZjZzlxbWwzcWt3TmZwTG5rMDhmZVdjbVpFZHZBb2RMczJyQlF4NzIxMXZlQjRveExQN0xB?oc=5",
-    "fuente": "EL PAÍS",
-    "fecha": "2026-12-05T05:55:00+00:00"
-   },
-   {
     "titulo": "Ione Belarra, la líder de Podemos fiel a Irene Montero",
     "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
     "fuente": "El País",
@@ -272,6 +266,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNHpMcmRPZXp6b0ptdXRZTll3NnlqZ25ubDF5bU1Hc1RVa0U3OFpOTkdKMU92M2tGWjZGNjdiNWtNT1c0a1loaDRGOGJVMXRJTUNPVW5KMGFNamc4d1BOLVl5cTE2Z2xzLVJJSURqUHgtRmhTa0FjQzc4cVk3bm1UcjJ0djlIazVjaVBYd3JFYTZFQVpfczdqOTNRcXlhMHRBZEdtVmRuM0xYcEhTQklWaU9ORWg0TGROOG5vM3p5Y1pEU25IMER1WEV4RUtzaU9OWDk0eEZqczVDUHdTbkE?oc=5",
     "fuente": "ORAIN",
     "fecha": "2026-12-04T23:50:55+00:00"
+   },
+   {
+    "titulo": "Belarra tira la toalla en Podemos y convoca a las bases en marzo",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHRjb2VWMlg3THRSX2RFLTJ6andrVWNhQkctYU9ObzQ3NjlzV1NHYzFCN01kSkdhYm1wY3lWQzFubTQ5ZVdqTU9wMjlZSHJLOGE0WEdEeVJPeDg2eGU1MVdBM3lPTm1tOVQyQUhId2tmWlpBZUxqMWlpeXFYenI4LXFfOFpXMjg0cWw3emVDNy1WYXExNmotWVFRandIMzJJMjNMdmpyTTFwTkJn0gGyAUFVX3lxTFBHaXdudktLUVlQMG9hTnRXaVN2MURwekhSS1FTb0g3WHJjR3E1REs2WTJ4TlpWX0EtRnpvRUxTeFU3NTNILWItNnNYY3FuZnRzcUUzVlJUVzU1V3c5ZVA1RUR6Zi1yREVlYW9mdl9EOTM4aE1sTHZXWXNMaktDYmJrUk5yZUJnUGZkZy03Z2JBb09NNDEyNWduVGdkam9lbnJWdENfaTRvR0s2N0JRQk45RHc?oc=5",
+    "fuente": "MUNDIARIO",
+    "fecha": "2026-12-04T22:15:13+00:00"
    }
   ],
   "SALF": [
@@ -442,6 +442,18 @@
   ],
   "BNG": [
    {
+    "titulo": "El voto de los españoles en el extranjero da al PSOE un último escaño en Galicia: el BNG se queda sin él en la provincia de A Coruña",
+    "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOc0FhU2FEVE9EOFlsZE5LS1h1SXYyeElLcDBOckU2V1dzNHZQUE5yc0ZhVFljc3NDVGs1Z2Y5azRxWG5IV3pjZ3lTNEs4R0VoRFZjZktBdWl4MlNkUzJRTW1KeTJBZkhyRVN2VW1RMjhSMmluTzhYUDZJaENPY0xzUHF1TS1Oc19HOEMwd2JEQXBjdzRuTDNpdWcwQnRXRWs0b3pMbnBNMnlVdzhSYjRwYnZKeS16eE9YdU5vQUh5Q0NMVUpwbmQtSWo3VU5CU0phQy0wN05kRmxLWXI4SU83dThCUm1UeDVPX2lLa20zSWlqQ2pHQThiT3VVVXc3dWVvRC1iMdIBnwJBVV95cUxNZGgxem9pY1NaX2dManp1MVkyZDI5OWVpV2RWa3dTMWNnSEZpel9VQTVkUkE5d09qX01GU2Ryd1JJUEZKN1FXbkJpTFNOR2RxdzY1c2JmVENCWUUwdDNnX1AxbENJd3ZYX1A3NFM5dkdZR0JaTzVYNTVGOW1IRXhEcVhYYnN1LVN6QVZ1Umc2SGsxZXJtOS0tbHdvWGlVTzJ1TGtfbzV4VENMalY5UjJaWFJRajJRRWZrUWJrcWdQaV9vQkREUlpya3ZQNHJjUF9HNXlYdW5MVFctWU5TYVhBdThhRTQ3dHFKZmZUaWFTVkJIX2dnbkdQQlNBYVU1YUVBdFBhRHFxS0FPZDd3eHp5SjI2Q19IVDV0M1l2X29KYw?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-05T07:24:00+00:00"
+   },
+   {
+    "titulo": "El voto exterior da un escaño más al PSOE en el Congreso a costa del BNG",
+    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmg5ZDdHR2lzM0NXajJVdkFWZjU5THpUSS1zcExfV2o3VEtsRzhRTjM4S2FiV2czRHpsbEcxS0tuVU8yUGVITm5lVmZhZE13cjNCN2pBZ0R3RmNsOXNlTVFQcXlPRTVzQXh2S2lLMThhdlBrRjRXd2hYTVBXRkJHMERCLWhvNUNTZlpNc25Dai1NckVsT09JazRmX1RyRmlpSGpKRNIBqgFBVV95cUxPb1ZxckhibW5HcGVVenNKczZXUzE5UHZZMXpfWXc1RjhSN3FWaWQxZjlZbjk4am5HajBJVm1iaTc0ejM5ZE15c1UycXhia2R3dE9icldMVmJSQkFpZXAzTGM5X1hkWmN2eVB4X3NkVzI3YXc5MTF0dy0wSjNMTGRJa0NUVHdUUExrbEk3SEM1cF9OLThta1BwUV9UNkRmZUY4blpER1lLTFBhUQ?oc=5",
+    "fuente": "Elplural.com",
+    "fecha": "2026-12-05T06:20:14+00:00"
+   },
+   {
     "titulo": "La música del BNG",
     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40S09LMTdSR1RETk5LZERmQTlEVXBKZVk5UUwxWUs3UXk1NG9fdHVCME5ibWR6akIxcm41YVQ2cUY1enpJcld3dnp3NDluVERuYmEtVnVrREREbERacm5Zb3IzTUs5WU1Ic3NsT2FGUW9KLVdw?oc=5",
     "fuente": "La Región",
@@ -460,26 +472,20 @@
     "fecha": "2026-12-05T00:26:36+00:00"
    },
    {
-    "titulo": "El voto CERA le da un escaño más al PSOE por La Coruña y sube a 117: se lo arrebata al BNG, que se queda con dos diputados",
-    "enlace": "https://www.elespanol.com/espana/20261204/voto-cera-da-escano-psoe-coruna-sube-arrebata-bng-queda-diputados/1003744485020_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-04T22:41:39+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11409229.jpg?p=c:1918:1079:nowe:0:76/w:1706/h:960&h=6nAu48AG"
-   },
-   {
-    "titulo": "El PP gana el voto CERA en La Coruña pero el PSOE le roba un escaño al BNG",
-    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHZ0Nm1CWkthRm5Kd0hDaHJNZUVZdklCWkhWVlRZSExJWnBsLVk0YVRGV3p2X2tGcEdzWkpKNWgwRWpVVkd6dVJqU21zLWtHaldaWUkxeWhKSmlxNUFMY2ZVcWhxMTYyUVVjRUJPXy1ja1NJcFZvbjdkaC1qbDA5WEFidGlLd3o2UFNMNjBGWXTSAZYBQVVfeXFMTm1VZWlabF90c2F6VGdHeFhrcTE0bm9hUF9uWXVoY0lVQ3VFSnp3RmxPTU1Wa2RGZ1dfS0ZuVS1odDNNY19vcUo4c0JJUExwZ1ZMRGRZX1pENHZ0VGRkbzBTOVpiVGxWM3ZTcXJkYW9BTHBRblpkdjRiYWtZbDFjM2hvUU9nTWIydjRDRVhlRjFLYWQyRml3?oc=5",
-    "fuente": "OkDiario",
-    "fecha": "2026-12-04T22:02:58+00:00"
-   },
-   {
-    "titulo": "El PSOE gana un escaño al BNG tras el voto CERA en A Coruña",
-    "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzODJETFpSSWp1bVFvdDNRX0pvQzFQMkFhVVlJaENpOWtQQ0ZUcjdtSVBFTFN5VmtXTFdHZEpSSjh6V2xlNk44Vm93OVFrVDR1dTc4LTFuLU5oRVJmd1VxT0hxcXU3SG9jVndv?oc=5",
-    "fuente": "BeritaJejaring.co.id",
-    "fecha": "2026-12-04T22:02:00+00:00"
+    "titulo": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña gracias al voto CERA",
+    "enlace": "https://www.elconfidencial.com/espana/2026-12-04/psdeg-psoe-arrebata-escano-bng-1tps_4479342/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-04T22:45:00+01:00",
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1796456423&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    }
   ],
   "CCa": [
+   {
+    "titulo": "Autonómicas 2027 en Canarias: CC y Primero Canarias pueden superar al PSOE y Vox pasar de 4 a 11 escaños",
+    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTjVyZ1k3V2FhVmRVWlY0Ym1TNmpxZ1k4SVBTTDB2MUg3bFdWVUkwZnVzR0djdF9UWVVuQURXSWZnVFhHem1Vemd0QUlNNFhrUHhzVVNYclpTTHd5el9OQzRQS2FrejhwbW9ES3VmdnNIUHRPYnFwZWhTV1U1SEpZVG9VX25XM2pWSFVQZGZVcEM0WmtuT0RMOTBjV3NrdmtFRjRHTjZOU2gxbUh6RnR4YjZJNU9JY1F3Ty14enlUa3VhSkVaSWNhVFEwTQ?oc=5",
+    "fuente": "Atlántico Hoy",
+    "fecha": "2026-12-05T04:00:00+00:00"
+   },
    {
     "titulo": "Carlos Alegría es elegido candidato de Coalición Canaria a la Alcaldía de El Tanque para las municipales de 2027",
     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN3JwNTJLTTJkUVQ5OU9odFZPd3F3SF93WTFRWElJekJoYU14Ulhhdk9MT1NaLXU3TkZDbTc4WThZTkFoYmZSQnIxVmJpdU9pSFJPNS1WTTItbERkY2VZNjJFa2NHOTRfVGFKb2NUS0hKeU9sbG1UMUdtWks2NGUtcTQ2WVYzTTFmTjBJVkFVYVhoOE9vRHUzaEhQV2drV2wzVHc1NnFRZzlIdXJwSHphdTJqQXhHQ0pINUQxODh6RTNXR1EwMUxNRmhZbGp5U1BvTkM3TGVaN3VhYl9O?oc=5",
@@ -509,12 +515,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzlsOU1VQjF2VkFJZER2OGJFZHE5cGpVX2hMc1RWdjNXMVZSV3kxdzNXekF0ZFczV2RoT3FkSVdCVEZHZ1lrNEZrV0ZVUS1qUVNfd1ladU40NXdvbmg3S3p5YUd3R296dWU4NkwtMC12UEk4cmdBNk85YWtSV1dib0pfaUd3a2VONlRvaWZjdVE5SldzVHFKMGdYYk5Tcl9VMmNWVUFkS0F2YzdPSW0yM2FHM2owUktNR1RlM0ZBZkZEZXp2WlZQUNIBzgFBVV95cUxOTkFpaWQyQWhFSWVCenkzTS02MmJSWU84WDVkeUEtcDQwNV9scXdMaW00akZzaDBLN1hhZEdsTkJWTkg4WklaYmM5SjgwTFNpZmc4VnM3Y0REenc3ZUhuTWN5TVdwZEMzbWx2cTFxeDRuTks4a0pKX0E1NjYtNFV4X05UMllMNjZ2QThuam9fdENGdVVqRk9xazh3eDFGS2N6SVVCZVNYOFdLbnMwLTk0Z2x1LUZ0OGxadDVwRW9zd0ZLWHRDeFpPdWpUTkVNUQ?oc=5",
     "fuente": "elDiario.es",
     "fecha": "2026-12-04T08:53:28+00:00"
-   },
-   {
-    "titulo": "CC Lanzarote valora los resultados del 29N y fija su calendario electoral para mayo",
-    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWVQcEFhR2lkM1IzYUhwRUc3R2VVX2c4VTg2YWw1eVZIYjBHdTdRSVZGUEpvenVMZ1JiTmlzc08tUWJLWHRkMzRGYUFNZWtGSUZpZF9vdWd3UzNsdGRtRzU4dGdzYVducG5RWG5BcjFhektEVmFEQUpPRi1oWVJZbE5tVEJiaHk5V1RnZTRZMnpiY2pVc2xjXzRYdkd5Q1l6Q2JycjFjOElQc1BPUUxDMFVn?oc=5",
-    "fuente": "Isladelanzarote.com",
-    "fecha": "2026-12-04T08:41:09+00:00"
    }
   ],
   "UPN": [
@@ -838,19 +838,19 @@
    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963909972683.jpg"
   },
   {
+   "titulo": "Vox valora personarse en la investigación judicial sobre la Policía Local de Mijas",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSUN2ci1Hd0FMeVY0QVJYUzBFM1J3NFppZzB1cVJDWEo1ZnY0QmZ6d0NfMGhCc0tiNllHOE5MR0kteFAtZ2dpUDJxNWpHNFNsdXZ1TUlFU0hBbXVyWGtaRHctaEFlZ0pyR1NoZFUwVkhTNWdRRkFnRVRvcVJWRVpudFc1OVZJaVo3SU9oZS1KLUtNUzM4N3l5SVVXZ3V5XzdQLVoyMnpR?oc=5",
+   "fuente": "Área Costa del Sol",
+   "fecha": "2026-12-04T16:55:17+00:00",
+   "partido": "Vox"
+  },
+  {
    "titulo": "Bronca en la Asamblea después de que un diputado del PSOE acuse a Vox de ser «los herederos de los asesinos de Lorca»",
    "enlace": "https://www.eldebate.com/espana/madrid/20261204/bronca-asamblea-despues-diputado-psoe-acuse-vox-herederos-asesinos-lorca_488800.html",
    "fuente": "El Debate",
    "fecha": "2026-12-04T16:50:59+00:00",
    "partido": "Vox",
    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12e7d23b5ef.r_d.805-493-0.png"
-  },
-  {
-   "titulo": "La AN asume querella de Vox contra Leire y Juanma Serrano y amplía instrucción",
-   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ1U1LUlfcHBwcTVnalR6dHN6VU9CeGI3bVlQNmFfUDdGbC1kV0hTMzJvLVRSNEoxZlNHSWhBQVpIb2ZCbDIxdE5UWV9UdUhsT0R2RHgycm9nREtWckVXS2RBaVQxb1VIb2NOV3FSVkxBV3BITnFZc2JzOUlZQzEyNHhDVFBLeGowRDBPVjd0SHBjNzJkMW1uSkFfTHI4QUlLX3lVcGJnOVZIdE1NaEt3WUpmeWdCNlZNT0dEZ3RWeklHOU1CQ0x3LVd0cGlSUmtBUnB6dng3YVNKa1hxMjRzM013dVZ2d9IB6wFBVV95cUxQRkRYOTc4ZEJNeTlja1NuNDJJU1l5YV9BbGE4RUJJTEJ4bkJ4MTQ3SUJxOS11Zy1jaGtBM0NMNjAtdGZtNzV0YVZUQVY3eElseUVjS0l4bjVJTVBsMThWeTcwTXUwTHBDdnZEaXp2M19JSW1XOFB5WWZFTW02WnI1emJ0eF96UFk1ekxaMXNCcmM4Nlk0V2RUSzl2Q3pBMXc3YzFOeERpVU9OQmxrQmJtaEw1SVd6MzBvSUthbjdEQUxKd0VvNEdYSS16ZDltbkItb3dfbEFLUzhFMlh4TW00eEpjelVEU2tsc0M0?oc=5",
-   "fuente": "Diario en Positivo",
-   "fecha": "2026-12-04T14:23:50+00:00",
-   "partido": "Vox"
   },
   {
    "titulo": "La Fiscalía investiga si el PP ofreció pagos a Koldo García tras denunciarlo el PSOE",
@@ -875,17 +875,17 @@
    "partido": "PP"
   },
   {
-   "titulo": "Chivite carga contra el PNV: \"Esta indefinición de ahora con unos y ahora con otros no le ha beneficiado\"",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOazNMS0JIWlJMQk0waGwwNE1rOHpoS29pNnAwdFNvUXZWSUVlV01CSkRrY0F4YXFjdDJuS0U4SDljbHBweW8xeGtJZzFCdmpMR1o1ZlVlRnhtdVVoelV2eTJlVVh6MWlnZTVnWkVWTzZGWDBHajFPX3VGXzZsTWhvd1ZoZTlqdUVEMzFkSFZ0TDhVNXZKRDYwOTlvekZTeVF0S3pYTHpZWllaVWNSNUkzNzBRcXNtS0xfSG94ZG9LcVlaalhfazl3M05aTGsyMk1aMUJDdnJBdkZYVVQ3a0pJck1ZVXZEcHZpRDIxYXdB0gGCAkFVX3lxTE9sT1VGdEg1U09ReWotcUktVy03enMtOGhyM3R5bVpQOWVueUtRYlJpSzJzZ1MxWmloZjJGRmN4UUZtUng1N0xZbVowRlE4cUFjY05BX1NtZjJCdWlWMlh6QllCNzA5eklhb3lFd2tDc0czRTB6WkI1OHp3eWdZcnQ4SXJnZkhadlYtX3M2dUNZUTRDZUtSMkM2NFFobktOLUVYMFhWclUzbllTQVB6WTRENFd2YjhSNjRhWmZZczR2NURnNmlqdXJaRGhrZjQzSUJ1UVdlZ284SEROUjg1V0wzNW9PTU9yS29FbmF2U1Z5THJHb2FOZU53OUYtVDFVNl9wZw?oc=5",
-   "fuente": "Cadena SER",
-   "fecha": "2026-12-01T10:26:26+00:00",
-   "partido": "PNV"
+   "titulo": "El plan de choque que los expertos piden a Feijóo: presupuestos, proteger los salarios y más vivienda",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOEdfU29JcVVZeE9lVWZUcHV4TzZ4a0pUaW0yaU1NNnZyQWh6RERVVUFKWjVRY2padXdBVXdwdlpVZTdHeWJQY0ZKQ05KQTl4ZDk1NHdGbDdSMHlsYkV5VHhfRVA0OG4xdWJuOUJiQVV1QWFFclkxQVB2aUdvQ202OEM5dGE3X0VmTzRUbkNpaHBKaFRWWEJNWVIyUmRySDhmeFJpUVhKNDdzZ9IBrwFBVV95cUxNc185cG4yMlV4bW9MVmVmMXRfaXoyZl9MazNfcnM3LUxMT2ZLSVRQUjhrTVlOUk5ac0tzdnBGZ3k4R0l0RkNVZ0g1eG5tcFRTRHF6WXVlSkgtRTYxbmY0R1R0T21yckdqdld0clBUa0tnTTVSQk5paGdCYXpvY3lQR1JGVkFEVHoxR3BHQ2JiUXZtSmxUTGZMa0NrYTkxbGI0c1hPQ0tRMkIwQ2o1VWNV?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-02T00:29:08+00:00",
+   "partido": "PP"
   },
   {
-   "titulo": "Gabriel Rufián (ERC), sobre la dimisión de Pedro Sánchez: \"Ha sido un animal político señalado hasta lo insoportable; la política le echará de menos\"",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLU5uQnNTVVYtNU9lNDBiX0hUYTk3QVdHb2pUUW1VUHlhTHJ1cVhGVkEzRXJ3NTBGZFVIWVlpaXlYUXpmZmZ0TWFKaXN6ZTUxLXpBMHJTT0w1XzZ0cGVoc3FObDBPSWlvMXRRVFB0X1JMeVd5ZmxSZm82YVNBOGhlQnVFTFhLXy1MdmQ5RTRjaWtQcThoOGthZ0MzbHJmUlpQbVB0YWJ6QUhvdTA1NkJnYjZ0eFpjM2o4UE9yYnVkZFE?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-30T16:15:00+00:00",
+   "titulo": "Rufián (ERC) muestra su \"respeto\" a Sánchez tras su dimisión: \"La política española lo echará de menos\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS1cxUF9LbmdSaVhfUUVkX0h3WjlSanZ0NW1uTHk2MW1Kc1pUeG1YaXBHUndnSEtyMlRhbDBpekU0Xy0tZUVxZ29sd1YyaTQ4bC1UYU9iQnBxMUdwREkwMGlnQjZvb01HeUQyeHJBX3ZIM09tMGViaU1fa0dNYzc1d3BlV0VoeHdLb3VxQzVaOVE5MzJUaS1lR0poYVRLV0Rya3Noczc3VG5tRTF4Ql94WnNnSnhBU2trcmVjMnpmekoxSjJsSUpiRGNrem93NnhnWTNkemxwRnA3bHJDQmpSa2Iyd2JPUldyNGFmWUYzSzjSAfYBQVVfeXFMTUpLYS1yMzc5VWxCaFRXVEZhMGxMRVJXeUphcnUzejBQSC1CMHpDY3FYQmloYU16akEzZm5wWm5iYTNfcHBDZEl3bXBZZ1lscmVCQnBSTWtPc3ZzWWl2QzgxVkpndnpBMndnZC1Gdk1VczNtSFFCek5FZ0RMN2dCTmRUOXRGZmk1OGl0OENVZk92U2VmZ0dPU1ozWXhXR3FLZ1YtODh2Zmd5UGxXSlQzbDFFVjRfLWNfTl9oaDFKV3NaWUlQRDZKUmFFUnFOTG1SRGEzUGN0c1pVLWVKdlA3aDdYVzI2YU91dmpzSFlyVy1EM3FJdGRR?oc=5",
+   "fuente": "Metrópoli Abierta",
+   "fecha": "2026-11-30T16:22:07+00:00",
    "partido": "ERC"
   },
   {
