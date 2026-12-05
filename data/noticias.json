@@ -1,12 +1,19 @@
 {
- "actualizado": "2026-12-05T21:01:39+00:00",
+ "actualizado": "2026-12-05T22:01:50+00:00",
  "generales": [
   {
-   "titulo": "Josele Aguilar, el único peón del PSOE de Andalucía en la gestora para suceder a Pedro Sánchez",
-   "enlace": "https://www.abc.es/espana/andalucia/josele-aguilar-unico-peon-psoe-andalucia-gestora-20261205174443-nts.html",
+   "titulo": "Canal Sur defiende que la sustitución del audio de Feijóo es «intachable» porque él pidió enmendar su error",
+   "enlace": "https://www.abc.es/espana/andalucia/canal-sur-defiende-sustitucion-audio-feijoo-intachable-20261205221518-nts.html",
    "fuente": "ABC",
-   "fecha": "2026-12-05T21:07:42+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/josele-aguilar-andalucia-RgkHamSiBpos0jD5gmk4zPO-1200x840@diario_abc.jpg"
+   "fecha": "2026-12-05T22:37:46+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/feijoo-canalsur-andalucia-RfuGyZOmCy8FWOI0xH2r08O-1200x840@diario_abc.jpg"
+  },
+  {
+   "titulo": "La Junta Electoral acepta la protesta del PP por posibles irregularidades electorales en Melilla",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-05/junta-electoral-acepta-protesta-pp-irregularidades-electorales-melilla/",
+   "fuente": "The Objective",
+   "fecha": "2026-12-05T21:04:05+00:00",
+   "imagen": "https://theobjective.com/wp-content/uploads/2026/12/pp-melilla.jpg"
   },
   {
    "titulo": "Cómo quedarían los parlamentos autonómicos si se repitieran los resultados de las elecciones generales",
@@ -28,13 +35,6 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-05T20:05:16+01:00",
    "imagen": "https://okdiario.com/img/2026/12/05/imagen_recortada-2026-12-05t200429.569.jpg"
-  },
-  {
-   "titulo": "La Junta Electoral admite la reclamación del PP por irregularidades en las elecciones en Melilla",
-   "enlace": "https://www.eldebate.com/espana/20261205/junta-electoral-admite-reclamacion-pp-irregularidades-elecciones-melilla_489073.html",
-   "fuente": "El Debate",
-   "fecha": "2026-12-05T19:06:11+01:00",
-   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14523e450b3.r_d.472-210-0.jpeg"
   },
   {
    "titulo": "Albert Rivera revela sus candidatos para sustituir a Pedro Sánchez al frente del PSOE: \"Que no sea alguien que le valga todo\"",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Illa aboga por construir una alternativa a PP y Vox sobre el legado de Sánchez",
-    "enlace": "https://theobjective.com/espana/politica/2026-12-05/illa-alternativa-pp-vox-sanchez/",
-    "fuente": "The Objective",
-    "fecha": "2026-12-05T20:39:05+00:00",
-    "imagen": "https://theobjective.com/wp-content/uploads/2026/11/salvador-illa-parera.jpg"
+    "titulo": "Canal Sur defiende que la sustitución del audio de Feijóo es «intachable» porque él pidió enmendar su error",
+    "enlace": "https://www.abc.es/espana/andalucia/canal-sur-defiende-sustitucion-audio-feijoo-intachable-20261205221518-nts.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-05T22:37:46+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/feijoo-canalsur-andalucia-RfuGyZOmCy8FWOI0xH2r08O-1200x840@diario_abc.jpg"
    },
    {
     "titulo": "Revilla afirma que era \"previsible\" un Gobierno PP-Vox y augura que el PSOE \"va a tener una travesía dura por el desierto\"",
@@ -115,46 +115,56 @@
   ],
   "PSOE": [
    {
+    "titulo": "Pilar Alegría: PSOE será intransigente con PP y Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2pLbnhNTnJUVmNPZTBlZURsTk45Vm9VNUdEeGRUR3piY1d0OFVRTUwyeGx6M0dzM1M4V1MtV1Z4VzdEMXdTMldxdjljeXlibVNDNkFYQzVRWmlFQzh1bFhhR29HZ29JSkVxMVBSYmp4cGZFa1NhckZmWnRWR1VEUUpMczJPMDFVY1AyWF81clBibkhJS1hmS0E0MWpUOGl1OXlROHAwOHhHclBvenc?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-05T21:55:00+00:00"
+   },
+   {
+    "titulo": "Armengol dice que el PSOE será 'muro de contención'",
+    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ1FuSVNFWEkxZHRhaXJvbDcwcEYtZ2xPS1cxbGxVejM4N3REN1N3TVJPb3BJREhnWXRZbkhQYkJ2TTVnZ3N6eXRyb19aWVBDSmlPWkpoRUZ1N3JUY2Q2QVV0MkJjWjVhaWp3M2FBWVN5OThEdmNFVFN6MWFUMnNoQ0J4bGhYLVd5MHhuYzM4LTRJcURUd190aWVlNVJ2ZWRZLTVDa0RqOA?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-05T21:55:00+00:00"
+   },
+   {
+    "titulo": "Barbón pide autocrítica en el PSOE tras las elecciones",
+    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTUM4MnlHZXJaZThDb0YxRUQ5aDdQMEpGX2xObHVhajlwN0lXTmpLaXVWenpMR0wxZ0JQQjNTNGhGUW00MDI2NlEtYUZvV0h1TFAzR3lVREdsMGQyX3g2UktrWG1rdGdsWXZGOEh4WXV2cjZDZmNLQ1VnaDJlRlo1QzZDVFZEb3ZGNWMwb2V3ZmhjZWxtUkpPb0xGaTVtVU9BSWZjYzhnTQ?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-05T21:53:00+00:00"
+   },
+   {
+    "titulo": "Chivite respalda a Armengol al frente de la gestora del PSOE",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVd6c29ENGkxRnJLNlRocWcxbDIxQVY5X1ZDRHJqUzhwLVB0RnZ3blRrMTl2UUFCSzMwRUU2TmhBNmN4LU5kbkMtcTZva1NiOVVKWDhoQlZjazQ2bi1kclNpVU50Q24tWTluSHRtakFoZmVQM09jMno0X25OeGUyNzNyT3NRdW8wUm9MNldaOFo5ZmxtbmFxWW9meEhOb1lFcGladTNFN1VmOU9TR0Ew?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-05T21:48:00+00:00"
+   },
+   {
+    "titulo": "Casares pide unidad para fortalecer candidatos del PSOE",
+    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWFpNEpCR2dQbFZadW9KeHZuRVptNmh4RjExYlZTOS1GanhHOGxHWkctV0pxSUo4b25oaVpxSzF1dE5CZDRNbGYtNF9Hc0t2a2syQ1ZfNFQ0TkdYeFM5VHRPakp0bWFJblBFbllwTzlmclFWLU0ySU5fZzVXUzBtY3JfSHpRS2ZSU1lDLW1YbEV6UHFhTVh6UXNISVZTajNaLTFFaHR3cW83dmt0eVFqUQ?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-05T21:47:00+00:00"
+   },
+   {
     "titulo": "Josele Aguilar, el único peón del PSOE de Andalucía en la gestora para suceder a Pedro Sánchez",
     "enlace": "https://www.abc.es/espana/andalucia/josele-aguilar-unico-peon-psoe-andalucia-gestora-20261205174443-nts.html",
     "fuente": "ABC",
     "fecha": "2026-12-05T21:07:42+01:00",
     "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/josele-aguilar-andalucia-RgkHamSiBpos0jD5gmk4zPO-1200x840@diario_abc.jpg"
-   },
-   {
-    "titulo": "El PSOE se encomienda al liderazgo de Armengol para recuperar la autoestima y evitar la guerra interna",
-    "enlace": "https://www.eldiario.es/politica/psoe-encomienda-liderazgo-armengol-recuperar-autoestima-evitar-guerra-interna_1_13719337.html",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-05T20:51:46+00:00",
-    "imagen": "https://static.eldiario.es/clip/678e8b58-f89e-433d-b53c-858f3c250bc8_16-9-discover-aspect-ratio_default_0.jpg"
-   },
-   {
-    "titulo": "Pedro Sánchez reaparecerá por primera vez tras su dimisión como líder del PSOE este domingo en el Día de la Constitución",
-    "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObzltQThqLW5lZmxQYUpMZUxzajhGaUdTTW8wcGZxQnRHdGhYbGZJdWQ0YkJzNGVDd2JtUUo4ZkVrWk9MQlFDdnc5TmZGVEJyZHZtc1Iwc2FGRGhrcDZjTDE3ZU1MQkNaUkhlNXJRd0tnbWVpRUdwZ0JnVTJKejNvWGpYQUZNcGNEd2JIaW1oYlNPc29mR0hVMzdBb1hJTGJGYklrV1NVd3NsMHVja0xWZ1VTQVlVVDhOSFFsS1VKQ3lRc0UtX0tXR0MtUm5taHFoVk1EYVBnUjVBQzJGUnFUNWVaTUxGdHV0QmpDV2JwT0VjLWI0QjBMRDJBYnFnUDNoUWVLNdIBmAJBVV95cUxOeHJZQjRLSmRsWlh2d2ZldFVwTERmLW9sRzhmc1ZtQ0NkMXZ5VFp1QTEtNFo0Q0lfZU51aEthdUlnYnFEMDYySF9tc1Qtd3ZPcjZiZmFtMHBEZDRURlZCZmJTQWt1N043VkJzZHpGRGZfcjdtYTlQdTRRRjVmeVJWSzVnNzRyNUdBcGF5TldYbmgwY016QW9DNlVuSFhUZC0zdnA3b0RIWG05OU8zYmNSc1BaNGJUSWFsS2IyVzRzOG1qU2Y4MjU4Zld3T0RSUTZnSHlLRXhKdjljaGszOVI0TE5HYW52MHJEbFhsLXFoekdFUXdxbVdpUDJsWlp4dzdsYk16bjN3VnBWZ05fampTXzRZVWQ1VjNS?oc=5",
-    "fuente": "Cadena SER",
-    "fecha": "2026-12-05T20:49:21+00:00"
-   },
-   {
-    "titulo": "El PSOE dispara el voto CERA: así van los resultados y el recuento del voto extranjero más abultado de la historia",
-    "enlace": "https://www.20minutos.es/nacional/psoe-dispara-voto-cera-asi-van-resultados-recuento-voto-extranjero-mas-abultado-historia_7070069_0.html",
-    "fuente": "20 Minutos",
-    "fecha": "2026-12-05T19:54:37+00:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b13ce59d648b2-47642149.webp"
-   },
-   {
-    "titulo": "El voto CERA ratifica la victoria del PP en Asturias y el PSOE mantiene el escaño que estaba en duda con Frente Amplio",
-    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONHN6Vk1mRWR2ZXdPT3VlNXhsQmJLQmk0d3RHM1dhMDMxN0Z0MUlQcmFQQ3h5ZlBacU1mdEl5UUtPZXdEWXdFTTVPS2hLQkVsTG9VbEF4WV90SXdjTjYxY0V2OUNDR2xidXRjd2x6MGhLZ2dySWJFNld4NFZ4aXUwdHM0UWYxV1hOOU95RXNPNTJmWlpQUHVkQS13UHo2UHlPVmIwaDBaLVptT1dhVjYyM2hWd2VDM1FzMXBkTndxTDd4Nm80cjZuVk56Yi1NTDBYeUVwQVFUWlA4VE5rRUlnTWdoN3RfMnVTOFVsVdIB7AFBVV95cUxOV08zbXctOGJNdHJOWlFEVWxLWEU3bUNlQl9MMjREaVRFckZWQm96THBndzRsZWNKSlAzaGRrdkpEX3lKREFFZVJtYkEwVHZuaDBDbkVwaFUtNl9xaWNmWTdXZUNDR2ViM0FpdHBvbldoSFMzRVZrcFJ0aVhERGkydkRrOUFwbjRIZlBVWV9haVVKZXhDdmFVQ0NING9Oa0c5QWdrY1VrOUFtSmdvMi1xd3pfUVpiTUxwR3UyQ0xvMlpPYm43eFUwQzR4RkFOeThVM19KYXJZTVN0cGhiQnNOdmFVblExSXY4SDF2NQ?oc=5",
-    "fuente": "LaSexta",
-    "fecha": "2026-12-05T19:34:44+00:00"
-   },
-   {
-    "titulo": "Un Comité Federal del PSOE de tregua",
-    "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWVvRlR4RzhtM1NQQm0tekdhVHZRLXhtdVBUejJfVTUtZzMxMXBpRVA2YmFUYmVrRTRnUDFZOGc4azNXX0d3MGRrNHhKblc3OFVwSVh2NW10aV9BVU12eXZyRktoZ3hDcXdvVHdNSGVTamdFTG9EOU9CTUQ4MXI1NWdhNnfSAZgBQVVfeXFMUFNxYWRtQXM1Tlp3aEViSlJoeXY5WGdkT04xcmJvbjV6cWRxbUxWdFJHRzBFaXFNaFE3UTZOeUtKQUdfdkQzQ1JSMWVORWxMZmRZUTN6YXlBR1I0UEp2SHFFMXlqR2RvXzBrY2FJT2dwRldzNWFRSE1Famc5YmUtZ3Faa0x1ODB3M3Rnanc3VVlkYVk4V3JlX20?oc=5",
-    "fuente": "EL PAÍS",
-    "fecha": "2026-12-05T19:21:02+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "Abascal afirma que Vox impidió que Sánchez ganara el 29N",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JmRHJTOTBZUHcyZUJPNGhwaVd5UTVSSkV3bm1nUnlNWmRsMDhrUjdJdTE1dGk5ank3YjF2YW1HV2I2UlNuTzYyNVNNV1VFenU4YklhUjZ1bFVNMkd6bGRZNGJ3eGNZd19wWlN5TzZvSzlXZjBFMWEtczFPdEZZWEtPam92VWVMZDI5bzYtTVZfaWJWcGVzOG5KNHJfd0hRR3padVFKN1BuclRTbDM0?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-05T21:55:00+00:00"
+   },
+   {
+    "titulo": "Pilar Alegría: PSOE será intransigente con PP y Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2pLbnhNTnJUVmNPZTBlZURsTk45Vm9VNUdEeGRUR3piY1d0OFVRTUwyeGx6M0dzM1M4V1MtV1Z4VzdEMXdTMldxdjljeXlibVNDNkFYQzVRWmlFQzh1bFhhR29HZ29JSkVxMVBSYmp4cGZFa1NhckZmWnRWR1VEUUpMczJPMDFVY1AyWF81clBibkhJS1hmS0E0MWpUOGl1OXlROHAwOHhHclBvenc?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-05T21:55:00+00:00"
+   },
    {
     "titulo": "Vox pide a la Junta Electoral anular comicios en Melilla en mesas de barrios musulmanes",
     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOE1jcFhRWEdQQmkydzA2TGhOaDJSblNxQVFzMS0ybWxqWGlnRmRGcEZET1hodHB0RUYyTmVCWlJwSF9TQnlJWmxfb0pnRDFud1JBLThuY1IxY2gyWGtKZzBTbG1nNGYycU15X21QLVJMa1VVcEIzODY0MlZHNW1LWEFqX2NKRnNwS1lQM1haYkUtQnV3WEQ5MVowSHo5d05mM3hiQkxUQXJsYzBYVHlNbkpvT1luTmVYRVo1RmFhMHRwTjA4SGZ0M1U2eVJoTy1tRjF3NDQtamQ?oc=5",
@@ -180,18 +190,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeXZnVXhHNWdFYkpPSTNyaThtUTRUbWRpN0JFbW9keEd2RG94anJZV19Tc21ZejdRajQ4SWc3NVFLMVdpbURFZ3ZFT3laQjI2cWdNejNMcjRPclYwTmpCR2h2MEJKdWxqWGViTGphdjVPLUhYZ1F6QXZjMEFDbUxjZjVhNzIwU2dUTl9oYkh4RllaakVIcG5YX2xJYWNISFRTcUgyZ1ZLV3FuYWktTUNycTFySEt3ZGVpby0zVVdzZUU2bngzWWJmX3p3?oc=5",
     "fuente": "El Nacional.cat",
     "fecha": "2026-12-05T19:24:05+00:00"
-   },
-   {
-    "titulo": "Meloni reúne a Le Pen y Abascal para exportar su modelo político al resto de Europa",
-    "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVwOVJKRF9ZbXNaUnNseVg3X1NZVE1hbnpwcXlndzlJTzdCeE5acEhhbWl4Z0VxaS1IUUd4a29MVGVoWGoxMjdkU2w1cWFmd0stckl0eUljaFhqWGFUckN3bjlfWkVPYjl5VEFsUnIzR2VQNjdWdkx0bFdwMHF6dWFmVdIBgwFBVV95cUxNejVDSEE0RHBXN1VLM2hQcmp6cVJXcWtPSFF3MG9nZFp4YUJ2VmRkQmtSNVB4aHd2WnpZTjBPb0FJWG04YkJYdXF1bFZkNVNlX1dSdEJvTXk1V1ZDeUVQY2RfejNDVGNyZTNDdVJCX05XaWYxU3V2NXRELWoyemgzNEJ5MA?oc=5",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-05T19:22:32+00:00"
-   },
-   {
-    "titulo": "Israel espera restaurar sus relaciones con España tras la victoria del PP y Vox en las elecciones del domingo",
-    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOemNrYTcxOGFqTGdncGNsQThuSnZ1R3ZlR2ZqZThUZUFlTTJIZlQ0V2x5UGpGNGcxV282SnpLZlAxbVhBRS1GUG44NVdMNnJJb0owdmpBRDNQdlFiMWZpcFQxNl9EMmQyR2tRRUtLbTJkT19sWEJYN2NUekZHWkwtZEZzWjBMY3Q3UFAwVDRoc2ptbGE4T2NuQ0RPdFA4ZEhmeXVPRU1wRFVoYldNSU5SUWVtbw?oc=5",
-    "fuente": "Enfoque Judío",
-    "fecha": "2026-12-05T18:47:03+00:00"
    }
   ],
   "Sumar": [
@@ -331,13 +329,6 @@
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06b3fd15c27.r_d.2742-1828-0.jpeg"
    },
    {
-    "titulo": "Puigdemont tacha a Vox de «franquista y fascista» y pide al PSOE apoyar al PP",
-    "enlace": "https://theobjective.com/espana/politica/2026-12-05/puigdemont-vox-franquista-fascista-pp/",
-    "fuente": "The Objective",
-    "fecha": "2026-12-05T11:04:26+00:00",
-    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/el-expresidente-de-la-generalitat-y-li-der-de-junts-carles-puigdemont.jpg"
-   },
-   {
     "titulo": "Junts reunirá a su dirección para analizar el revés electoral del 29N y encarar las municipales después del regreso de Puigdemont",
     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVnV3aUNqY0gydV9mVncxZFk0NEczZTJZS0NHRDJNVnZQUXdCNlpKVXB0S09JRG5vZ1lmc2F4TVpURVl0TW5kRFhncVlYTHFVVllabFF6djhNeGh6VXBJYTBXSV9sREhhYU50b0RJUEIzWl92clpTVy1YZDVWeFVCZ1ViSVlBOFNhVE9vMW1OV0hTQVE1T0JySXF6b2xycDNlLXVKdXR4WlRVZWVpX3NuS0tqamNUTHI0NjhYRHBIWEpqaVJUc1d4VzNua9IBywFBVV95cUxOWXk1VUk0VFpfNTNvM1dpTExWSk1fclAyNmdZMFdGazcyUFZwTXJjeHpFZ2F0dmlIbjVWNU10ejVqRU9uSWlmcllGRjdDZVVmM2wyREVNNUJ3LUZlcE02a2t0Tkl6b2dfSkRSSXlhZ3JqRWpoQlYyVGJ1RjVISTNMUGlBNlJCZHpWZ3JvYndUcVViMHkzSW9uUTk1dVNPYnNBZFFFeHdPWWl0bk00RkRyWTJIelJPUTFqOEluOVowY2J6SUNyaG9aZWg3RQ?oc=5",
     "fuente": "El Periódico",
@@ -349,20 +340,27 @@
     "fuente": "El Debate",
     "fecha": "2026-12-05T04:30:00+01:00",
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/23/6b04372c6bd23.r_d.911-579-0.jpeg"
+   },
+   {
+    "titulo": "La encrucijada de Cataluña... y de Puigdemont",
+    "enlace": "https://www.larazon.es/espana/encrucijada-cataluna-puigdemont_202612056b12f5c83ff32874f90c66fa.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-05T03:46:53+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/25/63A0E39A-318F-4E1D-881E-761779B17F63/96.jpg?crop=5392,3033,x0,y229&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    }
   ],
   "Bildu": [
+   {
+    "titulo": "Otegi: \"hay un pueblo organizado\" para hacer frente al PP",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjJCZGUwd3AxN09Ta2pZUEFWUTV5QWstT3I3RjFMVXFYZ0YzTmNTQ2xSRHpQM2E2dVJvQWRLbmotUEN1NWxLYTBBU3NYdjF4SHBDT3c0c2xReGdtS29zUEUxSVdRTFBnUW5LRXpxcVZEUkcyZUVZVnpfcjNaQlN2cXNnTHp3X3paWUthWEFTY0Y5bkl2WVZ0cHdLLVZxeHR0ZjdveHhDcE15SFgw?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-05T21:55:00+00:00"
+   },
    {
     "titulo": "EH Bildu facilitará la aprobación de los presupuestos de 2027 para abrir una nueva etapa de colaboración política",
     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeVBHdzg3bGl0UnBvSTFhWEpxQ0ZpTzVaR1l2TmV2M196OVk2OEliOGNNdEhoWnlKa1hqVlczR3NMZnB1SWVVLXBlT0RvR0tVWkFtdEEzSjd4SUIyREVFT3NwOXEwMjZNVUpoX1BleWVoVEtpM09UbHQwN3c3bF95NVFIbV9BU2x0em9meW9YRUZFQXphVW5YX1Z2T2VlQUpHcmdvSGhXODlMYkVEQjJocGtxRzZUYUU5UnBHY3cteWsyZlFwOHJNMmZvUFJwQVRZanQzQ29QcFJwVUktd3c?oc=5",
     "fuente": "EHBildu",
     "fecha": "2026-12-05T20:15:52+00:00"
-   },
-   {
-    "titulo": "Otegi: \"hay un pueblo organizado\" para hacer frente al PP",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjJCZGUwd3AxN09Ta2pZUEFWUTV5QWstT3I3RjFMVXFYZ0YzTmNTQ2xSRHpQM2E2dVJvQWRLbmotUEN1NWxLYTBBU3NYdjF4SHBDT3c0c2xReGdtS29zUEUxSVdRTFBnUW5LRXpxcVZEUkcyZUVZVnpfcjNaQlN2cXNnTHp3X3paWUthWEFTY0Y5bkl2WVZ0cHdLLVZxeHR0ZjdveHhDcE15SFgw?oc=5",
-    "fuente": "PressDigital",
-    "fecha": "2026-12-05T15:18:00+00:00"
    },
    {
     "titulo": "El PSOE gana el voto CERA en Bizkaia por delante del PP, EH Bildu y el PNV",
@@ -377,18 +375,17 @@
     "fecha": "2026-12-05T13:50:43+00:00"
    },
    {
+    "titulo": "Otegi aboga por que las fuerzas soberanistas acuerden en Gernika \"un programa para una ruptura democrática\"",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3dGaC1DV05iUUpzTkNLUUZGZHg3T01QZldoWkh5dzBxOHVubzlmMVlzdVl2TVpyRm9DY3YzdkhheFN5VEtQcWRWVlRicDA4UzZmdUE4dXJiY1A4OWNla0hTT2puMk1VdzZNSWZqYm82ekRrMnR0ZTJMSnNOdGhNX3BnTDduMmFkZnNqbUd6Zl8xQkdZTzFVLVdmc1pnS0s3ZHRjTHR5VHRvWGphcWFBaWVlNlpPQUE?oc=5",
+    "fuente": "RTVE.es",
+    "fecha": "2026-12-05T11:25:57+00:00"
+   },
+   {
     "titulo": "Otegi aboga por acordar en Gernika “un programa para una ruptura democrática”",
     "enlace": "https://www.lavanguardia.com/politica/20261205/11701640/otegi-aboga-acordar-gernika-programa-ruptura-democratica.html",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-05T11:17:11+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b13e433a8d20.r_d.2989-1709-748.jpeg"
-   },
-   {
-    "titulo": "Otegi reivindica que Euskadi es \"una nación distinta\" a España para hacer frente a un Gobierno del PP",
-    "enlace": "https://www.larazon.es/espana/otegi-reivindica-que-euskadi-nacion-distinta-espana-hacer-frente-gobierno_202612056b13df19d5ef9f61f4ba823c.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-05T10:53:29+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/02340418-2FFB-48C1-AD74-9EDF6E5910C6/96.jpg?crop=1920,1080,x0,y97&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    }
   ],
   "PNV": [
@@ -479,7 +476,7 @@
     "titulo": "Ángel Víctor Torres: «Feijóo ha de firmar una ‘agenda canaria’ y CC exigirlo»",
     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWpSazBOd1NXMjllN0NuUDJUbF9qRDFzV2x1MnNuWFV3S0xxTHVsSmdqaGZGdDc1clV3cEJteEVGbTNkUzlkZmhReFpKNUtzQ2dqV1J2M2xzVG9YM1U5YXZ0TV9XbUQwWFVoeXJEaG1XZ24xazczNUkyYzVRS21INWNQTV9ZMUZkNzFaSTRCZG42bW9LY1ZreFRTSdIBoAFBVV95cUxNSXdsNjhkTWVRbXlsS1ZTR2tKQXoxUnZLZW4tZXhrZXI2am5rQlotMFQtdjVmaXFHSXE2ZUtYTmpLYzVVRXZyY0MyUGdxMFZEdXA5QmhTd083bnlkMVJnUExSdkJ2VmJId055LVRzc3I2UjJGM3FCYzE2d2Y2aFpUUXBoMVhSMEF1ZnBwaXBOZ0tXSWJzYTR5d0pyOGExYVM5?oc=5",
     "fuente": "La Provincia",
-    "fecha": "2026-12-05T18:55:34+00:00"
+    "fecha": "2026-12-05T19:01:34+00:00"
    },
    {
     "titulo": "Carlos Alegría es elegido candidato de Coalición Canaria a la Alcaldía de El Tanque para las elecciones de 2027",
@@ -583,18 +580,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSnF0clJxSmJRZVlFOXFnOXA0T2tyT0ZJMTJLSllEaHBscENhNGd4S25OakJIcG5pU2xkVFdoUFdraF9hTzRfeEpaNzNpeWFIYlpqajBtYU8xcldIaTJxYkhkSF83Z3ljTkZYbENHZ2xtRFZ4VFVmaUIydGVkTGZtT1ltaEtTYWZGN01SNkhCaWg1c2FwVWhMWmswZW11Z3RTX2xwdGs2bUc4Tm5jSlBkWlY1Tm9nLUI0VmNIWXZVSmM2UkRBeUc4cHdmN09uOVRWRDloLWpBRm1zd0VSclVEdG8zVTg2ZG5uaUNWNXJpWXZvZ0pqeG9qVGpFa3ZGQ1NMSENOUm1sODF5WkNlSW9lcTNn?oc=5",
     "fuente": "www.utreraweb.com",
     "fecha": "2026-12-04T20:12:45+00:00"
-   },
-   {
-    "titulo": "Adelante Andalucía pide que la Capitalidad Cultural de Granada no sea un negocio vinculado al turismo",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemZhWUtEcUVvUjVvNVBfZ3dhaDk2bmJPRkhWNndaeHJkYVlVV3lpWWc5ajFkNzRTaHNseTNqeU1xT3Y2R3YyVTFqMkl1NVE0ZzdreE9jZTFDWVpORXlQMU81LW1aZUl5aDhYVFZNcHhWYjFLeV9qbTVwdjlhSlpWYVk4eEpyRkJvaWk0OGVhMjFPUW5IbDRycklXc0VPeUxHR1VJ0gGjAUFVX3lxTE56ZmFZS0RxRW9SNW81UF9nd2FoOTZuYk9GSFY2d1p4cmRhWVVXeWlZZzlqMWQ3NFNoc2x5M2p5TXFPdjZHdjJVMWoySXU1UTRnN2t4T2NlMUNZWk5FeVAxTzUtbVplSXloOFhUVk1weFZiMUt5X2ptNXB2OWFKWlZhWTh4SnJGQm9paTQ4ZWEyMU9RbkhsNHJySVdzRU95TEdHVUk?oc=5",
-    "fuente": "Granada Hoy",
-    "fecha": "2026-12-04T16:19:36+00:00"
-   },
-   {
-    "titulo": "Las razones del éxito de las izquierdas territoriales: de Bildu a Adelante Andalucía",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQnJQckgwNnlRR2NVUDFkN2ItUERJWE1jU3pudjFRQ0xoTkhhZmhtWWNuTU9IcVQ4dEZyTk5XRHQxdTZycTNEc2o5ZWRHaEFjc0Z4ZWswa3o4dEVpM0Q5bXlOSzk0STB6bG9TXzNMQmlQVXozTnpVMnJETHd6WEh0ajZKSG5pZFdNdThzSERqeHZVYTV5YkN6REJxYVlCN0FGdG4wTkdIRDloUFVxam9IeXZ6UEk2NGpFYXlaU2lWeXdTdzltbmoyYURQay1FUllW0gHrAUFVX3lxTFBBaU9SMHF1V09vQ0hVVFY3R25lRllOU2tsYTVkUGdtWFVQVFc1ZlUtX1hId29kVURFRlFvZXlmZ0h0MmpfWUhFWDZOdEhFTUJaY3Zpa1BpVTRnMXNqSlpYc3V0d0JVeGV3cHd3cmtMRkRVQjZVcTRmMzFkV0taVmhxb1BWcHhlQ05JZWZNRHRTOHVLSnpJWXctVk5UbTdQOE9FbjJzQ0FlV3lKaUl1TEZ4eHF5R1QzX09pWXdLd0N1T21PYm5iaWRTdmoxUmFoaUxsbVpPMVJodFlodl9ILTlIa0p1UUt4cGxSTk0?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-04T10:20:00+00:00"
    }
   ]
  },
@@ -804,6 +789,13 @@
  ],
  "polemicas": [
   {
+   "titulo": "Pedro Sánchez reaparecerá por primera vez tras su dimisión como líder del PSOE este domingo en el Día de la Constitución",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObzltQThqLW5lZmxQYUpMZUxzajhGaUdTTW8wcGZxQnRHdGhYbGZJdWQ0YkJzNGVDd2JtUUo4ZkVrWk9MQlFDdnc5TmZGVEJyZHZtc1Iwc2FGRGhrcDZjTDE3ZU1MQkNaUkhlNXJRd0tnbWVpRUdwZ0JnVTJKejNvWGpYQUZNcGNEd2JIaW1oYlNPc29mR0hVMzdBb1hJTGJGYklrV1NVd3NsMHVja0xWZ1VTQVlVVDhOSFFsS1VKQ3lRc0UtX0tXR0MtUm5taHFoVk1EYVBnUjVBQzJGUnFUNWVaTUxGdHV0QmpDV2JwT0VjLWI0QjBMRDJBYnFnUDNoUWVLNdIBmAJBVV95cUxOeHJZQjRLSmRsWlh2d2ZldFVwTERmLW9sRzhmc1ZtQ0NkMXZ5VFp1QTEtNFo0Q0lfZU51aEthdUlnYnFEMDYySF9tc1Qtd3ZPcjZiZmFtMHBEZDRURlZCZmJTQWt1N043VkJzZHpGRGZfcjdtYTlQdTRRRjVmeVJWSzVnNzRyNUdBcGF5TldYbmgwY016QW9DNlVuSFhUZC0zdnA3b0RIWG05OU8zYmNSc1BaNGJUSWFsS2IyVzRzOG1qU2Y4MjU4Zld3T0RSUTZnSHlLRXhKdjljaGszOVI0TE5HYW52MHJEbFhsLXFoekdFUXdxbVdpUDJsWlp4dzdsYk16bjN3VnBWZ05fampTXzRZVWQ1VjNS?oc=5",
+   "fuente": "Cadena SER",
+   "fecha": "2026-12-05T20:49:21+00:00",
+   "partido": "PSOE"
+  },
+  {
    "titulo": "Sosa: el PSOE está 'descabezado' tras la dimisión de Sánchez",
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUpEcG42bE5UMWhHVkRYTEM0WTQ1cEFpZ1lhdC1kWUxnV1R4QkdNd2wtcVVlTmR1aE5TVVd4UHBNMFB4RTJZWFlQVlY4WWZFNS14VGNfVEVTSGtWa3lOTnFKZ3YyZzMtX3JfTWJVakZWYnJVVTlYVGQwN2VQcXNYdDVYRFdVRm1KbVBUWVRnTzRaVXZnTkRLU1VacmE0YnN5QnhTWU4wRG1mTC1s?oc=5",
    "fuente": "PressDigital",
@@ -832,6 +824,13 @@
    "partido": "Vox"
   },
   {
+   "titulo": "Otegi aboga por que las fuerzas soberanistas acuerden en Gernika \"un programa para una ruptura democrática\"",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3dGaC1DV05iUUpzTkNLUUZGZHg3T01QZldoWkh5dzBxOHVubzlmMVlzdVl2TVpyRm9DY3YzdkhheFN5VEtQcWRWVlRicDA4UzZmdUE4dXJiY1A4OWNla0hTT2puMk1VdzZNSWZqYm82ekRrMnR0ZTJMSnNOdGhNX3BnTDduMmFkZnNqbUd6Zl8xQkdZTzFVLVdmc1pnS0s3ZHRjTHR5VHRvWGphcWFBaWVlNlpPQUE?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-12-05T11:25:57+00:00",
+   "partido": "Bildu"
+  },
+  {
    "titulo": "Piden la dimisión del director de Canal Sur por el caso del lapsus en la entrevista a Feijóo",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmRCOGx4ekNuS0k4Z19BTlViV0I0Vkk3SjQ4cVF2YW9fVUNFVUtDUGljX29RUjBKRVA1X2hpelF0MklvQnBEYW9vLTVKQkRiNG5WM3hzY3Y3N2hhZkNtd0dUNFVwbnpJdEl3QUQ2N1pfdWgwbm5TNDJqYlVOcWtaOTIwX0tEY3BDVU5wTF9qUTZfUjRKZm9nNWFnTXNYMVdEbkdobnV0VFlwUE9vemsyc2JncHozVk5SdXBuMnhwWWVrSVBFQzlpcGFqV2c2dENoM3FzQVpmUWlwakM2?oc=5",
    "fuente": "lavozdelsur.es",
@@ -844,14 +843,6 @@
    "fuente": "OkDiario",
    "fecha": "2026-12-05T08:38:52+00:00",
    "partido": "Vox"
-  },
-  {
-   "titulo": "Comité Federal del PSOE tras la dimisión de Pedro Sánchez",
-   "enlace": "https://www.lavanguardia.com/politica/20261205/11700812/comite-federal-psoe-dimision-pedro-sanchez.html",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-12-05T08:00:00+00:00",
-   "partido": "PSOE",
-   "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/04/6b12974fa8439.jpeg"
   },
   {
    "titulo": "Del asalto a los barrios populares al choque con la CEOE: Vox se hace con el discurso obrerista",
