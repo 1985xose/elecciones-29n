@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T03:01:31+00:00",
+ "actualizado": "2026-12-06T03:57:08+00:00",
  "generales": [
   {
    "titulo": "Día de la Constitución, en directo | Sánchez y Feijóo, presentes en la recepción institucional con Abascal ausente",
@@ -7,6 +7,13 @@
    "fuente": "laSexta",
    "fecha": "2026-12-06T04:00:15+01:00",
    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/CEEC1123-5CAE-47F8-AFEF-C652623E880A/izado-bandera-frente-congreso-diputados_96.jpg?crop=1920,1080,x0,y145&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "Elecciones autonómicas del 23M: encuestas y candidatos del PP, PSOE, Vox y Compromís en la Comunidad Valenciana",
+   "enlace": "https://www.eldebate.com/espana/comunidad-valenciana/20261206/elecciones-autonomicas-23m-encuestas-candidatos-pp-psoe-vox-compromis-comunidad-valenciana_488217.html",
+   "fuente": "El Debate",
+   "fecha": "2026-12-06T04:00:00+01:00",
+   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b117478cf9db.r_d.534-200-0.jpeg"
   },
   {
    "titulo": "El PSOE levanta un «muro» al Gobierno de PP y Vox",
@@ -21,13 +28,6 @@
    "fuente": "ABC",
    "fecha": "2026-12-06T01:56:04+01:00",
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/1521113019-Rcc0wtRoMQ3m6FDYANYRAKJ-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "La Junta Electoral acepta la protesta del PP por posibles irregularidades electorales en Melilla",
-   "enlace": "https://theobjective.com/espana/politica/2026-12-05/junta-electoral-acepta-protesta-pp-irregularidades-electorales-melilla/",
-   "fuente": "The Objective",
-   "fecha": "2026-12-05T21:04:05+00:00",
-   "imagen": "https://theobjective.com/wp-content/uploads/2026/12/pp-melilla.jpg"
   },
   {
    "titulo": "Cómo quedarían los parlamentos autonómicos si se repitieran los resultados de las elecciones generales",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Más de uno de cada diez votantes de Vox y PP en Baleares votó a Sánchez en 2023, según el CIS",
+    "enlace": "https://www.eldebate.com/espana/baleares/20261206/cada-diez-votantes-vox-pp-baleares-voto-sanchez-2023-segun-cis_488808.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-06T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/11/12/6af61c7e8da1f.jpeg"
+   },
+   {
     "titulo": "Día de la Constitución, en directo | Sánchez y Feijóo, presentes en la recepción institucional con Abascal ausente",
     "enlace": "https://www.lasexta.com/noticias/nacional/dia-constitucion-directo_202612066b1498a9d5ef9f61f4bae335.html",
     "fuente": "laSexta",
     "fecha": "2026-12-06T04:00:15+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/CEEC1123-5CAE-47F8-AFEF-C652623E880A/izado-bandera-frente-congreso-diputados_96.jpg?crop=1920,1080,x0,y145&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "El dilema económico de Feijóo",
-    "enlace": "https://www.larazon.es/economia/dilema-economico-feijoo_202612066b12fb511a01822aa0b690be.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-06T03:04:38+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/04/0041CB03-24EE-4C86-A845-AA1766EBD112/feijoo-celebra-balcon-genova-13-victoria-electoral_96.jpg?crop=8192,4608,x0,y739&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Qué puede impedir el sosiego político que propone Feijóo",
@@ -115,11 +115,11 @@
   ],
   "PSOE": [
    {
-    "titulo": "El PSOE exige a Prohens que acabe la legislatura disparando la factura del agua a los hoteles y con un plan para fiscalizar su consumo",
-    "enlace": "https://okdiario.com/baleares/psoe-exige-prohens-que-acabe-legislatura-disparando-factura-del-agua-hoteles-plan-fiscalizar-consumo-21350056",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-06T04:00:20+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/05/el-psoe-exige-a-prohens-que-acabe-la-legislatura-disparando-la-factura-del-agua-a-los-hoteles-interior.jpg"
+    "titulo": "Más de uno de cada diez votantes de Vox y PP en Baleares votó a Sánchez en 2023, según el CIS",
+    "enlace": "https://www.eldebate.com/espana/baleares/20261206/cada-diez-votantes-vox-pp-baleares-voto-sanchez-2023-segun-cis_488808.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-06T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/11/12/6af61c7e8da1f.jpeg"
    },
    {
     "titulo": "Día de la Constitución, en directo | Sánchez y Feijóo, presentes en la recepción institucional con Abascal ausente",
@@ -127,35 +127,42 @@
     "fuente": "laSexta",
     "fecha": "2026-12-06T04:00:15+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/CEEC1123-5CAE-47F8-AFEF-C652623E880A/izado-bandera-frente-congreso-diputados_96.jpg?crop=1920,1080,x0,y145&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Melilla ya repitió elecciones en 1989 por fraude electoral: el precedente al que se aferra el PP para arrebatar un escaño al PSOE",
+    "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOEVDWURscGpIR3NmM2pSUkVEbmxRNk5pVDBPbDhYbXBvTDdONVNWcUNiUWZteGtwOXpKQ2lQTWl1NHJVS05QWkp0M0NzLWhNczMzbzNkbmU3WGxKX0JtRnV1ZkczbmxHSWg4bjVsUFB5OXZ2S2ZsNy13Nkotc1hBczZySFlFTkZlNkMzdjFBVGZ6MjBreGozdHRSd3VzbEU5RXp0R0RwUlYtblhhdl94bkJLb2p2OHp0UU9oNTBBOWpGdlYxa2FsS0s2Tk42Q2JVS0laclN1SkhoSUdSMUlFb2N6MnE2V0ZvbDMydzJRMkxHTGxMVllLblZwb1o2M1JqakdLSnpB0gGLAkFVX3lxTE5rX21OVTl3SlN0c2dJV3ZrRTA4VlVFZXBVb25VUXV5d2dQZnNoZzRyeTVFUV8yaDQ3Nm5EQ21EU1BQYjBBRFJRTEM0NHdRalRCNnRpM0R0MnZfb01LTXRPY3FOVFpqd3lTS3BQcWRvUjI5clhXNXpzcnhWSGhqdTc0ckhBcTMyYzZWMm92bU9UTnNOSTh6OVAxeHpNbktZQWlOZDlUcUpiQXVWbGFBX1NTbGNoYlFjYVJaR0hsdmhOWUFlcUs1eFlQeUZtNF9FMWpSTS1fX19GT091WVdPVzNJTDZ5UEN5UEVVYzB1dXV3eVlwcWZLNjhwLTcyY1dNRFBkU0UtRjhXZHlacw?oc=5",
+    "fuente": "Vozpopuli",
+    "fecha": "2026-12-06T03:44:00+00:00"
+   },
+   {
+    "titulo": "El PSOE arrasó entre los inmigrantes, más movilizados que nunca tras la avalancha de nacionalizaciones",
+    "enlace": "https://www.eldebate.com/espana/20261206/psoe-arraso-entre-inmigrantes-movilizados-nunca-avalancha-nacionalizaciones_488697.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-06T03:30:00+00:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/04/6b12bd7e54231.gif"
+   },
+   {
+    "titulo": "Elecciones autonómicas del 23M: encuestas y candidatos del PP, PSOE, Vox y Compromís en la Comunidad Valenciana",
+    "enlace": "https://www.eldebate.com/espana/comunidad-valenciana/20261206/elecciones-autonomicas-23m-encuestas-candidatos-pp-psoe-vox-compromis-comunidad-valenciana_488217.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-06T03:00:00+00:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b117478cf9db.r_d.534-200-0.jpeg"
    },
    {
     "titulo": "«En la oposición necesitamos un PSOE fuerte y constructivo, no sanchista»",
     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRTNZeldYNDBCZ05zYTdvd2ppTHZoMGxhYWt1UkJMSTdDdUE5Q05uM05ieURUcWtkMTBFSWoxaU1wSDJIUUpobWF3VDdyVWNBNHhPNGxLOV9faDJTdXhUbVVuMXppR2lJSzIzbTM3dGE0UDVBNDhsckdVZmtrVG5JYzF4ek84bVRoRWxYRmJSdTR4WmZLU1pfbGJJMUhMZ09LeVg2ZGJ1NmNHdkhzWEhaUHl4ajZnYzRoQkt2bVFQU05SMXgweTlGdjl3?oc=5",
     "fuente": "Ultima Hora",
-    "fecha": "2026-12-06T02:56:47+00:00"
-   },
-   {
-    "titulo": "La primera reunión de la gestora del PSOE será el próximo miércoles",
-    "enlace": "https://www.larazon.es/espana/primera-reunion-gestora-psoe-sera-proximo-miercoles_202612066b14c58e3ff32874f90d6fe8.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-06T02:16:46+00:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/8B7F525A-3FA9-44BA-A089-836855C8E308/96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "El PSOE pierde por primera vez las Elecciones Generales en Utrera desde 1977 y deja de ser la fuerza más votada (Video)",
-    "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxOTWU1a2VCYXRCTEZSNmtqdGYxRzRjOW9qdjFGckRuZ3ZiT1RoeUQ5NmZPbWN0MVhoNEcxay0zQW9VRmtGdzdwR0dITFVxME1YTkdZVEtxWmtPRThTVnFQWnBEeEpoZXhPdVBwNWtnY2FzS2JyMF9Qa2dIOE5RWG1ReFhOaklwa1NtLThJTEtRUG5oTGhnQjhodE5FdEZjb3EyNmFjQmlUUU9yUlBTcjZIR0tGT1Bnc21STmNEVWdvUTdibVlLS3ZRV3dnM09MZG5aWG9KeW4xWVlfQlMzak40ZkxGdGVqdG5fMFpvVWtLYXhBdXZrNGUwNnVqcWpzakhiVG55VDJadks2MW1LN0FpbllTT2dCLU5zNl9kUEln?oc=5",
-    "fuente": "www.utreraweb.com",
-    "fecha": "2026-12-06T00:38:52+00:00"
-   },
-   {
-    "titulo": "La gestora del PSOE echa andar con Armengol al frente: quién es quién en la comisión de 22 miembros que pilotará a los socialistas",
-    "enlace": "https://www.20minutos.es/nacional/gestora-psoe-echa-andar-con-armengol-frente-quien-es-quien-comision-22-miembros-que-pilotara-los-socialistas_7070212_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-05T23:01:13+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b14354838bb89-90493440.jpeg"
+    "fecha": "2026-12-06T02:56:03+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "Más de uno de cada diez votantes de Vox y PP en Baleares votó a Sánchez en 2023, según el CIS",
+    "enlace": "https://www.eldebate.com/espana/baleares/20261206/cada-diez-votantes-vox-pp-baleares-voto-sanchez-2023-segun-cis_488808.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-06T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/11/12/6af61c7e8da1f.jpeg"
+   },
    {
     "titulo": "Día de la Constitución, en directo | Sánchez y Feijóo, presentes en la recepción institucional con Abascal ausente",
     "enlace": "https://www.lasexta.com/noticias/nacional/dia-constitucion-directo_202612066b1498a9d5ef9f61f4bae335.html",
@@ -164,11 +171,11 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/CEEC1123-5CAE-47F8-AFEF-C652623E880A/izado-bandera-frente-congreso-diputados_96.jpg?crop=1920,1080,x0,y145&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "El PSOE levanta un «muro» al Gobierno de PP y Vox",
-    "enlace": "https://www.larazon.es/espana/psoe-levanta-muro-gobierno-vox_202612066b14b3a1cbdd9a279d931e5e.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-06T02:00:17+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/B8AAD760-E6E1-49C6-8A1D-558B003AD5BA/96.jpg?crop=5712,3213,x0,y297&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Elecciones autonómicas del 23M: encuestas y candidatos del PP, PSOE, Vox y Compromís en la Comunidad Valenciana",
+    "enlace": "https://www.eldebate.com/espana/comunidad-valenciana/20261206/elecciones-autonomicas-23m-encuestas-candidatos-pp-psoe-vox-compromis-comunidad-valenciana_488217.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-06T03:00:00+00:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b117478cf9db.r_d.534-200-0.jpeg"
    },
    {
     "titulo": "Abascal afirma que Vox impidió que Sánchez ganara el 29N",
@@ -187,12 +194,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeDIxMGRNUjhIdXEwVWw2RUtCYnRzYUg0T0dfQV9MQVVWTUVrR0kxNjM0R2lhQlRKdk1RUFU2Tm00cDZoZG9MeVhER2lsck1oblRXSm1Sdkd5dGxhWDg4MUZ0Q2kxUGhYSUYyV0lfMXk1WWw5RXF1bnpsZUN6OUhLc0RNZkhGS2Zv?oc=5",
     "fuente": "Diari ARA",
     "fecha": "2026-12-05T20:50:40+00:00"
-   },
-   {
-    "titulo": "Vox pide que se anulen los comicios del 29N en mesas de barrios de mayoría musulmana de Melilla",
-    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeXZnVXhHNWdFYkpPSTNyaThtUTRUbWRpN0JFbW9keEd2RG94anJZV19Tc21ZejdRajQ4SWc3NVFLMVdpbURFZ3ZFT3laQjI2cWdNejNMcjRPclYwTmpCR2h2MEJKdWxqWGViTGphdjVPLUhYZ1F6QXZjMEFDbUxjZjVhNzIwU2dUTl9oYkh4RllaakVIcG5YX2xJYWNISFRTcUgyZ1ZLV3FuYWktTUNycTFySEt3ZGVpby0zVVdzZUU2bngzWWJmX3p3?oc=5",
-    "fuente": "El Nacional.cat",
-    "fecha": "2026-12-05T19:24:05+00:00"
    }
   ],
   "Sumar": [
@@ -272,8 +273,28 @@
     "fecha": "2026-12-05T00:30:49+00:00"
    }
   ],
-  "SALF": [],
+  "SALF": [
+   {
+    "titulo": "La rabia detrás de los 462.000 votos de Alvise: ¿qué busca el electorado de SALF?",
+    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZk5ORmY3b01POW9pMG1mMWZzS25wWWRkX0gwVEMyT3F0bUxDWWtMWWlxclJ3Wk5VTk5fa2JuTGw0ajYxQWxnOFNOcGdyd0pqcXpLUk9CV3UwSG1idFktWkktTmF6N3o1b3NqeEhxLUNxb1lsbmFlVHRGaUlhdkpqZTF3bENCanlTQjZ3V25jWnRvNVBfTmF5RzA3dE56U28wbXhPSU00UldXM2szOUZONVZ0Ukd1ak9xUm1pTHNqQm5hUdIBxwFBVV95cUxOMzNGMEpDcE1oei1zTE9hNktCWUU4MncyNmV5cHJQZWxfckNrQUpXQkI3TS1rcmFpT1JfdUc5VlBEVWh3bnZzM09wVC1LN0dzQ1BCLU1RcVY1aDJYbmNXcVZINXBjN3dFbzZXTHVYMElYczdReXRzanZzRmJ0RXJIdDFqUUtIU214cnpvLWF2emd3WEttRC0tWFNYUmZuMGFBdm05MUVJdWVZZkUzazlWOXNPVVJCQ2o1MDhnRUVmLWNuTWNPWmxr?oc=5",
+    "fuente": "Vozpopuli",
+    "fecha": "2026-12-06T03:45:00+00:00"
+   }
+  ],
   "ERC": [
+   {
+    "titulo": "Entre el amor y el desamor: Junqueras no tiene otra que aguantar a Rufián, cada vez más por libre",
+    "enlace": "https://www.eldebate.com/espana/cataluna/20261206/entre-amor-desamor-junqueras-no-tiene-otra-aguantar-rufian-cada-vez-libre_488736.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-06T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b148abce86ac.r_d.960-640-0.jpeg"
+   },
+   {
+    "titulo": "Candidato Esquerra Republicana de Catalunya (ERC) - Gabriel Rufián",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPczdXbXJoMnlMRjRDUkl4MlN5SEprMndZSzUtaVVqMHE2b2EtdFBUYXo2aUVqVVFLTE5LNkctd3lJNEYwMUJDNXRITVFqX1hDTVU5ZDYtMC12M1FGNUZlWU5EaFF6MXk0TjRBZDc3TTI4ZTF0bHJEUkNOVkVjQ2h4dTM3TjVRbkR3?oc=5",
+    "fuente": "Expansión",
+    "fecha": "2026-12-05T15:41:24+00:00"
+   },
    {
     "titulo": "El crecimiento electoral de ERC no apaga la tensión entre Rufián y Junqueras",
     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzdIaVdUbUR6UE50YV9aZEd0dEdqNEhqS0NFTUZkNjNxSE5zOTVPWUEtaGNwMUtmOWxoWjB3VVZxWVZKUmxVcFlXcHFPWHc3SE40RDNlSzJsTGsxUEdUWGdfQ2lfdHhKS2lrUjhuRWhNZkMzbUJRVEhIclA0WW9PQS1Ya0EyYS1qZ09iQUxtQktwOFBpQlY3UFE4YmgzN3lnNHp6WDZGQTJHTHY0YldpSDhERm5xemha0gG4AUFVX3lxTE8yRHczSjJmM05hUE5IdkNTRUV2YjF4ZHRHY0s3YVNGUml4bUhHRE8yeUZxYm9sU3llYUdjaXJEVkdaZ0xqazZ0M2ZaVlNlNmp6T25fc3ZDaXN4OUt0a3N3U3dYeXB4WkZpSkVPb0V6R210QktEM3I0TFBCNHcydmNRM3NEY0RfeWFKSVJ0b2RRakU4OWY0ZGN1MnN2ZU5GNVhFdkJxZmNvd1piX05YaXBjZUJCaHJIU3Q?oc=5",
@@ -297,18 +318,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQNEo0d3dsYmpZbU4xdUF1NHBFMUozNnlxLVpaTnFCaDZTTW13NUJaNkIyS0tXOEFlTGpSektDdHdhYmxydmE4Njlad2luYnljX1ZieE16U2k1OTQwVWYwSTQ2aHRFMWk0eUxqRm5rYUhjTFpJVEFhVU9MZ2FEeWprYnlIQy0tNThNQzBqZExzQ3AxdHNYMGN5ODg2eFpIU2NKYkpLMkhpUFd2U3BvRGZVTFJnQXowZTc3Vmc4NDE5R0lIajFnRGhpTlhMNXlJRDZLV18zRE5zLXF3STBZcWR4ZmRtZW1TSzQ0MUczb2RBZ2I1SGxPZGhTYjNheEQ2aWxnZTlCTGlEWDNCTV8yX05tX0RybldwY05xTUgxMGR3UURyNVlHRmUxUkRISFd6ZXFhdFRtNTUtSXRrQmPSAbsCQVVfeXFMUDRKNHd3bGJqWW1OMXVBdTRwRTFKMzZ5cS1aWk5xQmg2U01tdzVCWjZCMktLVzhBZUxqUnpLQ3R3YWJscnZhODY5WndpbmJ5Y19WYnhNelNpNTk0MFVmMEk0Nmh0RTFpNHlMakZua2FIY0xaSVRBYVVPTGdhRHlqa2J5SEMtLTU4TUMwamRMc0NwMXRzWDBjeTg4NnhaSFNjSmJKSzJIaVBXdlNwb0RmVUxSZ0F6MGU3N1ZnODQxOUdJSGoxZ0RoaU5YTDV5SUQ2S1dfM0ROcy1xd0kwWXFkeGZkbWVtU0s0NDFHM29kQWdiNUhsT2RoU2IzYXhENmlsZ2U5QkxpRFgzQk1fMl9ObV9Ecm5XcGNOcU1IMTBkd1FEcjVZR0ZlMVJESEhXemVxYXRUbTU1LUl0a0Jj?oc=5",
     "fuente": "La Razón",
     "fecha": "2026-12-04T13:44:56+00:00"
-   },
-   {
-    "titulo": "Rufián vuelve a la carga para armar un frente de izquierdas contra PP y Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX25maXVzSW5LZUhHdUczWTVDd0I1QkRobk90VkVlRUs5Qzg4djJDWkdxaThEUnlqNlBvRzVFbDBvVGY0eE0yd1V1TGxUSFhJZlVuRU9ySy1nenFLS3pCYU9tU0NkeHVxa1h4b1Nwa1RtU0F4X0p4aWp2LTh3dlFVVjFjRGpQMWRpbi1QSGtyUnRLaU9ScFpWeWNWLW9MVkpHYlUwejZn0gGrAUFVX3lxTE1zdWdQd3E4U3VtcGJ6bThTd0NpeDVZQkxEZmN1YVpHd2hWVThFekd0T2I1cUdyRUU5QkJDSmx3UmZjbjMxdnV4elI4X2xYZTRTUUFCUVY2Zy1va0RnMU5Kc2V5cDlBRHNYU0lVMVJJaU5kemJ4R1RHVTh0OWU5VldNamN1WTNOZi1DaGRPNkd3aDZWeUwwLTZiRk9MbzBTWXdYQTJ2c2RGeFBkaw?oc=5",
-    "fuente": "ESdiario",
-    "fecha": "2026-12-04T11:57:21+00:00"
-   },
-   {
-    "titulo": "Collboni pide a Comuns y ERC un presupuesto frente a PP y Vox: \"No vamos a dar ni un paso atrás\"",
-    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZDM1UUFJQ1VrRFZVX0RIRTJJdG9oM3gxd05MenFZRUZyV0tDcldSTmxCWHhySnpmRi1FdTR5Sm4wMUJmLVVuaW04R0t3VnBjVkpFY2drV29KZGdNZzlsbnc1ektUTnVONEFKemZVTlRUek9mZU1RbEdma2hrTFc2bzVaOUNpdmJlcnN6T0tqdVNwTzdvaThJYnJzSnFWaS1SdWxiY2liYXIwb1BzY01sQ3BjalB0RXJsc2ZqSjFBMl9OeVhuT1ViLUxmV3A0TnpOcGQtbHhVemw5SjVqcW96Ymd4cU5COU4ydFFVdNIB8gFBVV95cUxOXzRSN0xUUHY4VkpvU0NnTWNSUExHN2U2YkUzR1QzZThwNUtyaU1hZDNRVzhmUXNFazl2ZGp1N19ZbGdDd2ZjWEpOOVVXeFUyaEdCQnVVbWNWUUlSQ1J3LXhNdjdYWXk3XzlueWExZ3lOUEd0MGp1QlJMb1UweFlTWGxrcFZxcTJyN3htQnloQW4zRFpzcXZBcU14MHhwblM5NjZpM1BMcWltZDFaWmVSb01fdWxGNzUwT1pTNEtRZUZUWEpJZkhtRFNiRW93VkFvMHdwT1dvLUExQkc1Sjc2LUczbUpfUVcxeU1XU2RPbnFCZw?oc=5",
-    "fuente": "Metrópoli Abierta",
-    "fecha": "2026-12-04T08:27:35+00:00"
    }
   ],
   "Junts": [
@@ -338,17 +347,16 @@
     "fecha": "2026-12-05T05:00:33+00:00"
    },
    {
-    "titulo": "Puigdemont ficha a los coristas expulsados de la Sagrada Familia para que canten en su regreso a España",
-    "enlace": "https://www.eldebate.com/espana/cataluna/20261205/puigdemont-ficha-coristas-expulsados-sagrada-familia-canten-regreso-espana_488712.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-05T04:30:00+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/23/6b04372c6bd23.r_d.911-579-0.jpeg"
-   },
-   {
     "titulo": "La encrucijada de Cataluña... y de Puigdemont",
     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFB6bDY0UVQwOXRxX0M1b2kzWTlkRXNNTW5vS21iVTlvM0NGWl9ZTDU4RDl0Q09LalpZcDdBT19CVTFmYy1zUHhZU3JiczczQzRKdEowTnNERmhWak9yNExsakEwZTlsYVFEaklWWHZ6aENWcDVJMkpOcGJrUEx0X3dLUUhtdkhOQTBKN2NIZGJrdHQybFVnMUVHZ0I4ZEZp0gG0AUFVX3lxTE5SQW9nUmhMaHZrVWg2TXY2eFEwU3M1VmplOFFHZmZ0TmF6Um55cW9tQ2FrWTVGOXJMMkhJUnl2LTFNaWxHWklpRlZEbVgxQmRSNHRSZkJwZUVTX0pqVXZwLUVacXlpOWxmWmMtaElZQUNyQXJ3S2Q0RXhPZnZYckIyVjI2VFd2T21fbjc3bFB0bjJGbXZUeUUxbXBfOVgybEdjTGdVZnVRaXVYeUdpTVUwaUNTNw?oc=5",
     "fuente": "La Razón",
     "fecha": "2026-12-05T02:46:53+00:00"
+   },
+   {
+    "titulo": "VOX se come a Junts",
+    "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tQXVVc3NiWTlrR1FJejlEQVBsYlI1OWFXVmJOUjZ1NFdEeWMxZDJJcS1GcTFkZU5mc0JIb0Y3YTF3VEpEWG96UWItdHdIZG5ZVkpJT2JNa0U0dF9LSUZOYkVvSmFhM3BlcjgtUNIBckFVX3lxTFBrallvbmpnMXN1bVh3Ykp3RzY1SDlvR3ZWcThmbERsZEIyZWFLeFgyOFZPM1FHQV83ZU1TYng3eklLT0tGTEh6WXY1blZ2aW5meU14SzlBUzdRQlJLV1VURXo4VTVTU3dyTjdleXZmWGhiQQ?oc=5",
+    "fuente": "La Gaceta de la Iberosfera",
+    "fecha": "2026-12-04T23:16:37+00:00"
    }
   ],
   "Bildu": [
@@ -790,10 +798,10 @@
  ],
  "polemicas": [
   {
-   "titulo": "El PSOE reestructura su dirección tras la dimisión de Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNU1rcTZ1YXlNZGZRTG1RMEJxbkZfQ0lYT3RhS3d4bnMxenpISnpZSmduQUtsdjZxcy1ESzZqVl9lOHhYZmdZZEQ3VGxSNlVYNWdaeFRQV1hrMXVIb1pCNm5WbjJEbFBpdXpHY1BObmF5aXM3WHhrUXMyMnlVa2hqVkJWcXowZ1RCaTBmWlBGTHdRYmhlR3gzblp5OGR0bEMz?oc=5",
-   "fuente": "Diario Versión Final",
-   "fecha": "2026-12-05T22:53:07+00:00",
+   "titulo": "El PSOE nombra los miembros de su dirección provisional tras la dimisión de Pedro Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdDJFNTFROTkxNWJtSmdqUUh3VVcycjBvanBSZE5zR3VTMjl0Q3N6S0tPY2NISGUtWXhpZ2RhVHdjZnJ4bW1uMXc5UXhzVUdzbThqMDFsTGc1U1dJZ25qTDNTN2d1a010UDMySGhVemNkVDFTOTg5eUctTHoyQWJGbVhsYzdVaEFwWE1GaDBjU0NGRmdlbTMyeW9qUFhxUlVPdGItdWxlUlkteTFsZzFOWkp5ZjI4WUJ6Ri1YVDc3cWVCRnA0Z3hFQ3JB?oc=5",
+   "fuente": "AlbertoNews",
+   "fecha": "2026-12-05T22:06:12+00:00",
    "partido": "PSOE"
   },
   {
