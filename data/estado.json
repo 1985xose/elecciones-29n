@@ -1,39 +1,41 @@
 {
  "encuestas": {
   "ok": true,
-  "hora": "2026-12-06T12:01:07+00:00",
-  "mensaje": "664 encuestas leídas, 0 nuevas",
-  "ultima_buena": "2026-12-06T12:01:07+00:00",
+  "hora": "2026-12-06T13:01:01+00:00",
+  "mensaje": "665 encuestas leídas, 1 nuevas",
+  "ultima_buena": "2026-12-06T13:01:01+00:00",
   "detalle": {
    "ignoradas": [],
    "apartadas": [],
    "corregidas": [],
-   "conservadas": 222,
+   "conservadas": 664,
    "desdobladas": [],
-   "nuevas": []
+   "nuevas": [
+    "EM-Analytics/Electomanía 2026-12-04"
+   ]
   }
  },
  "simulacion": {
   "ok": true,
-  "hora": "2026-12-06T12:01:52.233Z",
+  "hora": "2026-12-06T13:01:44.514Z",
   "mensaje": "10000 repeticiones, faltan -7 días",
-  "ultima_buena": "2026-12-06T12:01:52.233Z",
+  "ultima_buena": "2026-12-06T13:01:44.514Z",
   "detalle": {
    "partidos": 13
   }
  },
  "noticias": {
   "ok": true,
-  "hora": "2026-12-06T12:02:27+00:00",
-  "mensaje": "10 titulares del día, 78 por partido, 16 polémicas",
-  "ultima_buena": "2026-12-06T12:02:27+00:00",
+  "hora": "2026-12-06T13:02:17+00:00",
+  "mensaje": "10 titulares del día, 76 por partido, 16 polémicas",
+  "ultima_buena": "2026-12-06T13:02:17+00:00",
   "detalle": {
    "medios": 18
   }
  },
  "telegram": {
   "activo": true,
-  "hora": "2026-12-06T12:02:27+00:00"
+  "hora": "2026-12-06T13:02:17+00:00"
  },
  "avisado": {},
  "fiabilidad": {

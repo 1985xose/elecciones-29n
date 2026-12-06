@@ -1338,23 +1338,23 @@
   "fecha": "2026-12-06",
   "escenarios": {
    "pp": 0,
-   "pp_vox": 0.8375,
-   "izq_socios": 0.0755
+   "pp_vox": 0.8089,
+   "izq_socios": 0.0807
   },
-  "bloqueo": 0.087,
+  "bloqueo": 0.1104,
   "p50": {
-   "PP": 130,
-   "PSOE": 117,
-   "Vox": 58,
+   "PP": 131,
+   "PSOE": 116,
    "BNG": 2,
+   "Vox": 56,
    "Bildu": 8,
-   "PNV": 3,
-   "ERC": 12,
+   "ERC": 13,
    "Sumar": 10,
-   "Junts": 4,
-   "AA": 3,
-   "CCa": 1,
+   "Junts": 5,
+   "PNV": 3,
    "SALF": 0,
+   "AA": 4,
+   "CCa": 1,
    "Podemos": 0
   }
  }
