@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-07T16:01:29+00:00",
+ "actualizado": "2026-12-07T17:01:52+00:00",
  "generales": [
+  {
+   "titulo": "Última hora en directo de la actualidad política en España | Pedraz imputará al PSOE como persona jurídica",
+   "enlace": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-pedraz-imputara-psoe-como-persona-juridica-21355585",
+   "fuente": "OKdiario",
+   "fecha": "2026-12-07T17:20:17+01:00",
+   "imagen": "https://okdiario.com/img/2026/09/09/propuesta-directo-espana-gif-interior-2.gif"
+  },
   {
    "titulo": "Juanma Moreno asegura que Vox tiene que asumir su \"corresponsabilidad\" en aras de un Gobierno de estabilidad",
    "enlace": "https://www.lasexta.com/noticias/nacional/juanma-moreno-asegura-que-vox-tiene-que-asumir-corresponsabilidad-aras-gobierno-estabilidad_202612076b16d60dcbdd9a279d9425bd.html",
@@ -9,11 +16,11 @@
    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/10/28/A3C3194E-84CA-4605-ADB5-2EEA2CD5112D/presidente-junta-andalucia-juanma-moreno-imagen-archivo_96.jpg?crop=3698,2080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
-   "titulo": "Última hora en directo de la actualidad política en España | Pedraz imputará al PSOE como persona jurídica",
-   "enlace": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-pedraz-imputara-psoe-como-persona-juridica-21355585",
-   "fuente": "OKdiario",
-   "fecha": "2026-12-07T16:50:17+01:00",
-   "imagen": "https://okdiario.com/img/2026/09/09/propuesta-directo-espana-gif-interior-2.gif"
+   "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+   "fuente": "El País",
+   "fecha": "2026-12-07T16:40:44+00:00",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb"
   },
   {
    "titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
@@ -35,13 +42,6 @@
    "fuente": "El Mundo",
    "fecha": "2026-12-07T15:49:14+01:00",
    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966451381280.jpg"
-  },
-  {
-   "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
-   "fuente": "El País",
-   "fecha": "2026-12-07T12:02:52+00:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb"
   },
   {
    "titulo": "Marlaska renuncia a recoger su acta de diputado del PSOE por Madrid tras la derrota de Sánchez el 29N",
@@ -75,6 +75,13 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Pilar Velasco califica de \"insólitas\" las exigencias de Feijóo: \"Es como si Zapatero le hubiera dicho a Aznar ' no nos meterá usted en otra guerra ilegal\"",
+    "enlace": "https://www.lasexta.com/noticias/nacional/pilar-velasco-califica-insolitas-exigencias-feijoo-como-zapatero-hubiera-dicho-aznar-nos-metera-usted-otra-guerra-ilegal_202612076b16e4551a01822aa0b89a9b.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-07T17:52:37+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/07/4CA18421-B647-4EB6-905F-3DC216704C02/pilar-velasco-califica-insolitas-exigencias-feijoo-como-zapatero-hubiera-dicho-aznar-nos-metera-usted-otra-guerra-ilegal_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
     "titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
     "enlace": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
     "fuente": "ABC",
@@ -105,13 +112,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZzNJWGJ4RWJkcENSVnNlbHVhLW1Hc2lGUXozLTEtZWw5VmtFdklobHd3RWV2QU1jSlJTQXlFWDVndmw2TWZCVHpHRmo4RmdxdGpjcW1QSVRXS1hlc1FIWjVRd2RiLXR6NURmOHJFLVE3R0xFQTJVZmIxdVJiLWhualJEV1BZeVI4Z25ZdV9YT1B5TTRrd2Q2WlNyckFpTGdqcGRWanZnaUhORjVDZXFKbHBEdXdESEkyamRpNUs0ajhMaHByczBlOThHSmNrekc2THR0TktSUzlkMFnSAfYBQVVfeXFMTjdaT08xMHBPMFNpNk1kNkV2VnQ2WUxYWldvcmdlVGpqWHRUX2o4UVJOT3dvZktYYXNWQXVVUXFWaXZYbmh4SUc4dzlEVGFINGxkNzlMd25TRFJYSmUwTmhFVXBzV09McVdoQlIxUHc5ZERCeFJqNFRUR0ZINk9IR1hXbDRrdWV2Y2pWTmtKbGV1VXh0amItbnUtN1F3dEZEV2JJZENZdmEyS2ZGYWl3Q3pCX0VVbHVOYlNWTDdPZGZCekdPSWhyY2UtOGU3ZmpQNC05QXVOVVJBci1yVXQ5X0p4anJUbC15RnVvMnJtN0hzWUc4ZnpR?oc=5",
     "fuente": "Infobae",
     "fecha": "2026-12-07T12:46:00+00:00"
-   },
-   {
-    "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
-    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
-    "fuente": "El País",
-    "fecha": "2026-12-07T12:02:52+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb"
    }
   ],
   "PSOE": [
@@ -119,7 +119,7 @@
     "titulo": "Última hora en directo de la actualidad política en España | Pedraz imputará al PSOE como persona jurídica",
     "enlace": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-pedraz-imputara-psoe-como-persona-juridica-21355585",
     "fuente": "OKdiario",
-    "fecha": "2026-12-07T16:50:17+01:00",
+    "fecha": "2026-12-07T17:20:17+01:00",
     "imagen": "https://okdiario.com/img/2026/09/09/propuesta-directo-espana-gif-interior-2.gif"
    },
    {
@@ -156,11 +156,24 @@
   ],
   "Vox": [
    {
+    "titulo": "PP y Vox tienen dos semanas para un primer pacto y evitar que la izquierda retenga el control de la Mesa del Congreso",
+    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSmJrMlM1S3hPUUFCODdFdU8zVkVTeVFsd2wyeHIwTDN0ajJEZHJPT25zV3EzaVo1STNXUkIyS3NSR0NLeWFRb3NIRFRRVWZ1LUxZbFItX1ZLNThDeFhTbnVpSlY0Ym1tRlpPQXJsSDFseGVyQjUzdFJST1pXU29OZm51Nk9xT1BvMWVPbEdaZGRGR0HSAZMBQVVfeXFMTmNaTG94TXVuUmg1UGl0ajNUaXdoNTFFV0tKZFR3VWNiZ21IR0Z0bkZ6ZWwxVnhFTkVHSDFDMHptWFBMSjdJNFZWOGJVbjRfUHpFSjMxb2lacHNBRjVrbTVrVk1pVDZ4RHByNmoxSDlzRzVFX0MwMUQ0aHRfWDZBVFZwcVZMYnlZNlpGcmVKVkdVTVVN?oc=5",
+    "fuente": "El Periódico",
+    "fecha": "2026-12-07T16:56:34+00:00"
+   },
+   {
     "titulo": "Juanma Moreno asegura que Vox tiene que asumir su \"corresponsabilidad\" en aras de un Gobierno de estabilidad",
     "enlace": "https://www.lasexta.com/noticias/nacional/juanma-moreno-asegura-que-vox-tiene-que-asumir-corresponsabilidad-aras-gobierno-estabilidad_202612076b16d60dcbdd9a279d9425bd.html",
     "fuente": "laSexta",
     "fecha": "2026-12-07T16:51:41+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/10/28/A3C3194E-84CA-4605-ADB5-2EEA2CD5112D/presidente-junta-andalucia-juanma-moreno-imagen-archivo_96.jpg?crop=3698,2080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
+    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+    "fuente": "EL PAÍS",
+    "fecha": "2026-12-07T16:40:44+00:00",
+    "imagen": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb"
    },
    {
     "titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
@@ -170,29 +183,16 @@
     "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/feijoo-k55F-U40753678712J9C-1200x840@diario_abc.jpg"
    },
    {
+    "titulo": "CPM señala que PP y Vox fomentan polarización y actitudes racistas en Melilla por dudas sobre el 29N",
+    "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQm9NNUlzRklTUlV1TXl6NXF1VkJLYkxoWE1kRkdYWjYtSmxrLUs2WFFmbzFaSzZEdHVrQlJ2WURLWVREOExHY2NKdFIwamFyNlMtaVZvQ3FaSTY3aUZBVjk5cE9CdzkwUzFKVHBNUVVJd1lvbklaV3hxUnhETGRmSE5MdGRKUkxXOW8wRlk0RDRKcUJxX2dOYXFpLVprWFRlb1V3WXhVcVhfbjJqYmU1a1ZkRFJkQXdXY0ttSGxUbFVvXzMtVjRtbUVuSzhJbHl2SE1Qb1dITk9qWnhrUVEydGZ4ZUZ0VjJMZ3pwOEMtWkUwQdIB9wFBVV95cUxPNHB1c29nYkpfWmw3TVRTUEw1OGtsRDJydG1VSXFhbE5jUmZmRTAwbWlCYkp5UFF0N1ZxamVWNkRMWDI3Q2NDQUdHcUZ1UkR2UVBtNXdlazVfLVNSZExEVW9ZS1diUTYxUFRsZTU0MkNsSnBWZXd6dXc4eU1JOUtMTS1rQXdaV0M4MWdwdGRmMEcyZzJuMUptY052MHZZVmQxdWpTN2U5ZnctSWQ0TjlvQkZGdGF2bzJFWkljc3hDZUFRekJHQ3VESHVKa0hCVVZ5SjJVVUUxVFdkMURMVk9XQWFTbHluRHpsRWZkR2Z5QkdOSFlJeUFn?oc=5",
+    "fuente": "Diario en Positivo",
+    "fecha": "2026-12-07T16:21:30+00:00"
+   },
+   {
     "titulo": "CPM acusa al PP y Vox de \"alimentar la polarización y actitudes racistas\" en Melilla por cuestionar resultados del 29N",
     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZFVRb3JoNUlnM1QzZG5BbllWa1dTRFo5THNiRG8wRll6bS1ZMzVPUmtzeUZfbGFqY0h0eHNhWnZENjhnbzN1UHc4cEgwekswRWpsYWpDVTJyc2JOYzBsMjZVSjZTbzFzYXBxSHFrVFF2RDZsR3RZQmtvMi1pakxCenpXdUxsWmp5QjBoZy0xX1ozek42V09NSC1WeU1hM3hocHd3QlRZMUtMM2w3dlBtb0F2cU1oX2xKc1ZybzNQT2RlZUhSUGhlT0hIMnNvQ0RMcGNUbHpocTFuaGhSZWhrTWJzRlBkRF91MkxtMXB3?oc=5",
     "fuente": "PressDigital",
     "fecha": "2026-12-07T15:56:00+00:00"
-   },
-   {
-    "titulo": "CPM acusa a PP y Vox de alimentar la polarización y actitudes racistas en Melilla al cuestionar el 29N",
-    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeE5YQ21fV2tiRFA0UGpsSG9ESVN1eEhkdVZlZVhDUzEyQjNHY3cyV1pueW4yS2RlUmxGSjZJbEVTbFFwNWNzMVROZUZhV21qSWVOVGlScDVtNmpDZmd6REMxMTdEOFVDbkJEeUN4NzVhYW5remxrWHVZZURCZVY3WjVOeldkUHpyRFc0dUZGd2JFanc5ZDBsem4xSmZhTHMyazVfdWo4WkdtS1hZN0hNdTBLSHAxQ1N4UjEwWjgtQ094cWhaTHg1N01DLXVGNlkyYl9z0gHYAUFVX3lxTFBoYlN6Tm94ZDdDQXdaSUprUlJsZTRfeDV0dkd3TzN1OVpDS1QyaDNrWEpVbFRYN1pScUtVVmNlZHVON0VXNmp1ZEhMNFhWbXh5aTJDeVowRDA1UmtoT2RVTGxYaHNPT3UtUFlfR1Q5UUY5WlVINjVna0ZpcHAxaDc1UmdBSzB4a1UtSTlEZWRZVTFGN3hQelQ2clEwWW5HWmpVdlBINkhTN1VpT2FrQnBxZm1PVGRzaW5fNFZLLWZtZDVNeGZQcWZZaDR5Qmk3MldNZzkwWFJSVg?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-07T15:52:30+00:00"
-   },
-   {
-    "titulo": "El PSOE defiende la seguridad del sistema electoral tras las críticas a los resultados en Melilla y pide al PP y Vox estar \"a la altura\"",
-    "enlace": "https://www.20minutos.es/nacional/psoe-defiende-seguridad-sistema-electoral-tras-las-criticas-los-resultados-melilla-pide-pp-vox-estar-altura_7070566_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-07T15:52:11+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b14528e5bddc6-08116411.jpeg"
-   },
-   {
-    "titulo": "Análisis Las excelentes consecuencias económicas de la guerra entre el PP Vox y el PSOE La caja de Pandora de puertos y aeropuertos, Tags elecciones, pedro sanchez, feijoo, abascal, agenda oculta",
-    "enlace": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNMFVPNUJIbGQ1TWJCaExsSlVGanNIMW9BQXdTVjJud1Z4bkdlYzFYZ1lPV2Y3Zl8yaXBtMm9vemhpMmNHNzd6Nk9nOENVbGFXTGxzNlpOMktiYU85dFdnd2tlMXFyblJjblJGeTNsWXpoZHRNaGR5SnQ0SEhKNWV6TE5rTlBBU1ZuaTVhb1lHRVQ4QUVtdEZBN2RhdmZJOHdWaW1jd0FrVXNDY3RFZGRDSU95dGlkTzdRTy1lMXB0R3RHc2Jqb19wdlctY1ZFQThIZDdrXzlPdTBkZFNYdXczcFNPNUZxWHY5OGVMMk9pX0RMRkxSN0pGd1RtRHNiRm9oeDNuUHd6UE9TX2c4YUNiSDhPanpNSmNMUnZyblYxV1R6ajdEV2RWVnNWX19mdFVJd1VtTVBPRFEtWTNBb25qeWV1TVJId1lDZFQ3emZtNFN3YVUyaXNoWFc0U284R1k5Q0ROdG84eHBtdk1YaVE?oc=5",
-    "fuente": "Transcamion",
-    "fecha": "2026-12-07T13:41:15+00:00"
    }
   ],
   "Sumar": [
@@ -247,6 +247,12 @@
     "fecha": "2026-12-07T06:48:31+00:00"
    },
    {
+    "titulo": "Podemos, de sacudir el tablero político a casi desaparecer de la partida: diez momentos del partido que son ya historia política de España",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTkN4dVFJQ0o0dDBXRV9EZ1lzeHAwXzZIaWVYWXgydjAxRVItYjR2MF85VWxLQllSQVZ0dlFoN21lT0h0bVM2bFlNN2xJUVB4cmJ5VGRCYWJXdHJZanJNUkdEa0w0Z3d4UFVRV1JDZDhQSUFGLU5NWW9lcFJlb3BTNTZYbWtVMjlLXzBOeVVXNWF2cVZOYlcxdm1vUUhoaVVMeURCdjNvZHVEa0NScGVIZ1VTZVBwdnhqaWRmdlJIa1RVSUx2WXo1aWFKcUxRX0MtdnpoQzZn0gHqAUFVX3lxTE9TVGZDNlk2N2F2VmxsZ19rVXVabUtPZUxOQno0QWRwVTRKUDEtNzI4aXNXTFBuaTBLMHNMR3BMQ0ZzbU04bDlBanVlR2g0OXl0TVE2NmhzV3NxUzdhWU1TZGRKWDdqZzl3MXY0MmNzaE5BdURlek9VMjNZcGpraThVOWo2M21vSnFkSjVMRV9RU2V4dldkSFFfLUZaVGJDeDRTMWVYdXdESDk2bjVtektjczhZX0ltTm5oT0xwZkpKOWRiMVZDUkY3WmJfdEZKNU9SQzJ3U1lLcWF3UllncENIMm5lZWc2VC1mdw?oc=5",
+    "fuente": "El HuffPost",
+    "fecha": "2026-12-07T05:49:27+00:00"
+   },
+   {
     "titulo": "Desánimo entre exdirigentes de Podemos: “Toca travesía por el desierto para la izquierda”",
     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNN09fdDdzSnBESVJlZkNSeGZleFAtOXBpa3AxdVUtdjlCSm4xRjh2dXZLVXViSE82Xzc3T2J0aG5wTGFQSXlsWnBpQVVhSWVnaDNwMGZqeW5hM0FmQmlBV3Z3emhYdDJXMHJ6RmxWaGozc3pmRURpMFhRMHliX1lIRHd4cnplYjVQc000MUExUVpVbWVmdVBkaVpUUUkyTXh5WDZ3NFRUdUtoT2xHSmdwRnduMHlYTDRuYWZFWnVCNzc1ek12WF83elk1RVFIajlmdTFQbnZ2dG5hMUtuNU0zMnJiRUhWRVc4QzRzWWFQTWl4eS16X2fSAfsBQVVfeXFMTldkZTk2emlQTEEycHdteWVFZGMySHZLc2prZmZwVnVsVmsyRDRUdnZsMTl0VmlMN0xrS1E0anpqaGpyYVJXbl8zSTFhSnBHN3MzMTZPSjFDWGxhUWMzNWdpX3JNUXVILVFoN3Y5SXR2bkdNYnNTeTN5YjZ5ZUh1WTVHNHNuV3NOZTdvUUtOdE1YdXpWVUtCWmhSSVdCZVIteUkzb1R5V0IxZG5raENrcjBFbE1mVmt2X3prWkc5dzNINml6SWhRNjJxZDNpWWcyVzVaWVhWbnNmdDNpNUU0cWJueFUtM3BXRy0xalVlMFVOSmk3anJHX2tiREE?oc=5",
     "fuente": "Confidencial Digital",
@@ -263,25 +269,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUFYMFJCelVzN2RiSE01bklYYlpTc2UzWG1nY0U1clpPLTNRNlFvbENaTW4xdWMtYXRxakVMdGtEWWVNNkhwRTdGbE1MNkNKQXR5NVRMQkdiTjlqalRTSVlyV2VmU3ROLVNnNG9zUFhXc2sybGVJbzhLclhXMTdCbUs2YURhemIxZzhoZmFqZGFpZnBRekZqX0FhQlRyUUJ0V3NUbXBFZWdWRDNUcHJrQ2g0YXA5cFFJ?oc=5",
     "fuente": "Proceso",
     "fecha": "2026-12-06T12:40:00+00:00"
-   },
-   {
-    "titulo": "Las lecciones y distancias del Frente Amplio tras la debacle de Podemos",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3I0ekRMOTZfTWlRcERzNC1MaVE2alQ0TmQzb3dSNlNPWjRfTHczVTkwcHIxVkZmRlJCNEtmMHJ0MlQyN0pWZ3VpWGEyR2VyazFiTWpmMS1WZHpTaGNvMjF1X0NhSF82dDVEMWZrVmtLMFR1bWQxMWZBMDdrOUVCMHBvdGo5RmF3WUF3M1liYVRHdnF6TUFSZnBxZkoyd0NMVE5RbGxDRm9ZSldmNlVrZDlaLVA0UdIB1wFBVV95cUxOQmFmWEdfcnlrclBwbE9NbWdFaWhHeTJxaEc4S0VCdTJ6T2Z6LXJNSW9YQXBGSXZQbEszNWQ3WGlCUEpGOWtEN3dSbGFHR3h1ZVFrMFVJYVpCZ21vOTRFNjRDODM3MnZoNmlMWDNVUU5OVXpxaE1MdWt2YlBSSk1qTUlraG42TU1aYWdsZWlGT1V3QmtQcVBrWmNJLXJ3Ymtsa2Vtb0twYkpWZ3lsVk5xWG1YeVpMYzdqVGtpcFQ2V2pFT2tFOWE5MGZVVWFDR1IzWTZLWXctdw?oc=5",
-    "fuente": "La Tercera",
-    "fecha": "2026-12-06T09:00:00+00:00"
    }
   ],
-  "SALF": [
-   {
-    "titulo": "Alvise Pérez se 'cuela' en el Congreso por los actos institucionales del Día de la Constitución",
-    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMGFVa29sZTVmOWxXRldEbVN5ZXdESXJESE5yel9GUWFuaFp1aUFVekhQLXpiX3M1ZkpDTnJSLTRtNjJaY1oxeUxubmtOSld6RlFQcGdzRUNjVThZeVpJRUIyVTVaX1J6RE0ybGJ3UDdHQkFjcUpOVUhKUEw3aXR1N0FROG5YYVlFcGVQRTdtY0J3eDE1d3JFcmZvMDFnUDdmUndXekRQSkFWazRMa25vZE5fei1mV2t5U0FsLXg1N01KcVl4X2tvejVqZXQyeGZVanBNUVpXUXg0bDBiQnVROEJsTFdLYmvSAecBQVVfeXFMUDBhVWtvbGU1ZjlsV0ZXRG1TeWV3RElyREhOcnpfRlFhbmhadWlBVXpIUC16Yl9zNWZKQ05yUi00bTYyWmNaMXlMbm5rTkpXekZRUHBnc0VDY1U4WXlaSUVCMlU1Wl9SekRNMmxid1A3R0JBY3FKTlVISlBMN2l0dTdBUThuWGFZRXBlUEU3bWNCd3gxNXdyRXJmbzAxZ1A3ZlJ3V3pEUEpBVms0TGtub2ROX3otZldreVNBbC14NTdNSnFZeF9rb3o1amV0MnhmVWpwTVFaV1F4NGwwYkJ1UThCbExXS2Jr?oc=5",
-    "fuente": "Vozpopuli",
-    "fecha": "2026-12-06T11:56:57+00:00"
-   }
-  ],
+  "SALF": [],
   "ERC": [
    {
-    "titulo": "ERC exige la retirada de la residencia literaria de 80.000 euros por un libro en español y pide que se reformule",
+    "titulo": "ERC exige la retirada de la residencia literaria de 80.000 euros por un libro en español y pide reformularla",
     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTU1VUkNIWkNuZlVkYS1WY0p1eFdNXzVDNXZXY1JSZnlaWlJIanVNa1NqU3BkM1o2QlhOaU1KQ25ucHE5bDNuZEVLX2liZi1VNTI4NXhkald2WmtXRXcwTTNVM2NqWFF3VUNoS2ZobHdYZF9hV1RYM3lHOHQycTFCNHVXZkl4Vm9vSTV0aGY0dkg1amZ2Zks2N3J4U0NmYWtPcmdmNWJ6bFVua0VZOVF1WDUwRkdhSUFCYWdKWm5FQXVpS19SZW1EWTBxRTZNTVVTOFJnS0lhTl9hNEtlV3JoSlM3QktHdUNYd0t3elg1YWJlZk5zYmJkeWFn?oc=5",
     "fuente": "Tot Barcelona",
     "fecha": "2026-12-07T10:57:49+00:00"
@@ -321,7 +314,7 @@
   "Junts": [
    {
     "titulo": "José Manuel Soto escucha lo que dice Puigdemont sobre Pedro Sánchez y dice lo que muchos piensan: «Pusieron a España de rodillas ante sus enemigos para seguir en el poder»",
-    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGxQQnhjdXFjWGozMktCLVNvbnRGOWNnYlFNdG9La2I5cXJMc3A1anM0SjRkNXZQRHFzanpFRHhYRVFtNE02MmozNUtFSVNMVXFidEtsZFc2X18tYnFWQUFBRkpXRWdYVms1Wld3c2tjeUdSODdnVDNBQjl0SUZUU2h1SkxYdUxtTkVtQ0N0OFROem9pcFNBZ21Fb3dTQ2ZMZkcyblhxRdIBrAFBVV95cUxNVXlRSE1ab1VRbEZaWUJiNTV5TWdPb2VUQ0hhQnI0LUpPbGZQNFQ5cGxwM2hDT3Axd09yVkEyRVJ5c1JMRFRpSEF3aElSeUxnajF4alBUcFZ0M29GQUhjSURsOHU3SHNiX1R6R0NGclp5Y1FuSHQ4RU10bWU0OE9fYUNwRXBES1FBUWlfSGlRby1wUnFiTFh5cmQzbkcxaWVnckRPS2RfellBU3pE?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGxQQnhjdXFjWGozMktCLVNvbnRGOWNnYlFNdG9La2I5cXJMc3A1anM0SjRkNXZQRHFzanpFRHhYRVFtNE02MmozNUtFSVNMVXFidEtsZFc2X18tYnFWQUFBRkpXRWdYVms1Wld3c2tjeUdSODdnVDNBQjl0SUZUU2h1SkxYdUxtTkVtQ0N0OFROem9pcFNBZ21Fb3dTQ2ZMZkcyblhxRQ?oc=5",
     "fuente": "ABC",
     "fecha": "2026-12-07T08:30:00+00:00"
    },
@@ -563,8 +556,8 @@
   "AA": [
    {
     "titulo": "PNV y Coalición Canaria y Adelante Andalucía, BNG y Compromís ultiman sus grupos en el Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1JhVTI1MlNoTVk0ZnNqOFhMZTNtenIwYmZfMnRPVUxvZnhIb2tUTjQ0MWhKR0gyaEhJSFZGRVdnOGxuLTRGbW04S1NTS0dra1NrTy1faXRLZ2hDR3VPUWxDUElwSnYxaWZINERBS1Rqa0o4bHNMMUNqdTliSlVCbFFRR2I3aTFDX0tDbkJoZlVZWlJ6alNTalJxQXRvT2R4V2tSNjhhV1BwQdIBrwFBVV95cUxOckxCWlFIbnFPRjdVZlVFT0pCQkMyeW1sM3h0R3BYdjJKdXFPdTFwOWVWYjIzcjJsY1g3WHh3OTR1SHREcGx4R2FVVW52QWRzYnJlX2dCbGRIdjdHRU42Y1NuS09sS1hVS3BpdGdMOC1kRl9iemRMdXRIZmdZaDRVelVYbjV0Zzk2M1VZaDJkRHJhZUdMNm13UGRrT2R3UDN1NUNsMEZ3T3RWdmJLYTcw?oc=5",
-    "fuente": "Diario de Noticias de Álava",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOC1XZlNmUHRSZlBnV05qWlBGR1U1SFdhbGJUQzRlTnRBUkVDNGJrdnVCX3hPT0djQkM3N1A3Z2N0cGF4SV8xWm9NX09SWFlKT3dvSHNlZkliVVFtVjdMMnRlUThRZnJKT1hGRTVFa2pDZ0NiZHpYZVVTYk1YTFhKVW9RY0tSR0hTa0dfX0JIbHhzaWdDWFZkQllOSnVqZ2hXWGRXRnlwYWl4enRB0gGyAUFVX3lxTE8xVDRoZGZjaXlaRk5iTk1jVHo5NGxTNjBIelJXMW9qYVZoRmNPN0VNcFMxTDlRbWV3Y3R4ZzNWU0FoSTJLMTJScU44NU5OdzBNLWlkZmwwMDAxQ0wyakVudUZfLTVwa2N5Mklfd1pGeEpJNlNSbWplTmNpZHJBcGtIbkdtak1vNlpmU2FyR0pNXzVrQVlhMGFITzZ6Q2JRMFdvNk1TaVBRXzdYMXdjdTVVT2c?oc=5",
+    "fuente": "Noticias de Navarra",
     "fecha": "2026-12-07T15:48:21+00:00"
    },
    {
@@ -781,12 +774,19 @@
  ],
  "polemicas": [
   {
-   "titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
-   "enlace": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-07T15:39:45+00:00",
+   "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-07T16:40:44+00:00",
    "partido": "Vox",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/feijoo-k55F-U40753678712J9C-1200x840@diario_abc.jpg"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb"
+  },
+  {
+   "titulo": "Vox anuncia que pedirá una comisión de investigación en las Cortes sobre el patrimonio de José Bono",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlllQVNrOHpwcFBGU25SR1V0cDFfX0VtWmhaMnVoci0wWXIxSXBHYkZ1eWNUUGRoYjBSdHdaSUIxRXRsMElVSG1TRng3RDFiS0VJdDYtU1M1QnZ1bmpNXzNIazJFenNyLTlfd1l2OFdNZFRVeFc5bG82ZkF0Y08xZGZ4N0V2aGU0VXAtbVMwRmNfSGNtQ3B4czlBSUdJTHVtVVh6ZkdFMkVHNkd5Y3Jj?oc=5",
+   "fuente": "La Voz de Tomelloso",
+   "fecha": "2026-12-07T14:24:43+00:00",
+   "partido": "Vox"
   },
   {
    "titulo": "PP y Vox impulsarán una comisión de investigación sobre posibles irregularidades en material censal y electoral",
@@ -794,20 +794,6 @@
    "fuente": "España Exterior",
    "fecha": "2026-12-07T12:48:44+00:00",
    "partido": "Vox"
-  },
-  {
-   "titulo": "Vox C-LM pedirá en las Cortes una comisión de investigación para esclarecer el origen del patrimonio de Bono",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX3RLdlk1XzBQRVJmVnJ6SnFnVjRhdkpDWFVrNExRdWVUMlp1dnFEaWhHNmZ4WkxUdDFvYXdfdGVvSFRNUjJLN2xFVHhVdTA0Z3JuOXYzODdaSGJRSE9tdmxsUlJLU2NFZlc0Y1NIMldlUXNlQlkzT3BadW9PSGV6MjU0VVdPTHRnNFRnQnZ5dzZyNjR6S1hqdUFMVm9HTkZ0dTY3dzlrLXlYdzhPRGhfQkVmNTRtcUNETGlQM2ZzU3EzR0dTVFdkQW92bHlNSzFKSG5EdWVJcEJrY2xpUHVpOWRQYmpEc0RyYmIwWFBB0gHzAUFVX3lxTFAtcXVaeWtybnZpak1mR01YbUlaUmt6c3ZnbzJ5WWJsNWREM0NQTjFQVnQ1LTNhR1Nrc3U1TFRnUUxpbEN0b1Q4b1J4LUdxb3FvcGQ3T09qT0NOcGxmZFQxUVZkdTg3Rm00MmZSMmV3NzJlalA2ZUVyeGRqbm9pcG1rU25LQXNpaTRPMkN6R2cxTXh5NDNaMW8yT2dsR3RBQm5xdy00YTVrQ1k1RFpNZU9DTGJwTlhwYlhWM1ltZzR6ZVcwd2lXdTJNMzQwS2tjdWI2NzFzYXBpX0I1a2h3cl9GblB6OWR4dDFjcHpuRXd5eEVWRQ?oc=5",
-   "fuente": "Lanza Digital",
-   "fecha": "2026-12-07T12:45:10+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "El PSOE califica de «gravedad enorme» la comisión de investigación de PP y Vox sobre el sistema electoral",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUzZaZFhGblMyeDFUM0k2LWRuNTBZVC10NHl5QWg3VkplUjc0NFhSTmFVOEtfVEhQZW9ZM2pDVW9VLTMzSDBwWW1sQ1JPYm55WUk5c01WbUNpR2VhSjhqU0ZMZ3hCZ3pIelVhRVdwWWFuTGlLY3pPaTJCclB0amp0RlBjaUJQck1tdDdEWHdlR0U1WUxPNFBBb1JrN1BGOGZad05LWm90ajRTSkRldmxydnozMUVOendjbjZzbzVaLWNsQmRPeENpbEZxeVpmQV9ma3ZWUQ?oc=5",
-   "fuente": "21Noticias",
-   "fecha": "2026-12-07T12:29:08+00:00",
-   "partido": "PP"
   },
   {
    "titulo": "PSOE de Ourense pide a la Valedora abrir una investigación contra Jácome por posible \"violencia política\" contra mujeres",
@@ -845,10 +831,10 @@
    "partido": "PP"
   },
   {
-   "titulo": "El PSOE nombra los miembros de su dirección provisional tras la dimisión de Pedro Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcF9ocTJ0dk94YUI0WGQ5ZmZKdFVYUzluQXR4M1FweGphU2o1UnVxZlJucERGVm5XdEx5eDI5VUhoTWpqSVJTQzNuRk4yU1FrOTU0Nm5zb2tBd3dtTzFCeHFVcWJkaEZkVTh5T19Nb2xMbW5RRk1fTDI2UDNRRGhvSGpLdjNLa3NJZVVEMkhON2xHdVBiOER1VTRPY2pEZnpEc3dpVEcyR0pVUV9tVU83RFFEQkl6eW92MFB5QUZDSDJhVkE?oc=5",
-   "fuente": "El Nacional",
-   "fecha": "2026-12-05T18:28:40+00:00",
+   "titulo": "El PSOE reestructura su dirección tras la dimisión de Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNU1rcTZ1YXlNZGZRTG1RMEJxbkZfQ0lYT3RhS3d4bnMxenpISnpZSmduQUtsdjZxcy1ESzZqVl9lOHhYZmdZZEQ3VGxSNlVYNWdaeFRQV1hrMXVIb1pCNm5WbjJEbFBpdXpHY1BObmF5aXM3WHhrUXMyMnlVa2hqVkJWcXowZ1RCaTBmWlBGTHdRYmhlR3gzblp5OGR0bEMz?oc=5",
+   "fuente": "Diario Versión Final",
+   "fecha": "2026-12-05T22:53:07+00:00",
    "partido": "PSOE"
   },
   {
@@ -857,13 +843,6 @@
    "fuente": "lavozdelsur.es",
    "fecha": "2026-12-05T08:43:43+00:00",
    "partido": "PP"
-  },
-  {
-   "titulo": "Gabriel Rufián (ERC), sobre la dimisión de Pedro Sánchez: \"Ha sido un animal político señalado hasta lo insoportable; la política le echará de menos\"",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLU5uQnNTVVYtNU9lNDBiX0hUYTk3QVdHb2pUUW1VUHlhTHJ1cVhGVkEzRXJ3NTBGZFVIWVlpaXlYUXpmZmZ0TWFKaXN6ZTUxLXpBMHJTT0w1XzZ0cGVoc3FObDBPSWlvMXRRVFB0X1JMeVd5ZmxSZm82YVNBOGhlQnVFTFhLXy1MdmQ5RTRjaWtQcThoOGthZ0MzbHJmUlpQbVB0YWJ6QUhvdTA1NkJnYjZ0eFpjM2o4UE9yYnVkZFE?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-30T16:15:00+00:00",
-   "partido": "ERC"
   }
  ],
  "medios": [
