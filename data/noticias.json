@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-07T17:01:52+00:00",
+ "actualizado": "2026-12-07T18:01:39+00:00",
  "generales": [
+  {
+   "titulo": "El PSC es el gran beneficiado por el voto CERA en Barcelona pero no cambia el reparto de escaños",
+   "enlace": "https://www.abc.es/espana/cataluna/psc-gran-beneficiado-voto-cera-barcelona-cambia-20261207183716-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-07T18:37:16+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/image-RcchyOgcdq4Cczmgjg1CUvL-1200x840@diario_abc.png"
+  },
   {
    "titulo": "Última hora en directo de la actualidad política en España | Pedraz imputará al PSOE como persona jurídica",
    "enlace": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-pedraz-imputara-psoe-como-persona-juridica-21355585",
@@ -21,13 +28,6 @@
    "fuente": "El País",
    "fecha": "2026-12-07T16:40:44+00:00",
    "imagen": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb"
-  },
-  {
-   "titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
-   "enlace": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-07T16:39:45+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/feijoo-k55F-U40753678712J9C-1200x840@diario_abc.jpg"
   },
   {
    "titulo": "El PSOE defiende la seguridad del sistema electoral tras las críticas a los resultados en Melilla y pide al PP y Vox estar \"a la altura\"",
@@ -51,11 +51,11 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207130251_120.jpg"
   },
   {
-   "titulo": "El PP exige al Gobierno en funciones frenar gastos, no aprobar indultos y los detalles de las cuentas de 2027",
-   "enlace": "https://www.eldiario.es/politica/pp-exige-gobierno-funciones-frenar-gastos-no-aprobar-nombramientos-indultos-detalles-cuentas-2027_1_13720711.html",
+   "titulo": "PP y Vox impugnarán el resultado en Melilla y crearán una comisión de investigación electoral",
+   "enlace": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
    "fuente": "elDiario.es",
-   "fecha": "2026-12-07T09:41:33+00:00",
-   "imagen": "https://static.eldiario.es/clip/d984b518-e553-4b72-a955-859427f3efd0_16-9-discover-aspect-ratio_default_0_x2982y1889.jpg"
+   "fecha": "2026-12-07T09:57:45+00:00",
+   "imagen": "https://static.eldiario.es/clip/dfc01b73-d8f8-4967-97f9-c726dba9f438_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
    "titulo": "Ayuso se reúne este lunes en Londres con la líder de los 'tories', Kemi Badenoch",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "PP y Vox piden posponer el voto en la Eurocámara sobre el encaje post Brexit de Gibraltar",
+    "enlace": "https://www.elmundo.es/espana/2026/12/07/6b16f3ab21efa096098b4592.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-07T18:58:22+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966662577425.jpg"
+   },
+   {
     "titulo": "Pilar Velasco califica de \"insólitas\" las exigencias de Feijóo: \"Es como si Zapatero le hubiera dicho a Aznar ' no nos meterá usted en otra guerra ilegal\"",
     "enlace": "https://www.lasexta.com/noticias/nacional/pilar-velasco-califica-insolitas-exigencias-feijoo-como-zapatero-hubiera-dicho-aznar-nos-metera-usted-otra-guerra-ilegal_202612076b16e4551a01822aa0b89a9b.html",
     "fuente": "laSexta",
     "fecha": "2026-12-07T17:52:37+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/07/4CA18421-B647-4EB6-905F-3DC216704C02/pilar-velasco-califica-insolitas-exigencias-feijoo-como-zapatero-hubiera-dicho-aznar-nos-metera-usted-otra-guerra-ilegal_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
-    "enlace": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-07T16:39:45+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/feijoo-k55F-U40753678712J9C-1200x840@diario_abc.jpg"
    },
    {
     "titulo": "El PSOE defiende la seguridad del sistema electoral tras las críticas a los resultados en Melilla y pide al PP y Vox estar \"a la altura\"",
@@ -116,11 +116,23 @@
   ],
   "PSOE": [
    {
-    "titulo": "Última hora en directo de la actualidad política en España | Pedraz imputará al PSOE como persona jurídica",
-    "enlace": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-pedraz-imputara-psoe-como-persona-juridica-21355585",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-07T17:20:17+01:00",
-    "imagen": "https://okdiario.com/img/2026/09/09/propuesta-directo-espana-gif-interior-2.gif"
+    "titulo": "Abel Caballero, señalado por montar un «chiringuito a la medida del PSOE» con la Empresa Municipal de Vivienda",
+    "enlace": "https://www.eldebate.com/espana/galicia/20261207/abel-caballero-senalado-montar-chiringuito-medida-psoe-empresa-municipal-vivienda_489406.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-07T18:07:33+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b071e98784fb.r_d.652-529-0.jpeg"
+   },
+   {
+    "titulo": "Lara Méndez avanza que la gestora del PSOE ejercerá \"una oposición firme\" y augura un adelanto electoral en Galicia",
+    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbHhPcXU3Z3h4S0poX1VxQm9NcVUtNFRCUTdfOXhOZkhfeU9iLUtSeGQ4ek5SdHdYWjQxVkVmUElWVU55NmRaYmQ0bHZza0w3cEVjeDBFdFB6clRsbFd5T2s4aXkxMnROYVRWT29yMm5VeTh6R3hLSlBGbzZPTGNINjR4Yk1ua21qa2xmVXVDd2JuNUVIOHFHRTVicGdIQnFzUk85dkY0cHNGdzloYUliamhyMEF1TXlqR3F0N0xCVXJNZm1pc3RDOExxZmFIN2IxY2ZUVXltQmU2SXhCbEZrNW5lQ1liZjVUZ0h30gHwAUFVX3lxTE5vRmozcFk5eVNZdUl0aGExcmdRbUNET2NpMGxNRmV2dnRVa0pSekhaZVlJVjdiNXVSTXRkbE1RZlhBdFRFbFY4SWFhc3ZQSXkxY1dvajVKbzZheVc1YUtsU3pubXJ2ekdIaldiVUxoSFNfaGdTcER4TVBpZV9lenlRT0pwRmxjRmFPZGxPOTdfNWpUVUxIVFZuUDhQbHBncXRYSXlLdi1tOTBhNGhadDRBNFp6Mk5hLVI5YXpDZ2VvdzRYRTVndndzd2ZFYnJDX3BmWkVfSWlaNWtLUmRCd2loanhhWWZVZEwwamJrMFl2UQ?oc=5",
+    "fuente": "El Progreso de Lugo",
+    "fecha": "2026-12-07T17:39:41+00:00"
+   },
+   {
+    "titulo": "El PSOE defiende la seguridad del sistema electoral y partidos de Melilla acusan al PP y a Vox de racismo",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQXUxbVNOLVhRajlfVTNlajNmLU15UTRrdS01Sm5lZk8wdGE4T0FNNGl4TDZoRURjNUtpcHYtUjdYczVKcldfdEVqV0hjWW5zM1BxVlZreTVDWS1ZLXRTWUU2NFdxcTRxT1JqdFg5M0FDTy1EWVdYcWFic29VMnlEQVJVQTlhamt4YzA5Qm5SeGlBVWNXMHRKdWN4Ql9sYnY1MW9ocnZtRC1oVURlTUVGMXlMaG9LVHZJSWtadE5oaUZUZnVreEtadkVhRDEzMTR1TVE?oc=5",
+    "fuente": "El Nacional.cat",
+    "fecha": "2026-12-07T17:32:38+00:00"
    },
    {
     "titulo": "El PSOE defiende la seguridad del sistema electoral tras las críticas a los resultados en Melilla y pide al PP y Vox estar \"a la altura\"",
@@ -140,21 +152,28 @@
     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWJ2RkQ4c1FaRXI3cnRkd0dYeGE3MUxWUnB0cVFaNlVjRTZsbHktNkpBekkwTDJoSFA3NVJDYUJLbXZTRzJhNUdRMWhTVDFocG5sV3F3VXFrTEdDTjNEa2t4cFpoTXItWVVxNGhFV29RcE5YY29FVF9IR2laSzQyYTJaeHZMYVE0ajQ0Z2Y5ZWs2bzlZWnBCN3IzQWxUOXB0WG5tTXVPa1lTTkpvN05QOHlyUlI1QmhiblF1clc5azVhbWQ2bk01ZEpjZi14OXJDa2FBb1ExQ3BkMkRsUkhn0gHkAUFVX3lxTFBLMWIxN09FMU81VUJpVUNadTZlQ1RtWnZQVl9DMFJPQkl4QzFhQURVYzFUaG1DRWdxRURkQk5PYk1zZS1PcG9aYWs2T0Y4aEpoN3Vkb0xTbE1XZnZIeERlUHJBM29HMjZ4a1ZpUWljY0pQTXJpRmxJcGxud3BuUktiLVdVWE9SSndYNGUxc054RDBJTEEwTmFzVF9uUnhFMG9OOVBGdGhyTERXaF9RVUNiMjRRNlpJbUNWcExidHJtdlB1TU9LR2pJN1pqTWFGdFJqcWtQWHpTTk0wUEp1MVAzUURsSw?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-07T15:04:08+00:00"
-   },
-   {
-    "titulo": "El PSOE defiende la seguridad del sistema electoral y pide al PP estar \"a la altura\"",
-    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFZJSlIwdEpYT3N0X2ZQNmJnM2lSckN1UkttSWhKZVR3bGZQNnZ5dEhoMm5nRUJyRllpOHhxd2V6TnRtcHJrVXBOM2hFcFNxRlRCVmVMVXRyRE1LM0ZpM0ZrT1lkQVZ1SXZRU3VteWNESEZBeUt5N0FBUmRHbnBWT1lINHZEbkFSdVZGOS13YmVaNGI4QzlnWmwyVE56NnVRS3lyWGZkVDJicFlkNnBsWEN2dTZUd2NRSmZUc2N0V2FmVTVIREHSAcsBQVVfeXFMUHpQVmpSdHVzajBTV3IzdWhUeGYwMndJREE3bU9GeWdySFIzUnBrbUlrWFRuZkVBOU03YnBLVGZWWktNeW95STYtOW1BV3k4WVREUEpHMTJGZnBSdnE4VXRmUzMtX3NGTHlDZVd2Y1V1aTZhVUJqa2JKUWpDcHdDTzZyby03SEY0ZTBMN1ctOTIwcFBJOUlLWEpFYVd0eEtHNTJxX3VRdmN3VDF1NkZJRlg5VFFISUZKQjN3eG40Qnp0TmFkZzJQQ1dJcDA?oc=5",
-    "fuente": "Heraldo de Aragón",
-    "fecha": "2026-12-07T14:56:54+00:00"
-   },
-   {
-    "titulo": "Afra Blanco, sobre la sucesión de Pedro Sánchez en el PSOE: \"Creo que es complicado que se realice antes de las elecciones autonómicas\"",
-    "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMDlYU3d1MWlwM2IxNFpnY3FLeUFPdkI5YXZ0M0Y0TnpYdzAwaXpvdngwMEJOS2p0cHlWM21WdVZkTTNMbnZORTQtWFA0SVJqcHlDZ3JQbGxDaDlaeWQ5bHZBUVcwOU94Z19aN0FMTXR0aW85QVdjVHBQdVhPRGgzZGcwTzBZa1dNYl8wcXlmTThiaV9PV1lDSnlOVzg2MWItcTZrTjF1YWEwYk53ZFl3TGptUzZLRmlsSUhYa2lSbW5KVFpfVVpIOWk0N1JwX1p4MFhzdDV0WUFVMDdHMkdYemxkakZleWdCalVuaU4yb3hJN2wxRDZoNVNsVm4zUVdHdjdFY09vcmxSaUEtb244R1VGQdIBkwJBVV95cUxNMDlYU3d1MWlwM2IxNFpnY3FLeUFPdkI5YXZ0M0Y0TnpYdzAwaXpvdngwMEJOS2p0cHlWM21WdVZkTTNMbnZORTQtWFA0SVJqcHlDZ3JQbGxDaDlaeWQ5bHZBUVcwOU94Z19aN0FMTXR0aW85QVdjVHBQdVhPRGgzZGcwTzBZa1dNYl8wcXlmTThiaV9PV1lDSnlOVzg2MWItcTZrTjF1YWEwYk53ZFl3TGptUzZLRmlsSUhYa2lSbW5KVFpfVVpIOWk0N1JwX1p4MFhzdDV0WUFVMDdHMkdYemxkakZleWdCalVuaU4yb3hJN2wxRDZoNVNsVm4zUVdHdjdFY09vcmxSaUEtb244R1VGQQ?oc=5",
-    "fuente": "LaSexta",
-    "fecha": "2026-12-07T14:54:31+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "PP y Vox piden posponer el voto en la Eurocámara sobre el encaje post Brexit de Gibraltar",
+    "enlace": "https://www.elmundo.es/espana/2026/12/07/6b16f3ab21efa096098b4592.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-07T18:58:22+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966662577425.jpg"
+   },
+   {
+    "titulo": "El PSOE defiende la seguridad del sistema electoral y partidos de Melilla acusan al PP y a Vox de racismo",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQXUxbVNOLVhRajlfVTNlajNmLU15UTRrdS01Sm5lZk8wdGE4T0FNNGl4TDZoRURjNUtpcHYtUjdYczVKcldfdEVqV0hjWW5zM1BxVlZreTVDWS1ZLXRTWUU2NFdxcTRxT1JqdFg5M0FDTy1EWVdYcWFic29VMnlEQVJVQTlhamt4YzA5Qm5SeGlBVWNXMHRKdWN4Ql9sYnY1MW9ocnZtRC1oVURlTUVGMXlMaG9LVHZJSWtadE5oaUZUZnVreEtadkVhRDEzMTR1TVE?oc=5",
+    "fuente": "El Nacional.cat",
+    "fecha": "2026-12-07T17:32:38+00:00"
+   },
+   {
+    "titulo": "PP y Vox sellan su primer pacto: impugnar las elecciones en Melilla y crear una comisión sobre el voto exterior",
+    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd1pSdnVuZDhjcl9XYkRKeTZXNWlJV0JZb2pUb2NNR3BLRzMtTlNqVXNKWERfQkFGMXQzclZGclRxYUZDeGpOUjZSaGJKYnN3TGRCYTFaZDdPZVNMOUNiT1BjZkxoUlFwNjFaV1BuSjVNOGFFd2JLNHNBREtBZlJXUGR3REpRUE12WXV5dzV0ei1LTE5DYV9xdVFxZ1Fpc2M3YVpwVWprMDdvNFREREpaLW1fMEhjZjNWTDkwVG00SHNHZkoxaXVaUFdWcnZlY2hKSjh5QmhUdkFkWW5fYjRJdkpMb09wMExEQWtV0gGGAkFVX3lxTE1TbmN6UkNzbXR4eE1WM0diOTI5WkNtWm1YYjRHaEtrTmFyMHY5bHRvSzQxV09ZR1B0NFRiWHRvUmlSUFNDelNxVGFhdXJfVlNiSjlaeEt4SlJZeTNIdkxLRjdtREZVSVdwZXExcGlFblIwSFFidGM1TEFmOXZYMUtMdEZlZ3pkZ29DQmVzM3JsRDJVRzZEelNvTDA1d1FoYU5KNm9RWGxHMmY2eGk3M19XTF9NRmpHbVJHd2VMX2c4ckM0QTQ4QlRFZTdINFh0OU13ajBoQzFTekphbkUyZFdFbWZrNVJLUkFqNUNMTVY4QWhFNXBUZ0RhNFd1SHBhTkotc3ZIYXc?oc=5",
+    "fuente": "El Cronista",
+    "fecha": "2026-12-07T16:56:43+00:00"
+   },
    {
     "titulo": "PP y Vox tienen dos semanas para un primer pacto y evitar que la izquierda retenga el control de la Mesa del Congreso",
     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSmJrMlM1S3hPUUFCODdFdU8zVkVTeVFsd2wyeHIwTDN0ajJEZHJPT25zV3EzaVo1STNXUkIyS3NSR0NLeWFRb3NIRFRRVWZ1LUxZbFItX1ZLNThDeFhTbnVpSlY0Ym1tRlpPQXJsSDFseGVyQjUzdFJST1pXU29OZm51Nk9xT1BvMWVPbEdaZGRGR0HSAZMBQVVfeXFMTmNaTG94TXVuUmg1UGl0ajNUaXdoNTFFV0tKZFR3VWNiZ21IR0Z0bkZ6ZWwxVnhFTkVHSDFDMHptWFBMSjdJNFZWOGJVbjRfUHpFSjMxb2lacHNBRjVrbTVrVk1pVDZ4RHByNmoxSDlzRzVFX0MwMUQ0aHRfWDZBVFZwcVZMYnlZNlpGcmVKVkdVTVVN?oc=5",
@@ -174,25 +193,6 @@
     "fuente": "EL PAÍS",
     "fecha": "2026-12-07T16:40:44+00:00",
     "imagen": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb"
-   },
-   {
-    "titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
-    "enlace": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-07T16:39:45+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/feijoo-k55F-U40753678712J9C-1200x840@diario_abc.jpg"
-   },
-   {
-    "titulo": "CPM señala que PP y Vox fomentan polarización y actitudes racistas en Melilla por dudas sobre el 29N",
-    "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQm9NNUlzRklTUlV1TXl6NXF1VkJLYkxoWE1kRkdYWjYtSmxrLUs2WFFmbzFaSzZEdHVrQlJ2WURLWVREOExHY2NKdFIwamFyNlMtaVZvQ3FaSTY3aUZBVjk5cE9CdzkwUzFKVHBNUVVJd1lvbklaV3hxUnhETGRmSE5MdGRKUkxXOW8wRlk0RDRKcUJxX2dOYXFpLVprWFRlb1V3WXhVcVhfbjJqYmU1a1ZkRFJkQXdXY0ttSGxUbFVvXzMtVjRtbUVuSzhJbHl2SE1Qb1dITk9qWnhrUVEydGZ4ZUZ0VjJMZ3pwOEMtWkUwQdIB9wFBVV95cUxPNHB1c29nYkpfWmw3TVRTUEw1OGtsRDJydG1VSXFhbE5jUmZmRTAwbWlCYkp5UFF0N1ZxamVWNkRMWDI3Q2NDQUdHcUZ1UkR2UVBtNXdlazVfLVNSZExEVW9ZS1diUTYxUFRsZTU0MkNsSnBWZXd6dXc4eU1JOUtMTS1rQXdaV0M4MWdwdGRmMEcyZzJuMUptY052MHZZVmQxdWpTN2U5ZnctSWQ0TjlvQkZGdGF2bzJFWkljc3hDZUFRekJHQ3VESHVKa0hCVVZ5SjJVVUUxVFdkMURMVk9XQWFTbHluRHpsRWZkR2Z5QkdOSFlJeUFn?oc=5",
-    "fuente": "Diario en Positivo",
-    "fecha": "2026-12-07T16:21:30+00:00"
-   },
-   {
-    "titulo": "CPM acusa al PP y Vox de \"alimentar la polarización y actitudes racistas\" en Melilla por cuestionar resultados del 29N",
-    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZFVRb3JoNUlnM1QzZG5BbllWa1dTRFo5THNiRG8wRll6bS1ZMzVPUmtzeUZfbGFqY0h0eHNhWnZENjhnbzN1UHc4cEgwekswRWpsYWpDVTJyc2JOYzBsMjZVSjZTbzFzYXBxSHFrVFF2RDZsR3RZQmtvMi1pakxCenpXdUxsWmp5QjBoZy0xX1ozek42V09NSC1WeU1hM3hocHd3QlRZMUtMM2w3dlBtb0F2cU1oX2xKc1ZybzNQT2RlZUhSUGhlT0hIMnNvQ0RMcGNUbHpocTFuaGhSZWhrTWJzRlBkRF91MkxtMXB3?oc=5",
-    "fuente": "PressDigital",
-    "fecha": "2026-12-07T15:56:00+00:00"
    }
   ],
   "Sumar": [
@@ -470,8 +470,8 @@
   "CCa": [
    {
     "titulo": "PNV y Coalición Canaria y Adelante Andalucía, BNG y Compromís ultiman sus grupos en el Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1JhVTI1MlNoTVk0ZnNqOFhMZTNtenIwYmZfMnRPVUxvZnhIb2tUTjQ0MWhKR0gyaEhJSFZGRVdnOGxuLTRGbW04S1NTS0dra1NrTy1faXRLZ2hDR3VPUWxDUElwSnYxaWZINERBS1Rqa0o4bHNMMUNqdTliSlVCbFFRR2I3aTFDX0tDbkJoZlVZWlJ6alNTalJxQXRvT2R4V2tSNjhhV1BwQdIBrwFBVV95cUxOckxCWlFIbnFPRjdVZlVFT0pCQkMyeW1sM3h0R3BYdjJKdXFPdTFwOWVWYjIzcjJsY1g3WHh3OTR1SHREcGx4R2FVVW52QWRzYnJlX2dCbGRIdjdHRU42Y1NuS09sS1hVS3BpdGdMOC1kRl9iemRMdXRIZmdZaDRVelVYbjV0Zzk2M1VZaDJkRHJhZUdMNm13UGRrT2R3UDN1NUNsMEZ3T3RWdmJLYTcw?oc=5",
-    "fuente": "Diario de Noticias de Álava",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOC1XZlNmUHRSZlBnV05qWlBGR1U1SFdhbGJUQzRlTnRBUkVDNGJrdnVCX3hPT0djQkM3N1A3Z2N0cGF4SV8xWm9NX09SWFlKT3dvSHNlZkliVVFtVjdMMnRlUThRZnJKT1hGRTVFa2pDZ0NiZHpYZVVTYk1YTFhKVW9RY0tSR0hTa0dfX0JIbHhzaWdDWFZkQllOSnVqZ2hXWGRXRnlwYWl4enRB0gGyAUFVX3lxTE8xVDRoZGZjaXlaRk5iTk1jVHo5NGxTNjBIelJXMW9qYVZoRmNPN0VNcFMxTDlRbWV3Y3R4ZzNWU0FoSTJLMTJScU44NU5OdzBNLWlkZmwwMDAxQ0wyakVudUZfLTVwa2N5Mklfd1pGeEpJNlNSbWplTmNpZHJBcGtIbkdtak1vNlpmU2FyR0pNXzVrQVlhMGFITzZ6Q2JRMFdvNk1TaVBRXzdYMXdjdTVVT2c?oc=5",
+    "fuente": "Noticias de Navarra",
     "fecha": "2026-12-07T15:48:21+00:00"
    },
    {
@@ -625,6 +625,12 @@
     "fecha": "2026-12-01T09:49:04+00:00"
    },
    {
+    "titulo": "¿«Este vídeo muestra la reacción de Yolanda Díaz a la dimisión de Pedro Sánchez»?",
+    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUJSWEEyOHlnU0tDbGZUZ0dZaTU5WktBWXlvVGRBU1o3STloNl96aTZmS0ZsenVEbDYwbGJvdkoxdENoQXdEeG1zbzhnUkpsa3dFdzdZdFZFQlVWdDNDa1U5VVpoZlpRaVI5dmllXzR4YkJGdVZ6X243VkJWeVdmeFB6emZicjMtWDlRUE9IUjNmUTQ5N2o4Y3MwdFVHTXhhVmZMTjRIRGJuR245U1RlLQ?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-01T09:28:24+00:00"
+   },
+   {
     "titulo": "Este vídeo no muestra la reacción de Yolanda Díaz a la dimisión de Pedro Sánchez",
     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtSHFmZHRDNXpHRzBpeDAtT2x6cUtaUVBFS1l4UmRHUVdkeTB6SzJ0am9idGlBd2R3M3A1cGZIRlZERndESEdiaDdaV2lHdkdEcGVrM1hDM0JxX3VVYzJsVk5laEV1eDJpOV8tSVRjSmFZVUoyWHlrUHgtVQ?oc=5",
     "fuente": "Newtral",
@@ -730,6 +736,12 @@
    "fecha": "2026-12-07T13:03:38+00:00"
   },
   {
+   "titulo": "Cuidado con este vídeo en el que Sarah Santaolalla “insulta” a Ayuso: el fragmento está sacado de contexto",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb205cUMyNFhHMC1VazhYMTFnU2JhTFVyMldjWnRodWNNWVlFbjBreHVZUldFejZmZDA1ZEVzbjB2OHBFd0tPY0NqbXlnMEhRcy15ZGFfWXNCS1FjZWZ2Y1JvTS1XOTRTLWNnTGk1YzJfazBXT2h4bHE0SG52aXZXcF9kMmR3b091aXU4M3BTZ2RFNkhpaEJjV1AzVGJEaDdXdkxtczNveGtIS0FHN1VUSVQ5S1dnaU0wS3lGd3JwVnpILW15YkxwaTg4LVdLM29jUXc?oc=5",
+   "fuente": "Newtral",
+   "fecha": "2026-12-07T07:43:35+00:00"
+  },
+  {
    "titulo": "Más de 38.500 euros mensuales: así se reparten las subvenciones a los grupos parlamentarios en el Congreso",
    "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR05lLVJWXzZoMDFYNGFtZXdDcVlCZ04xR3c5OWVlU0RiYThIZDNmWl9YV296eVRTSG92NmpEQUFENEpRMnhqZmFYLWFNaldJUWllUmFHTU5tSkJlS2pxNUpmaVl3MER4SXNuSXZ3OWhmYWphR2dfT2tDREttb1YwLVZHOEI1U0s5TVZITTQzVQ?oc=5",
    "fuente": "Newtral",
@@ -764,12 +776,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONGhnZ0RuNl9SVzJoS2ZoRjI0a2V1M3AxOUwwa1BlbTVNMDFZbjR6cGh3YlB2RnRRWnJpN0JlSVNCYnRYMEs1TC1XMFlrSy1JMmpCVXBGbVF4Vmk0T3hRaUtYTnJ5OFdoOFpFa2t0NUVod1BiN3psRGE1MEs3UFByX3dKdnJUUW1sdjg5SDdYeklnOW9xdHlPRkE5c05CR0dTWTdDckFMSVhCSzB1dzZ0YWJjMDNocGljXzVSUlpNV3lCQkNVZ0F0X1pOamJ0TE1ZSXNaSWhXNUJ4LXEwSWE0?oc=5",
    "fuente": "Maldita.es",
    "fecha": "2026-12-05T06:38:07+00:00"
-  },
-  {
-   "titulo": "Quién puede formar un grupo parlamentario propio en el Congreso y qué implica para los partidos tener uno",
-   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDdpWkhMWHFsNHFTUVlZMUR6QWNPY0ZMQnNIaDZLVC1QZTZWd21GRUlnQ2s0Q3FNZ2tDUjZkTTZVN3A1Y2EzWk1fWWhuSjYtaWU0czlLWEdXdk4yaE9NWW9CcHY3YWUyQXM4dGszTWRkZU9Za3hhTlFJS0RYaVo5TEY1a2Nrc0IyYWc?oc=5",
-   "fuente": "Newtral",
-   "fecha": "2026-12-05T06:02:20+00:00"
   }
  ],
  "polemicas": [
@@ -796,17 +802,17 @@
    "partido": "Vox"
   },
   {
+   "titulo": "Tomás Gómez, exsecretario del PSOE en Madrid: «La intención de Pedro Sánchez no era la dimisión. El entorno más cercano, los más sanchistas, le han empujado a hacerlo»",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1R4NDZCcTl1aTM0ZlZBNDVndVNIVzFTN25VdUt5ZEY4ZWdIX2g2NGFqZVk2UFdMMGkzdGZnaUoxQTZMcnNFcEp4NFVtNzJlb0FiVWNhT3JENVltTFo4bTZDSzRZSEJKTUhPM0lGTUtNUmkxcjhpcXFPYWlGSEhkRzJZUjgySFFsNjkwckFNQWxlMjRVQWlWSUhwQUdtVGc4N09ZRjAwQ2x6OXAzYkZWVFdvbFlySGp3VjJF0gHAAUFVX3lxTFBFZkVoZHhyMldxZ215WlM3V2xfUTRrTnQ4ZFA3c0pTa2FWekVoMXZIVjRwSGdLM0NnX1I3LWxHMm55c1d1bjJZRU91dE55WGZ1d25GY2pSZjhaUmt5bjdaTW9PWWRlSnB3eE1mQ1E5aW1IYjVjdURZZjdKYTdiMjVyNDlBdlJBRXRRbm42YzVYN2o4WTNtSHVuaU85RXB4MlJHamgyR3N2WGtlYUY4cjVOVEFGZXZaQ084Sl9QN1VWWg?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-07T11:40:35+00:00",
+   "partido": "PSOE"
+  },
+  {
    "titulo": "PSOE de Ourense pide a la Valedora abrir una investigación contra Jácome por posible \"violencia política\" contra mujeres",
    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNem9oNzdYRi04WkRMTTVHMGYySElWYXRPWk9YVkNHb3hyWkRaOXQyS0w2aXZMRmVMS0J5VlpFcmdhWF85T3dNelFSUlAwQXRVZjN2U0ZremhvUW5uTWUtZEY1NktFVlhvaTladG1WTDN2dnVxZ2pybWpkSkZidkx3TUpCY0FPU0JFc21IMkM5aUNzbGdXOFoxTFFRVjJZUmFEcVBub0pzSTRBb1NwUE5QaTYzY0dkX1l0ZGlLTFBGck05Y1Zycjh0X3pjd25hZkY1TUwwZEJXMmIyRnVYMEZ3WjFhN1NIT3pYei1GYXl6bnJ0QlNYQUR5cQ?oc=5",
    "fuente": "Europa Press",
    "fecha": "2026-12-06T20:22:13+00:00",
-   "partido": "PSOE"
-  },
-  {
-   "titulo": "Tomás Gómez, exsecretario del PSOE en Madrid: «La intención de Pedro Sánchez no era la dimisión. El entorno más cercano, los más sanchistas, le han empujado a hacerlo»",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1R4NDZCcTl1aTM0ZlZBNDVndVNIVzFTN25VdUt5ZEY4ZWdIX2g2NGFqZVk2UFdMMGkzdGZnaUoxQTZMcnNFcEp4NFVtNzJlb0FiVWNhT3JENVltTFo4bTZDSzRZSEJKTUhPM0lGTUtNUmkxcjhpcXFPYWlGSEhkRzJZUjgySFFsNjkwckFNQWxlMjRVQWlWSUhwQUdtVGc4N09ZRjAwQ2x6OXAzYkZWVFdvbFlySGp3VjJF0gHAAUFVX3lxTFBFZkVoZHhyMldxZ215WlM3V2xfUTRrTnQ4ZFA3c0pTa2FWekVoMXZIVjRwSGdLM0NnX1I3LWxHMm55c1d1bjJZRU91dE55WGZ1d25GY2pSZjhaUmt5bjdaTW9PWWRlSnB3eE1mQ1E5aW1IYjVjdURZZjdKYTdiMjVyNDlBdlJBRXRRbm42YzVYN2o4WTNtSHVuaU85RXB4MlJHamgyR3N2WGtlYUY4cjVOVEFGZXZaQ084Sl9QN1VWWg?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-06T17:06:41+00:00",
    "partido": "PSOE"
   },
   {
@@ -831,10 +837,10 @@
    "partido": "PP"
   },
   {
-   "titulo": "El PSOE reestructura su dirección tras la dimisión de Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNU1rcTZ1YXlNZGZRTG1RMEJxbkZfQ0lYT3RhS3d4bnMxenpISnpZSmduQUtsdjZxcy1ESzZqVl9lOHhYZmdZZEQ3VGxSNlVYNWdaeFRQV1hrMXVIb1pCNm5WbjJEbFBpdXpHY1BObmF5aXM3WHhrUXMyMnlVa2hqVkJWcXowZ1RCaTBmWlBGTHdRYmhlR3gzblp5OGR0bEMz?oc=5",
-   "fuente": "Diario Versión Final",
-   "fecha": "2026-12-05T22:53:07+00:00",
+   "titulo": "El PSOE nombra los miembros de su dirección provisional tras la dimisión de Pedro Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcF9ocTJ0dk94YUI0WGQ5ZmZKdFVYUzluQXR4M1FweGphU2o1UnVxZlJucERGVm5XdEx5eDI5VUhoTWpqSVJTQzNuRk4yU1FrOTU0Nm5zb2tBd3dtTzFCeHFVcWJkaEZkVTh5T19Nb2xMbW5RRk1fTDI2UDNRRGhvSGpLdjNLa3NJZVVEMkhON2xHdVBiOER1VTRPY2pEZnpEc3dpVEcyR0pVUV9tVU83RFFEQkl6eW92MFB5QUZDSDJhVkE?oc=5",
+   "fuente": "El Nacional",
+   "fecha": "2026-12-05T18:28:40+00:00",
    "partido": "PSOE"
   },
   {
