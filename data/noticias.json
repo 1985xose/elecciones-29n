@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-06T23:01:39+00:00",
+ "actualizado": "2026-12-07T00:01:46+00:00",
  "generales": [
+  {
+   "titulo": "Armengol hará una gira por las federaciones del PSOE para evitar «navajazos»",
+   "enlace": "https://www.abc.es/espana/armengol-hara-gira-federaciones-psoe-evitar-navajazos-20261207005704-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-07T00:57:05+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/1521292851-R2zdoLLEmnC0VymFdQvN7gK-1200x840@diario_abc.jpg"
+  },
+  {
+   "titulo": "Un presidente en espera y una desbandada de ministros",
+   "enlace": "https://www.larazon.es/espana/presidente-espera-desbandada-ministros_202612076b15f53bd5ef9f61f4bb8a6c.html",
+   "fuente": "La Razón",
+   "fecha": "2026-12-07T00:52:27+01:00",
+   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/06/F47EF62D-FE94-4747-BD71-E6A6DAB7FAEF/96.jpg?crop=6000,3375,x0,y313&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
   {
    "titulo": "La izquierda reflexiona tras el 29N sobre su futuro, las alianzas y el rumbo del espacio sin partidos hegemónicos",
    "enlace": "https://www.20minutos.es/nacional/izquierda-reflexiona-29n-sobre-futuro-alianzas-rumbo-espacio-sin-partidos-hegemonicos_7070422_0.html",
@@ -21,20 +35,6 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-06T22:09:43+01:00",
    "imagen": "https://okdiario.com/img/2026/12/06/la-junta-electoral-descarta-repetir-las-elecciones-en-melilla-interior-1.jpg"
-  },
-  {
-   "titulo": "Más de 83.000 papeletas del 29N van a partidos que no logran representación",
-   "enlace": "https://www.abc.es/espana/castilla-leon/83000-papeletas-29n-van-partidos-logran-representacion-20261201212601-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-06T21:26:01+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/01/_10MAX202611760147-RCEQ9WDId0LiIDN9THixyrI-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "La Junta Electoral de Melilla tumba las quejas de PP y Vox por supuestas anomalías el 29N",
-   "enlace": "https://www.larazon.es/espana/junta-electoral-melilla-tumba-quejas-vox-supuestas-anomalias-29n_202612066b15bc37cbdd9a279d939d10.html",
-   "fuente": "La Razón",
-   "fecha": "2026-12-06T20:49:20+01:00",
-   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/A522B4D5-5BA9-42B6-99F4-138AA4CAEFBD/96.jpg?crop=1024,576,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "Sánchez empieza a despedirse: reivindica un legado de \"estabilidad\" mientras se alegra en privado por no dejar \"un PSOE roto\"",
@@ -75,6 +75,19 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Elecciones en España 2026: por qué ganó Feijóo y qué papel tendrá Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDE0QWtvUWt2T1AybUp1SVUxUFcyOE5LQzhGTW1BalJPSXVUYlBIMktjSUtlc1Ztb2ZNbTI5cjFubkE1SDdTa3pYN1pxVU82cDhCUlp5bENxZFlFdjdVT0N3eC1MM0trREdFWTM3eGtxeEVsTVl2R0d5anNPOVB3dVFhcHRBdmU2U28tSVMwRlNiT0hRWFJMUjMtY3Bfb0pxcFJhczRMalA4SngxbnlkYmlXZFlBODdPWml5bzN3TQ?oc=5",
+    "fuente": "El Tiempo de Pergamino",
+    "fecha": "2026-12-06T23:23:56+00:00"
+   },
+   {
+    "titulo": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
+    "enlace": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-06T22:30:40+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965787978398.jpg"
+   },
+   {
     "titulo": "Feijóo busca apoyo de Vox para formar un gobierno estable en España tras las elecciones",
     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRGFiMmx6MEtHV0U2dVRQTFUtOE16TVQ4VFZ3RkJWNlg2ZGlxenVlUHJ5bzg4VVc1MmlrOG9rV0s3R1Y0bnA1eWJzSldKY2JRSEp3cnM1TXVSa2hZNDB3M3ItQzAtSXQ2M29xVkR6ZEpZRVJRcXI0RlI5RmdfNldJbHVrb0pMdDFGdHBrSHJwSmVQMDFoQld1OTJCckdzZXg3V3YzOU1hTzVtUVU2R0doQTBReTdKTDFtTUtoUVlfb25MY05MSUlNdmhFUm9Vb3ZWVnfSAdIBQVVfeXFMTURhYjJsejBLR1dFNnVUUExVLThNek1UOFRWd0ZCVjZYNmRpcXp1ZVByeW84OFVXNTJpazhva1dLN0dWNG5wNXlic0pXSmNiUUhKd3JzNU11UmtoWTQwdzNyLUMwLUl0NjNvcVZEemRKWUVSUXFyNEZSOUZnXzZXSWx1a29KTHQxRnRwa0hycEplUDAxaEJXdTkyQnJHc2V4N1d2MzlNYU81bVFVNkdHaEEwUXk3SkwxbU1LaFFZX29uTGNOTElJTXZoRVJvVW92VlZ3?oc=5",
     "fuente": "Cadena 3 Argentina",
@@ -99,35 +112,22 @@
     "fuente": "elDiario.es",
     "fecha": "2026-12-06T21:35:27+00:00",
     "imagen": "https://static.eldiario.es/clip/3dd937cf-200e-47f8-aa4c-9b28a4997abb_16-9-discover-aspect-ratio_default_0_x2609y2469.jpg"
-   },
-   {
-    "titulo": "La Junta Electoral de Melilla tumba las quejas de PP y Vox por supuestas anomalías el 29N",
-    "enlace": "https://www.larazon.es/espana/junta-electoral-melilla-tumba-quejas-vox-supuestas-anomalias-29n_202612066b15bc37cbdd9a279d939d10.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-06T20:49:20+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/A522B4D5-5BA9-42B6-99F4-138AA4CAEFBD/96.jpg?crop=1024,576,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "La Constitución reúne por primera vez a Sánchez, Feijóo y Vox tras las elecciones del 29N",
-    "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQalNnYXZqMDlNZVp2ZzVRUWt5WmVGUDlodXRjX0VhTkpybEtYOFRERDVSMkFxUWJFbzhIalByRjRoV1ZUV1RPM2hQUFc3MGpuMUtCNGQ3T2h1Y0thOXBtZ0lTSzRmc09oVkV6X0M1d01kRFhRRnpmdWM0ZlNia2ZGTTFac2pLaGVCcjc3dW1XMk4zQ0VYTmFOZ2p1eUNFdjBielRlU0JXTWJXOWJjblRyNzFVRXgwcllCUFFuVU9veDZONUlCNF9NWDl0N3VaSDJKQ0kxY0NKTWFaQlQ2OG9ydl9jbjVhZk9iUC1QeTY1bjR5ZnhOcGVCOXNqRG53VmxEM1A0clJVY0E4WG5vd0RETtIBkAJBVV95cUxPcHhvN3A2c05fZlJ1b3JDdkRwVnd2VnJFZFpZRkJ4LVV3NDdtT2RWdXk1NTFyMWF0YnNVTGVCYW9HVWVDQWV6VzBGbVlSa1ptekFFMFVLYzJkMmpQcHJseW1kY09CU0dlU1JhTDNiN2ZMTHJCS2tRdnZEdThkZ2s0NWhNb0FQMVdJR1dwZWV3YmNYWHVWTzRFTzdvNlNYMk8tNGpMQUVFOHVQb1JTeU0zVDJXUm5uTTZoOU9BVjY4VndHRk00OFIwd01STVRIMGtiU0hXcWhDYktISG4yb3IyaU1DWXoyTnJtaU5oMjJPUTFSaDRDZmxxcW1DbFdpcmFVQlFmR0oxTkRxMVdOTkg0NA?oc=5",
-    "fuente": "Antena 3 Noticias",
-    "fecha": "2026-12-06T20:32:09+00:00"
    }
   ],
   "PSOE": [
+   {
+    "titulo": "Armengol hará una gira por las federaciones del PSOE para evitar «navajazos»",
+    "enlace": "https://www.abc.es/espana/armengol-hara-gira-federaciones-psoe-evitar-navajazos-20261207005704-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-07T00:57:05+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/1521292851-R2zdoLLEmnC0VymFdQvN7gK-1200x840@diario_abc.jpg"
+   },
    {
     "titulo": "Elma Saiz defiende que el liderazgo del PSOE recaiga en una mujer y dice que el partido está ya \"de subida\" tras el 29N",
     "enlace": "https://www.20minutos.es/nacional/elma-saiz-defiende-liderazgo-psoe-recaiga-mujer-partido-ya-subida-tras-29n_7070419_0.html",
     "fuente": "20minutos",
     "fecha": "2026-12-06T22:48:55+01:00",
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/06/6b15d5e7bfa5c8-16257478.jpeg"
-   },
-   {
-    "titulo": "La Junta Electoral descarta repetir las elecciones en Melilla pese a las denuncias de compra de votos a favor del PSOE",
-    "enlace": "https://okdiario.com/espana/junta-electoral-descarta-repetir-elecciones-melilla-pese-denuncias-compra-votos-favor-del-psoe-21354861",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-06T22:09:43+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/06/la-junta-electoral-descarta-repetir-las-elecciones-en-melilla-interior-1.jpg"
    },
    {
     "titulo": "Sánchez da el relevo del poder a Feijóo en el Congreso con la ausencia de Abascal",
@@ -165,9 +165,16 @@
    },
    {
     "titulo": "Feijóo busca apoyo de Vox para formar un gobierno estable en España tras las elecciones",
-    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaEZOYkRLM3Rva29mWDNmT1VNSzRlZmNfZ0JxVVZ5aWhDV0ZlQWh1RWxDQWZKY2pMMm9UT1NjNFNPVGNtcVpTRXRlNTlUb2VBUkFpRGViZWtfVlRJdlQ4V2lCeXhkNTNyWGJ3Y2NuWGNIenR3djktbWZ2T0FEcTNrMzdXd1gzZEw3ejhHaEYtUmJUT1dBcGRGV3Q4ek13WTAzU2x4dnEwMmpVXzkwS2kzWHlwWVhIcEVYRDVTMGYxS0NLaWhYQTN0Rnh4WGfSAdIBQVVfeXFMTURhYjJsejBLR1dFNnVUUExVLThNek1UOFRWd0ZCVjZYNmRpcXp1ZVByeW84OFVXNTJpazhva1dLN0dWNG5wNXlic0pXSmNiUUhKd3JzNU11UmtoWTQwdzNyLUMwLUl0NjNvcVZEemRKWUVSUXFyNEZSOUZnXzZXSWx1a29KTHQxRnRwa0hycEplUDAxaEJXdTkyQnJHc2V4N1d2MzlNYU81bVFVNkdHaEEwUXk3SkwxbU1LaFFZX29uTGNOTElJTXZoRVJvVW92VlZ3?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRGFiMmx6MEtHV0U2dVRQTFUtOE16TVQ4VFZ3RkJWNlg2ZGlxenVlUHJ5bzg4VVc1MmlrOG9rV0s3R1Y0bnA1eWJzSldKY2JRSEp3cnM1TXVSa2hZNDB3M3ItQzAtSXQ2M29xVkR6ZEpZRVJRcXI0RlI5RmdfNldJbHVrb0pMdDFGdHBrSHJwSmVQMDFoQld1OTJCckdzZXg3V3YzOU1hTzVtUVU2R0doQTBReTdKTDFtTUtoUVlfb25MY05MSUlNdmhFUm9Vb3ZWVnfSAdIBQVVfeXFMTURhYjJsejBLR1dFNnVUUExVLThNek1UOFRWd0ZCVjZYNmRpcXp1ZVByeW84OFVXNTJpazhva1dLN0dWNG5wNXlic0pXSmNiUUhKd3JzNU11UmtoWTQwdzNyLUMwLUl0NjNvcVZEemRKWUVSUXFyNEZSOUZnXzZXSWx1a29KTHQxRnRwa0hycEplUDAxaEJXdTkyQnJHc2V4N1d2MzlNYU81bVFVNkdHaEEwUXk3SkwxbU1LaFFZX29uTGNOTElJTXZoRVJvVW92VlZ3?oc=5",
     "fuente": "Cadena 3 Argentina",
     "fecha": "2026-12-06T22:12:52+00:00"
+   },
+   {
+    "titulo": "El primer ministro británico dice que \"no confraternizará con Vox\" si entra en el Gobierno",
+    "enlace": "https://www.elmundo.es/espana/2026/12/06/6b1589a5e9cf4a552f8b456e.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-06T22:02:00+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965735924351.jpg"
    },
    {
     "titulo": "Sánchez da el relevo del poder a Feijóo en el Congreso con la ausencia de Abascal",
@@ -187,12 +194,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQalNnYXZqMDlNZVp2ZzVRUWt5WmVGUDlodXRjX0VhTkpybEtYOFRERDVSMkFxUWJFbzhIalByRjRoV1ZUV1RPM2hQUFc3MGpuMUtCNGQ3T2h1Y0thOXBtZ0lTSzRmc09oVkV6X0M1d01kRFhRRnpmdWM0ZlNia2ZGTTFac2pLaGVCcjc3dW1XMk4zQ0VYTmFOZ2p1eUNFdjBielRlU0JXTWJXOWJjblRyNzFVRXgwcllCUFFuVU9veDZONUlCNF9NWDl0N3VaSDJKQ0kxY0NKTWFaQlQ2OG9ydl9jbjVhZk9iUC1QeTY1bjR5ZnhOcGVCOXNqRG53VmxEM1A0clJVY0E4WG5vd0RETtIBkAJBVV95cUxPcHhvN3A2c05fZlJ1b3JDdkRwVnd2VnJFZFpZRkJ4LVV3NDdtT2RWdXk1NTFyMWF0YnNVTGVCYW9HVWVDQWV6VzBGbVlSa1ptekFFMFVLYzJkMmpQcHJseW1kY09CU0dlU1JhTDNiN2ZMTHJCS2tRdnZEdThkZ2s0NWhNb0FQMVdJR1dwZWV3YmNYWHVWTzRFTzdvNlNYMk8tNGpMQUVFOHVQb1JTeU0zVDJXUm5uTTZoOU9BVjY4VndHRk00OFIwd01STVRIMGtiU0hXcWhDYktISG4yb3IyaU1DWXoyTnJtaU5oMjJPUTFSaDRDZmxxcW1DbFdpcmFVQlFmR0oxTkRxMVdOTkg0NA?oc=5",
     "fuente": "Antena 3 Noticias",
     "fecha": "2026-12-06T20:32:09+00:00"
-   },
-   {
-    "titulo": "La Junta Electoral de Melilla rechaza las reclamaciones de PP y Vox y mantiene la victoria del PSOE",
-    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ0k5SFNoXzlla21hQjVYMF9QQmNSZy1nWThRR3FtM3RKclQzWUFRSm9wSmhZeG5pNDM0TUVWZ2I1TTRrX3VBUVQ5TmMwd1ZkYzY1bXBEWHZ1QjZhZGU0LWhDNjVranliQlZtNHF2Tkp3WWJiQlFiX280aDg5MXl1blNvd1hZLTRxWlQzNXZHTVVqeE1RMWJFd1FvZlJFSE9oVTlzazVJcVIzQ192VVgtR1d6ZDdvd3ZCeGhNNXp2TzRudTVF0gHKAUFVX3lxTE04LWQ1Nkt5d0VMcTlncDJDS0JzQ19jcjFaQnlVdGR4ZkRpdWtiODhzNGQtMHJyNXNONGd3NWNIdVhHTTRaemZKYW1TclQyc2IxSWM2QU10ejh1S1V0eFk3ME5PWnNGZUVTMXhsN0FhZUx4XzF4bnphYzFRSmRfd2V4SmlPYWR2TklxZjVRX2JKTVk3eFdVak1FUV9PV0JjT1gwbWdrRFV4R2F3UmFBdEc5Q09QSlhlMmw4Yzg4VW9ZQkxVV3FRVGtXSHc?oc=5",
-    "fuente": "El Boletín",
-    "fecha": "2026-12-06T20:19:47+00:00"
    }
   ],
   "Sumar": [
@@ -369,6 +370,12 @@
     "fecha": "2026-12-06T16:12:46+00:00"
    },
    {
+    "titulo": "EH Bildu tiende la mano al resto de partidos vascos para «construir un muro antifascista»",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR1Ezc2tDanF0cFAycXJjcXh6bGMyVTRnRHJONTZZSi1rdkFxcEZQc3hsNkZyRVN3SEdsS2h6MzlfV2VXWmY0djNMRDMyRjNpY0RCNnVfX2loeHhJRVRsV0pYTC1jdDZVLVkyX2NjbG8yZkRCNGg3Y3NNM1lRRVphcnNobDI5cy1MSVlTUzgxOUIxRld2WEhLYnJmUnFsN0dZT3BOZmluOTNEaEVCNEVGY0dWc3hvdTgxZ0Q2azJ3QTk5WUtmTmfSAcsBQVVfeXFMT0ROdU1wYTRJNTNrRDFhTWdmRDJEMnJ3d2kzanluSmxuNzJ4N2J0MlVEU1pGX3lvbHhkb24yWjBZczRIWU9Nck16X194TE1EY0doNUZBU2gzb2c2TU9HMENiNnZvNlhjTng0cVltSUM4TlQzLXhhRFV2dmhnVmozWEdzRzljWDZmQWYzdHp4WF81SFVKRDdVRGFyX2RaWjRWd0pSVVFWYl84U2lNa3V1UWE0N1Y2ZkVSZ3NuRC1jSVlrR1pReTFFa181OXc?oc=5",
+    "fuente": "El Diario Vasco",
+    "fecha": "2026-12-06T15:20:59+00:00"
+   },
+   {
     "titulo": "EH Bildu ofrece \"mano tendida\" a otros partidos para construir \"un escudo antifascista\"",
     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0lZOVdhanNzNUpTeGszeHlJa0hQWlk0MmlJWHFNb1lTYnQ4d3lzS1RHdS13dk1LRFpnaGhXUUZWQlhIOXlaV0ZDQUhCdFNmNXJ2VVpuNEtSYjBWTkJwY2RtSjUxZ2hXWVVSM1loVzBseFdxaE9zOEZpLW54X0pDNTBRc3BtSnAySy1VdDNDZDJUbU5ibjcwU0JLa05PUS1TUC1EV2VRS202Mms10gGyAUFVX3lxTE5xNDlob2laVHBJTlhYNnVsdnduS3UyLVFMQUFQcUdBM0V0SzVZb0tPWlc0VEMzaWZUcW5ld1JXS2U5aEF3T0JydHdDRVA4ZmJkTXpBOVhwMUpaWk1MbHFlWHhEMFFpYTdQUW01dGctXzZGQTZPMWlwcC1SRk82b1B0WWpjeC1ON3dDN3ZzZWhFY0J5Z2dZYU9mRl9vMU9fSzVjRkwwMHRvblJnUGd0cjN0cUE?oc=5",
     "fuente": "Canarias7",
@@ -385,12 +392,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSE1ZTHoxaDAtYVhiWE1ENHFzZHFIUFA5dFJrbURMaXdKUG0yclV4RHBjbHdUa1J3aUVlUnlhNFNZSE9DWGhudHlDNFgwcXRFbEVxTE1pb3I0Qkh2aXJWYngxck5Tc09sQllWbVI2LUJiNXlRQ3pVUUR4dFpBUTJjc2d0MXVMazdaR3ZRQ0VCdlh3dnBMelpTc0NvUlRFVkgyWW9IRlNxTHpPUmQ1YU5FVWR3Q0o1ZU9sYkhhYTlUQW5hTUFVSDMwaVBMeHI4YkhWcy1vbWFLV0t5Mm81MXRoSExHV0htT3JMdEYxSjdQbWxSOXfSAfgBQVVfeXFMT3l4RWdJbXFNeHZOdGhTMF9oZUZobDJEaHBTd2hQM2hrMFNLSXBUUGFKR1RMT2dSSEpNVENBUy1kSDFPSFdCRGpSUFNucUVES1FicjdjT1JjcU9aZVZhMklBbnpScXVwaWozNWhIcFdoUWh2WFE1bG5meGtYQnVVd1RYbDhmNTZIUm14WEJmV3RTNURLRm5uWWtLeU1ZaDQwNjVNelVDbWt1LW5sTVE5RWRPZkVSVk9Bc3hoUTZGSEt0cnVJSWFpdFdfbjU5MmkxcFgxTnp6ejR2NkV2Q1FLOFZoY1BmTDYwTXhNSWlFLV9IcExzOUNaR3g?oc=5",
     "fuente": "Diario Red",
     "fecha": "2026-12-06T05:00:00+00:00"
-   },
-   {
-    "titulo": "Otegi: \"hay un pueblo organizado\" para hacer frente al PP",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjJCZGUwd3AxN09Ta2pZUEFWUTV5QWstT3I3RjFMVXFYZ0YzTmNTQ2xSRHpQM2E2dVJvQWRLbmotUEN1NWxLYTBBU3NYdjF4SHBDT3c0c2xReGdtS29zUEUxSVdRTFBnUW5LRXpxcVZEUkcyZUVZVnpfcjNaQlN2cXNnTHp3X3paWUthWEFTY0Y5bkl2WVZ0cHdLLVZxeHR0ZjdveHhDcE15SFgw?oc=5",
-    "fuente": "PressDigital",
-    "fecha": "2026-12-05T21:55:00+00:00"
    }
   ],
   "PNV": [
@@ -477,6 +478,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONTZsNXEtTk4zRGpBYlEzandCSXl1WGNSbFNuRGliZGJBSWw4MUFUaW9wQ1VpaTZaM2Vjb083NEdUaFVDaFhORkRyNWxkcnFqcFRrN2hwS1hnLW5LWEZSdXlKM3dDZGtoVzJhNFQ4ZGdLSHE4NlpNMGlEdTktSnRmclFoVURXWjhuWklIeF9Tc25NVzJPcTR1R2NDVXNwZEN2dHo2T1NaeFdTMVBfejU3OW1vWDMzTVdXemtIZl9TLTJhTEREdXJvSUxldEwtV21felE?oc=5",
     "fuente": "RETURCAN",
     "fecha": "2026-12-05T19:35:00+00:00"
+   },
+   {
+    "titulo": "Carlos Alegría es elegido candidato de Coalición Canaria a la Alcaldía de El Tanque para las elecciones de 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3g5Qmh0NlVNM09paHRCeU1qRFhRQWRhTEd3VTVqYW9PMlhtSjVwNjhlX2FXWmxTbG1VaHhweHZBSVQ4UlE3b0I3N3dvQUhIa1J5ZXdUNHBlUUQwQ05USjBzUlVVNnc0QjNTOF9KeEpoa1RXVlRpaWd5UkdrZkRmeWUzZUJ2UjkzOU1BeFA2SW8wVG1oQmJuQzQwX0t3djA0VEN3Ymd2dHd1b0ZuR2dEWkQ3UmFiRmlrZktOaFVScnJSaDJuUy1xMXluYWdIV015RFV1MFR6dTB6ajFQNUN5eFE2SmZRSE0?oc=5",
+    "fuente": "La Voz de Tenerife Norte",
+    "fecha": "2026-12-05T13:59:43+00:00"
    }
   ],
   "UPN": [
@@ -493,16 +500,16 @@
     "fecha": "2026-12-06T11:51:39+00:00"
    },
    {
-    "titulo": "UPN acusa al gerente del Servicio Navarro de Salud de mentir sobre la sanidad foral",
-    "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1FPUWZ6bVBrbWcwSVhfWDFLYjlPR2hIWDdyYXN5MUdtRnh2VWY3QjBkTXVLbGFmMy1XanRESXAtUWZuRFc3U3dGeWRJUF9DZ0FYRnZjdE9SeHZsX24xTnlkSmZjNmhydUdQRU9pbXZNd0ZRUzFNdi1KN3RDZ0xNSTBCZw?oc=5",
-    "fuente": "MONCLOA.COM",
-    "fecha": "2026-12-06T09:46:34+00:00"
-   },
-   {
     "titulo": "UPN acusa al gerente del SNS-O de «mentir» con las listas de espera y le exige rigor y soluciones",
     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc0dCWXM1MXNYckVnRnVoYlZBZFRiZHYzNG1POG1MdlE1RUFadUwwVnFGeGJoN05GQnl1WGxmU29DdWVWS3VlMWsxbWt4VlQ0TkVkS0VRLW5QMEdIeG82dFBVTUtOYzM3Qm9wU25DQkZfRzY4X2J3aEJkVk5td0ttX1h6LXBvU3RhSjFuZEZ5TWNrQ2lyY2QwemcwR0h5d1JNckpKcW90ZDliT0Z0YVZNQjNPVzZXSUpZVzl5X1VRMEVYMjdnLVdQRWF3Y05BOVE1ZDJ0UWp0d212U3FfdFRQQ0ZYSV81NmtKR0o0YUllTk1FYmh2V2I0QWs1cHJjYkJ4ek53?oc=5",
     "fuente": "Pamplona Actual",
     "fecha": "2026-12-05T12:28:15+00:00"
+   },
+   {
+    "titulo": "Voto CERA 29N: siete claves para entender el recuento exterior, el descuadre del INE y el blindaje de los 186 escaños de Vox, PP y UPN",
+    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeEFhbHJiaHVnSUNRb2Q4MmxMbldPVDhDME1LcVJGWmowSWRONHR2T1lHSllhYWFsS2Vid05XbjQ4NFhOeV9NY1plaVJxdlE2SWNieHpRVWI4ekZIejlHTm9DQ25kbXM5bjR4V1RVWDU1RVpkekhybEw4d2NqMDFZbTAzYThtYzdaWlVkUkpPdG45T1FobjFaeVB2WVdzc0p4ZlI4dFlSWTN6alhFeEhlQ0NBamRob01nemRtYVVlZndDOXNObVdGWW9RcXFCYW9jcEpqVXdHVC1GSmtoNndIZ2o4VHBBSkJOWG4wY1NjTEZiRHRWc2pvak53?oc=5",
+    "fuente": "Lasvocesdelpueblo",
+    "fecha": "2026-12-05T12:03:50+00:00"
    }
   ],
   "AC": [
@@ -533,6 +540,12 @@
    }
   ],
   "AA": [
+   {
+    "titulo": "Adelante Andalucía rechaza la invitación de Bildu y reivindica una estrategia política propia tras su entrada en el Congreso",
+    "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObWVGSFVQVFVnajhISU1ZVExZb1JrWlE2V1o4N1gyd0thbXlyVjZycVhWUTh4VmJwRWlna0g5MWFzNEF4RFdSS1AtSlJEdV9jc0hjUFNuY2tCUjAydnFUWkVhWV9Pc3NUdXFVdl8tZGIwaDllcm1MMTRUUERWOURqZTdmb3c1RGM5M01wbmZWdGhmbUdOc2toZDlFcXlQNlpUeFQxdm5wRGZjUWlqdkNIc0RYRTZUblA0eEdZSWMtVTJuUTg3YnhpQW9haUVpMnBJT1RkeTFhNGk5ZzhXQ05PeFhxaFMyMHJpN2F0UGdtUU9qakViRGZZV2hBS0NZM0hoUkstZlhfQQ?oc=5",
+    "fuente": "La Crónica del Parque",
+    "fecha": "2026-12-06T23:20:40+00:00"
+   },
    {
     "titulo": "Adelante Andalucía pone una pica en Málaga, donde reside el corazón del PP andaluz",
     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wV3hHcGczcllLR2taSDZ3Q0JEQzdYNnVPLVdtUjJfNzBVY0lFSmRkMXA4NzM1MU9EeEVCTDYwM05wV3BwVlpmajFyZWZTR3VSejVrMW5MUExIVlpqZU5iNnVCV0U4LUZTMG94UjdNb3Q5aGFCY1JLaW0yb3BJd9IBfkFVX3lxTE05YlptVzlLTlB0bkRIbWZrdmpFRzAxYm40S01yY2RCZU90dnR3Q3RSRjlUVmRHV1pwT1c4eEh2aFFTcVpTV29HVkxIZmZNank5VHlraHBQZ1pJSXRNbWNtdVJaNDh3X1VZbFNfV0U4N1RHTnFvLUlkZmc1U3REdw?oc=5",
@@ -809,10 +822,10 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TQW42AKCNS6Y6PZMKTZMTVKKIM.jpg?auth=10dee4c87b331a79ad99b64f73ca072fed15201dfe226f56fd7d99f292336111"
   },
   {
-   "titulo": "El PSOE reestructura su dirección tras la dimisión de Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNU1rcTZ1YXlNZGZRTG1RMEJxbkZfQ0lYT3RhS3d4bnMxenpISnpZSmduQUtsdjZxcy1ESzZqVl9lOHhYZmdZZEQ3VGxSNlVYNWdaeFRQV1hrMXVIb1pCNm5WbjJEbFBpdXpHY1BObmF5aXM3WHhrUXMyMnlVa2hqVkJWcXowZ1RCaTBmWlBGTHdRYmhlR3gzblp5OGR0bEMz?oc=5",
-   "fuente": "Diario Versión Final",
-   "fecha": "2026-12-05T22:53:07+00:00",
+   "titulo": "El PSOE nombra los miembros de su dirección provisional tras la dimisión de Pedro Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcF9ocTJ0dk94YUI0WGQ5ZmZKdFVYUzluQXR4M1FweGphU2o1UnVxZlJucERGVm5XdEx5eDI5VUhoTWpqSVJTQzNuRk4yU1FrOTU0Nm5zb2tBd3dtTzFCeHFVcWJkaEZkVTh5T19Nb2xMbW5RRk1fTDI2UDNRRGhvSGpLdjNLa3NJZVVEMkhON2xHdVBiOER1VTRPY2pEZnpEc3dpVEcyR0pVUV9tVU83RFFEQkl6eW92MFB5QUZDSDJhVkE?oc=5",
+   "fuente": "El Nacional",
+   "fecha": "2026-12-05T18:28:40+00:00",
    "partido": "PSOE"
   },
   {
