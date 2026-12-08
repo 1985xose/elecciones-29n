@@ -1,12 +1,19 @@
 {
- "actualizado": "2026-12-08T08:01:40+00:00",
+ "actualizado": "2026-12-08T09:01:47+00:00",
  "generales": [
   {
-   "titulo": "Gonzalo Bernardos, economista: «Si el nuevo Gobierno quiere empezar a resolver el grave problema de la vivienda debe eliminar la Ley de Vivienda de 2023»",
-   "enlace": "https://www.abc.es/espana/cataluna/gonzalo-bernardos-economista-nuevo-gobierno-quiere-empezar-20261208060000-nt.html",
+   "titulo": "Cataluña borra su pasado franquista: aprueba una ley que reescribe la historia tras la victoria de PP y Vox",
+   "enlace": "https://okdiario.com/espana/cataluna-borra-pasado-franquista-aprueba-ley-que-reescribe-historia-victoria-pp-vox-21359253",
+   "fuente": "OKdiario",
+   "fecha": "2026-12-08T10:00:51+01:00",
+   "imagen": "https://okdiario.com/img/2026/12/08/fotonoticia_20231108174814_1200-1.jpg"
+  },
+  {
+   "titulo": "El PSOE ganó en el barrio más peligroso de Melilla donde alababan a la delegada del Gobierno",
+   "enlace": "https://www.abc.es/espana/delegada-gobierno-melilla-fotografio-varios-delincuentes-mayor-20261208013655-nt.html",
    "fuente": "ABC",
-   "fecha": "2026-12-08T08:32:52+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/08/1-RxdcspLCkLkAvqCQFx2UdjL-1200x840@diario_abc.PNG"
+   "fecha": "2026-12-08T09:31:02+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/08/d70fd183-5cbb-44be-a091-bf8c6a8de1da-RltFwHN18UuC3NELeB66wcI-1200x840@diario_abc.JPG"
   },
   {
    "titulo": "Las cloacas del PSOE convirtieron el caso Begoña Gómez en «prioridad» número uno de su «campaña de comunicación coordinada»",
@@ -16,18 +23,18 @@
    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/12/6af61af878986.r_d.1774-1429-0.jpeg"
   },
   {
-   "titulo": "Última hora política, en directo | El Gobierno promete un traspaso de poder \"ejemplar\" mientras PP y Vox ponen el foco en el sistema electoral",
-   "enlace": "https://www.elespanol.com/espana/politica/20261208/ultima-hora-politica-directo-gobierno-promete-traspaso-poder-ejemplar-pp-vox-ponen-foco-sistema-electoral/1003744486725_10.html",
-   "fuente": "El Español",
-   "fecha": "2026-12-08T08:13:30+01:00",
-   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11419354.png?p=w:1706/h:960&h=G9y1CyPv"
-  },
-  {
    "titulo": "PP y PSOE chocan por el traspaso de poderes al intentar Feijóo evitar el indulto a García Ortiz",
    "enlace": "https://www.20minutos.es/nacional/pp-psoe-chocan-por-traspaso-poderes-intentar-feijoo-evitar-indulto-garcia-ortiz_7070582_0.html",
    "fuente": "20minutos",
    "fecha": "2026-12-08T05:00:00+01:00",
    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/19/6aff66b80559e8-94090846.jpeg"
+  },
+  {
+   "titulo": "Feijóo ultima la maniobra con la que llevará a la extrema derecha al corazón del Estado por primera vez desde la dictadura",
+   "enlace": "https://www.elsaltodiario.com/politica/feijoo-ultima-maniobra-llevara-extrema-derecha-al-corazon-del-estado-primera-vez-dictadura?utm_source=feed",
+   "fuente": "El Salto",
+   "fecha": "2026-12-08T04:00:00+00:00",
+   "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/7d0425b5/_DSC5068%20copia.jpg?v=63960081649"
   },
   {
    "titulo": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
@@ -42,13 +49,6 @@
    "fuente": "elDiario.es",
    "fecha": "2026-12-07T21:10:01+00:00",
    "imagen": "https://static.eldiario.es/clip/7d4ce543-dac9-4aad-9bb3-572902addd66_16-9-discover-aspect-ratio_default_0_x2501y883.jpg"
-  },
-  {
-   "titulo": "Feijóo y Abascal, codo a codo a por el sistema electoral tras ponerlo en duda sin ningún fundamento",
-   "enlace": "https://www.lasexta.com/noticias/nacional/feijoo-abascal-buscan-ahora-reforzar-confianza-sistema-electoral-dudar-este-grandes-fundamentos_202612076b1703e87de908406e53ea73.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-07T20:07:20+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/07/95F4BD6C-9B3B-4052-AEE9-F87DF7118562/feijoo-abascal-buscan-ahora-reforzar-confianza-sistema-electoral-dudar-este-grandes-fundamentos_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "PP y Vox piden posponer el voto en la Eurocámara sobre el encaje post Brexit de Gibraltar",
-    "enlace": "https://www.larazon.es/espana/vox-piden-posponer-voto-eurocamara-encaje-post-brexit-gibraltar_202612086b17345acbdd9a279d94525a.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-08T09:00:16+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2018/09/17/B8DFB388-23D6-40FB-8140-AA676C9B309C/96.jpg?crop=718,404,x1,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Cataluña borra su pasado franquista: aprueba una ley que reescribe la historia tras la victoria de PP y Vox",
+    "enlace": "https://okdiario.com/espana/cataluna-borra-pasado-franquista-aprueba-ley-que-reescribe-historia-victoria-pp-vox-21359253",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-08T10:00:51+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/08/fotonoticia_20231108174814_1200-1.jpg"
    },
    {
     "titulo": "De Méndez Rodil a la llegada de Feijóo",
@@ -116,6 +116,13 @@
   ],
   "PSOE": [
    {
+    "titulo": "El PSOE ganó en el barrio más peligroso de Melilla donde alababan a la delegada del Gobierno",
+    "enlace": "https://www.abc.es/espana/delegada-gobierno-melilla-fotografio-varios-delincuentes-mayor-20261208013655-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-08T09:31:02+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/08/d70fd183-5cbb-44be-a091-bf8c6a8de1da-RltFwHN18UuC3NELeB66wcI-1200x840@diario_abc.JPG"
+   },
+   {
     "titulo": "El PSOE ganó en el barrio más peligroso de Ceuta donde alababan a la Delegada del Gobierno",
     "enlace": "https://www.abc.es/espana/delegada-gobierno-melilla-fotografio-varios-delincuentes-mayor-20261208013655-nt.html",
     "fuente": "ABC",
@@ -146,21 +153,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XcWRaS0trcV9sSjd0akU1LXViMlZsSHN3Uzc4NXkyLW1tRFdzT1hvbmFJYnZ5RGhGcmxlLUVzRWtSSjZ2aWhja2xQQ0FyNWR2TFBiRTk4RS02ajEwd2N5YVN4Y0NhS09ZbUswbkh1SDNhMnc?oc=5",
     "fuente": "Canarias en Pleno",
     "fecha": "2026-12-08T04:54:43+00:00"
-   },
-   {
-    "titulo": "Diez años de alianzas de Nueva Canarias y el PSOE con el reto de 2027 para frenar a PP y Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83RnVJYk9ub0ExRHRxX04zQXhZNV9TZWxVSWE5T2lwbUxmV0VHZnJ1NzBEalFSWENSaGkzRGt6NFYtdU9ydUJjcDVaXzhQcHhPcnVBNjBtRUdvUWFDckhpLUVCa2JCcEd4OUctMA?oc=5",
-    "fuente": "Canarias en Pleno",
-    "fecha": "2026-12-08T04:54:43+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "PP y Vox piden posponer el voto en la Eurocámara sobre el encaje post Brexit de Gibraltar",
-    "enlace": "https://www.larazon.es/espana/vox-piden-posponer-voto-eurocamara-encaje-post-brexit-gibraltar_202612086b17345acbdd9a279d94525a.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-08T09:00:16+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2018/09/17/B8DFB388-23D6-40FB-8140-AA676C9B309C/96.jpg?crop=718,404,x1,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Cataluña borra su pasado franquista: aprueba una ley que reescribe la historia tras la victoria de PP y Vox",
+    "enlace": "https://okdiario.com/espana/cataluna-borra-pasado-franquista-aprueba-ley-que-reescribe-historia-victoria-pp-vox-21359253",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-08T10:00:51+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/08/fotonoticia_20231108174814_1200-1.jpg"
    },
    {
     "titulo": "Quién ganó el 29N en los barrios vulnerables de las ciudades: el PSOE es primera fuerza, pero PP y Vox suman más votos",
@@ -274,6 +275,12 @@
   ],
   "SALF": [
    {
+    "titulo": "SALF Melilla descarta denunciar las elecciones del 29N y esperará el avance de las investigaciones - El Faro",
+    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcUdPbUczR2ZUSDgzeXFoRm44cnJlRUxCREhCSWxKUVI3UnNjZVEwNUFla0NMZXJ3RF9NWUpIZXB0YVNOY28xSk9zYTM3c2xSdUdEZl83Tms2T0JOdHFfWU11Q3hlWWIyU2t6cDVicllqb3F4aFpIbmN4ZkgxSGpoV1BOOHNWMkpjc191eklMU2ZwbnozamRhQXA5VjFHWlFsTVNoMnJNdVpwQWFCcHdkMkJaMzVaaW1nTVdySzBjWmxzTmww0gHKAUFVX3lxTE5MazVlQi1kRE93Z2xxZlpiNTgxT0U5SldjQi1EV2RkeFhyRUFXWFlFOVhjd1hieEdZQmdfX3Q0dlBmTUl6NlJVOVhHNlFhcXI0dTRfXzVPc3dUc1lISlZJdVNxLWVpSmlCcWNUUDNSdFhwNDNoZGVVTW1EWnFaX0M4RFg0MHlCbWhSTTJudEJXV2xONTV0WDcxSWxxZjExOTUxNkV4MlhaNTlFanRueThWb0JUcTh6dEs5TElXT0lXdU1vU19BZGM4UUE?oc=5",
+    "fuente": "El Faro de Melilla",
+    "fecha": "2026-12-08T08:00:43+00:00"
+   },
+   {
     "titulo": "Resultados definitivos de Se Acabó la Fiesta, el partido de Alvise Pérez, en las elecciones generales de 2026",
     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdjFQRmZNRW44clRGYlUwS2VjYzNNa1dnSkl3Y0JjdUVMdUNpRWliUmpZNV9adzdfdzNKbGliOWo3a2xhV0J1N1VHOGFuOXprTFdwdUQyamNpc0FOMEd0Z0J2NW1vWklVLWxTM0dremVBaGFoM2F3TTNQRkhzWDlHVXpxRDlFT2xzVGp0Qi01U19GbVhNQmwwNEdmYjNobVNGS2s3SkVfT1BONmFMMk9zQnA1cnB1Ulpra2d4WWV6djFxa3lDR0xySNIBzgFBVV95cUxNeUlFN2RoZXdkLWZSTkxPdEZ6YXZ5MGg2R0tTYV83NERadF9YM0JocFhJVXlkSmszM3BhUUF6SFpKUkxhTjZWSW1udGJXdUFVZThZMHFCYktlQXJKSlR2YWFSMnBwQkJDWmE2UWNQd2hPendQZ2JaYl94RlJ2SXNHM3NZZE5xZE5hanh4Q3lXbE5xZjItb1MxbUdad1BFYjVlM0RTY1VySC1aakJQNkxYaldrcktrekRmS0txeHF1SS1MX1FTc1Bmb3lzQkEwUQ?oc=5",
     "fuente": "Las Provincias",
@@ -300,12 +307,6 @@
     "fecha": "2026-12-07T10:57:49+00:00"
    },
    {
-    "titulo": "Gabriel Rufián destaca la relevancia de España para el electorado catalán tras las elecciones del 29 de noviembre",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNmVJSDdZaDdvR0hvWC1TZ1RVc0k0bzB2NDA1dThpMDlFMXR2V0NUM0VuUTRSZGplR1NzM3F4cFNPQ3lLV2lOQWI3STlGa1kxaEtHOEhMRElJLXpaNDlYeUdFbHE0Ul95YmxuWkliSURKSkRVSjNTVjg1djYtbDFINHEzSElkOEtuLXVUMDd0NENqbExSLXFmRU91QWJrNDVId3I0LWVzRE1pX29zUVJZbzJyQnczRTRia1p0ZDFtM24?oc=5",
-    "fuente": "www.elcomentariodigital.com",
-    "fecha": "2026-12-07T06:44:51+00:00"
-   },
-   {
     "titulo": "Los tres minutos de Junqueras y Rufián",
     "enlace": "https://www.lavanguardia.com/politica/20261206/11701754/tres-minutos-junqueras-rufian.html",
     "fuente": "La Vanguardia",
@@ -321,16 +322,16 @@
     "fecha": "2026-12-08T04:30:00+00:00"
    },
    {
+    "titulo": "Díaz Ayuso advierte de la importancia de \"cambiar las cosas\" el 29N para evitar la República plurinacional “que ha dejado entrever” hoy Puigdemont",
+    "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWZEV1d1SXpFbGJjZkxhZnBRTEMyYW43b2Q5RFRpZ1d2M1FFVy13OTNXTVJSSXc4WEtMbnNsMG9iaUxCdHVkbUJYTUhCMWlWdWEwTGREd2dtN09uOTFkZTNUSVk0T1EwSHA3UkRGNTIwLW1QdjVhN0ROTXBkMGJOblQ5M0Y2dw?oc=5",
+    "fuente": "Leganews Comunicación",
+    "fecha": "2026-12-07T12:56:03+00:00"
+   },
+   {
     "titulo": "José Manuel Soto escucha lo que dice Puigdemont sobre Pedro Sánchez y dice lo que muchos piensan: «Pusieron a España de rodillas ante sus enemigos para seguir en el poder»",
     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGxQQnhjdXFjWGozMktCLVNvbnRGOWNnYlFNdG9La2I5cXJMc3A1anM0SjRkNXZQRHFzanpFRHhYRVFtNE02MmozNUtFSVNMVXFidEtsZFc2X18tYnFWQUFBRkpXRWdYVms1Wld3c2tjeUdSODdnVDNBQjl0SUZUU2h1SkxYdUxtTkVtQ0N0OFROem9pcFNBZ21Fb3dTQ2ZMZkcyblhxRdIBrAFBVV95cUxNVXlRSE1ab1VRbEZaWUJiNTV5TWdPb2VUQ0hhQnI0LUpPbGZQNFQ5cGxwM2hDT3Axd09yVkEyRVJ5c1JMRFRpSEF3aElSeUxnajF4alBUcFZ0M29GQUhjSURsOHU3SHNiX1R6R0NGclp5Y1FuSHQ4RU10bWU0OE9fYUNwRXBES1FBUWlfSGlRby1wUnFiTFh5cmQzbkcxaWVnckRPS2RfellBU3pE?oc=5",
     "fuente": "ABC",
     "fecha": "2026-12-07T08:30:00+00:00"
-   },
-   {
-    "titulo": "Los mossos asignan de escolta a Puigdemont a uno de los agentes detenidos en 2024 por ayudarle en su huida",
-    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNHI5VHBpQkw5dmItaDZiQ01IR1hjek5pbk5VZ29SRVJUaXBZRVZiTmpOQXQxTy1nS0x3eFFjRUhxcVlkUGpfZzlFNG0zX1c1SENmOFdEX0REQ2dwYzJDdktsZV9sMTJCeU9QMmRDWlRTTXlidGsxMDlZMWM0TUl5MzN0SlYwUFJibzFwTXpqaFFFZjVzRXdWaThEUVZzbThCdHE3c0RnZy1xR20zVDhTZzdiSUJ0emRoM3FseHU2QTRKTzVkbk4zeEVQOG0wS2hvV3R3VjFKRWs4cUZqUDc3SDhmR2RjTWRBem52U9IBgAJBVV95cUxPZ2ZiODJsdlhXTTIyclRuV2hBdmxJTUc0QXVYbUtlWlRGVVRQcHB1ZllCUzZyZzBMVTBvTkw1T1JERlk3RFJvbDJNRXM3cXdRSzdYSGxFcEktVHQ1LUE4Qk1XUEUxU1phNjlLTWRLUFlZeUgtbEpIZThvc1JKcDJZbnZ4LV9oNDN6S21YZWZubWRtdHd2d28zMEdpLXpCRnBSYjRpVHgwYUY1NkRJanEzUlNZRU9lR3dYeGR4aUtWQk0wT2k4VnA4bjFrM3M4SklBdXpkZ0p2Vm5OSFZPQ09QcVVKaHRWbEd2VFVpSkhMNlAxY0xHRU12eHlJa1RVdk5I?oc=5",
-    "fuente": "Cadena SER",
-    "fecha": "2026-12-07T05:00:01+00:00"
    },
    {
     "titulo": "Puigdemont: “Si el PP quiere seguir siendo democracia cristiana, no puede pactar con Vox”",
@@ -577,7 +578,7 @@
     "titulo": "La foto de Feijóo junto al ‘narco’ Sito Miñanco es falsa: está generada con IA",
     "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mZGlhOE5RMGRONDlHeWpIYXdZeGtDNmNtaGM3RkZsY1RoLUFOazctSG5yRzdHdFd6Y2UzZ19vLVlIVmJMczVJbmJ1bjdMRVNpd1B6YXROWEl4dFVpbnBzSkV6eEpxVmhlNkR4STFNaXM?oc=5",
     "fuente": "Newtral",
-    "fecha": "2026-12-08T07:58:22+00:00"
+    "fecha": "2026-12-08T08:00:32+00:00"
    },
    {
     "titulo": "¿«Las reglas europeas van a obligar a Feijóo en los próximos 2 años a hacer un ajuste de más de 16.500 millones de euros porque España ha gastado por encima de lo pactado»? · La Buloteca · Maldita.es",
@@ -736,7 +737,13 @@
    "titulo": "La foto de Feijóo junto al ‘narco’ Sito Miñanco es falsa: está generada con IA",
    "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mZGlhOE5RMGRONDlHeWpIYXdZeGtDNmNtaGM3RkZsY1RoLUFOazctSG5yRzdHdFd6Y2UzZ19vLVlIVmJMczVJbmJ1bjdMRVNpd1B6YXROWEl4dFVpbnBzSkV6eEpxVmhlNkR4STFNaXM?oc=5",
    "fuente": "Newtral",
-   "fecha": "2026-12-08T07:58:22+00:00"
+   "fecha": "2026-12-08T08:00:32+00:00"
+  },
+  {
+   "titulo": "La sesión constitutiva y la investidura: citas clave después de las elecciones generales del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR2U5UVZNLVltR3hTVm9TTTdMb19rUkpNcTloZk9VUXloMnFTMUVNdm9DcVc4NlJYb2ZucFhycW84WUVVR0txT2NKdDZzZ0R3ejFsajhjNkJueDNBc3FnVFF2U0ZEc0sxd0VNT2ZtODdJQjZzZEk2RzI5RmtOZlFDRnN4VHljTzA?oc=5",
+   "fuente": "Newtral",
+   "fecha": "2026-12-08T06:04:15+00:00"
   },
   {
    "titulo": "PP y Vox pactan crear una comisión de investigación sobre el sistema electoral",
@@ -773,12 +780,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWm1McW9nOWYzZERxWEU3VlZlV0VXQ2RXNUZoSFJ6cnJCMXNyQ2RFajhOUFVEMWhlZDJBdE5ValljN0Y0TFVLWTJXLTdaS3hWQ0tlWC1vYmZqYUprdjFOTHZDcnBLTTVLb2Nj?oc=5",
    "fuente": "Newtral",
    "fecha": "2026-12-05T13:36:33+00:00"
-  },
-  {
-   "titulo": "Este vídeo de un despliegue policial en Ceuta ni es actual ni muestra una “limpieza” llevada a cabo por PP y Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlOW5NdkJnQ2tJTmNkUkttQUJPRVV0Q2x6VHp0ZTdVeTRSa0w5cHFCSmk3VDZtNDVFajRfXzkza21IdG5YQjhJcWs2YWg5NGZ6LVk1aUFLaVlmbVprQzVnaTZNamFkU01lcjU2XzRkR21aMXc?oc=5",
-   "fuente": "Newtral",
-   "fecha": "2026-12-05T09:47:31+00:00"
   }
  ],
  "polemicas": [
@@ -839,10 +840,10 @@
    "partido": "PP"
   },
   {
-   "titulo": "El PSOE nombra los miembros de su dirección provisional tras la dimisión de Pedro Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcF9ocTJ0dk94YUI0WGQ5ZmZKdFVYUzluQXR4M1FweGphU2o1UnVxZlJucERGVm5XdEx5eDI5VUhoTWpqSVJTQzNuRk4yU1FrOTU0Nm5zb2tBd3dtTzFCeHFVcWJkaEZkVTh5T19Nb2xMbW5RRk1fTDI2UDNRRGhvSGpLdjNLa3NJZVVEMkhON2xHdVBiOER1VTRPY2pEZnpEc3dpVEcyR0pVUV9tVU83RFFEQkl6eW92MFB5QUZDSDJhVkE?oc=5",
-   "fuente": "El Nacional",
-   "fecha": "2026-12-05T18:28:40+00:00",
+   "titulo": "El PSOE reestructura su dirección tras la dimisión de Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNU1rcTZ1YXlNZGZRTG1RMEJxbkZfQ0lYT3RhS3d4bnMxenpISnpZSmduQUtsdjZxcy1ESzZqVl9lOHhYZmdZZEQ3VGxSNlVYNWdaeFRQV1hrMXVIb1pCNm5WbjJEbFBpdXpHY1BObmF5aXM3WHhrUXMyMnlVa2hqVkJWcXowZ1RCaTBmWlBGTHdRYmhlR3gzblp5OGR0bEMz?oc=5",
+   "fuente": "Diario Versión Final",
+   "fecha": "2026-12-05T22:53:07+00:00",
    "partido": "PSOE"
   },
   {
