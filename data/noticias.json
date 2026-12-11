@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-11T03:01:40+00:00",
+ "actualizado": "2026-12-11T04:01:53+00:00",
  "generales": [
+  {
+   "titulo": "Así destapó El Debate la sobreexplotación turística y el rentismo de la pareja de Rosario Sánchez",
+   "enlace": "https://www.eldebate.com/espana/baleares/20261211/asi-destapo-debate-sobreexplotacion-turistica-rentismo-pareja-rosario-sanchez_490479.html",
+   "fuente": "El Debate",
+   "fecha": "2026-12-11T04:30:00+01:00",
+   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/10/6b1af0bd11cda.jpeg"
+  },
   {
    "titulo": "Informes de inteligencia barajan la hipótesis de la «injerencia de Marruecos» en el voto de Melilla el 29N",
    "enlace": "https://www.abc.es/espana/informes-inteligencia-barajan-hipotesis-injerencia-marruecos-voto-20261211013428-nt.html",
@@ -21,13 +28,6 @@
    "fuente": "laSexta",
    "fecha": "2026-12-11T00:14:40+01:00",
    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2025/05/29/BA98E28F-E0F3-4D19-8F9F-9DAB49FC0CAC/secretario-general-partido-comunista-espana-enrique-santiago_96.jpg?crop=4000,2250,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "Echeverría alerta del «aquelarre de extrema izquierda» de Bildu y Compromís en Guernica",
-   "enlace": "https://theobjective.com/espana/politica/2026-12-10/echeverria-extrema-izquierda-bildu-guernica/",
-   "fuente": "The Objective",
-   "fecha": "2026-12-10T21:49:26+00:00",
-   "imagen": "https://theobjective.com/wp-content/uploads/2026/11/jon-echeverria-ep.jpg"
   },
   {
    "titulo": "Maíllo reúne a la cúpula de IU presionado por el batacazo del 29N y pendiente de decidir si asiste a la cumbre de Otegi",
@@ -75,11 +75,17 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Diego Rubio, señalado por querer ajustar cuentas con el PP durante el traspaso",
-    "enlace": "https://www.larazon.es/espana/diego-rubio-senalado-querer-ajustar-cuentas-traspaso_202612116b1b4b28ecb81f0eaee8c48a.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-11T02:00:24+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/06/13B68920-196C-498B-897B-5640EAF0EB7D/96.jpg?crop=3744,2106,x0,y195&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "La jugada que Sánchez le tenía preparada a Feijóo en Bruselas tuerce del todo el traspaso de poderes",
+    "enlace": "https://www.eldebate.com/espana/20261211/jugada-sanchez-le-tenia-preparada-feijoo-bruselas-tuerce-todo-traspaso-poderes_490473.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-11T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/03/19/69bc33bb4c4a7.r_d.2897-1262-0.jpeg"
+   },
+   {
+    "titulo": "En opinión de Arturo Sarukhán: El PP tendrá que decidir cómo forma gobierno en España sin que Vox lo engulla",
+    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQzlpVnY1eXo4a09ud2JQa19VRzZGTEZjNzRWOFkxTG45MGpaemFOUmIyUVA5VUdsRHJVel9PU2NMX29sNmxtbGNVVkttM2czaDFhcUZWRGY1ZjA4RW5Fd1VpSmc5dm9DWWk2Y1B1Mnd6U1BOaVRkMzgwcUluMDN1V0RVYkdzdDRUbG56Q3diOF8wdWwybHFiWkc4aDZyQnVpbi1HRFdQRGdsNlVjcGdBbC02bDBaUUVmT1hDVG5hcmV6OTh6UzUwYXRMTElkaEMwa2RtaDBNTXhDWDZQNTgtR2RQekR5d2NEbHpCQw?oc=5",
+    "fuente": "LatinUS",
+    "fecha": "2026-12-10T23:57:33+00:00"
    },
    {
     "titulo": "Rodríguez Ibarra afirma que en el PSOE \"ha habido una crisis de dirección\" y aboga porque la gestora permita a Feijóo gobernar sin Vox",
@@ -106,21 +112,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONTZWbldRWjNFeXlqMkFwek9lbjBZZzJDUUN5QXh5QXM4X1FveERmeEpwMG8yX0dGU1lGRXBsUTd0RGhRWnNMdWkwei1fTGFsTExHZ0l3X1lkc3lTQm5TRl9LNjJlZnlCUW11NG43ajhXUzVUcDA5V1JVUjRZWmhKc09wQTlJU2hVWjZqV25INFdSWnFrZW1Z0gGcAUFVX3lxTFBId0JCYVowcGppa28zVE94QzZ4VVpYZXNfQjVuY25sYWQ2aS02bjVBXzBCUVZyRXZRS0Q5Z2RGRjlTWDdabUd6YnNXUnBmM0h3WlpQWnBPTjk3V1lQSEpmWFNucklFY3dIYU0xanNhTjJURC11ZkRhUWEzeFozMXFfNUZaY2xudUpsbzdrdlFDdGtIVDdYQTFwWkVMYQ?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-10T18:09:58+00:00"
-   },
-   {
-    "titulo": "PP y Vox avanzan en su programa de gobierno tras sus primeros reuniones presenciales: “Van en la línea correcta”",
-    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV3liaUZydHhvdVItUUFBWEN0RVVPYW5ZOHBUdGt3dHRLMS1Ua0FMd1hZOVV3YUZ1Wm8wUUVtWmZSWl8tbjg3b09zaUt5RnM5X2JIRUVSQm1NSmEzTEUxcWZHNWtUS292WVVzNFdVTGg2R3NvUEpiRnR3dUEtaUs0V2lVUHhncGh1M2pwa25sbmdiTUdTRkdmY3k1clR5eEtMYklRNUlEQlVIbmFuSkN5cnNQdGpHQmJhR1RlcjZhQkI2bHZtSGJlV19DZFlhT1lGa0JPNkJYZXVRd2RTS3h6d1pKTkYyaUZKTVRF0gHwAUFVX3lxTFAwWmdCanFiZl9Pb3FOMEhoYlFjMWlHbkpDVFAxTjlNM2pIZXJ4cDNEZi01Z0lRZlJhaThvdjlvNHl2R0R4NkdPRmFmUHIxTFk1WDhOTXhlWXBTcUdQd0c5bmJ0dWVDTGNZTXFXTWd6QlVOSFdUR0w5V01ZalZ3MFUyd1ZmWGRVVThIbE5Fa3pKLVE5U29CUEl6UmN3bGxSZ0tJNG43cm9VMllOZ3hEMGhfQ2l5SndkX2xwQlhrX1NiWkJtdV9wd2FMWFIwcnEwWjJnQlRXd2ozYTIycmhpQWRKdHJxSEVLTkdYZ0pwWnhHZQ?oc=5",
-    "fuente": "Aragón Digital",
-    "fecha": "2026-12-10T17:22:31+00:00"
    }
   ],
   "PSOE": [
    {
-    "titulo": "La cuesta de enero del PSOE: cientos de cargos al «paro»",
-    "enlace": "https://www.larazon.es/espana/cuesta-enero-psoe-cientos-cargos-paro_202612116b1b592d086add055fe8d369.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-11T03:00:13+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/09/392BA719-0567-4B13-AEB8-15896352AB65/96.jpg?crop=6000,3375,x0,y313&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "La jugada que Sánchez le tenía preparada a Feijóo en Bruselas tuerce del todo el traspaso de poderes",
+    "enlace": "https://www.eldebate.com/espana/20261211/jugada-sanchez-le-tenia-preparada-feijoo-bruselas-tuerce-todo-traspaso-poderes_490473.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-11T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/03/19/69bc33bb4c4a7.r_d.2897-1262-0.jpeg"
    },
    {
     "titulo": "El PP tiene prisa, Vox pone zancadillas y el PSOE va con calma",
@@ -156,11 +156,11 @@
   ],
   "Vox": [
    {
-    "titulo": "Denuncian que uno de los coches oficiales del Consell de Mallorca se usó para llevar a la guardería a la hija de la jefa de gabinete de Pedro Bestard (Vox)",
-    "enlace": "https://okdiario.com/baleares/denuncian-que-uno-coches-oficiales-del-consell-mallorca-uso-llevar-guarderia-hija-jefa-gabinete-pedro-bestard-vox-21371238",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-11T04:00:26+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/10/whatsapp-image-2026-12-09-at-22.27.00.jpeg"
+    "titulo": "Las pistas que el PP y Vox dan en las seis líneas de su comunicado conjunto sobre el estado de la negociación",
+    "enlace": "https://www.eldebate.com/espana/20261211/pistas-pp-vox-dan-seis-lineas-comunicado-conjunto-sobre-estado-negociacion_490501.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-11T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/10/19/6ad62208ab2f5.r_d.1231-570-0.jpeg"
    },
    {
     "titulo": "En opinión de Arturo Sarukhán: El PP tendrá que decidir cómo forma gobierno en España sin que Vox lo engulla",
@@ -315,6 +315,13 @@
   ],
   "Junts": [
    {
+    "titulo": "Puigdemont vuelve mañana a España: hundido electoralmente y obligado a pagarse la fiesta de su bolsillo",
+    "enlace": "https://www.eldebate.com/espana/cataluna/20261211/puigdemont-vuelve-manana-espana-hundido-electoralmente-obligado-pagarse-fiesta-bolsillo_490438.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-11T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/23/6b04372c6bd23.r_d.911-579-0.jpeg"
+   },
+   {
     "titulo": "Puigdemont: “La autoestima de Cataluña está algo baja”",
     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa0N5QWt3cmlRNEFrUEFid1NJbmFKYmc5OEFoTlBWSUg3eDZTRFQ0eHRQWTJKdWhob180Rk5Jck1OTzR6VmJsNVo4QU5OUzV2LUEwcWFSS1lWdmlxWkFJcTlqdEFwNUY0ekRFRjJpd0hUYlJDX0drcjlJbTdFa3JTMEFWYWtDclVaR3lXRWFkQlQyM2ky?oc=5",
     "fuente": "La Región",
@@ -325,13 +332,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lRmNMOFhFTWN3ekwtako5WERULXV4OUJYdGpnNDk0SUs2UVZmU3VjeFNRNHBXYnpqVWtyNGF3SnY0UHZlaWFuZ3RmbU8zbUhCTEtGZGtFNFEtbHJjV3lhVm1YYWRhLTZQYUtYX2VTWVo3aGJnRndRYkYxU1fSAXxBVV95cUxOZUZjTDhYRU1jd3pMLWpKOVhEVC11eDlCWHRqZzQ5NElLNlFWZlN1Y3hTUTRwV2J6alVrcjRhd0p2NFB2ZWlhbmd0Zm1PM21IQkxLRmRrRTRRLWxyY1d5YVZtWGFkYS02UGFLWF9lU1laN2hiZ0Z3UWJGMVNX?oc=5",
     "fuente": "El Mundo",
     "fecha": "2026-12-10T21:44:35+00:00"
-   },
-   {
-    "titulo": "Puigdemont se 'autoinvita' al palco del Camp Nou el próximo 19 de diciembre",
-    "enlace": "https://www.eldebate.com/espana/cataluna/20261210/puigdemont-asistira-palco-camp-nou-proximo-19-diciembre_490424.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-10T20:02:12+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2025/11/24/692391f28e715.r_d.1254-604-0.jpeg"
    },
    {
     "titulo": "Puigdemont insiste al Govern de Illa para que pague los 13.000 euros de su acto en Barcelona",
@@ -396,10 +396,28 @@
   ],
   "PNV": [
    {
+    "titulo": "Voces críticas en el PNV ya cuestionan el liderazgo de Aitor Esteban y plantean las municipales como un plebiscito",
+    "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObVFoNWx4VzF5MUJGRi1sekItUjlQV3lZUkJ4VlptdVo5ZUp2Q2NjQS1MU3VyTVJyRjI1WjN4bzhXZ0M1cXV0VGtQWmJ5VktJSzdIN1dVQTVYOVN4cUtTU21qMFhLbWRQRzhlRjhzcXB2c0xaWXNHc2JEX2Y1LS1tUmpRZ3VMTEk5M0N6UjBYMlNZTld6X1dOc3dBUEFVcXdiY2didm4xeDJNR2RhNG0tRnlYZFBRYk1SYUJHM0RaOHZjS3dvaUc2dmFfMnkxelVtLXFubmtGVTNLZjJ4LW9CclZyejRnQUtCX2NwLW1SVDNxVnfSAfgBQVVfeXFMTk45TkhwUXhyVVBxM0FDaFgza2VEREVrWDZtYTBWZW1rRlh0NE9GQnNrVF9wWnBFSWx0S3hld04zU05YWi1IOTRXc2FuNmhnSThVWUVjRGpGS3FXZjFoSER1TmRucmU2OURBVG5IZV9SdnpPVVd0Y2hYSUluVml4NDVTRnZva0RNV01VZkVCRk5BMmlPdzA1c01NMFhTWWNzeHUxY1ZCRzgtQ3pibE1JN296aXBmdlNpRndWSnNwN0NKb3NvM2NfLWlleWtJSVNPWW1YYzlsQ1QzZEFZLUJqZDJBWkV6TjlKVUoxOGF3MGVSemZ3YjBlakU?oc=5",
+    "fuente": "Vozpopuli",
+    "fecha": "2026-12-11T03:45:00+00:00"
+   },
+   {
+    "titulo": "Grave guerra interna en el PNV por el poder político y económico",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWlBldlgwMUw5RzNzVUJ2OG5kRkpsT1lOX0VMVy1oeUw1NS1waVl1ZjBPbXFwTlZURUhldmM2RnlLVjk4ZzBhTUpzMTRfdjJTNVR6cG1hT0Q5MG5MYWtmeVM0ZEZGa0tyaFBRRmpQUUJRS1FtbWpmc0cxWnk0blhuWFVYT0FBamttcHNySlZiTTRpMVVfZzdObzBMVUnSAaIBQVVfeXFMTlNpN19zNzdScVVwcnRPVWtQQzEtLWp6cHVLYVVSLVBpb0cySWp5M0ZrdGxQb1hzazFmRURWZWpoS29yNEM5Z21CX0VTblVvd1pndUx2ZU9WdnF3d1pFTmZTaWVpQW9pcEVQT0twaE05N3E1Yjdka0dmRnVJU3J3dHNPVldVelpUaXN1aXFkTmFRLXJFTW5UamYtTG5RV2NjZ3JR?oc=5",
+    "fuente": "ESdiario",
+    "fecha": "2026-12-10T18:02:00+00:00"
+   },
+   {
     "titulo": "Un PNV unido activará un conjunto de pautas para reposicionarse ante la sociedad",
     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjNRaEM1dFpJb3NpdW5vUk11Zng3VlFJbngwSHRzdjdNRERneGdnWmJWSVNic0UxYmFNMXpKbHZ4ZVFoa1p4YWxTVVBXX1NiMWIxNkxjb1I3bF9PcUViV29qV0tjYTVESHlSUU9rdERsekxCb01FT2FRMW1vdnpucWlBY3BnZFY3NUhTQVRyUUxOWHpFTG9OWi1fRVpmQ05ZUlAzOTd3cGZfeVhy0gGyAUFVX3lxTE9rR3FOVWZvbURSX2NxM0x1WkRJeWJ3X0tQaWdvNXZDQlVfYkZjZEphNlhxM1V0X3ZSemIybW9ZVlNnSHYwek54WThIcEVFeXQ4WjMwYXd6N3ptY2VJemJsWVlUVnR6N19Ublhna3I1TmVWSTdwYTdqZ3VCanlUSmk4b3FPdDg4MkNNclV4YndzczFUREVoZjlHNHJ0dUxNejRfdVdyTGYzMFpXT2tTN2FMZUE?oc=5",
     "fuente": "Diario de Noticias de Álava",
     "fecha": "2026-12-10T17:13:00+00:00"
+   },
+   {
+    "titulo": "Loreto Osa repetirá como candidata a alcaldesa por el PNV",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDBUSnl6TnF6NUI5N0g0TTF2bTlHUE5HWk85eWFtWFlpTGNSQ1g2djlaZTFVTjYxYTBQQk5jUXE2Tjg5dFE4VWhrNERLNGQ4WnluMlZPT1ZzbnhJVGc0MDVqMDdDYmUzVnFzbGp1RHk4M0ZuZUVDa0xfMW9KUTdOdkktVGM2cG9OTXp2cWdvTk1Tbl9rVjVjc3FmVmpiMjRVb1JidjFveF9uMDg3U2p1SjU1M1RXQU3SAbcBQVVfeXFMTmwwVEp5ek5xejVCOTdINE0xdm05R1BOR1pPOXlhbVhZaUxjUkNYNnY5WmUxVU42MWEwUEJOY1FxNk44OXRROFVoazRESzRkOFp5bjJWT09Wc254SVRnNDA1ajA3Q2JlM1Zxc2xqdUR5ODNGbmVFQ2tMXzFvSlE3TnZJLVRjNnBvTk16dnFnb05NU25fa1Y1Y3NxZlZqYjI0VW9SYnYxb3hfbjA4N1NqdUo1NTNUV0FN?oc=5",
+    "fuente": "El Diario Vasco",
+    "fecha": "2026-12-10T16:45:44+00:00"
    },
    {
     "titulo": "EH Bildu reclama al PNV los acuerdos con la FIFA para el Mundial de 2030 en Bilbao",
@@ -412,24 +430,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHlzM3FaSUFXR1BQWDl1UXNMY0xqVjlJMm9IMVhfTHgxLVZHblU1Qk4yVDY5WE5YNzlZaXc3anJ0RF9KNHpYYUVpNThVUDZDb21xc19LbklOODJweGpIVjVOVm5MU3dpMFQ3cTdBbEhCbzNtODdpTHE1RlNtM3JhUm1FalJydG1QenVkWGtWNDNwOWdURWpXcHNpV2PSAaIBQVVfeXFMTmZna1k4b2FHandkWUFhUExFQWxhVDVaUHlELTI1cUxUTE5kUjZFLWlsNEJoU1FoQnNGU3RWd05vcENOejJWSjNvY2txR2VKY1kxNHBINkYyNWxxTEZ0ZDhSR0NONVFSbU5USy1QTGFrb3laYVpVdC1GbXIzX1N4QXZ3ejFWSTBQaXJlV0RqQzNic3h0SGJFRWZnd01EYmxWMGh3?oc=5",
     "fuente": "El Diario Vasco",
     "fecha": "2026-12-10T12:13:32+00:00"
-   },
-   {
-    "titulo": "PNV y PSE-EE aprueban enmiendas propias por 4,177 millones al presupuesto vasco de 2027",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc2VudlE1YWlnaXN4MnRHUXFDZkFNNVh6Y29SMkZtNTc4ckVyX0ZfaDFxYjBOUThJQkQtV3UwcWREUXAzb0FEdUsxbEU5NzNDaDFuSVQxZ0pURFlkT0d2RlFhQzBJZWFVSHgzVnZ4MV9NQWtyRmZqQ2lsMWNGVUVFZWJfd3Zsb2YxT1lfdEkyWkg2aUppYnA5NUpZZ2lTRUlaRzBFcDBBMS1xSmh4cVlmWE5JZWVPQUtWWkd2ejBR0gHDAUFVX3lxTFBTVWF5V2NpTW83X0JZWUFaUXZyWHJMMm1sY0xTWjBQaWI1aXBPTlhmeHlicGZPVVhGWVhaRlVfalVkSGtxNkR3OHdaUzNYWFhURE95cFVHSlV3SWNvaU1NQkk2cVNSVkNPMm4ybXUyX3M4MlY2dmgzMWVhY3UtcXRiaWZ4cXVSREV4R183UExoVmVRZ0RibHVHbVQxTGl5Rk1kb1Y0aW1NSXBBanRYVmFNcmhEYnpmbGFpY3pPYy1DY2Y5SQ?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-10T11:18:34+00:00"
-   },
-   {
-    "titulo": "La dirección del PNV busca «unidad» con un cónclave en Sabin Etxea tras el 29N",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTI2ZC1GWjNRRkRKTVY5R192bHo4NGRHMTU5WVRuU3B0N2QyYkVkYmhlOXk0eHE1OGpFclRnd1NESkdvWHhFeG9WaW01ODFVQjBHLVl3UmFmWTFfZzhhN2VwRFRIZXpzOUV6Vnh5bWt4Skg3Ynltczk1U1RFY0dBVnVXX0NfUGNybnhQMm1lbVB5SVQzT1pnbC1Uams2Uk1WTUttRUZjeEVGTUNE0gGyAUFVX3lxTE5VOVY0OGdSQjVhNmpQMnpuMHRnWHl5Ukhub0ZZa09WQTVNMmM0MGs3dG9oNnlUaEp1LW83M0FPQ0cteFgxekc5R3FzNEtmNXZpbHFfNER4eGthbHZvYjYzWTdmZGwxTWUySWp3c1hqTlExQm1hUmNEd056VWhrYTNjSTBvZUJrTF90X29XMUhIUDRlT1Z6YjhfNDJVVFlsSFg1WnU1MFJJZEtmWDI2WDV5YlE?oc=5",
-    "fuente": "ABC",
-    "fecha": "2026-12-10T11:03:17+00:00"
-   },
-   {
-    "titulo": "Andueza (PSE) lamenta \"la equidistancia\" del PNV en campaña y le acusa de \"tener gestos en favor del PP\"",
-    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTkd5ZGxaU2JCdXFzSUFRV3JjOTNvMEduOWh3NWx3ODlsMUV2Y1daaWhpX3ZqVkc1MUEzZC0xU0xmaGhnWlNpdjNyTFNuTzcxRDV1Ynh6SlMxOU9BTzBTanVXWkZ1UUo3M0ZrZ2U5QVVOYWMtQlRMUVg1RkR6LUNEVm5rUC03TnJHN2tSa255d3hheUhnYTZKMGE2T2M1a1M3NU5zeWZmd3JOME9zR2t1Y2wwWU9hN2pqa2RhRGdOelpUMUhuVHZxSm1mSkJmM3hDalFMWkVB?oc=5",
-    "fuente": "Europa Press",
-    "fecha": "2026-12-10T11:02:42+00:00"
    }
   ],
   "BNG": [
@@ -453,6 +453,12 @@
    }
   ],
   "CCa": [
+   {
+    "titulo": "Crisis migratoria en Canarias: Clavijo queda aislado",
+    "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CWVZFd0VBQnIxWFpJUUxwbEVEQ3RzMFc4Yi1IaWhtMldmZEo3SFQ4NDNuR3pWNkhuZk5xVDhHOUVOTFU3V1VpRWZsZUpwemxTZ3FzaU5rUG1CZ0JkU2puSGsxRFQwMGRUSHVxY1BB?oc=5",
+    "fuente": "Canarias en Pleno",
+    "fecha": "2026-12-09T19:34:41+00:00"
+   },
    {
     "titulo": "Clavijo descarta más dificultades para Canarias con PP y Vox que con el Gobierno de Sánchez",
     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQTFkVFJSRi1kcVBTZUtsMW9rVXRsVWZRa2xfM080cFdOT2V5Z3pEbXhkbTd4NS1uczFTOUNRdjlWMjdNZDJqakZmOFVEYnMxZFJGTk9Rc29leEtGQ2l2UzItYVpfUkFIdEdDTExjZXRncXFCejVhXzg2dE1WQnplN1lMcmczLXBTT0xEbGpsUkRNY3JNelFPZ1dfLUYtb0ZiMUJVX1lfNTdiejlaX1ZSSHN6M3pFYmNwNXUtclBqRS1OUlRmaHg3Z2JnNmFUNW9ZUHdmd1pJS0pYWUNSQjNnRnI1WkU?oc=5",
@@ -627,6 +633,12 @@
     "fecha": "2026-12-09T14:04:04+00:00"
    },
    {
+    "titulo": "¿«Un tuit de Podemos Zaragoza: \"¿Hoy dimitirán Irene, lone, Pablo Fernández o seguirán cobrando el sueldazo de Bruselas?»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONGhnZ0RuNl9SVzJoS2ZoRjI0a2V1M3AxOUwwa1BlbTVNMDFZbjR6cGh3YlB2RnRRWnJpN0JlSVNCYnRYMEs1TC1XMFlrSy1JMmpCVXBGbVF4Vmk0T3hRaUtYTnJ5OFdoOFpFa2t0NUVod1BiN3psRGE1MEs3UFByX3dKdnJUUW1sdjg5SDdYeklnOW9xdHlPRkE5c05CR0dTWTdDckFMSVhCSzB1dzZ0YWJjMDNocGljXzVSUlpNV3lCQkNVZ0F0X1pOamJ0TE1ZSXNaSWhXNUJ4LXEwSWE0?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-05T06:38:07+00:00"
+   },
+   {
     "titulo": "¿«Pablo Iglesias e Irene Montero matricularon en 2025 a sus tres hijos en un colegio privado de Las Rozas (Madrid), por unos 500 euros mensuales por niño»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPelhqeWZVMmFFOU1lTk9hVkJBd01wYlhuT3I4Y01IZ01SbDBwUFpVU3RPM1QwSmFEeU1SblJ1dWd1SGV2cEdRSTB6cTh3MnA2dWpPTEhUUkp0dzhNaXdsMHVIM1lya0NhVTBaOEMzeXpYdV9UUnFxM3Z1elF5cHFjUkdCZGw1WWdfTmdpa0JrTlV0dFpMRUYwcFN2b1Z2eHR6SWRzOWotaVoxOTV3Q2JyN1RDR2pzclktcmFWaWFQNEtXV2FWdHJfQWFOdEt2U2RJcE0tM1k5UnlPTi1jOEpudUJfaU1pRVVybXRNSG15dS1YSVhkSjZPNHR0VVhFOHZwS1otbUF6XzlfSVRhVXhn?oc=5",
     "fuente": "Maldita.es",
@@ -785,10 +797,10 @@
    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/rosario-sanchez-psoe.jpg"
   },
   {
-   "titulo": "PP y Vox aseguran que las negociaciones «van en la línea correcta» pese al «ruido mediático» por el choque ...",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXVybEVvcUs4b1lZOGJrSlhUVGJ2RTRsTUpyQjAwRW92ejI2WVgtUTNGYk95Ym9ZYWQ4c2JjU0RBcnVfdUJ1c216Y2dabnB6Sm9lc2xTTnJINHRnVFhLZHI3ZzQtLXFQOHQ0ZWdPWHpfdUwtLTBRUUo5MTdadElMT1hRemZQTVlNRHE3cDQtNTdqc1gtVXFtOER2NFJfd0k0QnpvcXFMeDV0NEc2OEp3UHZ0cWtxd1RXNzV4MzBkZWRPVDZW0gHKAUFVX3lxTE93WmJEaWpiQ3ZMY2NvSEI5R3Z2UGgxX0U0VjRmQzRZT1dsNGZzQzRKczg4X05aVmxxdmR5OWxyUmgySHFfMURxSWFvQTBJRkVfT3NCbE1uUlBZSkVROXktSER1WVNVTnJCYjBoTkY4eU8tTE9kZlBpVmRiSXhwd3MyOUtvNVMweEI4WHVEUVR2dlVRUzVrSFMwTTVoaDZfMjFyN1hldWxQTktHZXlIZm85NnpmNzZJSHRqWnFwSHZra2FIRzlQcEtXeFE?oc=5",
-   "fuente": "OkDiario",
-   "fecha": "2026-12-10T17:17:44+00:00",
+   "titulo": "PP y Vox exhiben un \"ánimo de entendimiento total\" para llevar a Feijóo a La Moncloa y acercan un nuevo Gobierno de coalición pese al choque por Bruselas",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZnpiY3FhaTdUcThOMXB5MnZTcVB2Qm5iMmlldWtUdmlrX1ktWUFpR0VwT1FESGNLTWxIZVpfZWY4ajc3TmtaQ3ZLNGNfWjRXNlA0bjAxS2I4dF81ZkswMkZzd0doUVJuNmtna25LSFg1emRwQ204X2lQaHlnUzc1X0hPMG9MV2d2YTdvSWViTGlxUXl5ZHE1b1RYU2xKaGZ3NVJBMVBrLW5KU2piQ0FTZ3Z5NHJ0cGRndTlibnp1TExoT3ZYZVRfd0ZaNEV3RDZaQUhMM3g2QmZqWWhWa3ZWODR3RjZJbUxWMnExNElxdWpSZEZSdGNodmNsQnNJdElFY21VamF6ZDVwYnc?oc=5",
+   "fuente": "El Constitucional",
+   "fecha": "2026-12-10T17:56:52+00:00",
    "partido": "Vox"
   },
   {
