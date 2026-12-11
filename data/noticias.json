@@ -1,12 +1,26 @@
 {
- "actualizado": "2026-12-11T06:01:45+00:00",
+ "actualizado": "2026-12-11T07:01:34+00:00",
  "generales": [
   {
    "titulo": "Última hora del nuevo Gobierno tras las elecciones generales, en directo | La Junta Electoral se pronuncia sobre los recursos de Vox por el voto exterior",
    "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-nuevo-gobierno-elecciones-generales-directo-junta-electoral-debe-resolver-recursos-vox-antes-reactivar-entrega-actas-diputados_202612106b1a3e47d217125ea39a4280.html",
    "fuente": "laSexta",
-   "fecha": "2026-12-11T07:00:47+01:00",
+   "fecha": "2026-12-11T07:56:34+01:00",
    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/11/29/6000878E-E960-4674-92A1-F07A546FB330/candidato-vox-presidencia-gobierno-santiago-abascal-ejerce-derecho-voto_96.jpg?crop=5500,3094,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "Última hora política, en directo | La Junta Electoral Central se reúne para resolver los recursos de Vox sobre el voto exterior",
+   "enlace": "https://www.elespanol.com/espana/politica/20261211/ultima-hora-politica-directo-junta-electoral-central-reune-resolver-recursos-vox-voto-exterior/1003744490437_10.html",
+   "fuente": "El Español",
+   "fecha": "2026-12-11T07:29:57+01:00",
+   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11420942.jpg?p=c:1920:1080:nowe:0:165/w:1706/h:960&h=bUhpG7kI"
+  },
+  {
+   "titulo": "Confirmado por el Gobierno: a partir del 1 de enero de 2027 se avala la subida del SMI y así queda la tabla de lo que vas a cobrar",
+   "enlace": "https://okdiario.com/economia/confirmado-gobierno-partir-del-1-enero-2027-avala-subida-del-smi-asi-queda-tabla-lo-que-vas-cobrar-21367278",
+   "fuente": "OKdiario",
+   "fecha": "2026-12-11T07:15:03+01:00",
+   "imagen": "https://okdiario.com/img/2026/12/09/imagen_recortada-10-1.jpg"
   },
   {
    "titulo": "Los bloques se recolocan tras el 29N: nuevas caras, viejos discursos",
@@ -14,20 +28,6 @@
    "fuente": "La Razón",
    "fecha": "2026-12-11T06:05:16+01:00",
    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/10/D197B3C6-EECA-4092-B8A6-1B4A16B4CB5B/sindic-pspv-jose-munoz-recibio-aplauso-grupo-que-fue-ultima-intervencion_96.jpg?crop=624,351,x7,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "La Junta Electoral rechazará a partir de hoy todos los recursos de Vox contra los resultados del voto exterior",
-   "enlace": "https://okdiario.com/espana/junta-electoral-rechazara-partir-hoy-todos-recursos-vox-contra-resultados-del-voto-exterior-21376610",
-   "fuente": "OKdiario",
-   "fecha": "2026-12-11T05:48:09+01:00",
-   "imagen": "https://okdiario.com/img/2026/02/25/17663531697064.jpg"
-  },
-  {
-   "titulo": "Xavier García Albiol, tajante sobre si dejará la alcaldía de Badalona para ser ministro de Feijóo: «No, no seré ministro con toda seguridad»",
-   "enlace": "https://www.abc.es/espana/cataluna/xavier-garcia-albiol-tajante-sobre-dejara-alcaldia-20261211054500-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-11T05:45:15+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1-RFEpjkx6ygssswLMBfq3O2J-1200x840@diario_abc.PNG"
   },
   {
    "titulo": "Óscar Puente afirma que ningún miembro del PSOE “de los que desfilan estos días por los medios” será el sucesor de Sánchez",
@@ -44,7 +44,7 @@
    "imagen": "https://static.infolibre.es/clip/fb1d0bc3-aa78-420c-ba05-a5cc642c7fa1_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
-   "titulo": "La 'estampida' de ministros que no estarán en la bancada de la oposición: no fueron en lista, no recogerán el acta... o se fueron antes",
+   "titulo": "La 'estampida' de ministros que no harán oposición: no fueron en listas, no recogerán el acta... o se fueron antes del Ejecutivo",
    "enlace": "https://www.20minutos.es/nacional/estampida-ministros-que-no-estaran-bancada-oposicion-no-fueron-lista-no-recogeran-acta-se-fueron-antes_7071793_0.html",
    "fuente": "20minutos",
    "fecha": "2026-12-11T05:00:00+01:00",
@@ -118,11 +118,11 @@
   ],
   "PSOE": [
    {
-    "titulo": "El PSOE sigue sin entregar la documentación completa de las cloacas y se enfrenta a una imputación por desobediencia",
-    "enlace": "https://www.eldebate.com/espana/20261211/psoe-sigue-entregar-documentacion-completa-cloacas-enfrenta-imputacion-desobediencia_490541.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-11T06:19:24+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b0971445e533.r_d.944-549-0.jpeg"
+    "titulo": "El consejero andaluz del PSOE expulsado tras asesorar a Begoña Gómez vuelve a la universidad",
+    "enlace": "https://www.abc.es/espana/andalucia/consejero-andaluz-psoe-expulsado-tras-asesorar-begona-20261211071534-nts.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-11T07:15:35+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/bega-RnSuPbmCSCcluDoxu94JEaM-1200x840@diario_abc.jpeg"
    },
    {
     "titulo": "El PSOE explora su relevo en una cantera de 117 diputados",
@@ -146,7 +146,7 @@
    },
    {
     "titulo": "Las quinielas del PSOE para una carrera indefinida: tótems orgánicos, outsiders y críticos",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVRRZHFOdlZid1FIdWtxelNYZEw3S2xwcElhakR4aHVONFhzMUtVeXJtNTY2VFRnRkdCUXdBTXJYQldsZlU3X3pSYnlqVHJqWnRzOVZGRkZ6NHhibnJRdkhLYktRSFduUXcxdWk3RlRKbkE4emxQNlZNYmpUV2ktaS1BNWo3THI3bzYwMWx0YmRhbTFhTWk5amxGblNWRXQ5NmV0TDVJeXhGb3NLY084eWRBb0xHU0F1SGNlTGpubE1vZ9IBwgFBVV95cUxOYVRRZHFOdlZid1FIdWtxelNYZEw3S2xwcElhakR4aHVONFhzMUtVeXJtNTY2VFRnRkdCUXdBTXJYQldsZlU3X3pSYnlqVHJqWnRzOVZGRkZ6NHhibnJRdkhLYktRSFduUXcxdWk3RlRKbkE4emxQNlZNYmpUV2ktaS1BNWo3THI3bzYwMWx0YmRhbTFhTWk5amxGblNWRXQ5NmV0TDVJeXhGb3NLY084eWRBb0xHU0F1SGNlTGpubE1vZw?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOckdWRmZUVzZSblEybGUzLTR6WmVxSEhheWJxenNnSlBtZEZxaXZRVWpreXFrNTZDQnhhVkNrblVtRXloNnlJUkdSR3BaQW8tT3pwQ2ZEM05DWFNvcmN3LTFuaGl0T19KMmJNNGdLWG9OcTdIX1NsZ2Jab3FHbUl6VkVLNndTSWhOdGlUODZRQlFRN3NWZnJnUXh4SkUwajhZd0RGakZOS2xlOU5lZDM2Q2E0aGdzZTBkYkttVNIBwgFBVV95cUxOYVRRZHFOdlZid1FIdWtxelNYZEw3S2xwcElhakR4aHVONFhzMUtVeXJtNTY2VFRnRkdCUXdBTXJYQldsZlU3X3pSYnlqVHJqWnRzOVZGRkZ6NHhibnJRdkhLYktRSFduUXcxdWk3RlRKbkE4emxQNlZNYmpUV2ktaS1BNWo3THI3bzYwMWx0YmRhbTFhTWk5amxGblNWRXQ5NmV0TDVJeXhGb3NLY084eWRBb0xHU0F1SGNlTGpubE1vZw?oc=5",
     "fuente": "Elplural.com",
     "fecha": "2026-12-11T05:00:00+00:00"
    },
@@ -162,8 +162,15 @@
     "titulo": "Última hora del nuevo Gobierno tras las elecciones generales, en directo | La Junta Electoral se pronuncia sobre los recursos de Vox por el voto exterior",
     "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-nuevo-gobierno-elecciones-generales-directo-junta-electoral-debe-resolver-recursos-vox-antes-reactivar-entrega-actas-diputados_202612106b1a3e47d217125ea39a4280.html",
     "fuente": "laSexta",
-    "fecha": "2026-12-11T07:00:47+01:00",
+    "fecha": "2026-12-11T07:56:34+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/11/29/6000878E-E960-4674-92A1-F07A546FB330/candidato-vox-presidencia-gobierno-santiago-abascal-ejerce-derecho-voto_96.jpg?crop=5500,3094,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Última hora política, en directo | La Junta Electoral Central se reúne para resolver los recursos de Vox sobre el voto exterior",
+    "enlace": "https://www.elespanol.com/espana/politica/20261211/ultima-hora-politica-directo-junta-electoral-central-reune-resolver-recursos-vox-voto-exterior/1003744490437_10.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-11T07:29:57+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11420942.jpg?p=c:1920:1080:nowe:0:165/w:1706/h:960&h=bUhpG7kI"
    },
    {
     "titulo": "PP y Vox avanzan en el ámbito programático con economía e inmigración como claves pero sin hablar aún de cargos",
@@ -171,13 +178,6 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-12-11T06:00:00+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1aca39426b6.r_d.450-600-0.jpeg"
-   },
-   {
-    "titulo": "Iratxe García, la mano derecha de Sánchez en Bruselas, firma el documento de la UE que distancia a Vox y el PP",
-    "enlace": "https://okdiario.com/espana/iratxe-garcia-mano-derecha-sanchez-bruselas-firma-documento-ue-que-distancia-vox-pp-21376268",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-11T05:53:25+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/10/iratxe-garcia-la-mano-derecha-de-sanchez-interior-1.jpg"
    },
    {
     "titulo": "Vox arrasó entre los jóvenes de Baleares en las elecciones: “Lo revolucionario es reivindicar el papel tradicional del hombre fuerte”",
@@ -293,6 +293,12 @@
     "fecha": "2026-12-11T05:00:00+00:00"
    },
    {
+    "titulo": "ERC y BComú se desmarcan del \"escudo social\" de Collboni contra PP y Vox y enfrían un pacto por los presupuestos de 2027 en Barcelona",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWNKQkk0d0tEOElBWi1RVUpWSXNSOXNJMTVVTlg4Z21wWEtTU25NbXd4YUZTS29rZDR4RmFIU3ByVnRubUJfTHJ4VGlXUlh6NnprZHNmUFFzRjJRTXpuaGtJUkhmNWxzUzlBa0FYd2tTM2VsX3ZrTFVSbTh4T0lNcDZfendHc19JR3BTXzRaRVg2MWY1WXNxWE9ZckV1NmlDTkZGdUQ5V2ctbFdULVRsaDZuOThZd9IBtgFBVV95cUxPYnF3QUE0bEFIQjExdWlicG1RNGVoUTJvNVEtc3ZETUtyX1FEV3N3SEs4Zkl3bDJHUWxFYkZrSDl4YnZCS1YzUlhKd2RSTUFtTGZlVzNraUVaZXVXTkgxVkR6VE4yV00zUG5QNldiS0QyenVQX2xLUmF4bnZVQ3VqWXduQzNIS05XVTh1UXpEY1lCR0JlZTEzZHZLT0JZNG0xajJEVlJDTmFud2k5ZUUzMm1NdzVUUQ?oc=5",
+    "fuente": "El Periódico",
+    "fecha": "2026-12-10T17:25:23+00:00"
+   },
+   {
     "titulo": "Collboni presiona a ERC y BComú para aprobar los presupuestos de 2027",
     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazJYQ0JIb05aeFplWHpSc2JNTjJrTDl0NmVGaEVZTjYwT2F1RHNHVWNBU0NvdDVySVNfRndUeGdGY2hHRm04d2VkdTNYR2ZHX3JWemJ4TjNwd1I3d2xJWU5zS21uRDBZdzFXUFZTdzJhUTIwd1F3bUhtdVBFSi05VXlsMU9FNlFzOENBTHlycF9xMDdMQTNDOUE5eXU4THkwZk5TUEpMRUZCMFlXQ1czZXpYWUlHb3hmTURzUTZPSlV0VVVBczJUTi05eWNtaEdZ?oc=5",
     "fuente": "El Economista",
@@ -309,12 +315,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaFNNc2dUNWxIUVk3cU1ibVlza1dGNFBEcjV2X1YwdDJTS29ZRDl5TDBJaTU5QUY5ZGI1cE5LWVh4OWZkMFZ1UnB5Y000ZHVFOWZIa0RFY0J2WVlfQ1ZXOXo1amtYcmE2OFEzVVU5LVVBR0kzakt5djA4WXl6QTJDRTFBUVRjS0RGcGV5dXN3UUtRRUViM0FkSTRMLW9PQ2x6bl9SdzJ6endaaGV5Q3JYZ256RkRGOHFMRFZXbg?oc=5",
     "fuente": "El Nacional.cat",
     "fecha": "2026-12-10T13:35:59+00:00"
-   },
-   {
-    "titulo": "Collboni propone a ERC y Bcomú un \"escudo social\" en el presupuesto de 2027 con 300 millones extra ante los \"recortes\" de PP y Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmgxbGd5akE0d3ZpN1VTV2QwRFdaR1psMHoxMWN2QzN2ci1yUGdQbzVYdGpuY0ZCMlB3cEFXQlhMOFdiT1BzNHVBUklxRXNZZnRwcERyUEhvREhrSkh6aWhfZVhDek9rNVNTOVpBcjBKZTZOdWtlY2lZQjlCY29QZ0VPTk95TUdrOEtPMFF1aG05ellGTW5BcUZ0Z3ZGTlZFVUx1RWZPQ0paeUg4aVJRMzRtZmpJWFc2bkRmaNIBvAFBVV95cUxNTFNtSTVYWkFUbjlfbXdQX1FjVXU1Sl9faWZrbHh1SjBqdlZOZXRGNG1sY3lXeVNJcjM2SUdDNWNTTUItaFVPVXl1SmJxZ01IYXBLbDFpbTM5Q0M1YWM5Sk05RHdfU2p0UVJSYmdUTGVjNDVHZXlGblhOcEpKWElDTk80aEpzSXhOWVFvRUJpTFpqMXBNWkJfU0pjSHF0OVkyZHl5TWlNZkN0a2pfcUxaOTc3bkVaTnNWak1hYg?oc=5",
-    "fuente": "El Periódico",
-    "fecha": "2026-12-10T13:14:35+00:00"
    }
   ],
   "Junts": [
@@ -323,6 +323,13 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdEN1YmFSeWZxWWNEd01KclVHZTdtZlZiYnoyR3hvc1JmUWJwYzc3M3RrQU1YYzdMa1Focjh6MWJhVHBRVXE5U2Y4YnBxVHRQRlE2aWxsMm1TMWIwOVZ4Wlo2X3FoUWx5SE5LSUVkdnd5SVhaS3dpOHEwMnFEN0V3ckI5azhsVWxUODRTcERkZXNKeU1IRDZ5R2FCRVlteW5ELWZvUG54OXZxczZEZGZzNnI1aUxmNmM4UUR6TjNNZGjSAcABQVVfeXFMT1lteXNTNTNKVGxuejY2cWZlMXRaRUNIbndaOV83M2ZjZmJpMndPb3ZUUDdOaUNtSTBCTVMwZmwtRl9na0FVek1ST2FkcXRrRkZlSFBOSGhKY1p4V1pnVHprWkw4U3pEZXd2eXZBVFlrSC1pTTlscnhVWm1OZVVDVEE1Wk9VQlR3RjBqWHlUczRNMTVUdWlGSzhVMXFVYXdGUzhLVkp5WGtiLW5VXzZ6SG1PQjJ1LUZrOGViOGlnd0hI?oc=5",
     "fuente": "El Periódico",
     "fecha": "2026-12-11T05:00:55+00:00"
+   },
+   {
+    "titulo": "Puigdemont llega mañana a España nueve años después de su fuga y se citará con los dirigentes del 1-O en un acto al que no acudirá el Govern",
+    "enlace": "https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-9-anos-despues-para-reencontrarse-con-dirigentes-1-un-acto-sin-govern_7071765_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-11T05:00:00+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/09/10/el-supremo-rechaza-los-recursos-de-puigdemont-y-la-fiscalia-y-confirma-que-no-le-aplica-la-amnistia.webp"
    },
    {
     "titulo": "Puigdemont vuelve mañana a España: hundido electoralmente y obligado a pagarse la fiesta de su bolsillo",
@@ -339,24 +346,25 @@
    },
    {
     "titulo": "Así es la Catalunya a la que llega Puigdemont: gobierno socialista de Illa, independentismo dividido y la vivienda, primera preocupación",
-    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTUlmb3dwcUoyVXF3QlNYUFQtYW1xczF6SVl3elFrYVFkT0N5Z290dXRmTUY1TkkySTBPN0RfR29nQUFiSDQ3U0FxZkpxQXI1UFFzczdNTVZwSlFIbG1CVHZiaFFzZHFVTXJFVVp3YW5yakxXN0pYcV9KX1ZNX2FTczcyZ2FscVBPaHZRYXJxdGpsUkUyTzRuQnUzN2NfeTlIUWg2T1JsMW13MG55UmlYenEzQ3N1T3pHT2pZRmhlSENJQkc2dmVST3FpM0RVNHRNeWJ3RmRrRnBjbnFGYTY3Z2FPa1c4ckZCTzhiQXpqcmw5eFdqYzZDcmtn?oc=5",
+    "enlace": "https://www.20minutos.es/cataluna/asi-es-catalunya-que-llega-puigdemont-gobierno-socialista-illa-independentismo-dividido-vivienda-primera-preocupacion_7071326_0.html",
     "fuente": "20 Minutos",
-    "fecha": "2026-12-11T04:00:00+00:00"
+    "fecha": "2026-12-11T04:00:00+00:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1ad5414c1e01-51586567.jpeg"
    },
    {
     "titulo": "Un dúplex en la zona alta de Barcelona, 16 escoltas y una pensión de 88.000 euros: la nueva vida de Puigdemont en España",
     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUWdSc1Y2Ykw2UnVYOGNhRXd4eWdfQmJTTWY5RGdrbkZ1bDQ5V0lBZWFzOGJnWlNCYl9lOFhKc1lYUG9KbmhXWUl2S3FOdHotZFdveS1yeGxkcUlvblB1bmZWUkpEdC1uVEpJdUllRGs4MUtvc1FTQjVUMzNNLWpRZU85NEJPVEY2QUZUQXFOdGZYTnczZGh2RXBKZUkycXVxZEhZOGJvM184UlJWMEhHTUVVVkRabW1aa2NkZ0VlR3Rrek5WZFNF0gHMAUFVX3lxTFBFaWFlV0hGLUpCQlJwdzZ0NFJuTlo5R0tpNm1acVQxelJLUjVULWFtYjZwRzlacGNFTWt0WTg5SURxSzJDMjExdXBXak1vU0tUajJkeThYVDJiMDBWWGNSa1ZnbzN4Q00xM0x4WnJmNFdiMkRoNjlaSDFsRVg4dHdHcHc2aEVaZW5jUWhJSU1CR2hIaDdxMmYzNXJrc1BqSjk0QU1xSXZiUGFOWTJrT1ZpMHlmZlNHR2VScUtIMzBucnJfWW1lNmtSS0Rmcg?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-11T04:00:00+00:00"
-   },
-   {
-    "titulo": "Cronología del 1-O a la amnistía: fechas y hechos clave del viaje de ida y vuelta de Carles Puigdemont",
-    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02U2o5YmFEYTF2UWJSUmNKYkphMXB3MVFrbHB1SjEyTHltcEFvNWU2Tk5CSjBRcWdIU0F4UWVBSVdTckh3OThmc0ctUUVjSXI0MWZfdnl2V3JGeUZnUFdZcDRJZUhFNDY1eUZtV0pLWXdqTWNVdTU3UnNqX09ocWfSAYQBQVVfeXFMTWdsZlpKQklHMjZkd1h6dng3YjI4U0ljQ29YZHYzbFBXRHZjb2pfMkRVZGpKSVh3WlQxUmZld2R0NmJ6ZVhBZk03MUt3YkZYMk9ILVRKWGdmaWxCeTVMSlhHbEFJdFo1blNSSHB3NGJLM0Z2cERRYXlkcXNLNFdOVXVWQzI2?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-11T04:00:00+00:00"
    }
   ],
   "Bildu": [
+   {
+    "titulo": "EH Bildu cuestiona la legalidad del convenio económico del Canal de Navarra",
+    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVI3ODQ5MjllSnphU0MzWkZOSFRfcUR0MVFFUzlCOTdfWDZCb0RjM0NKTV91WUZ4V2QtWFhsNV9UQ1BUMTJ5NnR2TDVET2ppaENOZzQwYnRtaC1fWHhLUU00bHdlWEFVcnpwNEdsbnNOMW4tWnlHcm5WV1RyN3p4X1ZpbEFMWWZfREVmX3VUeGpFa1NPNDUtU3d2akFWcnp1NmxWTERvaDFNZUwwVmt3bUx6QWd0RzRkVThJdURqTUdBUU4zanhteHUzZGJ3Z1Uybk5OZm9BWEtBR3BMVFFYbmpJclgzYk5J0gHuAUFVX3lxTE50LVVpLU9lTVlqZWFpdEtOd2tFcEpfdDlqRWVSVThVbFdZTFVQbmNZYnVFSWI4aVdyc3BhV0lRS3dtSDB3S2FON2phNU40S3l5aURkeUtGVl9fczJMRnJxSlhjb01hS1FqOWJudkNLdGFYcURyQ0lyWEozbXFVc1R6RzdjR0ZGVVN0Mk9YNnkzZ2pTNy1JcnJGY0x6bl9tNUc5QXJxdnVObkVka1REUHBWUjFaUzJ2b01qSkRCbm5hYXBzQk15ODJiZktqSXU3cjA4bllfeHJ3RlZoSDNBM1VoT24xY2ctcnhfenNfUWc?oc=5",
+    "fuente": "Noticias de Navarra",
+    "fecha": "2026-12-11T06:09:24+00:00"
+   },
    {
     "titulo": "EH Bildu propondrá a Jasone Agirre Garitaonandia como senadora por designación del Parlamento Vasco",
     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRjB2VF8xdTRXS0k5NTJXNEF5bXZHOWU3R2h1LUhrdUtGZFA1VzVjRVVwVVRXVFRYSTRqTnhnMHZkV3RDZUZiaF9GR0gxS21WQmgtWkl0RHhwSnRPLVRxOFp6bGYzbG1NZ3FoTTl0RFNYLUdjS3lSN2hjTGJqOGRmSjdOTklnSVg0ZHk0QmphWUVCVGdRanJDZDlfb2dkbkJXM1E3MGdXbE9xT3RtazVVRTRhbHlfNU1qS09id2Q2cGpWSTY1MkFmcWxOTzZCQ2Js?oc=5",
@@ -387,12 +395,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkFpWHFLeUJ4N2JBSXQ2LV9rdGxpNDV0ejVibWtLN0E1b3dsSkVmekVrTWVSd1pzZzJMMXpuWmxJd19nQnRaYUgzZGRjdXhNbnBucUpDTzU0M3hGcDByMXVVamVOUXZTUzZVVERnNl92aExua0lZMWVkMklXbXphbjRTaFRIR0txcGhUcHdQYjl4YUNLRFhFSm41QXZiMVlSek1vX0V4bExFaGpvSEFLSjdOcXhYdHpEVzVDM3BoT0vSAcABQVVfeXFMTWZBaVhxS3lCeDdiQUl0Ni1fa3RsaTQ1dHo1Ym1rSzdBNW93bEpFZnpFa01lUndac2cyTDF6blpsSXdfZ0J0WmFIM2RkY3V4TW5wbnFKQ081NDN4RnAwcjF1VWplTlF2U1M2VVREZzZfdmhMbmtJWTFlZDJJV216YW40U2hUSEdLcXBoVHB3UGI5eGFDS0RYRUpuNUF2YjFZUnpNb19FeGxMRWhqb0hBS0o3TnF4WHR6RFc1QzNwaE9L?oc=5",
     "fuente": "El Diario Vasco",
     "fecha": "2026-12-10T17:03:05+00:00"
-   },
-   {
-    "titulo": "EH Bildu propondrá a Jasone Agirre para el Senado tras el cambio de funciones de Bideguren",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdUFYUWYyelJoMk9qMVp3NVJ0cW9MXzFoTEVzNWE3LUtiSnZndEV4X0dKV3FsbXJ2R0JmM3ZvLU1Sc1NkSGRidUkzaEZlY3hUREp2S1JwOWhock0wWjZlLVRSUkdpN094aDdSajFlWHp4TTZxVlpsakdUZzdKT2NMUHUzbU5fM1lfcWZKV3FnWE0yYld3WWRtaEUtal9ESmR2TEdEYmMyWmhlOEZyakcxazdXcWF0RFRWYUpMWERna1FlZ9IBxwFBVV95cUxNQkt1WGtlaUtGYUdOczltYnBJRWtoZk9KM180UzBCTWpDTHY1VFRyYzluQW9LT3IyTGFJeHAyRjZfeUl5MW5pQi13VXhLUXNUV1cyRko4bzI0VEVNVlhldVpkcTdGYnB6YURhcjUzTWdybTVqajYteGZQOGNyR3dtSlJmSUtTVkRpNWdMd0Vrb1k5X3dvOVZzYTZuaElYMnEzRFZURWlFTEFxb0hYZktvbEx6bDllOUU0SWd4cFYzTHZFTmwyV3Zv?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-10T15:32:29+00:00"
    }
   ],
   "PNV": [
@@ -435,6 +437,12 @@
   ],
   "BNG": [
    {
+    "titulo": "Compromís pierde fuerza dentro del Frente Amplio y considera opciones entre Adelante Andalucía, BNG y el Grupo Mixto",
+    "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUmhkQjNabGw5Y3VQNVpqVThmN2dZODlvUFZaV3loRHI0OGFtejNlX2U2djFvZHltVGlDVW9OSW9Oc2tLSHd5WG5pZ1lUZ1dIZGtzYmNobWl0d3lOZGJrNDVlZGE2ampLMHRIemtpUEZFNk9zR2pRQWhvdi0wQXg4VnpOcHltUElXbVJ3Y2QyYUR1NEE3STRsVWFzUnZEOUhLMC1hSHFzUjlVbnZFYVlhdFB0UEZmVUN6TURZSU1PY3ZXQ3lvb2xBVGlaUDVPdFJFbzQ3OE1WTWdYQV9pMnJLLTdZeFRvNXJ3cXc?oc=5",
+    "fuente": "Nuevaradio",
+    "fecha": "2026-12-11T06:57:29+00:00"
+   },
+   {
     "titulo": "El BNG reclama la declaración ambiental completa de la mina de Touro, que saldrá este mes",
     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUxRSXVWUnM1Qkl4T0JUSGM4R0pfN2hQdVVhejZFalRwRGREV0hSSXhtbGU3R2NNaWw3Y0J4VFkzRldoUVJvTWJIMTU1Q3JDaTlUOExUZDloWHV2OGZQYVBUY2Y5WWo3eTBLN0JTbG1QYy05QTEtYmlhbXJaekJ3TTFQVXNuTE83YUotUEREM3QzaUpqdkhBeFQxaDdfLTNRQjBOaUE5V1Q0MWdwSFNBSzFpa1BQVWVwajlZYzRwVdIBxAFBVV95cUxNaXUzWlNJQ0xJeXRVeVhhdG1CbEdkcDg1cERyanpiMERPWEhLd1dNbU9WelVMVXZFUGVVQjd3cTZmOC02WndzamRFLU9SSVh3TTJMdjRaMXpqQXMzQ2FxQ2kxWWlVLVM0OXJtQmlzZ1Z3dTNZcWt3cEhrbmdaZ2I4R054bmNfWFdLMzdqQTJFZEh1YUNGWlRheHF4a0FBTWU3X3BjRlBYNFdXYU9DWkhMRk5DeTV4OGNCOVZ5ZGljeG5oYXZm?oc=5",
     "fuente": "Demócrata",
@@ -453,6 +461,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CWVZFd0VBQnIxWFpJUUxwbEVEQ3RzMFc4Yi1IaWhtMldmZEo3SFQ4NDNuR3pWNkhuZk5xVDhHOUVOTFU3V1VpRWZsZUpwemxTZ3FzaU5rUG1CZ0JkU2puSGsxRFQwMGRUSHVxY1BB?oc=5",
     "fuente": "Canarias en Pleno",
     "fecha": "2026-12-09T19:34:41+00:00"
+   },
+   {
+    "titulo": "Coalición Canaria reivindica la participación efectiva de Canarias en las decisiones sobre sus aeropuertos",
+    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQU44bVE4WWVILVlseTR0b2tkdGs3OUVyN2E1ejVBcW16ajl0dV8wTV8xcW8zeUxCcHZsY3lMUjAtbGlSOTVXUENEUldYWEtGdkduZVA0WmdwTzRuTDFzOFlpTnV6djhFQVg2OW16LXhIc3JQdURlZnBwdUc0WmFOMzF6SXREbDFkN1JhTmtIR2FiRHFDRHliZEZkUHhwdDFiS21yVVpPYjZnSkpDVWVYRWY3WjZQWU40WXkwTXpFTWxBRUpwazA2eTJTMjdjNWxRYkZ3?oc=5",
+    "fuente": "Canal 4 Tenerife",
+    "fecha": "2026-12-09T14:03:20+00:00"
    },
    {
     "titulo": "Clavijo descarta más dificultades para Canarias con PP y Vox que con el Gobierno de Sánchez",
@@ -586,12 +600,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWGd3N1VuZkhZcUhVWmhtdWg3aVB3YXRUMlU0dm5mZTd0Sk1YSk1vekIzWlg4blpqNklDV2tpdy1YNURBSHJJU1gzVEgweUh6cUlwNHdpSmc2TWtLRngwby1ha3B3bkphb1pyMm0wUm44LTBzOEh5a19zbTBTVUY2TTFkankxTkJmWWFUQzR0bXh5OVJIaTJIRE1TZ1dPcEJQU2w4NlBkOXJicF82c3RoZTBHMThqdE42NmlwRjdXWHRQa2pjaGoxX05uVnpvdWlTQWt1WnMzRWEtMUFXRW55TnlMaDdUUTBxd1IwOXVtVFdXa1Z6UFJ2T3ZnX09IZU5OQXZNWHFjdGtraWNhUC03Ukl3?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-10T15:12:45+00:00"
-   },
-   {
-    "titulo": "¿«En esta grabación de Villarejo Mauricio Casals, consejero de Atresmedia, le pide a Ferreras que le de \"una hostia\" a Pedro Sánchez y Ferreras dice que \"muy pronto\"»? · La Buloteca · Maldita.es",
-    "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSzYyYnc2em1qeHJ5UFp5RVJjaGJjUjRLR0JqMVJYMFpRLUZGSGxWOGdQTkE5WjhmUUxIU1BHWjVTV0tFelM0YVBscEVXUXRyWExKWXVnbVRzcTNWRGxJWS1WNUxTTG1JYWdmRGEwdTV3OFRVMDRUWWtQcmxLc2tsYzl6bjBsZV96eEN6SDFYdjRyY0NlNDY5UWhqRncySGliR1hUbEQ0dUt0ejB1S0V0V0hpMDVxRXRqc1RUQkFIRmNDalY1OVZxV1h3SUs0Ynd4dmZuZTNPRW5VZE1VUTNLc3ZrZ3NjUlRYbUFRY255M1pUa1I2Z1JVLV9MUldrbnQwUG1LNHZlWmVyb0h4NFJKakNQa3JwZlRKZmdr?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-10T14:58:42+00:00"
    }
   ],
   "Vox": [
@@ -757,10 +765,10 @@
    "fecha": "2026-12-10T15:12:45+00:00"
   },
   {
-   "titulo": "¿«En esta grabación de Villarejo Mauricio Casals, consejero de Atresmedia, le pide a Ferreras que le de \"una hostia\" a Pedro Sánchez y Ferreras dice que \"muy pronto\"»? · La Buloteca · Maldita.es",
-   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSzYyYnc2em1qeHJ5UFp5RVJjaGJjUjRLR0JqMVJYMFpRLUZGSGxWOGdQTkE5WjhmUUxIU1BHWjVTV0tFelM0YVBscEVXUXRyWExKWXVnbVRzcTNWRGxJWS1WNUxTTG1JYWdmRGEwdTV3OFRVMDRUWWtQcmxLc2tsYzl6bjBsZV96eEN6SDFYdjRyY0NlNDY5UWhqRncySGliR1hUbEQ0dUt0ejB1S0V0V0hpMDVxRXRqc1RUQkFIRmNDalY1OVZxV1h3SUs0Ynd4dmZuZTNPRW5VZE1VUTNLc3ZrZ3NjUlRYbUFRY255M1pUa1I2Z1JVLV9MUldrbnQwUG1LNHZlWmVyb0h4NFJKakNQa3JwZlRKZmdr?oc=5",
+   "titulo": "¿PP y Vox impiden que la Asamblea Regional de Murcia condene las dos últimas agresiones homófobas?",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDFLVXB6eUV6LTJRVVJhYkxVLUxPbzdqeWRPS3RQTTMzZG5kSXlXbXFZV2RXaXFOTzFHN1l0eFd5RVBPd1RnUkdJLWxMRHFhRmI5US1hbzBsOHB2UW5BUGZwQ3ZTTmF6OU1EbnJoSmwwSnRjLVFEMjFBcGhfVTlpdFhRa3ltckRwVjhmX0pEZExhb2ZyMExMVDZDYnI0bjFKbWdkdUlJZkVDb1FfNHkwbTRxbWhqUzYzaGV4eVB0TlBxaVVDZGJSVGtR?oc=5",
    "fuente": "Maldita.es",
-   "fecha": "2026-12-10T14:58:42+00:00"
+   "fecha": "2026-12-10T14:22:33+00:00"
   }
  ],
  "polemicas": [
@@ -928,6 +936,10 @@
   },
   {
    "nombre": "El Salto",
+   "grupo": "izquierda"
+  },
+  {
+   "nombre": "Nueva Tribuna",
    "grupo": "izquierda"
   },
   {
