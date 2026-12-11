@@ -1,12 +1,19 @@
 {
- "actualizado": "2026-12-10T23:01:29+00:00",
+ "actualizado": "2026-12-11T00:01:50+00:00",
  "generales": [
   {
-   "titulo": "Última hora del nuevo Gobierno tras las elecciones generales, en directo | PP y Vox continúan con sus conversaciones en \"discreción\" mientras se suceden las cesiones a los de Abascal en Andalucía",
+   "titulo": "Sánchez se va, el desastre se queda",
+   "enlace": "https://www.larazon.es/espana/sanchez-desastre-queda_202612116b1b3483ecb81f0eaee8bbfb.html",
+   "fuente": "La Razón",
+   "fecha": "2026-12-11T00:23:47+01:00",
+   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2024/08/19/AA228B7F-E003-490B-AC10-7ACE8169B91D/catalan-independence-leader-and-former-president-carles-puigdemont-addresses-supporters-after-his-arrival-near-the-catalan-parliament-attend-the-inves_96.jpg?crop=6000,3375,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "Última hora del nuevo Gobierno tras las elecciones generales, en directo | IU acusa al Gobierno de Milei de expulsar de forma \"arbitraria\" de Argentina a Enrique Santiago",
    "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-nuevo-gobierno-elecciones-generales-directo-junta-electoral-debe-resolver-recursos-vox-antes-reactivar-entrega-actas-diputados_202612106b1a3e47d217125ea39a4280.html",
    "fuente": "laSexta",
-   "fecha": "2026-12-10T23:47:34+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/10/14/18F7E644-8FC6-4394-8AAE-67B065A4698A/imagen-archivo-santiago-abascal-alberto-nunez-feijoo_96.jpg?crop=1490,838,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   "fecha": "2026-12-11T00:14:40+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2025/05/29/BA98E28F-E0F3-4D19-8F9F-9DAB49FC0CAC/secretario-general-partido-comunista-espana-enrique-santiago_96.jpg?crop=4000,2250,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "Echeverría alerta del «aquelarre de extrema izquierda» de Bildu y Compromís en Guernica",
@@ -28,13 +35,6 @@
    "fuente": "ABC",
    "fecha": "2026-12-10T21:34:43+01:00",
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/55700354107_500b0cc2d0_o-RJ9Jmya9VlSn8wvZLg1jejK-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "Rosario Sánchez renuncia a ser la candidata del PSOE al Govern balear tras conocerse que su pareja administra 15 viviendas",
-   "enlace": "https://www.elespanol.com/espana/politica/20261210/rosario-sanchez-renuncia-candidata-psoe-govern-balear-conocerse-pareja-administra-viviendas/1003744490189_0.html",
-   "fuente": "El Español",
-   "fecha": "2026-12-10T19:44:37+01:00",
-   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11421792.jpg?p=w:1706/h:960&h=BqpdVxDH"
   },
   {
    "titulo": "El PP y Vox avanzan en un programa conjunto en sus primeras reuniones \"presenciales\" y aplazan el debate sobre formar coalición",
@@ -75,11 +75,25 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Illa no quiere tener su \"procés\" con el Gobierno de Feijóo",
+    "enlace": "https://www.elmundo.es/cataluna/2026/12/11/6b1afda2e9cf4a10788b4596.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-11T00:03:02+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969312671735.jpg"
+   },
+   {
     "titulo": "Última hora del nuevo Gobierno tras las elecciones generales, en directo | PP y Vox continúan con sus conversaciones en \"discreción\" mientras se suceden las cesiones a los de Abascal en Andalucía",
     "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-nuevo-gobierno-elecciones-generales-directo-junta-electoral-debe-resolver-recursos-vox-antes-reactivar-entrega-actas-diputados_202612106b1a3e47d217125ea39a4280.html",
     "fuente": "laSexta",
     "fecha": "2026-12-10T23:47:34+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/10/14/18F7E644-8FC6-4394-8AAE-67B065A4698A/imagen-archivo-santiago-abascal-alberto-nunez-feijoo_96.jpg?crop=1490,838,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2025/05/29/BA98E28F-E0F3-4D19-8F9F-9DAB49FC0CAC/secretario-general-partido-comunista-espana-enrique-santiago_96.jpg?crop=4000,2250,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Rodríguez Ibarra afirma que en el PSOE \"ha habido una crisis de dirección\" y aboga porque la gestora permita a Feijóo gobernar sin Vox",
+    "enlace": "https://www.lasexta.com/noticias/nacional/rodriguez-ibarra-afirma-que-psoe-habido-crisis-direccion-aboga-porque-gestora-permita-feijoo-gobernar-vox_202612106b1b28569b69b52b4e3dc46e.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-10T23:31:50+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/10/9A812103-F9AE-4017-A00B-723499C04288/expresidente-junta-extremadura-juan-carlos-rodriguez-ibarra-presentacion-libro-madrid_96.jpg?crop=1920,1080,x0,y101&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "El PP ve \"razonables\" sus 93 exigencias para el traspaso de poderes: \"No nos fiamos mucho de este Gobierno\"",
@@ -100,21 +114,16 @@
     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGpHLXVIR2JDNUZoMXVGUlhHVEtkZXRNRThmM2Z5SVV3SHZ3dzVKMmF6cVRyRXpQcE11UFhobV8wSWJLWmhzaWlIUl9VT2cwOGVCXzI0NXl5RVcwYnpDQXNvaGxGOGZxYkViWXJnTUJCTEE3NGJLVlBESjZmb1YwVlE3ZEo1WExkeTY4Z2pvSUlUek41czdDTmN6OWMzcXdJaVhSQTBSMHk2NC1XTDFrNdIBtgFBVV95cUxOc1RRN0F0MktrMFgzVVdYeFRXbDlLcTN4U0ZfRGR6emZNaWJSVTZuM0FXNlRWdzFMSzRoVVY0d2FmMnVrcG1tNWpDQzVwZTRSamZFOWJ4T2k3MDV3QlJ4aVNvMHNsWlVoM0FIT0djck1FN2lXZVhBRzhmcE0xZGVVUEVPT0FJZkNlTEFRZWRDMUhNbExfWmRZOHA3Y1dDdTdXd1dmYXd0Vk0ydVZJTXJTRFV1S3YzUQ?oc=5",
     "fuente": "MUNDIARIO",
     "fecha": "2026-12-10T20:09:28+00:00"
-   },
-   {
-    "titulo": "Traspaso de poderes entre Sánchez y Feijóo: qué establece la ley y qué información debe facilitar el Gobierno saliente",
-    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONTZWbldRWjNFeXlqMkFwek9lbjBZZzJDUUN5QXh5QXM4X1FveERmeEpwMG8yX0dGU1lGRXBsUTd0RGhRWnNMdWkwei1fTGFsTExHZ0l3X1lkc3lTQm5TRl9LNjJlZnlCUW11NG43ajhXUzVUcDA5V1JVUjRZWmhKc09wQTlJU2hVWjZqV25INFdSWnFrZW1Z0gGcAUFVX3lxTFBId0JCYVowcGppa28zVE94QzZ4VVpYZXNfQjVuY25sYWQ2aS02bjVBXzBCUVZyRXZRS0Q5Z2RGRjlTWDdabUd6YnNXUnBmM0h3WlpQWnBPTjk3V1lQSEpmWFNucklFY3dIYU0xanNhTjJURC11ZkRhUWEzeFozMXFfNUZaY2xudUpsbzdrdlFDdGtIVDdYQTFwWkVMYQ?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-10T18:09:58+00:00"
-   },
-   {
-    "titulo": "PP y Vox avanzan en su programa de gobierno tras sus primeros reuniones presenciales: “Van en la línea correcta”",
-    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV3liaUZydHhvdVItUUFBWEN0RVVPYW5ZOHBUdGt3dHRLMS1Ua0FMd1hZOVV3YUZ1Wm8wUUVtWmZSWl8tbjg3b09zaUt5RnM5X2JIRUVSQm1NSmEzTEUxcWZHNWtUS292WVVzNFdVTGg2R3NvUEpiRnR3dUEtaUs0V2lVUHhncGh1M2pwa25sbmdiTUdTRkdmY3k1clR5eEtMYklRNUlEQlVIbmFuSkN5cnNQdGpHQmJhR1RlcjZhQkI2bHZtSGJlV19DZFlhT1lGa0JPNkJYZXVRd2RTS3h6d1pKTkYyaUZKTVRF0gHwAUFVX3lxTFAwWmdCanFiZl9Pb3FOMEhoYlFjMWlHbkpDVFAxTjlNM2pIZXJ4cDNEZi01Z0lRZlJhaThvdjlvNHl2R0R4NkdPRmFmUHIxTFk1WDhOTXhlWXBTcUdQd0c5bmJ0dWVDTGNZTXFXTWd6QlVOSFdUR0w5V01ZalZ3MFUyd1ZmWGRVVThIbE5Fa3pKLVE5U29CUEl6UmN3bGxSZ0tJNG43cm9VMllOZ3hEMGhfQ2l5SndkX2xwQlhrX1NiWkJtdV9wd2FMWFIwcnEwWjJnQlRXd2ozYTIycmhpQWRKdHJxSEVLTkdYZ0pwWnhHZQ?oc=5",
-    "fuente": "Aragón Digital",
-    "fecha": "2026-12-10T17:22:31+00:00"
    }
   ],
   "PSOE": [
+   {
+    "titulo": "Sánchez se va, el desastre se queda",
+    "enlace": "https://www.larazon.es/espana/sanchez-desastre-queda_202612116b1b3483ecb81f0eaee8bbfb.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-11T00:23:47+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2024/08/19/AA228B7F-E003-490B-AC10-7ACE8169B91D/catalan-independence-leader-and-former-president-carles-puigdemont-addresses-supporters-after-his-arrival-near-the-catalan-parliament-attend-the-inves_96.jpg?crop=6000,3375,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
    {
     "titulo": "Rodríguez Ibarra afirma que en el PSOE \"ha habido una crisis de dirección\" y aboga porque la gestora permita a Feijóo gobernar sin Vox",
     "enlace": "https://www.lasexta.com/noticias/nacional/rodriguez-ibarra-afirma-que-psoe-habido-crisis-direccion-aboga-porque-gestora-permita-feijoo-gobernar-vox_202612106b1b28569b69b52b4e3dc46e.html",
@@ -146,12 +155,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGs5bnhMYk1LVHlNcW4yMnY5MWJXekFGWjNRbVg1OTd2X1hJRUk0QkpDQWRwTVpoaE9zekxGQmkzRnc0emh6M3FiWC1tb0lhWjNpQUhDaGRvS3dpQUV2TE5HVlJsNFNFOGNsSFlYVUNjem1fY05TemVaX01ZXzBTTWhHOUVueGJtRTgzNnVNZnJ4VUpjR1dubWprWdIBoAFBVV95cUxOaGtzQVhZR0VJa2V0RjBsOHRlbnNDQkF4SzNZdDFKck5aX1RGY2xXdmY1bHFma1BRZmdJZkQwVHF2XzJlQjREa2Y3cGdneVBsNDZBSUw4M18zRjVGVXhNXzg5azFtcXMwNy0xVUd4VFh3R1VlMlpSWU02aGtPU1NIX1lZcUg4ajBJVXl2UEJaemhZZzUwU2NaWElQSU4yM0Fy?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-10T20:27:00+00:00"
-   },
-   {
-    "titulo": "La candidata del PSOE a la presidencia de Baleares renuncia a cinco meses de las elecciones",
-    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcnBRUEoxZU82eDN2X3o4NEFvb0l3eXNDOHpTbG4zYmw5eFNKUFh6ZEVOWEMydVhZY1FZakotX1AxRkE1Z09obW9LS0ZNdGtfdDhCaTJUNi1XdzB3OUpGQkhuVjRNckFvTm1FRmx6bXhpRXYwX3JpSWZqRXlERnMtODBvczU0aFYzVDNQRGhJWFJrRHJkdmtydGtoWVNGaVoxTkxZRlNaNEd3WDdBNVRjY2FlRy1nUlpxWkpaQUJYcmZhTDlTRUJqSDk4UklUc3ZGczBrTi1QRjZjTEFkUXlB0gHfAUFVX3lxTE5ycFFQSjFlTzZ4M3Zfejg0QW9vSXd5c0M4elNsbjNibDl4U0pQWHpkRU5YQzJ1WFljUVlqSi1fUDFGQTVnT2htb0tLRk10a190OEJpMlQ2LVd3MHc5SkZCSG5WNE1yQW9ObUVGbHpteGlFdjBfcmlJZmpFeURGcy04MG9zNTRoVjNUM1BEaElYUmtEcmR2a3J0a2hZU0ZpWjFOTFlGU1o0R3dYN0E1VGNjYWVHLWdSWnFaSlpBQlhyZmFMOVNFQmpIOThSSVRzdkZzMGtOLVBGNmNMQWRReUE?oc=5",
-    "fuente": "El Independiente",
-    "fecha": "2026-12-10T20:23:14+00:00"
    }
   ],
   "Vox": [
@@ -160,7 +163,14 @@
     "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-nuevo-gobierno-elecciones-generales-directo-junta-electoral-debe-resolver-recursos-vox-antes-reactivar-entrega-actas-diputados_202612106b1a3e47d217125ea39a4280.html",
     "fuente": "laSexta",
     "fecha": "2026-12-10T23:47:34+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/10/14/18F7E644-8FC6-4394-8AAE-67B065A4698A/imagen-archivo-santiago-abascal-alberto-nunez-feijoo_96.jpg?crop=1490,838,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2025/05/29/BA98E28F-E0F3-4D19-8F9F-9DAB49FC0CAC/secretario-general-partido-comunista-espana-enrique-santiago_96.jpg?crop=4000,2250,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Rodríguez Ibarra afirma que en el PSOE \"ha habido una crisis de dirección\" y aboga porque la gestora permita a Feijóo gobernar sin Vox",
+    "enlace": "https://www.lasexta.com/noticias/nacional/rodriguez-ibarra-afirma-que-psoe-habido-crisis-direccion-aboga-porque-gestora-permita-feijoo-gobernar-vox_202612106b1b28569b69b52b4e3dc46e.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-10T23:31:50+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/10/9A812103-F9AE-4017-A00B-723499C04288/expresidente-junta-extremadura-juan-carlos-rodriguez-ibarra-presentacion-libro-madrid_96.jpg?crop=1920,1080,x0,y101&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
@@ -186,12 +196,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPam1NS2d6S1ZzTll3MnhVNDdrWTJvUXlDSnhxR2M3OFlXd2ZsMmExRzhlSXZfVlZBVjUtaENqQ3gwaXY4c0s5UFhGSHd4Y1F3dTc3OXRQM19rb3pxb0xQUlpQejdfQUJ2VDM2Z1NBUUVPOXVhUnZFak5MZHhWMC1XVFgxVWplRW9uRlBmOHhtY3BfU3RlVlRwTzd6OUlQRTdLSHlqVzlTa0VNamxGNl9Bc20wQVAxemFLbHcxM1JaMTdMUDJiQmc?oc=5",
     "fuente": "infoLibre",
     "fecha": "2026-12-10T19:21:13+00:00"
-   },
-   {
-    "titulo": "Los pactos en Bruselas tensan la negociación entre PP y Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWJPWkFmMjdzbFFDVGZpU0dWMkJub3NlNWp5d2ktNDhFaGtObVo2S1laNThiYlhiRGc5T2J4RFlkcUhPX21GbW5JLVJ1Vkt6aDhxMFY5akg2TGJKUURSdzlHZHA5WEJKZ0VFQ3hsM1Vtd0YwazdHNkd5czdxb2h3dmdlYnlqV3lpaV9Ic1RyeU5EampzRHE0d0dYRUU?oc=5",
-    "fuente": "La Región",
-    "fecha": "2026-12-10T18:21:00+00:00"
    }
   ],
   "Sumar": [
@@ -297,6 +301,13 @@
     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmgxbGd5akE0d3ZpN1VTV2QwRFdaR1psMHoxMWN2QzN2ci1yUGdQbzVYdGpuY0ZCMlB3cEFXQlhMOFdiT1BzNHVBUklxRXNZZnRwcERyUEhvREhrSkh6aWhfZVhDek9rNVNTOVpBcjBKZTZOdWtlY2lZQjlCY29QZ0VPTk95TUdrOEtPMFF1aG05ellGTW5BcUZ0Z3ZGTlZFVUx1RWZPQ0paeUg4aVJRMzRtZmpJWFc2bkRmaNIBvAFBVV95cUxNTFNtSTVYWkFUbjlfbXdQX1FjVXU1Sl9faWZrbHh1SjBqdlZOZXRGNG1sY3lXeVNJcjM2SUdDNWNTTUItaFVPVXl1SmJxZ01IYXBLbDFpbTM5Q0M1YWM5Sk05RHdfU2p0UVJSYmdUTGVjNDVHZXlGblhOcEpKWElDTk80aEpzSXhOWVFvRUJpTFpqMXBNWkJfU0pjSHF0OVkyZHl5TWlNZkN0a2pfcUxaOTc3bkVaTnNWak1hYg?oc=5",
     "fuente": "El Periódico",
     "fecha": "2026-12-10T13:14:35+00:00"
+   },
+   {
+    "titulo": "El TSJ catalán amnistía a Jové y Salvadó (ERC), los 'cerebros del procés'",
+    "enlace": "https://www.elmundo.es/cataluna/2026/12/10/6b1a92e4e9cf4ac23e8b4588.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-10T13:05:43+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/09/04/17885156961952.jpg"
    }
   ],
   "Junts": [
@@ -933,10 +944,6 @@
   },
   {
    "nombre": "ABC",
-   "grupo": "derecha"
-  },
-  {
-   "nombre": "El Español",
    "grupo": "derecha"
   },
   {
