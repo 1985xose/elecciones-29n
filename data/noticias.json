@@ -1,8 +1,29 @@
 {
- "actualizado": "2026-12-12T21:01:43+00:00",
+ "actualizado": "2026-12-12T22:01:46+00:00",
  "generales": [
   {
-   "titulo": "UPN acusa a Chivite de querer «minimizar» la investigación de los túneles Belate (Navarra)",
+   "titulo": "Puigdemont lanza un desafío en su regreso a Amer (Gerona) tras 9 años: «Volveré a ser presidente si hace falta»",
+   "enlace": "https://okdiario.com/espana/puigdemont-lanza-desafio-regreso-amer-gerona-9-anos-volvere-ser-presidente-si-hace-falta-21389993",
+   "fuente": "OKdiario",
+   "fecha": "2026-12-12T23:00:57+01:00",
+   "imagen": "https://okdiario.com/img/2026/12/12/imagen_recortada-2026-12-12t225752.834.jpg"
+  },
+  {
+   "titulo": "Feijóo revela que formará un Gobierno de \"centroderecha reformista\" que defenderá una política europea de refuerzo fronterizo",
+   "enlace": "https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html",
+   "fuente": "20minutos",
+   "fecha": "2026-12-12T22:34:10+01:00",
+   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1dbc2f02ef12-42064925.jpeg"
+  },
+  {
+   "titulo": "Abascal promete un cambio político «profundo pero tranquilo»: «No nos votaron para ocupar un sitio»",
+   "enlace": "https://www.abc.es/espana/abascal-promete-cambio-politico-profundo-tranquilo-votaron-20261212201341-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-12T21:32:55+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/1521560179-U20884469426JAC-U408415539109GC-1200x840@diario_abc.JPG"
+  },
+  {
+   "titulo": "UPN acusa a Chivite de querer «minimizar» la investigación de los túneles Belate",
    "enlace": "https://theobjective.com/espana/politica/2026-12-12/upn-chivite-investigacion-audiencia-nacional/",
    "fuente": "The Objective",
    "fecha": "2026-12-12T20:55:10+00:00",
@@ -16,32 +37,11 @@
    "imagen": "https://static.eldiario.es/clip/cdf65169-1c90-4d28-a084-d9bbc3c88161_16-9-discover-aspect-ratio_default_0_x681y254.jpg"
   },
   {
-   "titulo": "Abascal afirma que no han votado a Vox para \"ocupar un sitio\" y promete un cambio \"profundo pero tranquilo\"",
-   "enlace": "https://www.20minutos.es/nacional/abascal-afirma-que-no-han-votado-vox-para-ocupar-un-sitio-promete-un-cambio-profundo-pero-tranquilo_7072682_0.html",
-   "fuente": "20minutos",
-   "fecha": "2026-12-12T20:51:12+01:00",
-   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d9f56deb5f5-67598810.jpeg"
-  },
-  {
    "titulo": "Abascal, en su primer acto fuera de España, apuesta por \"un cambio político profundo pero tranquilo\"",
    "enlace": "https://www.elconfidencial.com/espana/2026-12-12/abascal_4483133/",
    "fuente": "El Confidencial",
    "fecha": "2026-12-12T20:46:00+01:00",
    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/95e/950/95e950b04ce7514034010d6625fa4e59/feijoo-y-abascal-negociaran-en-paralelo-al-calendario-institucional-para-tener-el-gobierno-despues-de-reyes.jpg?mtime=1796385060"
-  },
-  {
-   "titulo": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
-   "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-12T20:42:20+01:00",
-   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17971039153944.jpg"
-  },
-  {
-   "titulo": "IU, al borde de la implosión tras la debacle del 29N: Maíllo pide unidad mientras un tercio de la dirección reclama su cabeza",
-   "enlace": "https://www.elespanol.com/espana/politica/20261212/iu-borde-implosion-debacle-maillo-pide-unidad-tercio-direccion-reclama-cabeza/1003744492566_0.html",
-   "fuente": "El Español",
-   "fecha": "2026-12-12T20:14:13+01:00",
-   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11287059.jpg?p=c:1185:666:nowe:8:56/w:1706/h:960&h=3S6NG9u7"
   },
   {
    "titulo": "Maíllo aplaza la crisis y llama a la “cohesión” interna para afrontar las elecciones de mayo",
@@ -75,6 +75,13 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Feijóo revela que formará un Gobierno de \"centroderecha reformista\" que defenderá una política europea de refuerzo fronterizo",
+    "enlace": "https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-12T22:34:10+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1dbc2f02ef12-42064925.jpeg"
+   },
+   {
     "titulo": "PP y Vox cargan contra el regreso de Puigdemont, que consideran como \"irónico\" y el último ejemplo de la \"degradación\" del PSOE",
     "enlace": "https://www.lasexta.com/noticias/nacional/vox-cargan-regreso-puigdemont-que-consideran-como-ironico-ultimo-ejemplo-degradacion-psoe_202612126b1dade5ecb81f0eaeea1061.html",
     "fuente": "laSexta",
@@ -87,13 +94,6 @@
     "fuente": "La Razón",
     "fecha": "2026-12-12T20:00:13+01:00",
     "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/12/2FEAB33D-A3C0-4BB6-8649-D1B22822571D/suarez-quinones-considera-que-pacto-vox-junta-puede-ayudar-alcanzar-nacional_96.jpg?crop=6000,3375,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Reacciones al regreso de Puigdemont a Cataluña: PP y Vox cargan contra la ley de amnistía",
-    "enlace": "https://www.20minutos.es/nacional/reacciones-regreso-puigdemont-cataluna-pp-vox-cargan-contra-ley-amnistia_7072658_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-12T18:21:28+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d42223b5762-01195977.jpeg"
    },
    {
     "titulo": "¿Pueden detener a Puigdemont si Feijóo y Abascal derogan la ley de amnistía?",
@@ -116,25 +116,25 @@
   ],
   "PSOE": [
    {
+    "titulo": "Álvarez de Toledo, junto a Corina Machado: \"Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez\"",
+    "enlace": "https://www.20minutos.es/nacional/alvarez-toledo-junto-corina-machado-vamos-derribar-dictadura-delcy-derribamos-muro-sanchez_7072699_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-12T22:18:02+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d102c3f14a4-20103768.jpeg"
+   },
+   {
+    "titulo": "Forcadell, indultada por Sánchez, asegura que «se deberá asumir que haya muertos» por la independencia de Cataluña",
+    "enlace": "https://okdiario.com/espana/forcadell-indultada-sanchez-asegura-que-debera-asumir-que-haya-muertos-independencia-cataluna-21389845",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-12T22:16:28+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/12/imagen_recortada-2026-12-12t221538.307.jpg"
+   },
+   {
     "titulo": "PP y Vox cargan contra el regreso de Puigdemont, que consideran como \"irónico\" y el último ejemplo de la \"degradación\" del PSOE",
     "enlace": "https://www.lasexta.com/noticias/nacional/vox-cargan-regreso-puigdemont-que-consideran-como-ironico-ultimo-ejemplo-degradacion-psoe_202612126b1dade5ecb81f0eaeea1061.html",
     "fuente": "laSexta",
     "fecha": "2026-12-12T21:26:13+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/12/E75BB71D-057B-43B0-AEE5-9346D9AC4FF7/vox-cargan-regreso-puigdemont-que-consideran-como-ironico-ultimo-ejemplo-degradacion-psoe_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Abascal celebra haber «echado al traidor Sánchez» y apuesta por aprovechar una «oportunidad histórica» para Europa",
-    "enlace": "https://okdiario.com/espana/abascal-celebra-haber-echado-traidor-sanchez-apuesta-aprovechar-oportunidad-historica-europa-21389429",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-12T20:16:48+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/12/frame-abascal.jpg"
-   },
-   {
-    "titulo": "Álvarez de Toledo: “Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez”",
-    "enlace": "https://www.lavanguardia.com/politica/20261212/11706921/alvarez-toledo-derribar-dictadura-delcy-derribamos-muro-sanchez.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-12T18:59:04+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d8ae42374d.r_d.1453-969-1544.jpeg"
    },
    {
     "titulo": "El mapa del poder territorial que el PSOE se juega en mayo de 2027",
@@ -157,6 +157,19 @@
   ],
   "Vox": [
    {
+    "titulo": "El cariñoso abrazo de Meloni a Abascal en Roma: «Juntos por una Europa más fuerte»",
+    "enlace": "https://okdiario.com/espana/carinoso-abrazo-meloni-abascal-roma-juntos-europa-mas-fuerte-21390001",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-12T22:58:18+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/12/imagen_recortada-2026-12-12t223659.949.jpg"
+   },
+   {
+    "titulo": "Abascal promete un cambio \"profundo pero tranquilo\"",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHJibFNub0luTjBYbW1SUHVnY0xyYWo0Q1hETXF5UTJVTDQtWWJ0dHFsbEhmUjl6QnBPWHJvc3hCNkp3QlBWU0tMWElPTzRhYmtWY2I2bEY5RTF3bzRXRHFvTHhPU1J3TE9ETGktWENSdU1IQkxoSTNORVlUQkJMVi1Gd3F2eVFYSU9jelRveWpTYzRkR3JLV040c0hLbzRYMnVVOEs5ekowV2RYNGwzRnEyN01LdG5kNE9xT0lrTlZoVG9NdDIwcEFPbUw?oc=5",
+    "fuente": "Diario Palentino",
+    "fecha": "2026-12-12T21:46:23+00:00"
+   },
+   {
     "titulo": "PP y Vox cargan contra el regreso de Puigdemont, que consideran como \"irónico\" y el último ejemplo de la \"degradación\" del PSOE",
     "enlace": "https://www.lasexta.com/noticias/nacional/vox-cargan-regreso-puigdemont-que-consideran-como-ironico-ultimo-ejemplo-degradacion-psoe_202612126b1dade5ecb81f0eaeea1061.html",
     "fuente": "laSexta",
@@ -171,11 +184,10 @@
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d9f56deb5f5-67598810.jpeg"
    },
    {
-    "titulo": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
-    "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-12T20:42:20+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17971039153944.jpg"
+    "titulo": "Abascal se abraza a Meloni en Roma y manda un mensaje en plena negociación con Feijóo: \"No nos votaron simplemente para ocupar un sitio\"",
+    "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM0h5LWpiRlhyVm1FWHV5WWZ4SmZpbTBwdnpYMkNnZUFBZXhNYnByODdqZkhrQkY2Z3JEa205X0xHX0NHUlpWOXhVOFY5SFNsUk9rTjZxY1hXR0lzelk1S0w4TTEtdzVsdE1tNmtzN1FqZ1dFVU1NNHNiR1dnSVdxa2tqdnV0ZlJtRHlQeWNlY3BGS3NBN3FzOHE5blF1cjRLTVR1R0k3S2tXVnh4U2hnY0JLN2RtRTg2R3Z5UFZPYS1vM1pWSmg0T0pLUDVrYnFaU1lFSEJvWmR4eVVDTWp3a2JEUTRtZlc5anB4LWdJQ2d3ZjNQWG9ZRm9ZbHfSAfwBQVVfeXFMTjNIeS1qYkZYclZtRVh1eVlmeEpmaW0wcHZ6WDJDZ2VBQWV4TWJwcjg3amZIa0JGNmdyRGttOV9MR19DR1JaVjl4VThWOUhTbFJPa042cWNYV0dJc3pZNUtMOE0xLXc1bHRNbTZrczdRamdXRVVNTTRzYkdXZ0lXcWtranZ1dGZSbUR5UHljZWNwRktzQTdxczhxOW5RdXI0S01UdUdJN0trV1Z4eFNoZ2NCSzdkbUU4Nkd2eVBWT2EtbzNaVkpoNE9KS1A1a2JxWlNZRUhCb1pkeHlVQ01qd2tiRFE0bWZXOWpweC1nSUNnd2YzUFhvWUZvWWx3?oc=5",
+    "fuente": "El HuffPost",
+    "fecha": "2026-12-12T20:46:46+00:00"
    },
    {
     "titulo": "La Junta Electoral rechaza todos los recursos de Vox sobre el voto exterior",
@@ -183,19 +195,6 @@
     "fuente": "Radiotelevisión del Principado de Asturias",
     "fecha": "2026-12-12T19:30:00+00:00",
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d540333f81.r_d.1577-1758-0.jpeg"
-   },
-   {
-    "titulo": "Abascal reivindica junto a Meloni una alianza ultra global: “Está Roma, Madrid y París si los franceses lo deciden en primavera”",
-    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMU9vNERzamZvVzkxUXZqak9CYmlTQ3V3VzBNUlp6TzFGaWNoU2VHb0ExVGdnN3d1Y3BtT2hhZjZfcFo1MEc2UWRBaW15alZycE56X3ZSS2VyNmlUSHprU3JzWDlwNVZLeXg0ZTY2MXhERFFJOVpfQzFydjVYT1FxVE9pTFRZTzJUdlUxa0UzbFFEcmRqeVZFTW5CWGhmVk1uVHZOaHgzRE9YNDZNd0stdHA0QjduUG9fdjZSUjh5R1NXdFRxUVVyajdRTTAybUstQkVQWFZCTGdHYk5EYnI4ZHMyMlZ3Z2JrYmh4V2x4YTM1bmxWSW11eXZn0gGOAkFVX3lxTFB0a3VLZVl3VjRyYi1FRnZhZU9DTTRHV0pSRWJoWHFacnhTRmdoaVhvSzA0aEN3QkltNXNtWlZWR3YzM3EybllDNVZoZVN4S3VmdFBCM29CaGl5UUN1VlRkdmdDb2E2MmRhcHYwU183S0hBY2VHcjBMRmhEZXFLMFhWTDkyZlJwV2l0ZGhWRjhlVUFwMVhWTmlPeTlvbjRvWWlmaWZLeWFkTTEyaXF4bFE2Y0xRdWR1X00wVVU4WkZDMDB3dkJoVUtqVkxBcEk0a2swRjJtN201WTF0di1uYWFrZVQtbW1aTm1qRFAxQnd6bmlPQ0hSUlVCYTNSYnF3dDVSTHlNSk9aSEttckJWdw?oc=5",
-    "fuente": "EL PAÍS",
-    "fecha": "2026-12-12T19:15:49+00:00"
-   },
-   {
-    "titulo": "Suárez-Quiñones considera que el pacto de PP y Vox en la Junta \"puede ayudar\" a alcanzar el nacional",
-    "enlace": "https://www.larazon.es/castilla-y-leon/suarezquinones-considera-que-pacto-vox-junta-puede-ayudar-alcanzar-nacional_202612126b1d99bdecb81f0eaeea068b.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-12T19:00:13+00:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/12/2FEAB33D-A3C0-4BB6-8649-D1B22822571D/suarez-quinones-considera-que-pacto-vox-junta-puede-ayudar-alcanzar-nacional_96.jpg?crop=6000,3375,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    }
   ],
   "Sumar": [
@@ -220,6 +219,12 @@
     "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/miai-R4N1v1ITZvSURJWk8utERmO-1200x840@diario_abc.jpg"
    },
    {
+    "titulo": "Maíllo reclama unidad en IU tras el 29N y propone alianzas en el Frente Amplio",
+    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWIxdVE4QWZZM1RMa2poOFFxeGdxTl9YOUpOWEtKLTh2SjI4YUZTbjhWbkJWOFUtLW5oM0lMdlJBUHRUWVhfcFdxTXVCa25mX19YLVd1aWdTMHRYVEtHZjBWQ3lFb3hCTll0dF93NGxiX0RYNmNsSVYyaWl2bm56VDdGZ0tHNzZxOHFqamJobC1wUUhCZ19XUXZ3RjgyTWVFR3FQSlM4ZjJ3MmdTTXZ4OFpaRWVTOGtIMHphNDZGZEJWS0c4blZjd19sU3B1TTZLMnNvUkJzcWplTFBEUExnY0ZYN2xBQVFFbGsyWkdOTjfSAfYBQVVfeXFMT2J1M1NJRUtScG02SlZHR1kyMF9naFRmZUtZUzVtckp3ZG9tNkJZVlhYYzUzNjJwM3JDc1Fxakx4NVNMdmxzSWRmTVg4Z3hoN1p3dEJZc3JEYkpKeWFnRFdCM3UzN3hzeGs1MTdXMXVacGFvMnZOUHp2VW1lUUE4VFcyMHF0Y2NCbDVUanY3M0lBWUpqRnlFc3VWRGhwRWR4bEJjZmg0RGZiZmkxejRUVnR1Y2c4VHhXc3VlbWZrb1d3ejJxZ2JrVHZTV3laSHF1VldpbzB6WDNvSWM1Zk9xVzZ3TlVTRzRqaDNjSVJWLUVaQTZ2Vm93?oc=5",
+    "fuente": "Diario en Positivo",
+    "fecha": "2026-12-12T17:56:52+00:00"
+   },
+   {
     "titulo": "Antonio Maíllo sigue al frente de IU tras una tensa reunión en la que se ha pedido su dimisión",
     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0dNb0xvbFlZX04yVUN1U1dMaU4zRGMtQmIwNTJ1eUtCVFI0RlpNdTZrZ3I2ZTlFSERlSUpUZ0NGRThlTkdiaUMydU94NUR4SlpnczVORERzeTAzY3pMbFFaSTR4dVdkdUQ4WTkyemlNWjhfaWh4cWtfMGRNSzBQd0Z3cGxXNDJPV2w0aC1tc3RYMzdwNmdsYWZTMDQxQ0lZMjA2a1ZoZ2FOUdIBrwFBVV95cUxPa1h0U1pVLTdKSXFpa19tUG9GZzhIaWFQTFE3X3RFRXZ6SVZOWVpqRGl2SlpQYlRfdVBzUldndFEwQnpyOUF3eWRuU2tDSjd3aENMYTRuODB0cm45WWV1SklGZm12UzVNQVRTa25TOFoxYUItY05sdFNaYXVVMThJZEotd29DSUJwbHk2S3NzZVBBODVURXR2clE1NHdHYm1NbGliMk9YSERNRzlvcE13?oc=5",
     "fuente": "Diario Público",
@@ -230,13 +235,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUhPUmZYbkFjOWotYUNlMExuckJnZ1UzU3dVR2U0dUF2NUpHRGxxb1NJYmlfTFVHWEI4cjM2ZEJJajNMNzlEZVctUm5VZFVPdk1sZkVsT1pMMGV4ZzNhRTB5ZDh0NWJIOHZPZVNXeHU4TUNLbGlaaXRFazJrMVZFVHB4TnNHNnBjUHpJQ1hzdlpsa0h5UVFUY2tlWGtWUnpBM2c?oc=5",
     "fuente": "PressDigital",
     "fecha": "2026-12-12T17:41:00+00:00"
-   },
-   {
-    "titulo": "Maíllo aplaza la crisis y llama a la “cohesión” interna para afrontar las elecciones de mayo",
-    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html",
-    "fuente": "El País",
-    "fecha": "2026-12-12T17:20:59+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/SBPW5EYQ5ZJDNEFDITKGK3554A.jpg?auth=5e6c8c92f4b62e0bff617e8ae33f316c76f8b81fa59e7dc01fedb86e0b5f1d35"
    }
   ],
   "Podemos": [
@@ -278,6 +276,20 @@
   ],
   "Junts": [
    {
+    "titulo": "Puigdemont lanza un desafío en su regreso a Amer (Gerona) tras 9 años: «Volveré a ser presidente si hace falta»",
+    "enlace": "https://okdiario.com/espana/puigdemont-lanza-desafio-regreso-amer-gerona-9-anos-volvere-ser-presidente-si-hace-falta-21389993",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-12T23:00:57+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/12/imagen_recortada-2026-12-12t225752.834.jpg"
+   },
+   {
+    "titulo": "Puigdemont reivindica el 1-O y recupera la retórica del ‘procés’ en su retorno",
+    "enlace": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-12T22:14:03+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/12/6b1d535793a48.jpeg"
+   },
+   {
     "titulo": "PP y Vox cargan contra el regreso de Puigdemont, que consideran como \"irónico\" y el último ejemplo de la \"degradación\" del PSOE",
     "enlace": "https://www.lasexta.com/noticias/nacional/vox-cargan-regreso-puigdemont-que-consideran-como-ironico-ultimo-ejemplo-degradacion-psoe_202612126b1dade5ecb81f0eaeea1061.html",
     "fuente": "laSexta",
@@ -285,18 +297,10 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/12/E75BB71D-057B-43B0-AEE5-9346D9AC4FF7/vox-cargan-regreso-puigdemont-que-consideran-como-ironico-ultimo-ejemplo-degradacion-psoe_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Puigdemont cierra su día de regreso a Catalunya con el retorno “más personal” a su localidad natal, Amer",
-    "enlace": "https://www.lavanguardia.com/politica/20261212/11706951/puigdemont-cierra-dia-regreso-catalunya-retorno-mas-personal-localidad-natal-amer.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-12T20:49:25+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1da08700d31.r_d.3030-2081-0.jpeg"
-   },
-   {
-    "titulo": "Puigdemont regresa al país que dejó de esperarlo",
-    "enlace": "https://www.abc.es/espana/cataluna/puigdemont-regresa-pais-dejo-esperarle-20261212161108-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-12T20:41:07+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/puig-RmkYuFvJgyRwJYWvgGm9d5J-1200x840@diario_abc.jpg"
+    "titulo": "Cientos de vecinos de Amer (Girona) acogen a Puigdemont en el regreso a su pueblo natal",
+    "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOX3FNRGpIcmozX0pEak5wMDR5d1BxcjI3cUpUbTQ2cWFsRDZLMHl1NzZPd2d4ZnJkWGoyWkREcEpXVk9QdEctSnNCRHNCNmZzUGpKeG0zQ2swVXdpZjdCbkxMam55OG0yREV6ZWt2aVRlNk96VWFyVmJGQWdrQnFLc09lTnZpR2ZSNW40STItVlJscnZvbVZoQm40MW4yMzc2MXMydlQ2YkxwNFVzOFdWM04xQUVFS2NlMUFNSVdiV2d2aHZCZFZjcGEyemFrZ3p4N2RNcHVacHRjMDNfS0NVT09scHhIdEY0V1d4ZmM2QVZxbmPSAYcCQVVfeXFMUDNtWF96MUs5TEh4X01nd3R2ZTBtYkNSZVFMbUlFYm1aUXZYNGJzeEx5bF94SWtSLXVKT2djTkdXYTRPWkxZeEZOalVlYmtsbXh1T2VYOUZUcW90VjJlNnV4cF9wNFRaLXF3TkZ0azNmdWxzdFEwLVdsVkZMZGx6bk5NNVFkZVJrMXBFemNiMmVIRlEwQkFEcDZyWUxPSVF1YXVKUkN5STFmQm84RTdFb0VrV2lJMjNpZlFyMFNVeUVQbUtYTmw5bG5iT0d4ZW1mSnFfQS16am4yTXNkSTNPQkQxRU0xZW5zX2l4LW9VNDVvYXZDdHdtTlp6di1aaXlkaGVCU0ttY00?oc=5",
+    "fuente": "EL PAÍS",
+    "fecha": "2026-12-12T20:43:27+00:00"
    },
    {
     "titulo": "Valtònyc conduce a Puigdemont desde el Aeropuerto de Barcelona hasta el Parlament",
@@ -309,12 +313,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNXdZakxfT21pUmVrb1o1ZGVBd01MckMzWkxHNzM0WndKUzhoUjNqTElLU09EQUQzVU1tSmczcTBPd2VZRTZYZmV4THJDX0lOaTRiQ2x6cTFWT1gtUW0wWVRmaXBZckxCV1g0dVJYNmxNdUtJSVlMVnJvSTl3R1hrNmJfaVEwOXFjN0tNSURFa2hjTUdVMkFsWVg3R19XLVplY2ZUenF2bHZiUmFDdmw4SkdOZ2FqR3QzU0xKOEt6MExid9IBxwFBVV95cUxOdGl3VzNLalhkVU9yc08tTzlhOGJCRzhNbDZPWXpQekJMaDVwekRLNk5iZ0hqU09seTBkdEhsaEtRV3dacE1WdEpEZkRONjFsZ2Y1ZlgzWFE5RUVRbVNmNnQxdmVybWxUNDFrN1d2UXBIQXpJMDNNUzlqSm5JeDd3UnpfdnFCenRzNmFzWU9XRFhnbnRsWE1lY3lSVG04SXpHUTNsaXIxazlHenJOVHIzYmQzNUM1ZkhiR3htWlVnSG92bkRnTzJJ?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-12T19:46:26+00:00"
-   },
-   {
-    "titulo": "Puigdemont vuelve sin la mayoría del 1-O: de 72 a 59 escaños y qué dicen ahora las encuestas",
-    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVBkcjVqZG16U1RKM2N3c2xzN3lYNDVuWFU2eEFHNG4xRWpaMVB6TmVJWEZnekNlQzE0SzgyU2hXMENwRXJTZW5lMDRlc25wUS1EN1Q4WTIwRnE5c0gzOWFwR2t1VU0yUUdlblpCeVdBcXhsamx1VkE5MzRkUENDTTJBSkFfVnp1eEpYQm1lN2lDVFAyUHZCV1V1YXRnTkhKYURvY9IBqgFBVV95cUxNOTgzb01xOHZTQVZxYnNsdmpLV3hmU0hRQXJKWUt2Sjh2bDUtME1pOUM2VVcxaS1CTXZ6dW85LWJLUzd0YVBXMWs5a3NUNnFzcHFXZ1NldjB0NlYtbUdzZGplakxFV0xjR0Y2Sm04MzVxLXhOdDE5dkpwYllnNjEwZ1R1WjN5TFVzWGZ2cWxlUFRyVkRtRkw3eE9KTGJRVnNRbVo5cmJwQlRaUQ?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-12T17:15:35+00:00"
    }
   ],
   "Bildu": [
@@ -338,8 +336,8 @@
    },
    {
     "titulo": "Asensio (PSE) afirma que en las próximas elecciones \"se juega un partido a dos\" con EH Bildu tras el \"fracaso\" del PNV",
-    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZTI5VGRsM3Zna1d4UFNMR21tdXAzVXpvSi1mRmJaQXJPM2xiWDJrYThJdXl4V3JOWEhqZUowc3daQW1TRXBoVzJ3aWR4Y0c4SGlnd1REMHNwLWhQZzlCZngxQUNVQm1mUEJWLUZyNnRTdmQtWllqaWw0YnVjX05qdlRfM1BpN2RHWkMycDVibEFkR3hRTGgtUDVJaEVxWTZwWGpIeHV6cGNFY1NFUi16TjlxZE9fZElYTVpzN2M3cFZaSk1RazVaUGRXUHd5WlJjbzg1V0lCcHBDYks5RFBUb1ZxbDY1OEdHdHVFdmxYOA?oc=5",
-    "fuente": "Ultima Hora",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcFpIeUdXb2ZPbGlWTGs3akFoN2o2V29DUUc4eGc4VkZYV3JLM1RYcl9vWXB0RklPUW52X1VvUV9TQllGa2lYeGREWlNvLUtzN0tiWlNlaDJLSU1CMXh1dmZWeFl0Z3BCOXhUMzRadmtURTlKUTBsWEFWN3MtaFhoSzNnVzRfV2ozYnBzeHpWQWF3Mmc5YVZzUWdsUW5KNHhZUjF2dFhZLVRvRy1od1lkWVVUT2pIUDhnNU1YaWFvajNob2xZQlRkSy1zenc2UGJFa1ZFSDdIcw?oc=5",
+    "fuente": "Europa Press",
     "fecha": "2026-12-12T12:11:10+00:00"
    },
    {
@@ -370,8 +368,8 @@
    },
    {
     "titulo": "Asensio (PSE) afirma que en las próximas elecciones \"se juega un partido a dos\" con EH Bildu tras el \"fracaso\" del PNV",
-    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZTI5VGRsM3Zna1d4UFNMR21tdXAzVXpvSi1mRmJaQXJPM2xiWDJrYThJdXl4V3JOWEhqZUowc3daQW1TRXBoVzJ3aWR4Y0c4SGlnd1REMHNwLWhQZzlCZngxQUNVQm1mUEJWLUZyNnRTdmQtWllqaWw0YnVjX05qdlRfM1BpN2RHWkMycDVibEFkR3hRTGgtUDVJaEVxWTZwWGpIeHV6cGNFY1NFUi16TjlxZE9fZElYTVpzN2M3cFZaSk1RazVaUGRXUHd5WlJjbzg1V0lCcHBDYks5RFBUb1ZxbDY1OEdHdHVFdmxYOA?oc=5",
-    "fuente": "Ultima Hora",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcFpIeUdXb2ZPbGlWTGs3akFoN2o2V29DUUc4eGc4VkZYV3JLM1RYcl9vWXB0RklPUW52X1VvUV9TQllGa2lYeGREWlNvLUtzN0tiWlNlaDJLSU1CMXh1dmZWeFl0Z3BCOXhUMzRadmtURTlKUTBsWEFWN3MtaFhoSzNnVzRfV2ozYnBzeHpWQWF3Mmc5YVZzUWdsUW5KNHhZUjF2dFhZLVRvRy1od1lkWVVUT2pIUDhnNU1YaWFvajNob2xZQlRkSy1zenc2UGJFa1ZFSDdIcw?oc=5",
+    "fuente": "Europa Press",
     "fecha": "2026-12-12T12:11:10+00:00"
    },
    {
@@ -472,7 +470,7 @@
   ],
   "UPN": [
    {
-    "titulo": "UPN acusa a Chivite de querer «minimizar» la investigación de los túneles Belate (Navarra)",
+    "titulo": "UPN acusa a Chivite de querer «minimizar» la investigación de los túneles Belate",
     "enlace": "https://theobjective.com/espana/politica/2026-12-12/upn-chivite-investigacion-audiencia-nacional/",
     "fuente": "The Objective",
     "fecha": "2026-12-12T20:55:10+00:00",
@@ -524,16 +522,10 @@
     "fecha": "2026-12-12T06:56:29+00:00"
    },
    {
-    "titulo": "La Fiscalía investiga la contratación de la hija de la líder de Aliança Catalana como policía local",
-    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEhCVVpTd3VKOGZvS09LbG1uenRKdUxURnZKUlo0a3JkNW9oZndGcGQ0N21WUHpWR3hrZmNneFZNUW5ZeWVLVUZJdXBRQWRVYnI5V2hYdmRRU0JOcVlqeXlDcmRmalI5c1dURkhqZnpoVk5MTndlVHNYbnhod25nQVA2d1Z3SUE0bDdKR1FyQl95NWk5dVZQV0J2dDBtTHdWdEQ4S05BN2FNcjJjQ194TXVwNXNBamE3dENiOdIBwgFBVV95cUxOa1hrcHBsQkVCQXJCWDhUb2RYbk14bDU3OEdLN0NzOXUwWlFoMDB0MWN3S2szNWp2TkJ6Q3paLTBmNWpnZFdrQ3hwVFZXeG5ja25NYjBMVi1jaW9LeEVCc3k0d2xPbEZoWFl5SEZDWEhnVzlSWGI3cWgxb1I1ZGhZckw0VkJaaFR0Nk5YX1BudjFyTHVaMVRRUkFsOTd4YWxDc1p2NUIycFp3Qk16ZUVaS0ZUNzV3UmZfSU9jdjNVbGtwdw?oc=5",
-    "fuente": "Noticias de Gipuzkoa",
-    "fecha": "2026-12-11T16:31:46+00:00"
-   },
-   {
-    "titulo": "La Fiscalía investiga la contratación de la hija de Orriols como policía local de Ripoll",
-    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSTdsUjJhNk9fR2NoYU5yS2pDbGJFcWlPVGEzZFRXWk1qRmxXNnZXWWh5T0QzS0hfMGJiVThZOXRadE0tOVIzLWtUczJyQkRGM2FkTEFGci1WYjNoRUdZRXpObldpQ21wUUVDT3RwbndzTVdRaE5WZDZYOUh4Q01xNmZtTjE2S2swcThncUNkeUlhTTk5Z3Z6bkdSMDFJM0FUTnNLVkhsMTRVM3dkWURCd25wQmdQVnAwSVpMZnlRUWRDTUNlMlJwNGxnaTBTMFg1cVhhRFo2c9IB6wFBVV95cUxOWjBsTnJ5Y1B2N2lkc1FmaG1uMFNfR0M4VWEyNDRLVXdkNEJXZnZYVVRxZHJTdnlBdllLVGdnUTI4S3RyUDFnSlk3RnBLbkVtMC1SS2pIcEgwQXlqMThScDAtNXByZk9ScjBjNWZCX2ZYT3hPd2ZmRHM3ekxyN0tqNDZLcnFhYWJuN2ZORjlONVpJYWFzTmYyUkNRTGpHZHFSQ3dSMGFJNEZfczNkZ2ExNXBMdFBlOE5DT00wOXY2UHB2VDhzX0pWMEppa3FhaG1UaE5MSXl3aWY3Q0UxZjEyT1ktZTAwcENvUDN3?oc=5",
-    "fuente": "EL PAÍS",
-    "fecha": "2026-12-11T16:09:53+00:00"
+    "titulo": "La Fiscalía investiga la contratación de una hija de Orriols como policía local de Ripoll",
+    "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UVE9yUE9jcF83NFRIaWFVZkdyZUNRNzZlem44TjBsLUJ3Tlo5T1ZnbVBQQ0wyeFZ3T2t6VkRmcWl6dFNWOVdYcGxycDNhUVRDdUY2UXdrdnNGSWNVQ01saUpFbEhZX2c4a29YYjAyT29pNkhWcUYwRlloSGvSAXxBVV95cUxOZkxySDZCSGJBeF85QXdyMXZFRjZRT1ZmREJZWGxMNG1xNTdsSHlQNFA5OFh4UFR6bTFLRGliaEV2LXVTU3g3Z1Q2OXNmSnEwaHFRaTJPNjBlZUJVSmVHbkh0VDd0ZkozRnV2Z3NHOWhULTRoUm1jSUdPeGFK?oc=5",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-11T19:13:13+00:00"
    },
    {
     "titulo": "El PP, Vox y Aliança son los partidos que más desinforman en el Parlament, según Verificat",
@@ -645,6 +637,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTi1Jb1RISVM1c1ZmdzFac1N3ZlRaekMwS1BXemg2ZjJubnRpQm5Yek54dm95UXo5ODlKdjctWXZQSzg5d3YtdGh2c2FIcnJpd2EwR0xxVzV4alZOZWU0Uk9ja0ZFTGxwN1Q2WUhUY0ZoMVlkZWxMWmhHRkxTZERsTTN4NU5vSFFhblRfUjdVVQ?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-11-25T08:00:00+00:00"
+   },
+   {
+    "titulo": "¿Alvise dona 50.000 euros de su sueldo público a la asociación sobre ELA de Jordi Sabaté?",
+    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbWxMdFBjSE41UkIwbVZGcENocTN6LUdzYnVucXl4cks1MTFndE05UlVnMVl1NEw3U1FYaUh0M29YblRweXpwTXVIUmxycldPTFJnRjFscGtuQWJRWE8zczlMVVN1MnFDRXhhRjEwNk91bjVEWm9UVmcxU0luSFFWOE8wUEM4ODY0cU1ldUVQS1BaZHZrUWd1ZTM0cjZRNEg2Nm5YbWlQbFRKVlZuRkZHTGpCaE1pYUYzZ2R3Yk93?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-11-23T11:37:37+00:00"
    }
   ],
   "ERC": [
