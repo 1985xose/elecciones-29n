@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T01:01:39+00:00",
+ "actualizado": "2026-12-12T02:01:48+00:00",
  "generales": [
   {
    "titulo": "Las movilizaciones y la vivienda calientan el camino hacia las urnas",
@@ -44,6 +44,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/MPVY5LIJJVM2HPWCELNZK3SBUI.jpg?auth=a48a1bcc2f8a7f735c6f47ca45e892a65091e9c2add8b58019d31cd7a60a2a41"
   },
   {
+   "titulo": "Enrique Santiago (IU) denuncia que el Gobierno de Milei le ha deportado por motivos políticos",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-11/enrique-santiago-deportado-argentina-1tna-1tps_4482549/",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-11T15:54:00+01:00",
+   "imagen": "https://www.ecestaticos.com/imagestatic/clipping/35f/51d/35f51d74a91088aab41e5ed232a870b9/milei-irrumpe-contra-los-zurdos-en-el-29-n-sanchez-sonrie-pp-y-vox-se-esconden-y-ni-tamames-le-aguanta.jpg?mtime=1792584558"
+  },
+  {
    "titulo": "La JEC expedienta de nuevo a Intxaurrondo por poner una silla vacía para Feijóo en su programa",
    "enlace": "https://www.lavanguardia.com/politica/20261211/11706225/jec-expedienta-nuevo-intxaurrondo-poner-silla-vacia-feijoo.html",
    "fuente": "La Vanguardia",
@@ -63,23 +70,16 @@
    "fuente": "infoLibre",
    "fecha": "2026-12-11T13:44:35+00:00",
    "imagen": "https://static.infolibre.es/clip/0e99f027-34d9-42bc-9b3c-58ac361a4aac_16-9-aspect-ratio_default_0.jpg"
-  },
-  {
-   "titulo": "La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla",
-   "enlace": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-11T12:44:20+00:00",
-   "imagen": "https://static.eldiario.es/clip/79fe0a32-544d-49aa-a0fa-9000df99affc_16-9-discover-aspect-ratio_default_0.jpg"
   }
  ],
  "partidos": {
   "PP": [
    {
-    "titulo": "Feijóo, año cero",
-    "enlace": "https://www.eldebate.com/espana/20261212/feijoo-ano-cero_490752.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-12T01:30:00+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c20cc93bea.r_d.951-634-0.jpeg"
+    "titulo": "Feijóo acelera su agenda internacional: contactos con Milei, Meloni y Burnham",
+    "enlace": "https://www.abc.es/espana/feijoo-pone-marcha-agenda-internacional-contactos-milei-20261212012034-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-12T01:59:41+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1521073810-k6sH-RIeolqjMrhdpztbZHexpwRO-1200x840@diario_abc.jpg"
    },
    {
     "titulo": "El PP de Melilla interpondrá una denuncia ante la Justicia por fraude electoral en las generales del 29N",
@@ -116,11 +116,17 @@
   ],
   "PSOE": [
    {
-    "titulo": "El aplazamiento del Consejo a petición de Sánchez descabalga todo el calendario político de la UE",
-    "enlace": "https://www.abc.es/espana/aplazamiento-consejo-peticion-sanchez-descabalga-calendario-politico-20261212012028-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-12T01:49:13+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/1521512417-U30894382923PcE-U40822740942sTG-1200x840@diario_abc.jpg"
+    "titulo": "La Audiencia avala la instrucción de Pedraz por el caso cloacas en pleno cerco al PSOE y a Sánchez",
+    "enlace": "https://www.larazon.es/espana/audiencia-avala-instruccion-pedraz-caso-cloacas-pleno-cerco-psoe-sanchez_202612126b1caab0a2718e0ca3200c5e.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-12T03:00:16+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/10/D8213635-8AB0-4472-8942-780F9864277A/96.jpg?crop=5000,2813,x0,y260&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Victoria del PSOE en Melilla: denuncias de fraude e injerencia",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMTZENFFJanBQLW9wM2N5aWxTVUdzMGhxVzlDNi1lRjFiaExleXNMMU9zeHJHRlZKQjlDYVQ4TVRCMFplNVQybzAzTnpUcEt5Ul9uamZSc3M1MFNrel9NMm4tVHQ3VUJRaGhWQUlfdjdMZ0tMT2lQM2NqcHVKQlFITllnMUVOWWRYZlFiR2Zaajl3NmU2bnl1VU1LMVRkS3JrQzc1cTlyR1J1d3FUaHFZUlh4UHFsR3N6RDdvQTI3TUlESGV1czZjUE9oSWhJclg1eGc?oc=5",
+    "fuente": "RTVE.es",
+    "fecha": "2026-12-12T00:42:34+00:00"
    },
    {
     "titulo": "Dolset pide investigar la filtración de sus conversaciones y que se eliminen del sumario de las cloacas del PSOE",
@@ -128,12 +134,6 @@
     "fuente": "laSexta",
     "fecha": "2026-12-11T23:03:42+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/11/3BEBD44C-018F-40AD-81FD-75B8690DE1E3/javier-perez-dolset-llegada-juzgados-plaza-castilla-imagen-archivo_96.jpg?crop=1920,1080,x0,y101&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Victoria del PSOE en Melilla: denuncias de fraude e injerencia",
-    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMTZENFFJanBQLW9wM2N5aWxTVUdzMGhxVzlDNi1lRjFiaExleXNMMU9zeHJHRlZKQjlDYVQ4TVRCMFplNVQybzAzTnpUcEt5Ul9uamZSc3M1MFNrel9NMm4tVHQ3VUJRaGhWQUlfdjdMZ0tMT2lQM2NqcHVKQlFITllnMUVOWWRYZlFiR2Zaajl3NmU2bnl1VU1LMVRkS3JrQzc1cTlyR1J1d3FUaHFZUlh4UHFsR3N6RDdvQTI3TUlESGV1czZjUE9oSWhJclg1eGc?oc=5",
-    "fuente": "RTVE.es",
-    "fecha": "2026-12-11T22:42:21+00:00"
    },
    {
     "titulo": "Un micro falso de laSexta y 50 euros por votar al PSOE: imágenes creadas con IA muestran a marroquíes que cobraron por su voto en las elecciones",
@@ -148,10 +148,10 @@
     "fecha": "2026-12-11T19:45:29+00:00"
    },
    {
-    "titulo": "El PSOE-A desmiente los \"rumores\" sobre que Montero se esté planteando dejar la Secretaría General y su acta en el Parlamento",
-    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSXl2dmpKNlBqZVpJVVcxT1hPdVdxOUMteDVCNno0bHl4THNxaHE1UkRRdTZjYnhNZS1lc2otbTRINWhwQklxcjlSNk9vaEZ1UDRwUkpUVWwtdW9wMXVHYTNpdkxaS1BwRzhZcVJyT25DMWd0VkZxRjFzaTVnZno5S0Y3M1ZHejQ3MlZfS1dzLVV0QS1nQVkzclVLSmVjYWRVT3V1Q1hJUGI2dDNiMTNEU2pvVFA5LWlZYm5Oc0tqZ01DS0ozbk16QlA4WkVGQy1MaHQyOXJpMEhDdGxlOHU5RVhNWjM?oc=5",
-    "fuente": "HuelvaHoy",
-    "fecha": "2026-12-11T18:14:32+00:00"
+    "titulo": "El PSOE de la provincia de Toledo retoma la elaboración de candidaturas y prepara las elecciones de 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNanhnS0pja2oxd3liakxwTHdib2dseEx1Skl1MHhyX1pTVXN3Xy1ZWFQ4dHA3NjBWc2hBRjhLYi10YVRoektqQ2pIZ08yc1Y1WnJ2REZPcWJ5UkljSTdNSF94Z2NIRG9UVTZCZmNPdXNpNTdOZG5KVUtIZjFxbVlLbl9yUzItSEwxU1VtSTJVZHJQQ2c3emlTZTVCLURQOV9abTBXQ1lXSzJ6NjdpVEpwRzlsM1VuR1B0NTY2QlNBQU5UU2NUTVpxZmdQcm5QcFlNVGJJc2taWUxXcF9HZDhxNG1LNjhQU1ZyQk9mQmxualJ3NTg?oc=5",
+    "fuente": "Surco CLM",
+    "fecha": "2026-12-11T19:42:23+00:00"
    }
   ],
   "Vox": [
@@ -316,6 +316,12 @@
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c738806d6b.r_d.668-349-3520.jpeg"
    },
    {
+    "titulo": "Puigdemont, vencedor o derrotado",
+    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUF4Mll1UG1nWmJUcUNWZ2RNTWhfQ3BQcDlCZE5zOWFXamhVaXUyTTVWMjAzVDhxVS1qejk0V19PSFpKUlkzRXdrN3hqdHIzMkhhdlBzY3ZnSjY3dGd0dzFJZFNPVUtpbUtjazN2MEMwLWNSVHIyUG9jUVpaS2JQdHN2ZUtJSnF5X0RJ0gGLAUFVX3lxTE1VQXgyWXVQbWdaYlRxQ1ZnZE1NaF9DcFBwOUJkTnM5YVdqaFVpdTJNNVYyMDNUOHFVLWp6OTRXX09IWkpSWTNFd2s3eGp0cjMySGF2UHNjdmdKNjd0Z3R3MUlkU09VS2ltS2NrM3YwQzAtY1JUcjJQb2NRWlpLYlB0c3ZlS0lKcXlfREk?oc=5",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-11T23:41:00+00:00"
+   },
+   {
     "titulo": "Última hora del nuevo Gobierno tras las elecciones generales, en directo | Puigdemont llega a Barcelona este sábado tras más de nueve años de su huida de España",
     "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-nuevo-gobierno-elecciones-generales-directo-junta-electoral-debe-resolver-recursos-vox-antes-reactivar-entrega-actas-diputados_202612106b1a3e47d217125ea39a4280.html",
     "fuente": "laSexta",
@@ -327,12 +333,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQmYyUWxfVWEzUTQ1dnJmSnJZWk9GNGlTTEF2QkxLZUJncTNRQmh1MlNfSllxY2QwOVRMTjF5UDM4VXJ3MUVsSEZiNTRHNlJ2U3NxOUs4d1RRaWswUVRCcm9YenUtYjNQZEc1eHpNeFhlNHQyVW9WTXFaSmtWbzNpQl9OeVRoVW5kdlNWbFBMcmVNSGM4UDBPbjlEV3rSAaIBQVVfeXFMT1R6SjM1eUdrU3BnaFQ3VnVfRlozRzQxSVZnVWI5bE0tMG05YmsyU2lnVDFMa21ZdkUxQTRRNzU3NUc4ZFJBaG82Z3E2bExhRFFmUWZNbnJaLUxlTC1QSV9DSk5jcG1jUGZFWFJzbUp6ZVFjLTRSc29uZ3lOMUNaMkh6cER4M3B0dUE2YVVEU1JXNXlZV0g0S2ZpQ2EzT3F0YVlB?oc=5",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-11T23:30:00+00:00"
-   },
-   {
-    "titulo": "Puigdemont vuelve a Cataluña tras nueve años",
-    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2RfN1VvVkttU0ZRRTlKaVI0alBhZzBCbjUwMnRZcTlQVTcwR1RsaktYWjFBZVhZT2loT2tZMGNEMUgzV3NaNG9pNHpxdkhhdnU4SVFrNUwzUzlOa09Kb3F2eFRKSHFLUzlocXh0U21HblZyU0JjejZLaV9aMGUwaTdFZWxsZm4zLWlFdVlQaEk1Nm0yb1BnOG8zZUZkei0yUlU1eWVCOXFFNTU5eGxF?oc=5",
-    "fuente": "Fuentes Informadas",
-    "fecha": "2026-12-11T23:06:47+00:00"
    }
   ],
   "Bildu": [
@@ -503,12 +503,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlhDTDVTQkh4US1uTF9rUTQ0bTlmeXZSbU5fTzZsM3Y4UzhpVHNQVlpjS2ZUcmNMbjJKN3ZXOXdpOFpvOHNQby0xdEZGaS1Cb0dLQWRNX1J1cGFVdG9kSnE2Z2N1bTNjODVaUWNUMVdYMUdxTGFlQ0RQaUpvdFM4WkFUZmlsVFNtNW90N0xzWlpHQjBCMGQ3QXVWR2VfSEh2NFJyaTduNWRoVjFYOExGeTUwWGxsb01ZVVFzWTJGR2ZIaWdMbk5mUjZiMHVxanJTV1E?oc=5",
     "fuente": "Europa Press",
     "fecha": "2026-12-11T11:02:52+00:00"
-   },
-   {
-    "titulo": "UPN llevará al Consejo de Navarra la cesión del viejo juzgado al Consorcio Turístico",
-    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNkl3cjh4dUw3STBkQzNzeXliUGRfd00tSEhnTnktWVNOb0lvM040VmQ2OXZTczBjRXljRnY5U0U5ZlY5VlM0cjBRUC02b0tnYkFfYU9RczhuLW0yajRtZTV0eU9BOW13NldnTl8zOHBORGRtSWZwdGlTUkl5cU5JUlF5TlliNktZXzJSWENmcG1TWi1pV0tnUXBONlNqZ2RtU3JKVnYtc09qSUNRNHBpRm91X0hHTDdPa2VXTnJ2RWx2WFNfb0lFX18xWWpJREt0Rl92M29lRURFMXN3N1dLcUlFSExiclNLQ19fN2RR?oc=5",
-    "fuente": "Diario de Navarra",
-    "fecha": "2026-12-11T04:00:00+00:00"
    }
   ],
   "AC": [
@@ -553,6 +547,12 @@
   ],
   "AA": [
    {
+    "titulo": "Adelante Andalucía y Sumar exigen la dimisión de la cúpula del PP andaluz por presunto chantaje con denuncias sexuales",
+    "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPcTN4MnZOTWJMQVFaZXI2N09VVjczZThsVVhNeWY2eEdhMkozbkxBTFBQUUl1U0FydEtDZ0doTGdFeFEtNUdxR1A1NU1jOEFlWmFVdkJtcXFZRkF0TUQxQ3ZkR2dFZUQtQ3d1ek5ZQkZoZC1TUHp1Tkt2a3lSa0locEFPc3pPN1VCMEZCMTNUaHpOOUZxeUptM2VwdU9BTGlrbGVfUXI1VlNhYmhtdTJNZ2xNNHpJd2NfcU80WTNTcEt2TzIwTU9XeFZmSEhaaGk0OVVrV1IxU3gtUFNsOU5IQnFIaS0teUtQM19XMHF0N3hYd0RVUThTR2ExWENOdWNmNHVSNV8ycjh6bUZmaERzRmtn?oc=5",
+    "fuente": "Tercera Información",
+    "fecha": "2026-12-12T00:42:00+00:00"
+   },
+   {
     "titulo": "Adelante Andalucía reclama la dimisión de Bruno García por el caso Landaluce",
     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnlFN043U2xzQ3NrZ0ZPZTZFeVp6UFJfbG1fRlczbmN2UnQ1XzlxamR3YmlLc0dkRTFfY1Z5WTF4MW52OGl1MDVVWG4xS0dRczBoSjVyQ3BRUmxKY09NcF9KaFlodlpfUGxjb3JtNWt6RHZkYTczeE5CWW0wdFFJRUhoT3I2UHBpbkNXRHJKNHVaMjhlSGc4TDJMZkJRYzBpY3BLbW4zVVBWTWVUaVVQVDFKa9IBuAFBVV95cUxON2hWWkhmYW5BNUpXV3NRVlRESEVsUG5rY2dKZWNBTHhPR1BYOF9sLTNkYkh1ME83VWdGMEpFZHczMUp5ZkVoUU1iY3JvTk9QT0s4d3hvaEpWZ2hadzRuMDUwSHh5TW1uVG1ZZElIeFNEZnVuSUdKVG1UQVFHYzRhbUFHSTZHWGYwN1d0eEc5RjFvRThrZHk3aU1BcUJURVJkWV8yVW0zV2ozSW93bENieXRfdUR5bVph?oc=5",
     "fuente": "Demócrata",
@@ -581,12 +581,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTEQ4VjVOeXBsY2lsak1zaWVSRnpLVGU1M1RTd1pvQklKc2M0RTREdDFILXhwR1MyOG1DQlZpVzZwLXR3RDViNTg1YXRfUTFOc2RjbGZQN25KcmZza0ZlWEQ3SldVU0FTR0ptTTlUaEVkdmsxc012OTl4cHBWajFoaEJsV2VETFRiNUNXeF9SZWM0eUlFUkFNMXhaZnBNWFhmSllzWjdvZ2Z2NXI3Tm93V055TXc5V25ZUnhabHl0NEJlSTFKOVFQZlRMUnp1Y1dYRDAtN3JNNDBOemNCMk9rUW9fUDNrY1oyTG96dlBSX1NoQ3NjMEI00gH8AUFVX3lxTE82NldvbXp5d1ZsRHRoSjBBcEtaenA3bUZORk1oRE1RUmk5aUlHMlc3cEZRUWpUVnE1WmttemZEZXNleHZwMkZCTjM4WnhWNFh0M0tRTXJSaGZsaXJZbkFFU091NWIyQU04dHhEWXQ1UzN5VFN0VHp2cVNsRGluelREMEs4VmJFYlRIT0dkc2hhb3FudWNLSUljS2FrWkZEa0tpZVhiWnVZaDBYWTlCZ2lxNlNFVGVKaTdCU1ZKeXhkdGZrSjVaSGZ2QlhiWE9uZE5uV3RCWG4zR0xIc0VuQklDLXZQVFRjNVRoVGxsS19na2tJZWFzbmI4MzJfOQ?oc=5",
     "fuente": "Andalucía Información",
     "fecha": "2026-12-10T15:52:51+00:00"
-   },
-   {
-    "titulo": "Vox pide a Moreno cautela con el ‘andalucismo de banderita’ y señala a Adelante Andalucía",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSnRGbS1rX1JobWlpZzlLWElmc21jM0p4aXdTTnFNN0IwbUpVRUI1bjdGU2VGNmlMR3BETUZWM2RxenNoc0hpWjZoZWp5VHRvTVZlZEFyRlh2d19lUENEbG1fVXFiYldRMGJETkJJZmtpSzZ2UW9MMFNvYk5OMWZDVTNFZG1uZ3hocWNXdm9fNGdab2VPS090ZjI1MmJOaENzSmFEdnJSYU1Kem9aS0RxVERJNVY1NkEwcktIUkRtRnfSAcYBQVVfeXFMTXcteG4xRWRGY3JhdXI3dmc5ckE1REprdjVkdDVpRUVJZ3p3Q0pCMzc3YnpfUXZBVUxqd1d3TnktdHB4N18yUnZKeUVLcF9QR05JTFZmQWpKcDhNTlJZeDZhN0YtZ2tpMjBHQWpGLVpRRmotM3FINGFaV1dkSjFsOWo3Q2J4cFFPUzNaeGtxN1RJZ1Q3S0ZYMG5sQm5Fc3BadWg2VHN4clFZVDhyTkZaTTNqZmUwcWtEUmVLVEdJQWFJbHVXS1ZB?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-10T13:28:28+00:00"
    }
   ]
  },
@@ -649,16 +643,16 @@
     "fecha": "2026-12-09T13:04:58+00:00"
    },
    {
-    "titulo": "¿«Se Acabó la Fiesta (SALF), el partido de Alvise Pérez, firmó en 2026 un compromiso con la Federación Andaluza de Caza después de asegurar que nunca apoyaría iniciativas basadas en la crueldad animal»? · La Buloteca · Maldita.es",
-    "enlace": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQSmNVWDlJLWE0TnZzTXVWVmx1bTgwNHVpOUc3WWdxRXV3aW1hSFc1b05lZkpldExtVVh6QTFNMGFCOEZpM0pHUF81TVRYZmJsYWVVeVRLZWtBUUl3MmJHek9mZWpkZ1RBZzN4QnkyRnlwRkY0cDlYdlg0cHpTTFFhTUU1bUY4QVR0SUx1YjhsN0Q1NGl2SEZMUXVxQ2l6bDZ6a2MwTVB5Ui1ndHVFVVFwV25LM293YmpNdHBaak5NWUpnUTJGcHRhVV8ydWJzenlZQkJINy1qMWtGaHE5eXRLWkJYN0s2blRxMlpkWVhVX0ZLR284YUFHNFdlNElxY1dQYXktNGZTdkNwLXJYY3lIUmQtUERVSU5kbG04dy00SE9sM2pwVlN3Z3BaaTczbVRyTHhMblBfRWhUVGZ4MGNQaWxieENXUldaczZqRw?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-11-30T11:55:13+00:00"
-   },
-   {
     "titulo": "¿«Bukele respalda al partido liderado por Alvise Pérez»?",
     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTi1Jb1RISVM1c1ZmdzFac1N3ZlRaekMwS1BXemg2ZjJubnRpQm5Yek54dm95UXo5ODlKdjctWXZQSzg5d3YtdGh2c2FIcnJpd2EwR0xxVzV4alZOZWU0Uk9ja0ZFTGxwN1Q2WUhUY0ZoMVlkZWxMWmhHRkxTZERsTTN4NU5vSFFhblRfUjdVVQ?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-11-25T08:00:00+00:00"
+   },
+   {
+    "titulo": "¿Alvise dona 50.000 euros de su sueldo público a la asociación sobre ELA de Jordi Sabaté?",
+    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbWxMdFBjSE41UkIwbVZGcENocTN6LUdzYnVucXl4cks1MTFndE05UlVnMVl1NEw3U1FYaUh0M29YblRweXpwTXVIUmxycldPTFJnRjFscGtuQWJRWE8zczlMVVN1MnFDRXhhRjEwNk91bjVEWm9UVmcxU0luSFFWOE8wUEM4ODY0cU1ldUVQS1BaZHZrUWd1ZTM0cjZRNEg2Nm5YbWlQbFRKVlZuRkZHTGpCaE1pYUYzZ2R3Yk93?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-11-23T11:37:37+00:00"
    }
   ],
   "ERC": [
@@ -681,7 +675,14 @@
     "fecha": "2026-12-04T15:52:16+00:00"
    }
   ],
-  "Junts": [],
+  "Junts": [
+   {
+    "titulo": "‘OkDiario’ no ha informado sobre una reunión entre Puigdemont y el fundador del batallón de Azov en Bruselas",
+    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKRk14UXRyVHpUY0tZSXpZZnhXcC0zVmMwclduVlA0eTNJNUVHRXJJdHZtamJ4WktVd0lfNXVmRGtoVFBHTHVPQzdKTGtCMlFjdEJ5eDAyVDNNbUpKX0VzR0hrZU5RYnpjVnpQNXhKRnBXRFU?oc=5",
+    "fuente": "Newtral",
+    "fecha": "2026-12-11T16:50:57+00:00"
+   }
+  ],
   "Bildu": [
    {
     "titulo": "¿EH Bildu pide a Chivite 40.000 euros para poner en marcha en Navarra una \"moneda propia para Euskal Herria\"?",
@@ -726,6 +727,12 @@
    "fecha": "2026-12-11T17:29:59+00:00"
   },
   {
+   "titulo": "‘OkDiario’ no ha informado sobre una reunión entre Puigdemont y el fundador del batallón de Azov en Bruselas",
+   "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKRk14UXRyVHpUY0tZSXpZZnhXcC0zVmMwclduVlA0eTNJNUVHRXJJdHZtamJ4WktVd0lfNXVmRGtoVFBHTHVPQzdKTGtCMlFjdEJ5eDAyVDNNbUpKX0VzR0hrZU5RYnpjVnpQNXhKRnBXRFU?oc=5",
+   "fuente": "Newtral",
+   "fecha": "2026-12-11T16:50:57+00:00"
+  },
+  {
    "titulo": "¿Vox propone un impuesto al dinero que mandan los trabajadores migrantes a sus familias?",
    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalJWd3lHUC1pVFJxZ2lELXRYZU9BRXlleElGMHFoRFlhRGdTRGlXRWd6ckZfUXNYYjdZNDI5WXlsRVpZc2lLYmJDWWlfVkFsMUlBYXROcmhYbWdZWGFxanZMSXZTWWNVUHBYYVpuTDFQNFZMblMwUGdmbWp4UWZMeVNBSUQxeEZ4enB2RktoSG9SSS1yQnBQNzlvdVhCcFR2RThyTDU0ZERMRTVRSlpFa0M0REdlTm5RRDJEU3Vjbw?oc=5",
    "fuente": "Maldita.es",
@@ -760,15 +767,16 @@
    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcFQ3a1k0S1FPNHZXekZNaUM2bDRHbExGREpoUE5jUGExWWhYRElHSTkyWE1nV3I4anlfUlM2QnVabmdoVEJIQ0JfYlYyb1VtS2k2d1o2RTI2MXhrVlpqOFJnNlVXZDVPdE1PVGs3aHhlaXN5RFdmdXR4dElDcUFJeks0aERuUGtvd3dqbDhtYnlXVkVTMFVsQlk4Vllzc3ozYVI3Ylhnc1R2bk9qc3NzZk5GOGs3MXNqWXNPeF9rbkJVNHN5SWlhZ1RQUWFMNy1WX0NrM25nbmlhYWc?oc=5",
    "fuente": "Maldita.es",
    "fecha": "2026-12-11T12:43:43+00:00"
-  },
-  {
-   "titulo": "¿«Se está gestando una asociación de ciudadanos progresistas para interponer querellas masivas a políticos de PP y Vox»? · La Buloteca · Maldita.es",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZEh6eW12Y1RycjJvaUQ4Zy16bHBEbTlub05sblJOU0JpeDRMNHdEQ3RRVU9rWTVZS2FOX2tYUjNYSzNONklNc2lweDVNT1pSVWp1bGhEUXRMYnUxeVN2TVduWHlXREQ0ZW5rWGx6bDQ3QXhlLXBWazhCYXFDU0kzRlpmX1lFblcwelQ2TDBOMVpKNG5tT1BzcTJfVDFCTkpVZWtUdTE0S2pNWWJPRXo5T0pkcXhTQUwtbGdNczZ4WkNzSnJ5Y3RhOWhJbVBTcGpPM09KeFF4ZU41eFBUeUxEOWgyS2c?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-11T12:43:42+00:00"
   }
  ],
  "polemicas": [
+  {
+   "titulo": "Gosálbez se deja querer como candidato de Vox a la Alcaldía y adelanta un choque con Barrera",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGhWU3RkVEQ2dnNBeEtrTzE3YTIteENVRjNvOXA5LXNBZ3l6b0dxdzZQemI3VDVjUG1sdUs0UG1lYmRNcnBlRWhIRnRqOVkydGF2QUZCSHRlMFpYM2ZENUxGY3ZVNENJVmYtd3pBRkk5Q3dDMEF2VUhnSW9KOFZsZC10QTZJZWN4bmNMWEo5b2NveVNIZkxHTERaWHc4aUp6ZHFBdkFuMVBIVGJDeHBvc2FiZ9IBuAFBVV95cUxPYzNXdVBZTzRkcEQ3UU5HS3N5ZG8xeEkyWmxBaC0yaFBJQ2NXWUR2eENsaERqNG5YZzFaOEp1R0pUaUJfYU5Fc2N3UXNyZGJJVTBnZldmV0xrcTdCeWtUREJhWEhGS094QXVmUDdSVm91QUVjVDdoR3Z5RGx3d0VjMU0xRW5LdGZULUNFbXp6TUZwMkpsR3JiVlgxZ1Z1U1ZZbGVRNVl1Zm1ibmhtNXJsOHB4bWQ5eE9l?oc=5",
+   "fuente": "Las Provincias",
+   "fecha": "2026-12-11T23:53:16+00:00",
+   "partido": "Vox"
+  },
   {
    "titulo": "Feijóo lleva al límite su veto a absolver a Delcy Rodríguez en la UE: \"Sánchez quería salvarla, pero lo hemos pillado\"",
    "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c4703fdddff0c148b4587.html",
@@ -789,6 +797,13 @@
    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRnRLZnZzVU9IamRzNEFUcHpvNDJMVjkzSkNlQy1HTS1fRVkteWdJRmZfcS1pTkxhNjhhTkpQaVdqOEhIc0kxWU9KZnNvczJvVHNES0VPcGh1cl9FZnhKcTJPc1hpMjJQdHU0ejFoT2hpalNMNFZWbU9aeXB6ZmVWYmVNbzlmejlodnFTXzl1YkFmVExfa1F3Uk80VU96QTlvaHJkeWI4Y1pYZUNKSGhCMng1TlBKc3dZZkFBSEhSS0ZNTHZvb1FkZzk3M0pnWlRDVHJHWTdQRUpseTFPNkp4cFY2UdIB6AFBVV95cUxPSGVPbS1GcUVzME5RNjBQOVg4SFFyOGdob3J6WWxCTXRmMl9qS19fWnpvbkc5RkVNSUxWNDBLN3NRb3JBTzRiY0s1MXZDOVJMVW9Ldmo0UTNhdXV0bnBVUzdNNHFvV2pmRlJGLXhBNFZQZmUzRDdEUTRFT3NSc0tCWDNLOW1fRl9rUmxMRzduR0tWMlUzR0QyTlBXbXRPX2VNdzJwM1hkQ1IwWmNpYjhqcVVfTmVGQktGTXNCa2ZoNER1WnZZaHE5OGJiNklDTm1YTTlrU1VkN0pNMVhfVkJKRkVwQWRnWWRS?oc=5",
    "fuente": "OkDiario",
    "fecha": "2026-12-11T18:00:49+00:00",
+   "partido": "Vox"
+  },
+  {
+   "titulo": "El PSOE de Melilla da por zanjada la polémica electoral y pide dejar atrás la crispación tras tumbar la JEC los recursos de PP y Vox contra las generales",
+   "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOUV9zeGdrN2hvZkM5WlBSOVBmOFNrOVFxalVLQXY0WmF0WFNHT2d3Vk1XWjRLaVktcjM1UmQ1Y1dpQ084TG1PQ2NQNmIzUEZLeU10TDBWdHpsMnpMRTV3bk1xRkYwRnRkMDQwX2xrLVppeWpQMnQzbjNZSzV1dFB3OU5vYzY2VHF3REN4RTd5Q0xhYVcyam9oV2pjc2NhSzIwQXhoZW1KVFdzRjVxcHlJU25ZNklpMjlrTUwzMllnNXlNX1N1T1lLUi1NVGtFM21rLWFOUnVKTXVjY2VrendIeDhoaWlTYzBHUExDLWtzUTRsYnQweGgzeUdfaHB1Y24yX3hnaVRBZG56cDNJN3ZDdHpUVDc?oc=5",
+   "fuente": "El Constitucional",
+   "fecha": "2026-12-11T16:03:31+00:00",
    "partido": "Vox"
   },
   {
@@ -813,25 +828,11 @@
    "partido": "PSOE"
   },
   {
-   "titulo": "Estado español. Una investigación revela nuevos detalles de las conexiones de Vox con Israel",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDRkUjNFXy1zZXNEV2ZydldTWEwwbVR5N2J5S1hIVnJ2MDg1WFZ3SkgtVktTckxxZ1NUUkduUUxiRVZlVEhPazVPVmVsbmZVNThhakxjM09LdERydC1XcUxOamxKc1VVMWNoMHptVllPZnBYdndXakVnVVdJbC1BNG1KN2pXeTNYNEc5NlZxZlJVWUhxRE1iVkNHUkFRMTVLMV9QaTlveXVQb1JheDlwNDNMclRvT3VPTl9Vd2piZWIwR21YYVB3YmlCeUFxeUFkaE5tRkNOT2FjUQ?oc=5",
-   "fuente": "Resumen Latinoamericano -",
-   "fecha": "2026-12-11T08:58:07+00:00",
-   "partido": "Vox"
-  },
-  {
    "titulo": "Susana Díaz, convencida sobre quién debe ser el nuevo líder del PSOE tras la dimisión de Pedro Sánchez: «Tiene que superar los enfrentamientos y corralitos»",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHk4UnpDYklZQ0tzU2NGQ1ptejBHTVlOckVxRDZGQXFZYk12U1QwLVhham9aVXV3RV9pb1Ryd2x1Z3A2eEtaUi1MaGNxTVp1cVZKRHdkX0w4T0Npd0JfN0ZlRllTU3JaRDEyZTdTVER5YnMtY0F5c2F4Zlk3b2Jvd2pjVEptZ24yNW00RGF0WVU3R2pWRFo1eEp6RGdMeHd5dGhYMGEzNmRIeGNOT1ZEbDVn0gG3AUFVX3lxTE93Wkdpb3VOTHNDaWhwaGp1Skx6Qml4WkRETHJxdlBMOTBGaHJldjA4S1pxM1RrZXdWMzFyOXJsNzF4Mlo4X3NuQmlKWjlwMmdfSlEwUGpzUUhIZHMzV1hKMTVxbll6WERrNkFhSURvamQzQlIxVUEtdFhGWkdsT3RxUnhfTERnZ2ltaFJvMXJEeWZrekVrOUZkakZ4aVFUYndBcVlrOTVsdDJHV2U1N0VCeTBsUUgxYw?oc=5",
    "fuente": "ABC",
    "fecha": "2026-12-11T08:03:21+00:00",
    "partido": "PSOE"
-  },
-  {
-   "titulo": "La Fiscalía pide a la Consejería de Vox \"mantener\" los planes para la Ciudad de la Justicia de Granada",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1BYSFVrWnQ4Wndpd0xxTy10WGJ6eGNqWEZrSmgwQXFFY1FJbTJqdGpFdlBkbWlXZHV1Zk9qZEJrZ1ByZ3JleGlpVjYwaWJ4QzVpWUhXWXZ6X21NUWZtZHVKc0pHdllQY05MNGlBMjdrT2hPcTI1VVVta1Bmcy00MTlVbjg2d2hUVktvckFrRVMyNDM3ZTBuOWZyT2F2WV96MGJqU1VWeC00WEc5ZlVpRFdhX0E5ZkZkYWc1NGln0gHDAUFVX3lxTE10ZmRiZl9JSVp0LWUxVEY2dHpDY28xdGd6LXh1dFlldDZJdjRvdUtyc1lhSHN0bVR2dVVMbU5MS1AxVENyNVliOUE0UHhpcUREYTMzSk1rRklvbXktVkdQbk9tdlg2cUZ2blVndkRiNk9QZ1RrYTZJdnExX19ZdUZZaEVUVkJWZUd2Y1UzcVA5UGVKek1RTEhVTDdNUU1BR0RTa2VMdjQySFptUFVocHNYUGtSN2p6V2RLQ1psMmZCaFFHQQ?oc=5",
-   "fuente": "Granada Hoy",
-   "fecha": "2026-12-11T01:10:11+00:00",
-   "partido": "Vox"
   },
   {
    "titulo": "El choque por el Consejo Europeo enturbia más el encuentro entre Feijóo y Sánchez",
