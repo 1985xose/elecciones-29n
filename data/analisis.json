@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-13T12:01:00.181Z",
+ "actualizado": "2026-12-13T13:01:04.216Z",
  "media_bruta": {
-  "PP": 32.427391078878905,
-  "PSOE": 29.88440178016966,
-  "Vox": 16.302585783877078,
-  "Sumar": 6.933771541387845,
-  "ERC": 2.8038884983208283,
-  "AA": 2.120946662321736,
-  "Bildu": 1.6205051448679884,
-  "SALF": 1.6869198285571771,
-  "Junts": 1.3629623621583677,
-  "BNG": 0.9579753046838565,
-  "PNV": 0.8117095213734103,
-  "CCa": 0.44401974260322247,
-  "Podemos": 0.8288720187794762
+  "PP": 32.50239107887891,
+  "PSOE": 29.93440178016966,
+  "Vox": 16.22758578387708,
+  "Sumar": 6.883771541387847,
+  "ERC": 2.765493358968613,
+  "AA": 2.041934318178619,
+  "Bildu": 1.6205051448679881,
+  "SALF": 1.6396264528527131,
+  "Junts": 1.3245672228061516,
+  "BNG": 0.9195801653316404,
+  "PNV": 0.8117095213734105,
+  "CCa": 0.44401974260322263,
+  "Podemos": 0.828872018779476
  },
  "principales": [
   "PP",
@@ -26,16 +26,16 @@
  "sesgos": {
   "electopanel": {
    "empresa": "EM-Analytics",
-   "n": 71,
+   "n": 72,
    "sesgo": {
-    "PP": -0.17,
+    "PP": -0.15,
     "PSOE": 0.18,
-    "Vox": 0.87,
-    "Sumar": -0.38,
+    "Vox": 0.84,
+    "Sumar": -0.39,
     "ERC": -0.1,
     "AA": -0.07
    },
-   "sd": 0.68
+   "sd": 0.7
   },
   "ncreport": {
    "empresa": "NC Report",
@@ -350,14 +350,14 @@
   {
    "clave": "electopanel",
    "empresa": "EM-Analytics",
-   "encuestas": 186,
+   "encuestas": 187,
    "letra": "B",
    "texto": "error medio de 1,2 puntos en 3 elecciones",
    "sesgo": {
-    "PP": -0.17,
+    "PP": -0.15,
     "PSOE": 0.18,
-    "Vox": 0.87,
-    "Sumar": -0.38,
+    "Vox": 0.84,
+    "Sumar": -0.39,
     "ERC": -0.1,
     "AA": -0.07
    }
@@ -727,6 +727,54 @@
  ],
  "ultimas": [
   {
+   "id": "electopanel-2026-12-11-1829",
+   "empresa": "EM-Analytics",
+   "encargo": "Electomanía",
+   "fin": "2026-12-11",
+   "veredicto": "movimiento",
+   "texto": "Movimiento real: Vox sale 2.5 puntos por debajo de lo que cabía esperar de esta empresa.",
+   "nota": "B",
+   "margen": 2.3,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 33.3,
+     "esperado": 31.6,
+     "diferencia": 1.7
+    },
+    {
+     "partido": "PSOE",
+     "dado": 29.2,
+     "esperado": 29.6,
+     "diferencia": -0.4
+    },
+    {
+     "partido": "Vox",
+     "dado": 15.7,
+     "esperado": 18.2,
+     "diferencia": -2.5
+    },
+    {
+     "partido": "Sumar",
+     "dado": 6.1,
+     "esperado": 6.5,
+     "diferencia": -0.4
+    },
+    {
+     "partido": "ERC",
+     "dado": 3.1,
+     "esperado": 2.6,
+     "diferencia": 0.5
+    },
+    {
+     "partido": "AA",
+     "dado": 2.2,
+     "esperado": 1.8,
+     "diferencia": 0.4
+    }
+   ]
+  },
+  {
    "id": "electopanel-2026-12-04-1207",
    "empresa": "EM-Analytics",
    "encargo": "Electomanía",
@@ -739,8 +787,8 @@
     {
      "partido": "PP",
      "dado": 33,
-     "esperado": 31.5,
-     "diferencia": 1.5
+     "esperado": 31.6,
+     "diferencia": 1.4
     },
     {
      "partido": "PSOE",
@@ -1173,48 +1221,6 @@
      "dado": 6.9,
      "esperado": 6.8,
      "diferencia": 0.1
-    }
-   ]
-  },
-  {
-   "id": "gesop-2026-11-26-900",
-   "empresa": "GESOP",
-   "encargo": "The Adelaide Review",
-   "fin": "2026-11-26",
-   "veredicto": "ruido",
-   "texto": "Dentro de lo que suele dar esta empresa. No cambia nada.",
-   "nota": "C",
-   "margen": 3.3,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 33,
-     "esperado": 31.3,
-     "diferencia": 1.7
-    },
-    {
-     "partido": "PSOE",
-     "dado": 28,
-     "esperado": 28.5,
-     "diferencia": -0.5
-    },
-    {
-     "partido": "Vox",
-     "dado": 16.4,
-     "esperado": 17.2,
-     "diferencia": -0.8
-    },
-    {
-     "partido": "Sumar",
-     "dado": 8,
-     "esperado": 8,
-     "diferencia": 0
-    },
-    {
-     "partido": "ERC",
-     "dado": 2.7,
-     "esperado": 2.7,
-     "diferencia": 0
     }
    ]
   }
