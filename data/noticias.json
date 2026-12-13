@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-13T00:04:53+00:00",
+ "actualizado": "2026-12-13T01:01:56+00:00",
  "generales": [
+  {
+   "titulo": "Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad",
+   "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-13T01:18:08+01:00",
+   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970723491853.jpg"
+  },
   {
    "titulo": "Juego de truños en el PSOE",
    "enlace": "https://www.larazon.es/espana/juego-trunos-psoe_202612136b1de0119b69b52b4e3f2f10.html",
@@ -21,13 +28,6 @@
    "fuente": "20minutos",
    "fecha": "2026-12-12T22:59:22+01:00",
    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/29/6b0bf2e11a7db8-95987794.jpeg"
-  },
-  {
-   "titulo": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
-   "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-12T22:52:28+01:00",
-   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970772517450.jpg"
   },
   {
    "titulo": "FAES vs. Disenso: los 'think tank' ultraconservadores que marcarán al próximo gobierno",
@@ -75,6 +75,13 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+    "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-13T01:23:46+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17971045727188.jpg"
+   },
+   {
     "titulo": "El expertise sanitario de Núñez Feijóo",
     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEpJRms0MHdNMk92YWhpUkhYbFpGMEhpV0ZOSE5MRGNRU2lqdGFtQzhFQUxrazM4N1dwVC1YWl9DZXhrVmxtRmFacVVNVm1uR08tY1Vhc05YX2ptUExjeVZiaFBPQmZ5bWIySDQzcWF6WUFqQzk0Z1VpcWNmQUxpSXpFSnRhOXZCXzNiNVoyTnFMX0I5QlE3MDVVTndOYTJp0gG0AUFVX3lxTFBmM2VHV3IxQk5CMTI3QjA0SndKeXdZTUN1Zk1iNUk4TG9GZFB0Ykd3bHZmaXpub2JqaTV2Rk0xR3NDUWp0cWpscEJRZTZhYkVpaU13YmVLSUNqRHZ6UkZZYzlGRlF2amI1WXMzdi0yblo2M1lYVV9XQlpFUWNVRjVZMEZLcHpGUUE4eHhVMEZjc2FkR3U3cjJnZ1p3YXNVUVJtN3VhUy1TN0Vsek9TQWdoRzJYbA?oc=5",
     "fuente": "La Razón",
@@ -95,13 +102,6 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/12/E75BB71D-057B-43B0-AEE5-9346D9AC4FF7/vox-cargan-regreso-puigdemont-que-consideran-como-ironico-ultimo-ejemplo-degradacion-psoe_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Suárez-Quiñones considera que el pacto de PP y Vox en la Junta “puede ayudar” a alcanzar el nacional",
-    "enlace": "https://www.larazon.es/castilla-y-leon/suarezquinones-considera-que-pacto-vox-junta-puede-ayudar-alcanzar-nacional_202612126b1d99bdecb81f0eaeea068b.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-12T20:00:13+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/12/2FEAB33D-A3C0-4BB6-8649-D1B22822571D/suarez-quinones-considera-que-pacto-vox-junta-puede-ayudar-alcanzar-nacional_96.jpg?crop=6000,3375,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
     "titulo": "¿Pueden detener a Puigdemont si Feijóo y Abascal derogan la ley de amnistía?",
     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pQW1VQUJDSUVOTHdlQVV1WGhEcDhPYVlOOHhHYktseEVCNG5KOTN4em9vaU5vU0VmLTVlTENQTXY0bmRRakswbm5uaGtkdkZCaFI1bWh5b3JRUllNVl9ZLVViMV9FWHk1RGlNWGNTS3p2Nzk0WEHSAXtBVV95cUxOd3FMbEdFVzdxNGlWYTFJV1NhUGw1b0p6SHpQSTlFR1cwY25iMEgtZlpwbTdfSndseGVEbkhhSVNDTk9zM0lFRlJzVFdDWVFiQ21GOXllMmpZZVVZRUJsSE03ODZwU2ZzNHpPZ3RTZnpjd1Rob0NjQnVISkU?oc=5",
     "fuente": "Demócrata",
@@ -116,11 +116,11 @@
   ],
   "PSOE": [
    {
-    "titulo": "Juego de truños en el PSOE",
-    "enlace": "https://www.larazon.es/espana/juego-trunos-psoe_202612136b1de0119b69b52b4e3f2f10.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-13T01:00:17+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/04/53CFAD40-874F-4F9C-A787-0FA1DE6472F6/96.jpg?crop=5199,2924,x0,y274&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad",
+    "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-13T01:18:08+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970723491853.jpg"
    },
    {
     "titulo": "Álvarez de Toledo, junto a Corina Machado: \"Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez\"",
@@ -137,6 +137,12 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/12/E75BB71D-057B-43B0-AEE5-9346D9AC4FF7/vox-cargan-regreso-puigdemont-que-consideran-como-ironico-ultimo-ejemplo-degradacion-psoe_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
+    "titulo": "La manacorina Amanda Fernández será la candidata del PSOE a presidir el Govern",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlEzcWNDLTNnUm9GdXpBN29JYnJuSE8xT1poQ0ZpcHNUTmhVRVFsaVRvVldOd3VVaEpHUDQtaVp1TWpfTUxXd0tsa2lDNTNHTWNTRGVHc05sYmZsNnQ3QVUxVGZfaGpkd2MzV3Mxakd0b0ZtVVo1bHV0VUltV2hmYk1ZNjlsMDhveFJ6Z0lQbXVlcmstdmFFSnNYbGdpcE1NbkZ3aGZPSTl3TDQ2SUtLZFlJdFJza19i?oc=5",
+    "fuente": "Digital Manacor",
+    "fecha": "2026-12-12T18:34:04+00:00"
+   },
+   {
     "titulo": "El mapa del poder territorial que el PSOE se juega en mayo de 2027",
     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXV6RlQ1dFhwQ1BkanRaSXltNlUtTzN5bVhVcHlEWlJ0RWQxZXpBRnhRYVJCUDFzd1Rva1hYVHRlOENKZXd1dmNaVVhWU283RVIwY0tmdU5fbUM0a0FpT3o2OTFRcU1nQnNabm53UEJHUXpLdUtFQmZsdXdibTJLcnZZQzhRYUUzbjlKNERScw?oc=5",
     "fuente": "infoLibre",
@@ -147,21 +153,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONWVjYkF0V1E0bmtET1lDVk9CMGdKNlZuc2NKZ1pIWWFRTFJ6aFZmQmJ1d2p5WUJGVE9zT1Z5cHRQbnA5d1pWZTl2M2JFeDExZVZPWDJ4SzUzWkxhQVlFU1pEWEZOQkFvMFY5OWNnREZEZktLNjdrTGo3WENlM0JwNWtmeWRNdV9hdzlQMWxvYlhyQWtPNmljS0YxRWpmUVg2SUwxd25JZ2ZNd1NjeWxrT3ZxRTdTY0xwZmR4M01JZHl4NmFaaHhCMG9vaEZvR2MzcW94ZDJaMmgyUGxQQkk0bUpB0gHnAUFVX3lxTFBrQjFYMVBwcHVPUHVXSjJ1Y080VWh6Smw0MHNJWXhTbU9HREN6eTY1QUJjQzk2anlaOE15ZEZWZ2dVMHEzc2w2OXZjdFd6N2pYMk1tRXZURWhFMHBkS0pUdWN2eGdJdmtHUnRDN2E2b1F4eWFrVVRDakRxa2pTTGRZN2otekMwai15OEVxNEFNRUZZY1VlUTdmVzNEMHpTcjJFNVJQSUVZN1VEUzFwVWMyWG8xRm95Z0xPY0JEUzZHMWJCVW11X1RSQWIwWDU0Z1J4elRWbXZDYUYwWDRDN3MtYm5aT1hacw?oc=5",
     "fuente": "Diario en Positivo",
     "fecha": "2026-12-12T16:11:36+00:00"
-   },
-   {
-    "titulo": "El PSOE de La Línea denuncia el \"abandono\" de las barriadas pese a las inversiones de la Diputación",
-    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMnIwZmZLWWlCSkVoazl4ZlVaVlFWSURNOXZkZmVkWnJLV3U2QkpQek9EMHVycThtR0t1aGs3UlpkeVROdWNkbzdWVEVtVkZ0YnJYVzI5cUpaR1VBTWdEdjExUmJUOG5DN3pVXzVTQ0VZUkozRmgyN2Q1RVBnNjVieGUwTmJKVnRDRWhNYzlza2d6UnYzM0h4YktoM1hyOEd2OFI2d3U2eDAyQdIBrwFBVV95cUxOQ19VaHhQdFI3cll6N0ZVRzVSd2YyY0xWRnk0Z0tteDNaeXRvSFhnLXRTQnZLb3hmbHdteGQ4WFgwZFlhS1IxS1VmUGMzWmhfTUo3M002Y2I4eWoyWXp6TEZsMTNOSlJHbFZNR2MtNE43MmRyWHdGTkRFaElQRGNUTTZ4SVBkNlRQNmJfRTdwS3BxeXJLNFl2VDdYQUEwaWZRM1ktMkotaDktSE5mVEhr?oc=5",
-    "fuente": "Europa Sur",
-    "fecha": "2026-12-12T13:11:24+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "El cariñoso abrazo de Meloni a Abascal en Roma: «Juntos por una Europa más fuerte»",
-    "enlace": "https://okdiario.com/espana/carinoso-abrazo-meloni-abascal-roma-juntos-europa-mas-fuerte-21390001",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-12T22:58:18+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/12/imagen_recortada-2026-12-12t223659.949.jpg"
+    "titulo": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+    "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-13T01:23:46+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17971045727188.jpg"
    },
    {
     "titulo": "PP y Vox cargan contra el regreso de Puigdemont, que consideran como \"irónico\" y el último ejemplo de la \"degradación\" del PSOE",
@@ -240,10 +240,16 @@
   ],
   "Podemos": [
    {
-    "titulo": "Susana Díaz ataca seriamente a Irene Montero y destapa un dato que Podemos siempre ha negado",
-    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM3BHRnpvR3lBYTVzR19HVTdGaG5HbzFUdHpZLVlMcG90RjJ2MmlJemdJYnhoWU9FcjE1VnFLR2VSSDZKRjU3dkI4dWlVdFY0dWFqM1hHVDBucnhOemRSVHpYTkpiLS04Z0dhQ01rZzZ6MUN4RE9NeVU0Qjd4LXR6aHcxRFdKVlpOY2pNaUhPSmtJcERvNE5zWm4tQlZPeVVrbmJKc3prWUNZWkpRd2Q4NlJR?oc=5",
-    "fuente": "e-noticies.cat",
-    "fecha": "2026-12-12T12:00:00+00:00"
+    "titulo": "Réquiem por Irene Montero",
+    "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaNXF6QWF0ZzRzVW1FekI3X1c0TG50bXFlX0cwNHVsbm5TVHBkbUFwZGhBNWJTUmRObHY3Wkh2WnJPQXlhWUtfMkhkWlg1anRWODRrY256QUsxaUxGc25pQVhKLVI4ZEVRTjZYamRjSkFCLU9B0gF6QVVfeXFMTnRtbVI2b2pPN2ZWN2d3Tm84UTBEY2VTcjV6OGNyV043dmZoN25ZdkVsNEVoY19NMTJaNjhWRFlZNVdJcmkyd1NRYVhNclEtWUZIS0wtTUZUaXowU1JQRi16MXFUaGZIbk1tVF9wTmItcWVITmF2REM1cUE?oc=5",
+    "fuente": "La Gaceta de la Iberosfera",
+    "fecha": "2026-12-12T23:06:35+00:00"
+   },
+   {
+    "titulo": "Unidas Podemos Plasencia cambia su denominación a Unidas por Plasencia",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUhiUXpxV1ltc2lqN19JSnRDSGJqMS1rcHQ3dlhBV25NTVdtYmpVZk8yZ01MRjI4cmtzck5QSktzcVdTTXJ3RXFJc2hYNDVqOGJxSXdITHFSUktHcDQ5TlJHbHBNc1JTODNCeVEwVWNrQy1zRk8tVExyUXdERF9XbkRYc1g5U2p4NDlheDh4OVBqeDBNeWRZMzdnazdVZmJ4ZjZ3dlB1ZkNYZ2plNkozWW40MjdGNkVL0gG4AUFVX3lxTFA1SGJRenFXWW1zaWo3X0lKdENIYmoxLWtwdDd2WEFXbk1NV21ialVmTzJnTUxGMjhya3NyTlBKS3NxV1NNcndFcUlzaFg0NWo4YnFJd0hMcVJSS0dwNDlOUkdscE1zUlM4M0J5UTBVY2tDLXNGTy1UTHJRd0REX1duRFhzWDlTang0OWF4OHg5UGp4ME15ZFkzN2drN1VmYnhmNnd2UHVmQ1hnamU2SjNZbjQyN0Y2RUs?oc=5",
+    "fuente": "Hoy",
+    "fecha": "2026-12-12T06:56:35+00:00"
    },
    {
     "titulo": "Iván Espinosa de los Monteros (55 años), economista y ex de Vox, sobre Podemos: «Irene Montero es la Yoko Ono del partido, ha hecho una gran labor por España destruyéndolo»",
@@ -273,6 +279,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTTNIVTJSU0hqWXFoblVsMWY0VlMzZlRSbWZ5TnNnOUZib0cwYWZMX1k1S1dDcG8zN1BrUUVZV3ZHNDI3WUF4elFJVG4wcW12WHpmNk41UW4xb2lKQllGVDlNUVZvYVhxZmhfcUxuRm1Xb09kTDBNNFRBdXNrQmZpUlBUZEJIOU1mSVlfbmctVktMNFVRYjdVRFBTT1g2OTJKakF5QVQ1ekpkdXhKVzZrckFB0gG3AUFVX3lxTFA0NWpEaHpWNjV0UEtadVBOOGxqS0YxVmQ0SldZelhuaW1vSTBkQk0zQ2tKaHBhNTU5S3FWRGl5NGJsTzJIcEl4VDF0b2E5NVVBOU05dFNjMmIxeHFkdTJnWDZNZFFlaFZDZWFWSUc0dlMtT3A0MTlpOVdXRml0U0dVeG4tenhnUW5HOW1FajBDenhILXMtS1JyRUI2c2JJbGdLNkJsSktFOExLa2dPYjVDLVV0U3ZMVQ?oc=5",
     "fuente": "Noticias de Gipuzkoa",
     "fecha": "2026-12-12T10:46:07+00:00"
+   },
+   {
+    "titulo": "ERC da la espalda a Podemos y descarta reeditar su alianza electoral en las municipales de 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRVZjYlFvcTB5ZjVWaDl6OTA5UWtqRnFQQlBlMVVQeURFR2JydS1WRzUzN1NhTWVZMnRqWHR1TG04TXJORXptVTNiOEFxQXBRYUZIUmpwc0lYVmJjSGJrcmJDYU1sMDczWVpnTFAyT01ENEtPU2x3UHFQa0hhV2NHdWp0UjVsV3g4R2Z2U1VsZEkxbHl6N0Fxcg?oc=5",
+    "fuente": "El Liberal.cat",
+    "fecha": "2026-12-11T19:00:36+00:00"
    }
   ],
   "Junts": [
@@ -457,7 +469,7 @@
    },
    {
     "titulo": "Jacobo Real y Cristina Valido liderarán la candidatura de Coalición Canaria en El Rosario",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY3gydFFvQUk4OFZKRzF3T2J0YXNxbjB1RHhxRHZnd25CUDQzSnBpZXVtTnlGT2dBRXFQSWl1SVNxc2dyTlB4ZXhucjFNWjNwQWxXTEQtT3JOSU9IcWJwVEhWWWlub2RhUUg1cGQ0MENvWmozeWlKVWx4bXQ3REdrc3RqYktBNzJNc3ZyZzQ5RGhlSkFKS1QyMW1HUEF3UGxfZi16S0JnbVZiUFd4MlRkM1NsTDg3SnU2RUtta0RlMGNmX0ZsN0dpbUYwWWtCRmZxZlhtMHlZVGlFTVlEODFBWEZB?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTzBseGNKY2JVaXE1ZUNWVm9UUVR6M1ZxbjE0MUpiVUZoY2kzMnFpbHh3UDFqZ1R2cF9Td3FXNWpiMFJha01SSE1DWUp3TGxrODd2Smxqd1Bxc0ZWQkdHdVlOR3U0OVlwOVdzaUdadVpOMjJBSENMOU9aZzBjdVRGZnNsdjFOc09KQmUwODZ1czkwMndyLXc5OUd2Q2JZbmtZcXZIeWhoTGRKSlNQQXpuT2kwNnp0RHgzel82aVYzVjN1TGJpWWpOcVlaSTFDbVJvbDlSNjFBRE1PNVA1?oc=5",
     "fuente": "Atlántico Hoy",
     "fecha": "2026-12-12T09:40:00+00:00"
    },
@@ -484,12 +496,6 @@
     "fecha": "2026-12-12T18:00:00+00:00"
    },
    {
-    "titulo": "Ibarrola reprocha a Chivite que reste importancia a la investigación judicial de Belate",
-    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMFdzWVluQy1keEktQ2RGRUt0Q3AyU1ZoTjFZcG1sTU44OTZvR1NqQ25Ma0hKUVJTY0xhNm1iVEE3Z2FUeEJHWEN1RjlEaU55X2ZPR2cwTTFGaXB1Ykk0MUV2N0Y0dGQ5Q2NxUFA4a0NzbUpXSDhzajJod0o2YUg0WFBtS0QwSkpsUWNnU0d4X2hOb3BIN2pDSkQtcE9uOGxYdVRSdGN0dEJDSmMteV9naTlidklTV2x1c2ExOE9Ob9IBxAFBVV95cUxNbXdQTHQ1S09GVXlpQk1RajU2M1RUVEYzM1BIRWFKRjlLOXkwT1g3MWpkeVFyaVlJWndDUnRXNVRqSnlfT1RVaTRudzNYbGczWm5RTTRqUWRsMUdXdDF6aXZzZFUxZzItQU15dVhlVDNlVmxfWE9zNTdGQnlfdlExWl9xc19rbU55NDc3VjBoWUVDb3hRWEpaQmRkc0VVeUloVVl1S2VXYll6ZXd1bWdOb1NfUlRXdXRldGU4U3Y1SkY4MklR?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-12T10:50:29+00:00"
-   },
-   {
     "titulo": "Ibarrola (UPN) acusa a Chivite de querer \"minimizar\" la investigación de la Audiencia Nacional sobre Belate",
     "enlace": "https://www.europapress.es/navarra/noticia-ibarrola-upn-acusa-chivite-querer-minimizar-investigacion-audiencia-nacional-belate-20261212114105.html",
     "fuente": "Europa Press",
@@ -507,6 +513,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmNKWjZzNlBoSkxjb2hKN2hQMjlfYVM5SFgxUUwyamxiNW4tOTVkSlBlWHJwSEVqYlhrMjY3eTV1cVQzUFRjN2dvOEFvVlk4alo5UlhQcUdVU1dZcm9zU2RTak90blhwbDUwYl9SWll0ODZzUTB3bmlSeXYwWUF0WDVEeGkxV1h1NEhBRzdpMGpBNmlnVk1YZThpYzFFNmdjdWcyWUxLSFQ3YzhVaHo5czdPVzUySEdsQUVnUUgzc2pRSUdKRmwwMUZwc3hTa08waGRDWlFnbF9yUXhZbV9HN3NhNzIweU02?oc=5",
     "fuente": "Pamplona Actual",
     "fecha": "2026-12-12T09:31:34+00:00"
+   },
+   {
+    "titulo": "Toquero acusa al PSN de dejar a los ayuntamientos de UPN sin representación en la Federación de Municipios que preside EH Bildu",
+    "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMzlRYURmMUZaM3l3aDRPa0hCWjduTnJaeEw2cHkyMlctenBzRmhoMVE2NmVQVEt0WjZaaHExRVJ2R2p4aXJEUnFVQXBhd1lOQklNRy1jZDdubHdwU2Y5VmtKcG1GbzQyWGw4bThVMUIyTXRITTRYUzhsV01yY1h5MWFjTnd2UUlEcFNhQXUzRmFvZFctS29yTzB3d1RTd0VXY2FaMXBDVVRJRXNQUkx2bXJYSG1XbExHNlhlRWU0N3N1V0l3ZnFLTDlESlc4dWJXRE9Ca194Vl9wTGYtTDgybUNNSVpUeHRYQ1RSd19aUC10UjZWVHZlMjdXUmxacl9J0gGGAkFVX3lxTE5Hd3dOb1YybWZJQ0ZIMEM0VXZFTDFodW1JSUdNdDVpUVVuSXlUazRsS0ZCclhHem41SmFGQ1J0RnRlVVZfYlhYMnVvTHNxVFc4Q0FXS05aMzlWQXlQbTNSN3l1YlR0NFJDeTVZNHU3NmtHZjVjMjl4QmZuY3lKZm5QYU5OQWVEeWFLWk5wX3dBam5xZHNHUks3dGp5ckdCZmFEcTNyYmQ5cTBLQmFDRGNRd3FQdEJMemtpNVk4MFVmcUlGSGo4UTQ2cHJVdjFlYzdXVEJyOUJoaU9TNDIwVzBvWTMzNjdCWTVEUV9rbEZwelhsLXJlYlllS1E1aWtwemx4SXVyR0E?oc=5",
+    "fuente": "Navarra.com",
+    "fecha": "2026-12-12T07:23:27+00:00"
    }
   ],
   "AC": [
@@ -667,7 +679,14 @@
    }
   ],
   "Junts": [],
-  "Bildu": [],
+  "Bildu": [
+   {
+    "titulo": "¿EH Bildu pide a Chivite 40.000 euros para poner en marcha en Navarra una \"moneda propia para Euskal Herria\"?",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYlNvZEFFQ2hrS3JaQ05uREhTU2Etc0ZVMnlWVWRRNEE1TWZKbFhBVnQ2dHFlY2FUZmVUNWltX0t4MVBCUWtidWx0NnlwLXo1SUs4OE9BeFdYZ1pEVFpIOHpQVGtsdUhlWC1JN2NvVVNuU2IwX05qdnhGNnB4MlZNNmQ3eDAtRGVXM0NCcmtHSFFGQmVQZ0RFWVVLY2ZMdmkwemVuTmtKRE0wM3lyeGhUVVo5cWdGN1gtYl9ycTdleWw2WTRVeUZWXzJERzR3d0pjSEZCZmdn?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-04T14:33:44+00:00"
+   }
+  ],
   "PNV": [],
   "BNG": [
    {
@@ -769,20 +788,6 @@
    "partido": "PSOE"
   },
   {
-   "titulo": "PSOE-A urge la dimisión de Repullo, García y Romaní (PP) por \"negociar para tapar\" el presunto acoso de Landaluce",
-   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZVRIU1hMbWpTSXkyUjdVSmZLaUtnNDQ4dTRhY3ZUckM5azNhRmtaOFotYzdtTHd1Xy01X1RTUW1ldzhWWjFmWGxBT192RUJ1dGJzVmRLV1hac3lfc3o4a0JkZFl0d2xoODdoZGVnaVVCdTAxcmMtbUtfWUEtYzVld3NNS25UT3RadURXRnVxR1FJSlBzcTZDZkN4RFhLeVdGWXJ0RXZHaVVQRGI3N05meV9sbEo5U1g0dUVMNUhJaXFOVUdCREJuaGlfQVYxTkpfUlRVdUdSMGhjX3p1UUtZM29yS3RpMHFxMFJCVmVESkljUQ?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-12T09:51:26+00:00",
-   "partido": "PSOE"
-  },
-  {
-   "titulo": "El PSOE se desintegra: Sánchez teme la investigación de Pedraz sobre la cloaca",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcTJLRXNvbmZWTDNYcC1kYlQtNGtmTkdzWWRlZXdqeS0zb1JrbHB5YXoyNWZpWGtRa2lsb3ItNE1BYi1PcEVUWDBqRHpzU3F3c05KUTZCcUFGdnJmS2JxcWhCd01FMlV2cGQ3Z2NNUGFYWGpZbWFRMjg1WHlBNHVWUjctSGhpeWlEdVhVdGNDbVZPODRRVXd6ald1WlY1cW95SGlIN09qUDBZejBDRk9QMWJwS2wzb3ZWdGVRLXV4TmhqaGVHelRPTDNZNGl2T1ZCVzNPQlRHZzYtTkZKR1E?oc=5",
-   "fuente": "Libertad Digital",
-   "fecha": "2026-12-12T07:00:10+00:00",
-   "partido": "PSOE"
-  },
-  {
    "titulo": "Memoria Democrática blinda la investigación de la represión franquista en Galicia durante el primer año de PP y Vox",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM1REcmZvX0FfOTFadFVWMGR3N0NHdmVhTU1kWmI4SWhRS282WmdhY3U4Z1JJQ2YwU0l3ZTRjQ29JOHlSWW5WLXdpV0NxODVld1ZScTFCa1ZObEdLS2hxTUtxV1Flb0VjSmNDNUhSd2JZWTc0ZTQwWTNGcUF0a0xidGVFUmRjNE9MdmtocEs2WnlONUxWS2laMlZWRmdvUUJHTTVlLXRjN25NS0J2QmFIYVJzSXNtS2NUOTRtcWlPNTFsRjZmZ0gxS3FGVUdfcThYbTRBWDZKeXRZTVB1?oc=5",
    "fuente": "infoLibre",
@@ -790,19 +795,19 @@
    "partido": "Vox"
   },
   {
-   "titulo": "El PSOE va hacia una gestora de larga duración y ya debate hasta dónde habrá ruptura con Sánchez",
-   "enlace": "https://www.elsaltodiario.com/psoe/psoe-va-una-gestora-larga-duracion-debate-donde-habra-ruptura-sanchez?utm_source=feed",
-   "fuente": "El Salto",
-   "fecha": "2026-12-12T05:00:00+00:00",
-   "partido": "PSOE",
-   "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/54db4f10/DFS_6698copia.jpg?v=63962697887"
-  },
-  {
    "titulo": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
    "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVG1FLTRCajlFWjB5VDhwdXV0YzluR1pQUFhPQ0l3dnNmQzRiS2NXZk5DbXI4OUtPd1BhV2tBMEVkODJ2V2hQbVdzVVg3Uy1DdEljV0hKVXVpbWdQOGk4RGVibmpuYlJrbDhHZVBTR3lYX1lUWjA3Ulh3aWR2Z0pIeWl1T3VmOTY4T25lWDhkZEV1Tm5OdFJ4R01LWU12OU5lS3lCWDZNNHloSnQ1RW55S2FUbURkMlBBYl92SkVHaU5TLUhYRTdfUWc3LThBenI3RlZvOXNxUHR4WF9XM1o0UlFvR2FoR21fZEHSAf4BQVVfeXFMTnZfZUZPalJLWVlYMWEyYjYtZ3JuYTB2bkpyaXFlM0t0cjAtODVrTkdsUzZDWUEtd0pkNk9vZjJVU1RPOVhwV2hzMlFTS2QxU3pVeHhrWUFxVFlHSlFCSkUwdHFYSThYb05RWnpLN0hOOUhnMWREbmQ2RGQ0X1laSDlEM01MQnp5NlZFbHlRVUhyNXNubElRT2R5S2loYWh4QkU5YmhOTUpZWm44X3hMUVFtTF85T19RaE4zUHE2Z3hTVUpZaDVHMEExenlBRnVWUlJYc2UyblM3b3VaVUR5VHRmUlZJanhLLW9yb2U0TzBJbnFDV0Zhc0szNVgtQWc?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-12T04:45:00+00:00",
    "partido": "Vox"
+  },
+  {
+   "titulo": "Feijóo lleva al límite su veto a absolver a Delcy Rodríguez en la UE: \"Sánchez quería salvarla, pero lo hemos pillado\"",
+   "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c4703fdddff0c148b4587.html",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-11T21:53:08+00:00",
+   "partido": "PSOE",
+   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970154434982.jpg"
   },
   {
    "titulo": "Feijóo y Abascal negocian el pacto entre la derogación legal y el choque por las líneas rojas",
