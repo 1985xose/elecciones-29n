@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T05:03:20+00:00",
+ "actualizado": "2026-12-14T06:01:45+00:00",
  "generales": [
   {
    "titulo": "Cake Minuesa destapa el mercado del voto en Melilla y los vecinos señalan al PSOE: «Cuando depositas el sobre, te dan 200 euros»",
@@ -23,13 +23,6 @@
    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11297914.jpg?p=c:1024:577:nowe:0:110/w:1706/h:960&h=Nfb4TuOa"
   },
   {
-   "titulo": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
-   "enlace": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
-   "fuente": "El País",
-   "fecha": "2026-12-14T04:30:01+00:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ABTOB5WRBNB2HDOJJA6FBMZOLY.jpg?auth=62fd065e35ebbbafc3e8986d0749f501f672989e0f178761165a70d1702f1167"
-  },
-  {
    "titulo": "Defensa publica un centenar de adjudicaciones con una sola oferta tras las elecciones del 29-N",
    "enlace": "https://theobjective.com/espana/2026-12-14/defensa-adjudicaciones-oferta-elecciones/",
    "fuente": "The Objective",
@@ -44,11 +37,18 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213232851_120.jpg"
   },
   {
+   "titulo": "Señales del retroceso autoritario que ya traen la derecha y la extrema derecha antes de gobernar",
+   "enlace": "https://www.infolibre.es/politica/senales-retroceso-autoritario-traen-derecha-extrema-derecha-gobernar_1_2242411.html",
+   "fuente": "infoLibre",
+   "fecha": "2026-12-13T18:20:26+00:00",
+   "imagen": "https://static.infolibre.es/clip/7f9d8bab-64cd-4861-9f06-6913d8a9cb9e_16-9-discover-aspect-ratio_default_0.jpg"
+  },
+  {
    "titulo": "Álvarez de Toledo, junto a Corina Machado: \"Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez\"",
    "enlace": "https://www.elconfidencial.com/espana/2026-12-13/pp-defiende-sanciones-delcy-venezuela-1tna-1tps_4483282/",
    "fuente": "El Confidencial",
    "fecha": "2026-12-13T15:02:00+01:00",
-   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1797224353&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1797227829&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
   },
   {
    "titulo": "La credencial para votar el 29-N no llegó a tiempo en consulados de China, Europa y América",
@@ -75,6 +75,13 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
+    "enlace": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-14T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1eed30734f3.r_d.3430-2514-641.jpeg"
+   },
+   {
     "titulo": "Una edil del PP denuncia «acoso» del n.º 2 del PSOE en Granada tras lograr que se le investigue por corrupción",
     "enlace": "https://okdiario.com/espana/edil-del-pp-denuncia-acoso-del-n-o-2-del-psoe-granada-lograr-que-investigue-corrupcion-21384038",
     "fuente": "OKdiario",
@@ -82,11 +89,10 @@
     "imagen": "https://okdiario.com/img/2026/12/11/valentina.jpg"
    },
    {
-    "titulo": "Sánchez y Feijóo se reúnen en Moncloa con la transición ya marcada por la tensión y la desconfianza",
-    "enlace": "https://www.20minutos.es/nacional/sanchez-feijoo-se-reunen-moncloa-con-transicion-ya-marcada-por-tension-desconfianza_7072364_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-14T05:00:00+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/11/6b1c1a390fb680-24257342.jpeg"
+    "titulo": "Por qué nos conviene \"apoyar\" a Feijóo",
+    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2R2ZjVTh2YnhLTTdwS1Z6YlVjUzVIbWhZQ1dwR3ZDbWRxRklmMGNNRVlXdVJvTDQzQnFWeW9NNm1tblBVM3UyUDh1NUJ0c3U0elNfdWxMZ292X05zVGYzcUxTSHVmbzZ4TmE4QTZnR1paeFhFNVZN?oc=5",
+    "fuente": "Agenda Pública",
+    "fecha": "2026-12-14T04:50:00+00:00"
    },
    {
     "titulo": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
@@ -106,13 +112,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHhsTkNjS3JQaUY5bmtKMXpBRExPc1d1eU9reGx0VXQyQ1FmcFg2ZENwNTB4alFJOFk3NmhybkV4SGk1dWx3cnZVa3JQZ3VwWnpwSEZmNEZ6MEdZT0VQMkl5a2NHZEpVZFFhOThtMTJDUXlJYXZCUkNGdF9uQ2hFSVB2dTNWSXJ4Mmo5ZTZ0U2NfSFM2?oc=5",
     "fuente": "Insular FM",
     "fecha": "2026-12-13T18:27:38+00:00"
-   },
-   {
-    "titulo": "Feijóo pedirá a Sánchez que designe un equipo negociador para el traspaso de poderes",
-    "enlace": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
-    "fuente": "Heraldo de Aragón",
-    "fecha": "2026-12-13T16:43:14+00:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/06/6b155bf59271a.jpeg"
    }
   ],
   "PSOE": [
@@ -124,11 +123,17 @@
     "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/14/DC539358-3E7E-4D40-9FE2-0C6495C33B53/96.jpg?crop=1900,1069,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Madrid espera al cambio de Gobierno para la expulsión de 158 menas conflictivos sin tramitar con Sánchez",
-    "enlace": "https://www.elconfidencial.com/espana/madrid/2026-12-14/madrid-cambio-de-gobierno-expulsion-menas-conflictivos_4481658/",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-14T05:00:00+01:00",
-    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/d79/ebb/d79ebb59bac2ae9688a9f68dda1ec962/la-fiscalia-de-madrid-constato-en-2025-que-346-menores-inmigrantes-eran-en-realidad-mayores-de-edad.jpg?mtime=1791297213"
+    "titulo": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
+    "enlace": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-14T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1eed30734f3.r_d.3430-2514-641.jpeg"
+   },
+   {
+    "titulo": "El PSOE de Sevilla cambia de estrategia mirando a la Alcaldía",
+    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHh5SHgyQ3VxbnhQQ0czSzMzSm91S29ld1Y5Z001c1hxa3g3QXU5YmdvbnBOYzA0ZXBiemRldHM2ME5XcHFvSmJsMGdzMWFJREFnNnBfRFJfaEI1QWM4Zm1KNzc3QWU3Qmplbk9hcWdqMnVuTVBQVlZGcThVaG1UOXNEQThaQ3FucWpLV0J1TVRVbi14cEJJTFBpMNIBoAFBVV95cUxNRllaYW1YMjdEUmFHbTZ0ZlFsdzNaYkU3dGc4VFdVYjU4MkpNZlY0M1Q1cVo5UFBBSEk1dGRtTmU4S0REUVRLQlVvOXZOU25vWTlpbkNub1JIWTUzT182RFZ2UURGRFVhQlpuaFExNTlXY1lsQzdnSzB1RVBGeFpteC1tSGhKMzJaeHVaa0JnN3c3aElxemJNMkplVEJhQlAy?oc=5",
+    "fuente": "Diario de Sevilla",
+    "fecha": "2026-12-14T05:01:00+00:00"
    },
    {
     "titulo": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
@@ -149,12 +154,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNDhvRmJKWlQ3LVQtNW9WY2xVeHJRUVFIVVR3dFN3ZmdEbW5Jei1FdTFQOW1pcF9VRlN5cWNOX0daUWtJRTNvMGduVy1USnpsbE1jR3BqSU9oaXpsTktlLVdORF9yeXk3UXlEU3Zlek5mNmJpckg1ZzViVWsydkFKYlNVUDRxU21mQWhPeFF1WmE0aXVpelRHWXdrNVJ1cG5ldnFWX1otekZpUmx3dHh6elVyT1dpRkdyUzBrTEFnNXE3b2xOdW95YU9pbHdESlZnQ082NjlR?oc=5",
     "fuente": "El Día de Segovia",
     "fecha": "2026-12-14T04:00:00+00:00"
-   },
-   {
-    "titulo": "Los barones del PSOE se debaten entre reivindicar el sanchismo y pasar página antes de mayo",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVHlrUmhVMTVsb3dqRmtXdTMyS19ZM3lVQU1yZjZpSWc4SnZJSE1POXkxNGIzTy1XREFna2c1OGN3SER3bkVIS3FNWDE1WmdLMGJIcWJzcUNlLUpuWTZiZElZUFdFUURXdmpNTHRJZFhyWDkwMVRZcmg2Zm5CRUx5VnNPcUpFUlktc0pNbUdFWEVNaFEzbzJaS1lZSlBuMDBMaGlRMWRuLUhsSEJyX0tLb2w4aE8tZGNNZ3FFcmlSaHNiY0NZdGU4c3RrUlpCTFl5OGU4UNIB2gFBVV95cUxOLUxHV09GSzlHVTB0N2tUYTJwZGhBSEdPQmNvenBLSVNsMVFfWEZvOUlmVVdGdjFpQXdHcFpMbXI5TUd2cE1BbDY4SFlzcXpmQXlYbmc2Uy1YVjFGcWJKQ0x2c0IyUmtQTGlsUThuQWFWbkcwRXd0RGdOaE9MdEI3cklLNkhzRzZPZzMyblI1dHBkRV9PT0tZU1hHM3BkUTVqUDl0RzdTcXBrMmU3eF9fTUlTYjM1eDRhRXlkOGFKVmlmNUpJTTNFaldlaV9ja0dBd241eVZyU3dIUQ?oc=5",
-    "fuente": "Vozpopuli",
-    "fecha": "2026-12-14T03:45:00+00:00"
    }
   ],
   "Vox": [
@@ -585,7 +584,7 @@
     "titulo": "El miserable candidato de Adelante Andalucía al Congreso Curro Cuberos se ríe de los ceutíes en las Redes Sociales: \"Ayer estuve en Ceuta y un etarra islamista me violó\"",
     "enlace": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNeWNUM3N4VnNBWW9JRVJvdF94MkVHMzBUZk9nVGc3em1zNWdpcVBwNURiT2VRTUNxZUpOTWxHTjBsZmJkMEdnME4zbERIOGM0OXNzUnp5ZTBSMnFJTl95ZHQ0RTN0ZlVKOC1rcE0xVW1pd0NLbldhUHlKc3E0SUt6U0dRSmxMNHMwSjlhV0FmTnF5eTBXRVQtb3ZPWVBteWxDaUFUVElWUlZPSEhCcXEzTUMwUUVFVWlLby1Nb1BjOVZYSUlrM04ybThZZ2Z5MThDZU5YTG1RR0M1THRmUzFvQlQwTVRnZHNsRVFlemk0ZTlBbDNSc01MNlBvXzBSQW03LVEwZDBZYmt3X0xSUkF5M3ZiRndwbUZHVnlFemtwT0hkdDhOSkxwSWJxSUZQY3ZGdHc?oc=5",
     "fuente": "El Correo de Pozuelo",
-    "fecha": "2026-12-13T23:10:08+00:00"
+    "fecha": "2026-12-14T01:48:01+00:00"
    },
    {
     "titulo": "Adelante Andalucía propone «recuperar» el impuesto de sucesiones y donaciones y suprimir la rebaja del 99%",
@@ -726,14 +725,7 @@
   ],
   "CCa": [],
   "UPN": [],
-  "AC": [
-   {
-    "titulo": "¿Silvia Orriols: \"Si en Madrid gobiernan lobos, no votéis corderos en las municipales ni en las catalanas\"?",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaUl4Skt5ZzMzb096RWRfa2hkZllOS19uREtWcEU4Nmc0elNNQmliT0t1Q3lFMjJhNVI2MkNpVUdCeFdLSnFQNkhJbXdnMWlxSGstTnExT0p4Q2VSTmJESVJQSjF6bXBtX2d0SDBrX1B5Szc0NC1pY3cxbmNXejBfYmlCTTNJUzN2MEItY3dEc1B6bHJZMGJRVjBDXy0ySm1VRWUza3ZoazRMZFFSQkRyS2dNdFp4djRacWEzc3dGaVZSUmc3SnRXX1N5ZVJUMnNl?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-01T14:52:13+00:00"
-   }
-  ],
+  "AC": [],
   "AA": [
    {
     "titulo": "Las claves del 29N: de la mayoría absoluta de PP y Vox a la entrada de Adelante Andalucía",
