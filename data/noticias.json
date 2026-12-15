@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-15T03:01:48+00:00",
+ "actualizado": "2026-12-15T04:01:35+00:00",
  "generales": [
+  {
+   "titulo": "El PSOE lamenta que Page multiplicara por siete las propuestas del PP en el último debate de la legislatura",
+   "enlace": "https://www.eldebate.com/espana/castilla-la-mancha/20261215/psoe-lamenta-page-multiplicara-siete-propuestas-pp-ultimo-debate-legislatura_491671.html",
+   "fuente": "El Debate",
+   "fecha": "2026-12-15T04:30:00+01:00",
+   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/10/6b1b16934fd9a.jpeg"
+  },
   {
    "titulo": "Los separatistas de Més per Mallorca se retratan ante la prioridad nacional de Vox: «Es indecente, inmoral y racista»",
    "enlace": "https://okdiario.com/baleares/separatistas-mes-per-mallorca-retratan-prioridad-nacional-vox-indecente-inmoral-racista-21395458",
@@ -14,13 +21,6 @@
    "fuente": "La Razón",
    "fecha": "2026-12-15T03:47:48+01:00",
    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/10/24/7C379FF9-1223-47FA-8379-E90834BE944E/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "Feijóo advierte a Sánchez sobre el indulto a García Ortiz: «Va en contra del resultado electoral»",
-   "enlace": "https://www.abc.es/espana/feijoo-advierte-sanchez-error-indultar-fiscal-general-20261215012712-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-15T01:38:54+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/1521631518-RVTLc2T279oKBVZHB4cwaSL-1200x840@diario_abc.jpg"
   },
   {
    "titulo": "Los detalles de la última reunión entre Sánchez y Feijóo: un breve saludo, una charla sobre el tiempo y la visita a la sala del Consejo de Ministros",
@@ -75,11 +75,24 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Cuatro ministerios para Vox: las cuentas de Feijóo y la batalla por el poder real",
-    "enlace": "https://www.larazon.es/espana/cuatro-ministerios-vox-cuentas-feijoo-batalla-poder-real_202612156b20aa549b69b52b4e40a95d.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-15T03:47:48+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/10/24/7C379FF9-1223-47FA-8379-E90834BE944E/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Las tareas que Moreno le pone a Feijóo: el AVE, el puente del Centenario y la financiación",
+    "enlace": "https://www.elconfidencial.com/espana/andalucia/2026-12-15/las-tareas-que-moreno-le-pone-a-feijoo-el-ave-el-puente-del-centenario-y-la-financiacion_4483961/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-15T05:00:00+01:00",
+    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/b20/2ae/b202ae5a70b811daf27e0595eb78d420/andalucia-muestra-el-camino-al-nuevo-gobierno-suprime-impuestos-ecologicos-y-la-oficina-del-cambio-climatico.jpg?mtime=1796978705"
+   },
+   {
+    "titulo": "El PP y Vox actúan ya como una coalición de facto durante el traspaso de poderes",
+    "enlace": "https://www.eldebate.com/espana/20261215/pp-vox-actuan-como-coalicion-facto-durante-traspaso-poderes_491630.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-15T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b203188d939b.r_d.1342-1060-0.jpeg"
+   },
+   {
+    "titulo": "Feijóo suma a Vox al traspaso de poder en España tras reunirse con Sánchez",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzVkYnZZZmZ5SkY1ZG1tMFYwcU5nN0p4TGxtVmtxd25UbUhUV1JHU3FKVHZVcXB2anJGNXBhVVdOdkl5N0ZXQUtyRi0xaDVvX1Q0YVhmSXQwcHA0OVhWZ1J3YXQ1VE5nWDVPZjUtWmFBUTA0cDZDMXdUTVMtaTFkSVhleWI5NEJieHRfZDNDemFha2ludkVxNWVuVThvc3RfQXQ0?oc=5",
+    "fuente": "24-horas",
+    "fecha": "2026-12-15T03:18:01+00:00"
    },
    {
     "titulo": "El ascenso de Feijóo con Vox redefine el futuro de las derechas españolas ¬ CLOSE UP",
@@ -99,28 +112,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1RDbkk0MGR4SG4wMWtYMFNXckw3djFfQzMxVXpxX3pUT0hkUENxOHdRclVIUV96ZXpwNU53MzFYVHJ0Q2RBZ0ZPNzNFUkJzWFFKZ3RCZmNUTll1ZldUcC0wNWJZOThDSEtvbmNWRkNYTnM3M2RQWFdla2ZjV0k4N1pYV3FpdlpEdTVjRC1YZUpIUjczTGdSVnBTTllHY2haS3BQQ0g1Z0ZXdUFlMl9RVGU4VQ?oc=5",
     "fuente": "Ahora Tabasco Noticias",
     "fecha": "2026-12-14T22:47:23+00:00"
-   },
-   {
-    "titulo": "Emilio Delgado reprocha al PP su \"sobreactuación\" en el traspaso de poderes y su \"silencio\" en las negociaciones con Vox",
-    "enlace": "https://www.europapress.es/nacional/noticia-emilio-delgado-reprocha-pp-sobreactuacion-traspaso-poderes-silencio-negociaciones-vox-20261214234023.html",
-    "fuente": "Europa Press",
-    "fecha": "2026-12-14T22:40:23+00:00",
-    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214234023_120.jpg"
-   },
-   {
-    "titulo": "Sánchez y Feijóo acuerdan equipo para traspaso de poderes en España",
-    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHY1STNVRWl1ZlVXdi1sSi1qaWJYVHpYbjlaTDFSZDJENVE5dDdJdXpvWkk1NmxUT1dQSG50Zmt1WE5zNTloS1JQX0ZGV0ZXLTRfdVJ4dVNaNXZhdHFwdlEtTEVvRV9lcnR3aHFvZXN6MWZndXV3Z3luWDZKTG1CMEp3c054ZWFmTmNjY3ZMam5xTy1MT1h3N3hHTlQ?oc=5",
-    "fuente": "Canal N",
-    "fecha": "2026-12-14T21:14:31+00:00"
    }
   ],
   "PSOE": [
    {
-    "titulo": "Los morlacos del PSOE",
-    "enlace": "https://www.larazon.es/espana/morlacos-psoe_202612156b205901a2718e0ca321fb1e.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-15T03:40:33+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/06/26/427109B1-C56C-4C67-A1EB-6E0FCAA6D2D0/96.jpg?crop=4134,2325,x0,y1523&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "El número 1 del PSOE por Sevilla cuela la «represión franquista» en un homenaje a Ernest Lluch, asesinado por ETA",
+    "enlace": "https://www.eldebate.com/espana/andalucia/sevilla/20261215/numero-1-psoe-sevilla-cuela-represion-franquista-homenaje-ernest-lluch-asesinado-eta_491546.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-15T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2022/01/26/61f174698451a.r_d.742-646-0.jpeg"
    },
    {
     "titulo": "Última hora política, en directo | La gestora del PSOE retrasa por falta de consenso su reunión de esta semana al 22 de diciembre",
@@ -156,11 +156,17 @@
   ],
   "Vox": [
    {
-    "titulo": "Los separatistas de Més per Mallorca se retratan ante la prioridad nacional de Vox: «Es indecente, inmoral y racista»",
-    "enlace": "https://okdiario.com/baleares/separatistas-mes-per-mallorca-retratan-prioridad-nacional-vox-indecente-inmoral-racista-21395458",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-15T04:00:30+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/14/imagen_recortada-6.jpg"
+    "titulo": "El PP y Vox actúan ya como una coalición de facto durante el traspaso de poderes",
+    "enlace": "https://www.eldebate.com/espana/20261215/pp-vox-actuan-como-coalicion-facto-durante-traspaso-poderes_491630.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-15T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b203188d939b.r_d.1342-1060-0.jpeg"
+   },
+   {
+    "titulo": "Feijóo suma a Vox al traspaso de poder en España tras reunirse con Sánchez",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzVkYnZZZmZ5SkY1ZG1tMFYwcU5nN0p4TGxtVmtxd25UbUhUV1JHU3FKVHZVcXB2anJGNXBhVVdOdkl5N0ZXQUtyRi0xaDVvX1Q0YVhmSXQwcHA0OVhWZ1J3YXQ1VE5nWDVPZjUtWmFBUTA0cDZDMXdUTVMtaTFkSVhleWI5NEJieHRfZDNDemFha2ludkVxNWVuVThvc3RfQXQ0?oc=5",
+    "fuente": "24-horas",
+    "fecha": "2026-12-15T03:18:01+00:00"
    },
    {
     "titulo": "Vox Alcorcón exige una revisión extraordinaria del padrón antes de las Elecciones municipales de mayo de 2027",
@@ -187,12 +193,6 @@
     "fuente": "elDiario.es",
     "fecha": "2026-12-14T21:56:58+00:00",
     "imagen": "https://static.eldiario.es/clip/691b9cd7-8ab9-4d92-9808-bcb096c3d622_16-9-discover-aspect-ratio_default_0_x963y232.jpg"
-   },
-   {
-    "titulo": "Vox participará en la transición de Gobierno en España tras un acuerdo entre Alberto Núñez Feijóo y Pedro Sánchez",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ055N1VIdEktamRfZ3R6VjhCaTVEN0hIc2Zxdm9PRm5FazBkZVk4LUl6NFpTVDRDNlc1RFdMRFhGTG5rVlBMeEdGeHNleDJLVWZ2aFU0RG0zUnEtdXBJMnRQdm4xWkdiUkRFTW5OQzEyWWFqS1o1NFFMa216NzhWd0hMbVk4eE1SM21pUTVNREZrMlFZRkdRc0VsakhMU1FVeklkclFEcVU0NlpmMnZ4N2VnZE5XSmhtcHVSNXRrQ01YSXhpY2c3cFd3Y2YyNklDMHBTWg?oc=5",
-    "fuente": "Neuquen Post",
-    "fecha": "2026-12-14T19:29:22+00:00"
    }
   ],
   "Sumar": [
@@ -267,10 +267,11 @@
     "fecha": "2026-12-14T13:05:55+00:00"
    },
    {
-    "titulo": "Podemos y UPC concurrirán juntos a las autonómicas de 2027 para lograr un gobierno de izquierdas",
-    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc1VFWDV2M0Y5dHB1dVpCaVQxY3gwcVgtbHE3eU44UEd6ZjVTQjQzZFNVTU9MZG95TVlCd1BRVFRzbkpoaGw4a0xrNThiam0zYXU2Q2ZLTmU5QWtzVEVWT3ppTkx6alc5a3c2Wl90XzlScld5bHEteDAxT1J0ODdMcWdGNEt1RGtKRnREbWRMRnFGVWc4dHlDSmhOWFNQUWtjU3FtYkUwTlIxMzVsTGlQcExaT2FRVnZCNjBfU09ESC1hdmlOTTR6RmtFeTQ3MVpQOHJVQUJrMjg4b09uWEdHVU1mcy1NbVF3QWozVXdBU3RLMURrX1NiOdIB_gFBVV95cUxONkhBZmdyYzVreDZrNXVwV3VrNnhfaW93bHZVelFkbVo0WWZHNzRGSUxxZmFwczA1ZVExRm5hZjZwZVByeVZHSnFaTTFBYlRzUXVjeF9TLVZqTzdmcXNLeVBXa1hKakd3Q3RsN0lJM0RRVUhZci1fZEZiaEpGTUJSd1pwMFRZVzhQYkRfdXFvZHBKX0k2bmdxTVJIdzBYaENtSmJmSHU2dHhsSnpiaVNDNFJZTlZoNHFnbUo1T1lybUlQNGRxMVJObThzUERSc1hrYnkyWGxMNndIVUR3V0hudHJ4RE9vMy1wcGw1Y041RFpmUE1rTWYtX2NpQWVMQQ?oc=5",
-    "fuente": "La Voz de Lanzarote",
-    "fecha": "2026-12-14T12:42:59+00:00"
+    "titulo": "Así burla Delcy Rodríguez las sanciones internacionales con el petróleo venezolano: \"Podemos pagarle 18,6 millones de dólares en una cuenta en Rusia o en efectivo\"",
+    "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1ea10fe9cf4aac7b8b4570.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-13T22:46:47+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971800977210.jpg"
    }
   ],
   "SALF": [],
@@ -541,14 +542,14 @@
     "fecha": "2026-12-14T12:03:49+00:00"
    },
    {
-    "titulo": "¿«Feijóo y Abascal pidieron prórrogas para hacer la mili»? · La Buloteca",
-    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3dGc1JmODROR2ZMN3JWbThDOTBWTHBPZnh5V0oxSXE5aDF6TEVpRHZrYTk5T0g3eHFvNFN3MTdEUHp3eHMtZl9OOWN6WUdJU1BRRGo5ZWpHSUZJcXM4eVBfVFczUXpTeGdlNGUwMFNGckpqcmFDY0VsYzJzUGEwSXRqQTM2ZkNaNW40OHp4X1dsdw?oc=5",
+    "titulo": "¿«Este audio muestra que Juanma Moreno y Feijóo intentaron tapar un caso de agresión sexual que destapó Alvise Pérez»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3ZBN0htazdHQWtaMWZoc084OVdRRkM1MWNNUGprTDFKd18wNUJ0eXVuZmEzc3dsUWlub0FmSHRudm9FbEhCREpJSzlMXzRQenhtb2pLR3NCSXk2OWFuV21kS0hkQ2E3cUg0elVGaXB5OHdveEN0dV9wVmxYTTdtWERiamdqWHliWVVFWmRxTUhPdER4elRzQ3RkSmhxSHpBM2ROSGxrWWlKNVFuMnh3VU5YVHBHbkFVbVg5MmdDUVM2MTlRTFB5OXBmTURiZlhQa0JXaEZJVTlnWmtEdHJVMHFR?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-14T10:53:25+00:00"
    },
    {
-    "titulo": "¿«Este audio muestra que Juanma Moreno y Feijóo intentaron tapar un caso de agresión sexual que destapó Alvise Pérez»? · La Buloteca · Maldita.es",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3ZBN0htazdHQWtaMWZoc084OVdRRkM1MWNNUGprTDFKd18wNUJ0eXVuZmEzc3dsUWlub0FmSHRudm9FbEhCREpJSzlMXzRQenhtb2pLR3NCSXk2OWFuV21kS0hkQ2E3cUg0elVGaXB5OHdveEN0dV9wVmxYTTdtWERiamdqWHliWVVFWmRxTUhPdER4elRzQ3RkSmhxSHpBM2ROSGxrWWlKNVFuMnh3VU5YVHBHbkFVbVg5MmdDUVM2MTlRTFB5OXBmTURiZlhQa0JXaEZJVTlnWmtEdHJVMHFR?oc=5",
+    "titulo": "¿«Feijóo y Abascal pidieron prórrogas para hacer la mili»? · La Buloteca",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3dGc1JmODROR2ZMN3JWbThDOTBWTHBPZnh5V0oxSXE5aDF6TEVpRHZrYTk5T0g3eHFvNFN3MTdEUHp3eHMtZl9OOWN6WUdJU1BRRGo5ZWpHSUZJcXM4eVBfVFczUXpTeGdlNGUwMFNGckpqcmFDY0VsYzJzUGEwSXRqQTM2ZkNaNW40OHp4X1dsdw?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-14T10:53:25+00:00"
    }
@@ -735,16 +736,16 @@
    "fecha": "2026-12-14T15:47:40+00:00"
   },
   {
+   "titulo": "¿«Netanyahu convocó un golpe de Estado en Israel 48 horas antes de perder el Gobierno»?",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkVSMDdxdVRJLVFXM0lKS3JxWkkxbzY3UnQtU0NhWmJaRU5qVEQyblpEcjJMMWMxMUpQSHdfSzhZXzZRTVFpVEhONWpXTTBFM245X0hGR0JJSXNueGg5QU9vbHM2clhyazN3YUoxX0xDb3ZmV1hWT0xVaFM3VzdpeE9PWE9UWFdzMlQ3RmJJNW1qZnk2TGFfMkg3Y0hHeEpWUkZWV1hjOTNoOHg3YzZVNEF6Wm1aSHBU?oc=5",
+   "fuente": "Maldita.es",
+   "fecha": "2026-12-14T15:47:40+00:00"
+  },
+  {
    "titulo": "Qué dijo y qué no Aitor Esteban sobre romper el cordón sanitario a Vox",
    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50T2ZEN2VYQmhORnUxWmdPWTl2UVBVYUZndnBOZDIzYmxBSy1ac1hVS0R6MHAzRElRaDB1QnhuY2xGdWQ4bW5fT0c4RWVCX3R1d2RhUkFUNGVuTHZjTV91X3l6RE1WdjBL?oc=5",
    "fuente": "Newtral",
    "fecha": "2026-12-14T15:12:07+00:00"
-  },
-  {
-   "titulo": "¿«El Gobierno obliga a inmovilizar aceite en las almazaras españolas mientras permite la importación de aceite de Marruecos»? · La Buloteca · Maldita.es",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZU9aMnJtV2FiWVh6WndnY2hSaXEwTFhyaWo4V2tOVmpianpwOXNycmVOcjZKUXNKV0ozQTZoV3o3RWViYklneExJZHBnaldYRlJIRVJMaHhCdjYwRFNPbkMxSjZfXzhhQUNYUDdBdWZHMjFKZ0ZzTDVxTHQ2WGx1YndnN3oyeHZGUllPZHA0ZWE5YlpzYWFtZ2lYRkVKeDdnb2w4bGZQelFHX0h0a1k0SWVFUUlhY2JOQm14cmdvSG9HbWhka192WC1RWDVESlVvNTlCRUhFbjNFM3NIU1JLVWU4QUItei1BTGlN?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-14T14:48:13+00:00"
   }
  ],
  "polemicas": [
