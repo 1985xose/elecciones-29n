@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T23:01:47+00:00",
+ "actualizado": "2026-12-15T00:01:46+00:00",
  "generales": [
   {
    "titulo": "Los detalles de la última reunión entre Sánchez y Feijóo: un breve saludo, una charla sobre el tiempo y la visita a la sala del Consejo de Ministros",
@@ -16,6 +16,13 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214234023_120.jpg"
   },
   {
+   "titulo": "El sí masivo de los españoles para \"una democracia plena\" hace 50 años",
+   "enlace": "https://www.elmundo.es/espana/2026/12/14/6b2030a4fdddfff0148b45b7.html",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-14T22:37:28+01:00",
+   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972744371845.jpg"
+  },
+  {
    "titulo": "Morant descarta ir al Senado y sitúa a Rosa Peris como portavoz en las Cortes Valencianas",
    "enlace": "https://www.abc.es/espana/comunidad-valenciana/morant-descarta-senado-situa-rosa-peris-portavoz-20261214135820-nt.html",
    "fuente": "ABC",
@@ -28,13 +35,6 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-14T21:45:59+01:00",
    "imagen": "https://okdiario.com/img/2026/12/13/ec.jpg"
-  },
-  {
-   "titulo": "Page dice que el pacto entre barones ha evitado el \"caos\" en el PSOE: \"Es paradójico que este ciclo acabe así\"",
-   "enlace": "https://www.elmundo.es/espana/2026/12/14/6b204a06fc6c83f3458b45d3.html",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-14T21:01:03+01:00",
-   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972792224886.jpg"
   },
   {
    "titulo": "El PSOE aplaza la reunión de su gestora y decidirá en el último momento los portavoces que harán oposición al PP en las Cortes",
@@ -75,6 +75,13 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Feijóo impone a Sánchez romper el 'cordón sanitario' a Vox tras seis años y La Moncloa asume: \"Van a tener mando en plaza\"",
+    "enlace": "https://www.elmundo.es/espana/2026/12/14/6b203088fdddff28108b4592.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-14T23:16:38+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972800557543.jpg"
+   },
+   {
     "titulo": "Los detalles de la última reunión entre Sánchez y Feijóo: un breve saludo, una charla sobre el tiempo y la visita a la sala del Consejo de Ministros",
     "enlace": "https://www.lasexta.com/noticias/nacional/detalles-ultima-reunion-sanchez-feijoo-breve-saludo-charla-tiempo-visita-sala-consejo-ministros_202612146b2064fed217125ea39db31b.html",
     "fuente": "laSexta",
@@ -93,13 +100,6 @@
     "fuente": "Europa Press",
     "fecha": "2026-12-14T22:40:23+00:00",
     "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214234023_120.jpg"
-   },
-   {
-    "titulo": "Page reclama al PSOE que no se cierre a alcanzar acuerdos de Estado con Feijóo",
-    "enlace": "https://www.abc.es/espana/castilla-la-mancha/toledo/page-reclama-psoe-cierre-alcanzar-acuerdos-estado-20261214203703-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-14T21:58:30+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/1521653117-RViwnT6RuMj2af6f3bQACPK-1200x840@diario_abc.jpg"
    },
    {
     "titulo": "Sánchez y Feijóo acuerdan equipo para traspaso de poderes en España",
@@ -123,11 +123,17 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/13/12DFF3B0-3C50-4ABC-B1FD-6BD5F90004CE/francina-armengol_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Page reclama al PSOE que no se cierre a alcanzar acuerdos de Estado con Feijóo",
-    "enlace": "https://www.abc.es/espana/castilla-la-mancha/toledo/page-reclama-psoe-cierre-alcanzar-acuerdos-estado-20261214203703-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-14T21:58:30+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/1521653117-RViwnT6RuMj2af6f3bQACPK-1200x840@diario_abc.jpg"
+    "titulo": "Sánchez convocó elecciones porque creyó que las ganaría",
+    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTg0YlBUdVZaM2ZjMk93SW9EakVwUkwtTjZyWTJFVVNNUjQ0UzhpVXRra0pEMFFWeEZObHBoTE41SHp1ZDlpVlBPcl9HT3Ezb1dxUXZiWlpoRXlMRjdyemswQUVsUW1HZ25VWVEwTkUxaEFhcGducWZhNkU5WFhSV0xZVWVCcDVHbnhTWTRBRVp3bnBVbldSZGsxMldHUWZvbUwwbzFubkg5T0VlRU5KWC1VUGo5dW5POFNNa9IB0AFBVV95cUxPMzU1VnRjNHc5ZE9xcUlKYUZTZ2k3RnRIbWZqU3BGdTRsMVprMjJzaEdxSmsxS2FFNTJNQ2JfYm5kUjBiRDdzRTY4SHZ6cnZscU9vYU8wMmZVaDNTUGVITlVUSHJZc0tuVFB1N2NpX0tjVkRkOXB0VTZGUEtyOU1lM01OWldSWUZoTkdnZXBiM1ZtTzY3RFF2LVlibTdfUW9naDNTem9qVVZlRm5kNzRxUFRUNW9fS1pnY2hmeVA3VVQxNE0yNHloZ3NycDhYMmlZ?oc=5",
+    "fuente": "La Razón",
+    "fecha": "2026-12-14T23:30:17+00:00"
+   },
+   {
+    "titulo": "Feijóo impone a Sánchez romper el 'cordón sanitario' a Vox tras seis años y La Moncloa asume: \"Van a tener mando en plaza\"",
+    "enlace": "https://www.elmundo.es/espana/2026/12/14/6b203088fdddff28108b4592.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-14T23:16:38+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972800557543.jpg"
    },
    {
     "titulo": "Page pide al PSOE autocrítica y rechaza un congreso federal exprés",
@@ -146,16 +152,22 @@
     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTBHQWs4cHFJYVF4UV9VWHFITG90bzQxbEZ0Ym1xLWpKLVo1bzdjMlBTN3BDVEtkSFJLNGVxSFEyeExNaDBPWUV1NkxLczlSX0ZDVC1oYmFWZW54dmhranhsdHdkRHRjQmpyc3ZkMFJfOEliOG91REI2ZlI4NnJYdGphSjdDUWw3cWRFcnlUTmFmcFM1enluMVdxaDNxY0d5UllZMXozbkFlUFVRNHd5amZDUkVpdDA1UFl4VDNxZ0tlOVlBdDZ3MUpZQQ?oc=5",
     "fuente": "La Tribuna de Talavera",
     "fecha": "2026-12-14T19:51:07+00:00"
-   },
-   {
-    "titulo": "El PSOE aplaza la reunión de su gestora y decidirá en el último momento los portavoces que harán oposición al PP en las Cortes",
-    "enlace": "https://www.20minutos.es/nacional/psoe-aplaza-reunion-su-gestora-decidira-ultimo-momento-los-portavoces-que-haran-oposicion-pp-las-cortes_7073382_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-14T19:25:02+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b197363938c09-53786415.jpeg"
    }
   ],
   "Vox": [
+   {
+    "titulo": "Feijóo impone a Sánchez romper el 'cordón sanitario' a Vox tras seis años y La Moncloa asume: \"Van a tener mando en plaza\"",
+    "enlace": "https://www.elmundo.es/espana/2026/12/14/6b203088fdddff28108b4592.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-14T23:16:38+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972800557543.jpg"
+   },
+   {
+    "titulo": "Vox Alcorcón exige una revisión extraordinaria del padrón antes de las Elecciones municipales de mayo de 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OeWJmVzJKV3NpMlJnUXZJV3RNdklXMzNUTl9TQUV6aW5tMDBNRzhFNVcxX3ZyeDAyRy00UVVUU05qYWluUWU3bDlsWGxMQlFiOGF6blBqSGN4VldMX3o0VmtkYkw4RWVSUk1pX3pfMEFvd24zc2NwcGZn0gF6QVVfeXFMTmdqdzRuVEtueVNYTmVFcEhkTnNMMVN0MkttdkVzTlM0NnZ3ci0zTW9jTDF2TGU0SkR1c2RvLXNNcFQwNUh0QVBBYkI5REZwYjFFejBGejd0UE1PS2JBWmtXS2dHOWNUd1ZOVXZKcjlpMzJpU0hYd3lfT1E?oc=5",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-14T23:05:00+00:00"
+   },
    {
     "titulo": "Emilio Delgado critica al PP por el traspaso de poderes y su silencio sobre Vox",
     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3hZZFN1cVhOQ1haWUNTQ0FLc3kxR3pSSlpLT3YtbmdfQkNCVHNBSEV0d3pQMExqdFFGYmI2NzltZnR3dWtLelFOeHJ3Si1HU1hUX2JZcE9DVzVfVzllUXlLQlo1d0xRZ0JRRWdwbkxQYUo4ZW91MUdhUHNjb3c4MnBfaklNTVhXYVI0eGxsU2ZleW92cFNlaVVwTVdnMlRBZUVPem1sN1RwX2JNY1ZfTzhaTlDSAboBQVVfeXFMT2FCb2d3d1lsdWs4LXUtVHVtbGIwNEJiU3hYeEJEa3dIRVBVUDVudkM2SXVjdi1XQ3BkeWRUd2hCN0VNWlpBeDRmVTRvb2JTWDM2RVBKWjNjSWllcEhESjNmN1ZyQXBxWjI4SmRQbDM1SWFVYlhpd05RNzMxc2NjOGNCbzBySFV0clUxQnBOek9LNUU1X1V5SDQtX3BWNTkwRTB4VWkzZVNxNXVpR0IxVHVsVzA4dmo5YXdn?oc=5",
@@ -177,23 +189,10 @@
     "imagen": "https://static.eldiario.es/clip/691b9cd7-8ab9-4d92-9808-bcb096c3d622_16-9-discover-aspect-ratio_default_0_x963y232.jpg"
    },
    {
-    "titulo": "Page pide al PSOE que no haga el juego al PP y Vox con sus disputas internas",
-    "enlace": "https://www.abc.es/espana/castilla-la-mancha/page-pide-psoe-haga-juego-pp-vox-20261214210214-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-14T21:12:13+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/1521653009-R4U7xQFZ2mypPXanvpqZyLI-1200x840@diario_abc.jpg"
-   },
-   {
     "titulo": "Vox participará en la transición de Gobierno en España tras un acuerdo entre Alberto Núñez Feijóo y Pedro Sánchez",
     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ055N1VIdEktamRfZ3R6VjhCaTVEN0hIc2Zxdm9PRm5FazBkZVk4LUl6NFpTVDRDNlc1RFdMRFhGTG5rVlBMeEdGeHNleDJLVWZ2aFU0RG0zUnEtdXBJMnRQdm4xWkdiUkRFTW5OQzEyWWFqS1o1NFFMa216NzhWd0hMbVk4eE1SM21pUTVNREZrMlFZRkdRc0VsakhMU1FVeklkclFEcVU0NlpmMnZ4N2VnZE5XSmhtcHVSNXRrQ01YSXhpY2c3cFd3Y2YyNklDMHBTWg?oc=5",
     "fuente": "Neuquen Post",
     "fecha": "2026-12-14T19:29:22+00:00"
-   },
-   {
-    "titulo": "Ester Tejada toma el relevo de Rodrigo Alonso como diputada de Vox en Almería",
-    "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTlhoVjNCR0xKdVZ1S3lWSlVOQzYzaVpZUHRmN0NZS2F6N3RBUlJUMEF1S2dKX05RLUR3M2wxb20wX05mVlo5N2NPY0RaWGg0dTV2XzhQR0RBUGstUHRpREZqbjlKaUlXU1dDeXA1bmFmQ3FpSnVfVXl5cTRfMjdpRTJtTldSOVdmb2NTRTFiYWFLTmwxSlR0MUFUNURQNkdjRkhZak9pY0hjMVFWMjNxdWdPYkE4bXhxeklYaGxONmxfVXpKRDlWMEpCbzZhU19KcWFtd0RTRkhsb0hZcjVaMGtVVGZ2QnVIU0lCOEdPNHR0ZUZKM2xQZ3Vqa3ZiMXNmSWc?oc=5",
-    "fuente": "Andalucía Información",
-    "fecha": "2026-12-14T18:09:10+00:00"
    }
   ],
   "Sumar": [
@@ -344,18 +343,6 @@
     "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972614689969.jpg"
    },
    {
-    "titulo": "EH Bildu convoca su Asamblea General para el 9 de enero",
-    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOazYzMGdzczhIaURmLWhNQXlCb0stc1RVREFsQTY2d2NTWDhkbkwxNUswcG9yNFhuRkZadmpUdHNpTWtrUEVMWFJjRWY0MlhWUDVLanM1VENlZXpzVVpCMWtranpoRVl2LXQ5QUROeFZzX3dtX2lWQnpaek9sS2xLU194RFJMa1l3N2xnbkJZeG96WFVQeU1yeERLMWNMelUxOXhGVNIBqgFBVV95cUxPWWhnbmg5UHVYLU1aR3ZCbWtmTTluSkdMRG1pYTZvVjVWQTFRaTROcGV5Vjc3WW1fdEJIN1ZCamI5WDU2MXAtSFQ0M0ZncVJVODdDam5ZR2hsZ0RSaTlpdUUyLXA5cjZKYVZ5d09BWFVkOFduTk96TV9NR1pQdjJSTHFFZFJIR2tLX1lPWmdJZDlMN2NvRlJfd3IxTF9oMkN0SkNRNlhLVXJjdw?oc=5",
-    "fuente": "Noticias de Gipuzkoa",
-    "fecha": "2026-12-14T15:12:32+00:00"
-   },
-   {
-    "titulo": "EH Bildu apuesta de nuevo por Ainize Gastaka para revalidar la Alcaldía de Llodio",
-    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2RCcGIwakVDdGlUblhHUWFTaTFSRDlWeU0ycHg4ZEhkeFc5LWE0SzdsaEEyS3ZGS3k5ZzVHTGxJQTNKZDVkNnl1NWlKbDE3N29SMzk3ZHBpanhxVUU3Q1VvaGdaRHR2azd3M2o5QzV3cWVLSW5NOUo1bEFWdTRpY2UwWWdfaUlVMDk1Qkszd3dVRk5NU2Mtc3JXN3owdFFaY1pRWEhuUF9fMjI1cFBuYVBVaGZwLXJIX1Fr0gHAAUFVX3lxTE16WEZVQWVBWWpxWWxrRENrREdtTmhYdUo5T2tqSWFHSkRQb0J6dTJjR1E1RTQzSzgycC1wcG9mcDlBQW9VUGZvXzZEZG45eEsyX3hvdU5RQTY5VGxVRDNQb3d2R25mVGJGZzFhcjJPRUtSanhBOWpZb1Y4Rmx1U2VXMTlaTWRFY2xwV0VyOEdWZl9XdEZkZnYzZjhSSjdmbWNKbmxtZXhIVVNCdHRRMU9UWjFFM1lxZWoxMlpTc0VuRA?oc=5",
-    "fuente": "El Correo",
-    "fecha": "2026-12-14T14:33:51+00:00"
-   },
-   {
     "titulo": "Así es el 'heko', la moneda vasca que equivale a un euro: ya se usa en Euskadi y Navarra tras una enmienda de Bildu que apoyó el PSOE",
     "enlace": "https://www.20minutos.es/nacional/asi-es-heko-moneda-vasca-que-equivale-un-euro-ya-se-usa-euskadi-navarra-tras-una-enmienda-bildu-que-apoyo-psoe_7073068_0.html",
     "fuente": "20minutos",
@@ -402,10 +389,10 @@
     "fecha": "2026-12-14T10:35:13+00:00"
    },
    {
-    "titulo": "«El PNV está haciendo los deberes. Tengo plena confianza», dice Pradales tras el batacazo del 29-N",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2lpZ3JpUlpGTjVCUTFhLUlDREp2V2h6TlptaDBrZnJvcUNweGE2Q2Z4SWFwNm9uOVg1YUZJR3Y3VGJkYS10TVJuVnI4R2JTNXdrVHduUWNKVWNkUXlzMllnZjE0UkpQX096aVZFZ2Nidmh3YWxoXy1aZGpZOXpMQ2ZUWWlRb0w2V2VSb2VNN2pqM2JfT2dqWVItVTZMaExvM3B1eGVpUEVxR3NEX0HSAbMBQVVfeXFMUGJnNWlmQkR4R3YyRjZoYTA1V0JMUkpDeGtSQzhRNDM3ZGpLVHdSZFVNWU1kbnBQd2Njd3otX2YzMVJaTnBDQTNqRE5Bc0g5d01XVjhJYkpyV2RXbF9kU1dremx4aG9Wdk9DS1ZwME5PZVVNWHJ3ZFA4Uk9CZE1yMW1FSDE2X1B1bEVpX0hlS241Y2RYZWRGblFZbnh4bVFDcWV6ZWhSNzlCYS0wTWo5RDRERXM?oc=5",
-    "fuente": "El Correo",
-    "fecha": "2026-12-14T10:34:53+00:00"
+    "titulo": "Vaquero afirma que el PNV se opondrá a las medidas contra Euskadi y el Concierto",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRjg1YWdnWGtOaUg2LUFYdjY0Wlh4MTdKbGVDSklBbGgyTS1reHowUEFsc3FjQVNfTThqU2F4T0FGaWk4Nks0Ui1mbFpJRk9EbVhMQWxOSE9XWkVXWkF3MzR4OG5fUW5NRllIWXFONjdxc1lnSnBYTVZsVjYyR205VDU4NjFXUi1OcEdvNGJTYnFIYjdad3JnQldpWXhmNmVRZjZldTR3NEpzdVpoR0ZZRWdkVmPSAboBQVVfeXFMTU0wZVY0MnhIazNZamlKbnc4aDRzX0tVOEZ2UnY4LXEwbGFSSE9KUVB0dG1lbTM4ekdoMWlJUnVIOGhTSmhxVVNTYWw3SzBCRnV1a2V6ZHlGVlJqTzRmV2FNV3R1UWtoZDJCc3RUQUJJOU1EX0VOUFRDbmpoanBPUjJHaG52dW1WVzhrVnB3a20tVFpRbGh3TV9kM2xpaVlZaTNRV1NtRkFvYTBEb3BIb2hVVFhyb1g3c1JR?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-14T09:52:33+00:00"
    }
   ],
   "BNG": [
@@ -484,21 +471,14 @@
     "fecha": "2026-12-13T12:28:43+00:00"
    }
   ],
-  "UPN": [
-   {
-    "titulo": "UPN acusa a Asiron por ocultar durante casi dos meses un informe municipal que alerta de los riesgos del edificio de la ikastola Jaso",
-    "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUnVRZU1MZ0E0dEtNMjRtM29qVHZpOUR6Sm1PT201RDdsV0tCUTRMRy1ZZnRoR2JNWjdzT2o5aTVqUlVSblIyRHVtTUdrUnp1Nk5RR0RqOWE0bVNNYkx2d29Xa01IdHk0Vk5nQ2VNMFZiY0EtakM3ODNHcnRlV2ZaOTBUQXUyZ09DRS1oalJ1Ym5NX1JMcXZFeWl6dWZidWk4cEFIeHhrNUEyQWJpbkd5UWJ0NE5kdXlydzhLZFpBbEU4TkVxWjJ1Z2pBcTA1M3EyMDhjVGtqeElMeFdmbjNyd1BibUxpb0RIbHFkdERWZ0lBM0xWUE9KY1piaGNZaWdNWXRaYzZJUlVkMFJVcTM1bUcyTnRrcU9obXNmRnZCYlkxOE5FaEY3R3RR?oc=5",
-    "fuente": "Pamplona Actual",
-    "fecha": "2026-12-14T13:27:36+00:00"
-   },
-   {
-    "titulo": "Unzu acusa a UPN de apoyar un proyecto que pone en riesgo el autogobierno de Navarra",
-    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcUZVMHA0enRTcUhCZ09oYVpDWHN2RThWSUUwa05wR3lQcnprX2pBN0k3SW14TlBvTV80QThlel9GWXlsM2FoZ3VRV19ObG5FcnU5emFmX1hKU0R3Z3ZYSjJYdk1ZTWNaYlRZRjVwb3BFMnhtWjZwOG1OZ01tTklFVzdrZk16WG9uaUY3Mkg0aEhqTWVBZHNOazFxWHc3RXlsdEhEeUdORldRLXZFejFrSVFYY0lGcGk3U25CS0FwRmt2ZHQ3cEdURUh2Ync4c2dCX1N5ZzhvWWtCNG9rLUJJeDBRYkhjVGxO?oc=5",
-    "fuente": "Pamplona Actual",
-    "fecha": "2026-12-14T13:23:11+00:00"
-   }
-  ],
+  "UPN": [],
   "AC": [
+   {
+    "titulo": "La insólita aventura de Tenaglia en Orriols",
+    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS09zYldEaXRFWmJCaWJjNktXSHNVTEVGWDF0el8zcWhhbFAwSVlHekduMEkxYThpYVhvSUZyVDJVYVprMENwTmc5YXg1dVRVN0FNTXFXR09RNXY1TDFac3d4SUluSHZJamM0VjRMNm9HZEtROUlMUmtZM2ttaExkcDRPSm5yWWVRdDNWeDJB0gGgAUFVX3lxTE14NGd0TjliallMWHdSWTVWQ1pGMVRhbzlSVUoxTTVoWTBVNm5HVFR2Yy1hMk9rN3Y2OHBhMVllTmUwN0ljUjRXbWwzbUh0TzhzVVFaV2dqRmNCSXc2NEcybjltNExUZDl4VnJwOWZTVEdhNjNENzV4aHhQZ2tRREZNX0tTZkxfSGExVnJmX21KYkprbGpCYTY5S0ZWVjdvdEo?oc=5",
+    "fuente": "Diario AS",
+    "fecha": "2026-12-14T22:01:05+00:00"
+   },
    {
     "titulo": "Orriols critica las ayudas a inmigrantes en Navarra y le replican: «Saque sus manos de nuestra tierra»",
     "enlace": "https://www.eldebate.com/espana/cataluna/20261214/orriols-critica-ayudas-inmigrantes-navarra-le-replican-saque-manos-nuestra-tierra_491621.html",
@@ -533,11 +513,10 @@
   ],
   "AA": [
    {
-    "titulo": "El candidato de Adelante Andalucía que se ríe de la invasión de Ceuta es profesor de la Universidad de Sevilla",
-    "enlace": "https://okdiario.com/andalucia/candidato-adelante-andalucia-que-rie-invasion-ceuta-profesor-universidad-sevilla-21399654",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-14T18:16:12+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/14/el-candidato-de-adelante-andalucia-interior.jpg"
+    "titulo": "El candidato de Adelante Andalucía que se ríe de la invasión de Ceuta es profesor de la Universidad de Sevi...",
+    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMUw5Sl84Q0tQUEgtNlNscXFjUnZzdlhUMDgwQkN2UUJsYlF2TTlSNFZlQktFMGpMcDZYNlpBSGR0U25MTGlJVll3aWJPXzJ1VTVXVlVhMmstR2J4R0M0aG1VU1VWNVRIMnAwYzRsaDk5anI2M3VodE02VG1SekF3dEgwWHk1M3MwbW8zUnczUVZMNnJYRDFGM2NOcGhVbEwxWTFJLVFiVFFEYUxnblNkSnJKaUZQX2lKQ0pqWNIBwgFBVV95cUxPQUZwWXJzVVlSU0N3dExSbFFNY1VCdHU1YlJzeU9nV2JYVEplbDBOY25GZHphZFU5TWFISkV1cVk2dmpvaDBpaEp4cnBoXzlQWVhIbFRJZFZGZ1NxWGd1MlJBNzlsQVVCblVqQjlHaS04WUtiaVEtakZuWlZGWWZvMFM3Q0x4M1k1OHJwdllvOXNHUEZCOU5hbHI3dnBMdHBEUXAtRUFfRE9NVkNTUjlRbVNJakM5dFc5bzU1RlNESjY5UQ?oc=5",
+    "fuente": "OkDiario",
+    "fecha": "2026-12-14T17:16:12+00:00"
    },
    {
     "titulo": "Adelante Andalucía ataca la fiesta de los toros y la vincula al PP y Vox: «Es una afición de sus amigotes»",
@@ -586,14 +565,14 @@
     "fecha": "2026-12-14T12:03:49+00:00"
    },
    {
-    "titulo": "¿«Este audio muestra que Juanma Moreno y Feijóo intentaron tapar un caso de agresión sexual que destapó Alvise Pérez»? · La Buloteca · Maldita.es",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3ZBN0htazdHQWtaMWZoc084OVdRRkM1MWNNUGprTDFKd18wNUJ0eXVuZmEzc3dsUWlub0FmSHRudm9FbEhCREpJSzlMXzRQenhtb2pLR3NCSXk2OWFuV21kS0hkQ2E3cUg0elVGaXB5OHdveEN0dV9wVmxYTTdtWERiamdqWHliWVVFWmRxTUhPdER4elRzQ3RkSmhxSHpBM2ROSGxrWWlKNVFuMnh3VU5YVHBHbkFVbVg5MmdDUVM2MTlRTFB5OXBmTURiZlhQa0JXaEZJVTlnWmtEdHJVMHFR?oc=5",
+    "titulo": "¿«Feijóo y Abascal pidieron prórrogas para hacer la mili»? · La Buloteca",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3dGc1JmODROR2ZMN3JWbThDOTBWTHBPZnh5V0oxSXE5aDF6TEVpRHZrYTk5T0g3eHFvNFN3MTdEUHp3eHMtZl9OOWN6WUdJU1BRRGo5ZWpHSUZJcXM4eVBfVFczUXpTeGdlNGUwMFNGckpqcmFDY0VsYzJzUGEwSXRqQTM2ZkNaNW40OHp4X1dsdw?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-14T10:53:25+00:00"
    },
    {
-    "titulo": "¿«Feijóo y Abascal pidieron prórrogas para hacer la mili»? · La Buloteca",
-    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3dGc1JmODROR2ZMN3JWbThDOTBWTHBPZnh5V0oxSXE5aDF6TEVpRHZrYTk5T0g3eHFvNFN3MTdEUHp3eHMtZl9OOWN6WUdJU1BRRGo5ZWpHSUZJcXM4eVBfVFczUXpTeGdlNGUwMFNGckpqcmFDY0VsYzJzUGEwSXRqQTM2ZkNaNW40OHp4X1dsdw?oc=5",
+    "titulo": "¿«Este audio muestra que Juanma Moreno y Feijóo intentaron tapar un caso de agresión sexual que destapó Alvise Pérez»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3ZBN0htazdHQWtaMWZoc084OVdRRkM1MWNNUGprTDFKd18wNUJ0eXVuZmEzc3dsUWlub0FmSHRudm9FbEhCREpJSzlMXzRQenhtb2pLR3NCSXk2OWFuV21kS0hkQ2E3cUg0elVGaXB5OHdveEN0dV9wVmxYTTdtWERiamdqWHliWVVFWmRxTUhPdER4elRzQ3RkSmhxSHpBM2ROSGxrWWlKNVFuMnh3VU5YVHBHbkFVbVg5MmdDUVM2MTlRTFB5OXBmTURiZlhQa0JXaEZJVTlnWmtEdHJVMHFR?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-14T10:53:25+00:00"
    }
@@ -643,7 +622,13 @@
     "titulo": "¿La sanidad pública implantó a Yolanda Díaz unas lentes especiales de 5.000 euros vedadas al resto de usuarios?",
     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcmp3eW12UzY0MnJTd1dyamxNYVMyNEdUcnhoZXlUMUFBSjRYNFg0N1lqd0E5bGJ4Z2loUlZUNnVDUzRWbXBUTy1LTWdKemo5SlhaWXNUNXUyV1ZTcXl0SzFaalZULVBucDEtLTZiZjIxLXNqdEtFeFRDNGtUQkNWOW4tNWVkajlhQlM3WmFzQ0FrU0dRNURKUHk2WlpESmV4RzFXRERzNERkdmtsUWtadHg2SW1KRjlOSUEyMUs2VUM4S0JhNklrTzJETU9KTmpNX3dMdGdjTmdPMnc?oc=5",
     "fuente": "Maldita.es",
-    "fecha": "2026-12-14T20:58:07+00:00"
+    "fecha": "2026-12-14T16:45:53+00:00"
+   },
+   {
+    "titulo": "Este vídeo no muestra la reacción de Yolanda Díaz a la dimisión de Pedro Sánchez",
+    "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtSHFmZHRDNXpHRzBpeDAtT2x6cUtaUVBFS1l4UmRHUVdkeTB6SzJ0am9idGlBd2R3M3A1cGZIRlZERndESEdiaDdaV2lHdkdEcGVrM1hDM0JxX3VVYzJsVk5laEV1eDJpOV8tSVRjSmFZVUoyWHlrUHgtVQ?oc=5",
+    "fuente": "Newtral",
+    "fecha": "2026-11-30T08:00:00+00:00"
    }
   ],
   "Podemos": [
@@ -768,19 +753,26 @@
    "fecha": "2026-12-14T15:47:40+00:00"
   },
   {
+   "titulo": "¿«Netanyahu convocó un golpe de Estado en Israel 48 horas antes de perder el Gobierno»?",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkVSMDdxdVRJLVFXM0lKS3JxWkkxbzY3UnQtU0NhWmJaRU5qVEQyblpEcjJMMWMxMUpQSHdfSzhZXzZRTVFpVEhONWpXTTBFM245X0hGR0JJSXNueGg5QU9vbHM2clhyazN3YUoxX0xDb3ZmV1hWT0xVaFM3VzdpeE9PWE9UWFdzMlQ3RmJJNW1qZnk2TGFfMkg3Y0hHeEpWUkZWV1hjOTNoOHg3YzZVNEF6Wm1aSHBU?oc=5",
+   "fuente": "Maldita.es",
+   "fecha": "2026-12-14T15:47:40+00:00"
+  },
+  {
    "titulo": "Qué dijo y qué no Aitor Esteban sobre romper el cordón sanitario a Vox",
    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50T2ZEN2VYQmhORnUxWmdPWTl2UVBVYUZndnBOZDIzYmxBSy1ac1hVS0R6MHAzRElRaDB1QnhuY2xGdWQ4bW5fT0c4RWVCX3R1d2RhUkFUNGVuTHZjTV91X3l6RE1WdjBL?oc=5",
    "fuente": "Newtral",
    "fecha": "2026-12-14T15:12:07+00:00"
-  },
-  {
-   "titulo": "¿«El Gobierno obliga a inmovilizar aceite en las almazaras españolas mientras permite la importación de aceite de Marruecos»? · La Buloteca · Maldita.es",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZU9aMnJtV2FiWVh6WndnY2hSaXEwTFhyaWo4V2tOVmpianpwOXNycmVOcjZKUXNKV0ozQTZoV3o3RWViYklneExJZHBnaldYRlJIRVJMaHhCdjYwRFNPbkMxSjZfXzhhQUNYUDdBdWZHMjFKZ0ZzTDVxTHQ2WGx1YndnN3oyeHZGUllPZHA0ZWE5YlpzYWFtZ2lYRkVKeDdnb2w4bGZQelFHX0h0a1k0SWVFUUlhY2JOQm14cmdvSG9HbWhka192WC1RWDVESlVvNTlCRUhFbjNFM3NIU1JLVWU4QUItei1BTGlN?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-14T14:48:13+00:00"
   }
  ],
  "polemicas": [
+  {
+   "titulo": "El PSOE de Algeciras exige activar la comisión de investigación del caso Landaluce",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUE5wVXZKa1NjQ21sQlZpMVBrbjdoczYydEI0YUgtSUI3aTFseXhfT0ZLbDhUdEdzY2xocnRYRWZoY3RyNmtKQ0hab1c5eFZmbGxTazNnUmllM0Y4UTV4S3FROXcydEc4dXZyY1Noa0xQUGVfRzhOOTdlWkwwVE1YNDZUbGdaOXBxRUIydUNTYnFsdV9sdWkwU1NzaWp6QktNR3dFaEdCZkNMSmxycWphSkZjN3I?oc=5",
+   "fuente": "101TV",
+   "fecha": "2026-12-14T19:28:00+00:00",
+   "partido": "PSOE"
+  },
   {
    "titulo": "Feijóo evita el choque con Vox y plantea una \"remigración\" a su medida que sigue teniendo un dudoso encaje legal",
    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHliVzBlV2pXR1VIcE9uNkxBMFZPN2lndEhSOU1qdksyenRCMm5tUXJHbkh5U0tfZGN6UU5CT3BkTmVuMEhxQzYwN3E3T21KTXR5SFdqd3NHcWsyV1FoZ0xsVmV6a3VVd1pFUklVMHppTnZWbmw5Szk0MS1Xd1FlZ1BoRjk3WFR5bnQtakJZQktKX0hZNm5nNDlUWnhOTGdKN1FLbndtcWoxRkFmQWRUYWFLQ3V6dnp1VEFrSTlKNA?oc=5",
@@ -796,11 +788,39 @@
    "partido": "Vox"
   },
   {
+   "titulo": "Nacho Abad: «Todo apunta a que el PSOE va a ser imputado como persona jurídica por las cloacas y financiación irregular. Pedro Sánchez, salvo giro mágico, también va a acabar en el banquillo»",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcElDcXFJenRlSlptdXhJQk9MVHhZN0tFYktBWEFNMkxXWjdnekgwZ1F1M3BsRjF6OUs3SG9fQ2JpeE1HdUtyTTVJUzgtcTdaU0VxMUcwbUNxSmhkUWl5Wmw1TFpHU25BcW1kdnQ1UF9HYWdudGlBRGVzM0RPV2phZWxPNWkzOFBwMUNmcHNwdFFTX19uZEJEbE5UT3k3T1d3U0xId1k2SkFiaFZYa3pNc0x6OUdSUdIBuwFBVV95cUxOQ0szOWVJVUhyYkpGUUlIa3U0ZjBkM2lwOEI0Mmh0T2QzS1ZoT1BpTmY2TnExWmY2UW8yRzVfN3VjYzhFZmI1eHhuRUs0dWJRMGdmeGN5R0NoSnA0c3laNWYtR0FKSy12NWxEUV9ZZEx2SDczaFdDM0xOM2w1LWlZazlxRFZGMmxWdGZJSndteDNrblVzaW1YSUc0WGx4TEg0aHNpc2xoLWw3X1BsSkRCcTlzQ0ZCQkdvRzRF?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-14T14:17:30+00:00",
+   "partido": "PSOE"
+  },
+  {
+   "titulo": "La Guardia Civil detiene a un concejal del PSOE en Zaragoza en una operación por el caso Forestalia",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVU55X0xVSEttU21UT1ZaUG1Td2N6Tzk2VXA2REJ1Wjl1UE9vVmlRWmZEc3VhemR0SnJNaXgyRzlIUTFMd1dYN0Z0SDQ0Z2Q3TTlXd2NRdU1GOEI4RS1zcjhTTFZUSGI2OFBpM01lLWwxa1pUZzFKeF9PcXA3WURwZjExSHVVb01OT0JXcFgzSENyMkRiVXlTXy1ZdU8xSTRVaC1fOUNmaHRXZ0gtWC1icmdlTE02VHhwYnJ6ZkpFRlBCVnozTGY5YzdpTTR1R2RIQzlGbWNrZG3SAd4BQVVfeXFMT2pRRFByRm5uUUhqc3dIUnU3azZUSzBXeWk5UHVaTHJTUWNyU3NBSFBaWXFZQS1GNnhMSmppTUtUdzU1d0JGcEdvUU9fVFhIX3M5WGR0ZTNnV1BuWlQ5QTZjSmtoSXN4X00zbEV1UlJPWUs5d1lzd0dvSmVuamV6aHE1XzBJZ2JxMEdoNXhXdmJMY0laZ1oxdHFWZzkzTEg3MTduZ1pPZGMwVnhaalUyUUZaRm9SS3JVU1oxaXNWZV9NOTM0N2VSdkhmNGZraHQ1M0ZFZDVmUTh4Ym5KaERR?oc=5",
+   "fuente": "Vozpopuli",
+   "fecha": "2026-12-14T11:56:26+00:00",
+   "partido": "PSOE"
+  },
+  {
    "titulo": "El primer choque Vox-PP por los migrantes acaba en petición de rectificación a Sémper: \"No sé qué intentaba entrever\"",
    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQamIxeDVPa3otQ29KZkF3bEpSNm90dXdBeWVRLU14T1ItdV9VaHltY3hTV2MxMVMwZ19VQUlDZE41NjI4WDlpbFFtcElHTW5PRTN0UVZxWnUtVE5pWS1OSnhETFQxRTdvbS1pOGtKcEpfREY4ZVdYa0tBc2NORzF5ZE0xZ1JqSWItMm1rZmM4OU1VVDZibFVzVVVTLXBBRUxKaWlWWVdZZGJucHd0ZEc5RWI5bnJLaGRybnJZSFZSbGt6YWRYRHpsSFFaempaYjZKNWdVMHl0VFNIUGlZUkpwMXR5VmxNZ0kt0gH8AUFVX3lxTE5PVERMdGhtVE9McnVwdmxVNm1qdGZjMjVMakE3dWptbTQwcHkxZGVIdkkyMzlJTlhDcTVEVlZrVWJraHRNWVdmRXMzd0ZHOFBDb2g5QTBTRGROd1F6Z2FPZWpsZVg3OFotYWwzS0dCc2JqRk5FMVNuUnV0UVItbG5sMk1qaEZlOTJFNEl1emtPZ1N1QWdkMWpLdVJ3bVdxbWxiaWFfVERXc3plT2c1Z1VnS1JGWEJLV3lQVGZuZ09ZRXdiZ2pEOWdqZVplUXN2akFKSENNWENMbGRNdWFUaGt4TUloaF9hc2ZoOFZuOU5hWXFIdzdVT2ZwRWtTWA?oc=5",
    "fuente": "El HuffPost",
    "fecha": "2026-12-14T11:49:27+00:00",
    "partido": "Vox"
+  },
+  {
+   "titulo": "Caso financiación del PSOE. La investigación encuentra indicios para llevar al partido ante la justicia. La imputación de Sánchez está cada vez más cerca",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHk1b3lJYjBQaUhaZHBuQ2VBVEJhaHlPeERRYjRCa1dXSWdVcHY0Q1VobjdpVmF3SC1SM0NKQkdMUXRpdE9VaWM1bmdCd0JLQ2hRam5iR3FkODR3VzdzYi1kdG05Y3dsZVBINmxNOE12cEZDbE9EWkNlUk5XXzVqVkxYNk5iRFc5TUhYMkVKNzRTbG1sOEtmb3lHVFVXSVFYM2NpT2gtemM5eTFBd0Q2NUdpNXJSYzNNQUc2OHZwZ0pLWllxTV9SQWdHQXpiWmUwbWVpUENWZTJrY3hhMExvdVgtNUkzZw?oc=5",
+   "fuente": "Hispanidad",
+   "fecha": "2026-12-14T11:47:00+00:00",
+   "partido": "PSOE"
+  },
+  {
+   "titulo": "El PSOE-A espera que la Fiscalía investigue al PP por \"encubrir\" los presuntos casos de abuso de Landaluce",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSU5vX0tvakczWWxtNy1WVlNJLTZuZ2hWM21VZ25qeFJXMS04Vk9ERGYtUW9lMS1VLUtaZjFLcThYc29lVHRrRlRCQmVWLWhvcjgwX1g0OG1LQ1pTRkszMkJvNmxZMDdOdks0SlBhazRfYnhKR3dxWjBORzI1ZmVVUkc3SXAyS1VIZ25wckJldTZmLUE5SW1KWU9peHpMWWFCSDB3SzVfTGFZTWpIMzlua05jRk9fSERwd1RLaE1SSUNISUtHTVdYbTBtUU9ScTBRZk1oUklfVmJPSWxUbTlHQ3JYMWdOa1U?oc=5",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T11:11:55+00:00",
+   "partido": "PP"
   },
   {
    "titulo": "Choque entre PP y Vox en el Ayuntamiento de Castelló por la homologación de títulos médicos extranjeros",
@@ -815,21 +835,6 @@
    "fuente": "EL PAÍS",
    "fecha": "2026-12-13T04:15:00+00:00",
    "partido": "Junts"
-  },
-  {
-   "titulo": "Vox afea a Sánchez y Marlaska las políticas que \"han degradado\" a la Guardia Civil \"durante ocho años\"",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUHFkVUhIRHNBQ1MzVy1tOEk2TEZBOTdfWERxX3MtLTdxc0F1TG44U0VPemNyV3dENmhqNTZfRVJxdDZBOHpXTWhrNkxDNDYxbU5XcHF6NVJXVXpCX1JFUm1jSkVGNWZMQndRY3JUSGtEdG1HWXo2YUo4UnNHNURXZC11aXVTMmtsNXM1d2FzbUowTUJTbE5KZA?oc=5",
-   "fuente": "Canal Sur",
-   "fecha": "2026-12-12T16:32:00+00:00",
-   "partido": "PSOE"
-  },
-  {
-   "titulo": "Feijóo lleva al límite su veto a absolver a Delcy Rodríguez en la UE: \"Sánchez quería salvarla, pero lo hemos pillado\"",
-   "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c4703fdddff0c148b4587.html",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-11T21:53:08+00:00",
-   "partido": "PSOE",
-   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970154434982.jpg"
   },
   {
    "titulo": "Almeida responde a la polémica por la cruz del Papa en Madrid y recuerda el proyecto de un gran buda de Más Madrid",
