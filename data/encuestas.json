@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-16T12:01:05+00:00",
+ "actualizado": "2026-12-16T13:01:10+00:00",
  "fuente": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Spanish_general_election",
- "revision": 1391728236,
+ "revision": 1391878576,
  "partidos": [
   "PP",
   "PSOE",
@@ -14,9 +14,12 @@
   "Junts",
   "BNG",
   "PNV",
-  "CCa"
+  "CCa",
+  "Podemos"
  ],
- "columnas_ignoradas": [],
+ "columnas_ignoradas": [
+  "PACMA"
+ ],
  "encuestas": [
   {
    "empresa": "EM-Analytics/Electomanía",
@@ -36,7 +39,8 @@
     "Junts": 1.4,
     "BNG": 1.0,
     "PNV": 0.9,
-    "CCa": 0.5
+    "CCa": 0.5,
+    "Podemos": 0.1
    },
    "escanos": {
     "PP": 139.0,
@@ -76,7 +80,8 @@
     "Junts": 1.5,
     "BNG": 1.1,
     "PNV": 0.9,
-    "CCa": 0.5
+    "CCa": 0.5,
+    "Podemos": 0.1
    },
    "escanos": {
     "PP": 134.0,

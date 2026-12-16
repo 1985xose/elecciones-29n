@@ -1578,10 +1578,10 @@
   "fecha": "2026-12-16",
   "escenarios": {
    "pp": 0,
-   "pp_vox": 0.8146,
-   "izq_socios": 0.0796
+   "pp_vox": 0.8167,
+   "izq_socios": 0.0768
   },
-  "bloqueo": 0.1058,
+  "bloqueo": 0.1065,
   "p50": {
    "PP": 133,
    "PSOE": 116,
@@ -1589,13 +1589,12 @@
    "Bildu": 8,
    "Vox": 54,
    "ERC": 12,
-   "Sumar": 10,
+   "Sumar": 9,
    "Junts": 4,
    "PNV": 3,
    "SALF": 0,
    "AA": 4,
-   "CCa": 1,
-   "Podemos": 0
+   "CCa": 1
   }
  }
 ]
