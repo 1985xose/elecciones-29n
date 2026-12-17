@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-17T00:01:57+00:00",
+ "actualizado": "2026-12-17T00:56:29+00:00",
  "generales": [
+  {
+   "titulo": "Sanguinetti: «Sánchez hizo concesiones para seguir en el poder contra la unidad de España»",
+   "enlace": "https://www.abc.es/espana/sanguinetti-expresidente-uruguay-sobre-feijoo-experiencia-20261217012619-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-17T01:27:52+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/53606014-RGqrmqlkSqxRN6F0B6b0OVN-1200x840@diario_abc.JPG"
+  },
   {
    "titulo": "El Consejo Europeo despide a Pedro Sánchez con un vídeo y una fotografía dedicada",
    "enlace": "https://www.lavanguardia.com/politica/20261217/11710424/consejo-europeo-despide-pedro-sanchez-video-fotografia-dedicada.html",
@@ -28,13 +35,6 @@
    "fuente": "elDiario.es",
    "fecha": "2026-12-16T20:47:12+00:00",
    "imagen": "https://static.eldiario.es/clip/2364e45e-4ee3-45a7-a3e1-2313cb85576a_16-9-discover-aspect-ratio_default_0_x353y570.jpg"
-  },
-  {
-   "titulo": "Focaccia de venado, tomates cherry confitados, queso feta y tomillo, Mejor Tapa Popular de Toledo",
-   "enlace": "https://www.abc.es/espana/castilla-la-mancha/toledo/focaccia-venado-tomates-cherry-confitados-queso-feta-20261216202910-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-16T20:29:58+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/fotos%20premiados%20jornadas%20tapas%20y%20campeonato-RX4x2BBsmuzH8I28KYvIzXO-1200x840@diario_abc.jpg"
   },
   {
    "titulo": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Ayuso confía en que Feijóo retire el recurso contra la ley del concebido no nacido cuando llegue a La Moncloa",
+    "enlace": "https://www.abc.es/espana/madrid/ayuso-confia-feijoo-retire-recurso-ley-concebido-20261216130619-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-17T01:28:48+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/ayuso-pp-RQaZXOAMZ4hTI3CMo7xorxM-1200x840@diario_abc.jpg"
+   },
+   {
     "titulo": "Última hora política, en directo | Gamarra se compromete a que el Gobierno de Feijóo no indultará a ningún político condenado por corrupción",
     "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
     "fuente": "laSexta",
     "fecha": "2026-12-17T00:35:17+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2025/07/26/F1E75F54-7641-49E4-89FB-922A31C0659A/cuca-gamarra-vicesecretaria-regeneracion-institucional_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "El PP cierra filas con Rajoy y no le exigirá que pida perdón por Kitchen",
-    "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22dcfce85ecef9368b4581.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-16T22:55:48+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974471388930.jpg"
    },
    {
     "titulo": "El Partido Popular de La Aldea celebra su encuentro navideño y encara las elecciones municipales de mayo",
@@ -116,18 +116,18 @@
   ],
   "PSOE": [
    {
+    "titulo": "¡Sí a la vida! Sánchez se marcha poniendo obstáculos a las familias que quieren tener hijos",
+    "enlace": "https://www.larazon.es/madrid/vida-sanchez-marcha-poniendo-obstaculos-familias-que-quieren-tener-hijos_202612176b232fe2e379b114e4def269.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-17T01:42:10+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/16/5F52E15B-9BC1-44E0-8467-BC01BAD18FE9/manifestacion-favor-vida_96.jpg?crop=4500,2531,x0,y236&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
     "titulo": "El Consejo Europeo despide a Pedro Sánchez con un vídeo y una fotografía dedicada",
     "enlace": "https://www.lavanguardia.com/politica/20261217/11710424/consejo-europeo-despide-pedro-sanchez-video-fotografia-dedicada.html",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-17T00:03:09+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b22f503158a9.r_d.2506-1626-895.jpeg"
-   },
-   {
-    "titulo": "Morant afianza su control sobre el PSOE valenciano entre críticas y a la espera del pulso por las listas autonómicas: \"Todo es de ella\"",
-    "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b22c2bce4d4d88d5d8b45ac.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-17T00:00:19+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974461842455.jpg"
    },
    {
     "titulo": "Vox explica a su manera la decisión de la Fiscalía Europea de investigar a Buxadé: culpa de todo al Gobierno de Pedro Sánchez",
@@ -171,12 +171,6 @@
     "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/pleno2-RrOI1EWGIbtN7RDDkSFPikI-1200x840@diario_abc.jpg"
    },
    {
-    "titulo": "El PP y el Gobierno se reúnen este jueves para iniciar el traspaso de poderes con Vox presente",
-    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXNYa1JFa2RCMFdheGhfc095WEpwZWFKNmFLWlFzd2poWDFhY2F3dGZNX2lzNzQ4UEdleXNMSU8xMGR5RGoyZ3VBdVpmMTJkaFFwZlAtckxrTGdESFp2aWNMTll2Z2FEUk5MRGU5b2EyaW1meHNqeVZWU01MWWNZRlNCb3JOZlFmb05OSS1R?oc=5",
-    "fuente": "Radio Televisión Canaria",
-    "fecha": "2026-12-16T21:24:09+00:00"
-   },
-   {
     "titulo": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
     "enlace": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
     "fuente": "20minutos",
@@ -195,6 +189,12 @@
     "fuente": "El HuffPost",
     "fecha": "2026-12-16T17:30:31+00:00",
     "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216163819_120.jpg"
+   },
+   {
+    "titulo": "Quien es Montse Lluís, la negociadora de Abascal que dejó huella en el ABC",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFUxRThaRzdNRmpOUmw2T05ZSWpUQTd0U2ZvNlVUNmd5Q2NBdFVsMFNRWHFpTnJXdVdMemNBSXRYeW5ydWNWZTZ6Vlg3S1prbERoVmgwYjhxMEZkaWQzZ29ZX3RKaEROVWRpV3JKU2ZJeXJUQkxhMjR1bVphMm4wQmNSVFMyS1ZzUHVCOTRUMmY4NkFhWFktQ2JJSXpDWGRuZnpnejlHRkc5Z3ViaWdScm9LNE9udlM4Zl9iR25EVGdxc2vSAcgBQVVfeXFMTlN0V2hiVEpNcEVQT0Z0dlp2Nkd3czZNaDZFaGhDeVlpcE1GRjJpbzMyTjBMZXJHMTJtUWlsaXZkVHFhT25xV2NGR0x3RVAtX2ktRWQ2QjNCYVZuWWstX2o5YXpIcE00WFFONHVnZEFCNnhxbzBwazZoUk54QkcyUnpsTzRralRqcmpZUnlPVUF3Ui1fRHljZDBKSTBvVHdGOERuUDl4RkpxelZJempyZUlBQVI1U0lqV2YyV2VjcG1tTEFUaGJiMjE?oc=5",
+    "fuente": "El Independiente",
+    "fecha": "2026-12-16T16:05:27+00:00"
    }
   ],
   "Sumar": [
@@ -222,13 +222,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWFJCRjBCaFpxOUhaV1J4MDBUMEV2NlVTSlhPMk80cTNvU2twQmF0eThkeW1od00wYVllUzBGNmM2SUF5VTd4TnNWNnN0OHY2QkxhZVZGUlMxbXI2cXpwTUFDdWxSWjNFb0xuM0Mta2ZabFJxUkVrY2hSTXM3Q1lnSTQ0TDJCWWdvUnNSM0hacEYyMF8yZnlweFdYOTFUWER0Nk1uVTFTWEF2OUtWOHAyYmpsZlU3VU9oOFNEVll6eTBYOEE?oc=5",
     "fuente": "Noroeste Madrid",
     "fecha": "2026-12-16T08:58:22+00:00"
-   },
-   {
-    "titulo": "Armadá, el médico que puso las lentes de 5.000 euros a Yolanda Díaz, fue sancionado por plagio y presume de operar a los 'vip'",
-    "enlace": "https://www.elespanol.com/espana/20261216/armada-medico-puso-lentes-euros-yolanda-diaz-sancionado-plagio-presume-operar-vip/1003744496221_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-16T05:00:00+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11425738.jpg?p=c:2304:1299:nowe:125:100/w:1706/h:960&h=RcOKr5D8"
    }
   ],
   "Podemos": [
@@ -244,12 +237,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNGltWkh0M0l5ZF9ldU5iUkFZTGZ3Qy12dEsxTUpLRG5CSml2dmpSeWZHZU1EblFaU05aRzZ0SHlPajJjQWwyTmpSY3JNWDM3Wks4TTF2UHJPa2RybVRmWU5zeThzRURGUF9iWURfeUEyM3p0WGRDSWpqcDhUeDdnaGNSQmwxSHZZWmNKSDU0Vm1aSEIxRFJ5YThyczgzeDV5TWZnQmpxYVpPYURTZzZ1NG9HLWFBdUFQVU9EcE9PbG5iZlhoMDZkMWh1ODU0ZHVybnlMNFV6aTFVSGxibEREOVdhWFlMTzJxZnRrVHFGdXpBMTBj?oc=5",
     "fuente": "Valencia Plaza",
     "fecha": "2026-12-16T15:22:43+00:00"
-   },
-   {
-    "titulo": "Partido - Podemos",
-    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX01SQ1YtZEpYOTJQNUJ5S2pwaTRDRE5vRlU4dDN4Qmc4Z0RkM0FtTjFsbE9zVXR2c0VpTFIyM2tZRDg3ZF9SbERkYUFmcUV3UHFRNWdNTnhPZDMzTlVmSjJSTkU4cVFfQVBiNG1rcm9VTXFlUDNFZ0JCeU45OUJVc2ZkV2hkdHhKYWhn?oc=5",
-    "fuente": "Expansión",
-    "fecha": "2026-12-16T10:20:43+00:00"
    },
    {
     "titulo": "Irene Montero ultima su salida del Parlamento Europeo y asiste al Pleno para despedirse de la política institucional",
@@ -270,6 +257,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcG9RTXpmX3YzTnRna2F1QjF1YXd2MTdDUDVybHpYUHlsZ09mR1RQUnQ1ZWctQ3FNbml2bndZOU9KVklrY1VOd3dRRjJKSWY1RGtFekJ1bTh5NDVNc1JxU0pPbnNnVlAtUkFOTmIzdmQyQnFnUHB2YUptS3ktU3Z6SEgtRlZpcHNHTS1GdW9VQko1U0ZHZ284TVlzbVZzTExobzRmY0dNNDYxM2pRdkl6Y1JwRU5kS3pBSnN3bmFyNUxkWFBjaVRXcVRfbUpDdlRQOVVSSjZxOXgyTXo0YUNMMWNVb9IB6AFBVV95cUxPay00S05qYThJSHk3MS1VOXQyUmc5TGVZaXU4R1hZZi1pU3M2aVExODdsMDJVRllWdXdHWnFnR0d1aHBhRTd1TnhJUmh4ZUFwb28wXzI4RG1pRzRnamVNVTNEUUtRVnBkX0ZYNlpuRC1FUHlwTFRKWDJoV3ptVG9KX25QTjRPNVdhMm93UU5wVUM4SjFzN2hZMVE1aEw0SDA1Q01zV1o2b3dpT3p1amF4RUhLUDBCZldMQzN5ZUdVdG5wOFcwMWlmWjFRdGlqT3hZNnVOUm5VOC1LV0dPMmJfb2ZPTzNjbnRT?oc=5",
     "fuente": "El Debate",
     "fecha": "2026-12-16T03:00:00+00:00"
+   },
+   {
+    "titulo": "Irene Montero pone fin a su etapa como eurodiputada tras el revés electoral del 29-N",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZndzN1kxM3Z5NFRhdHR0cENWX2VuMW9tRlJZYnJiQTlqcUdaUE56YU8zSTZHd2dRdlczU1FhLTBWWDU5cVpKeWZoR3E4U3Q2MnBIaTF4V0U4akRNbjUzejFBdTE0UGFIbDJVZU1rX3pBa0tKV2R0WDVRSU55VlFzX3JxS0c5YXh3NGN5Wkg4TVg4aWp1ZTd2RjNtaW9sckVOSGR0LVBtcFN1T3dDN0IzSllkekw?oc=5",
+    "fuente": "Fuentes Informadas",
+    "fecha": "2026-12-15T23:23:14+00:00"
    }
   ],
   "SALF": [
@@ -361,19 +354,6 @@
     "fecha": "2026-12-16T09:57:54+00:00"
    },
    {
-    "titulo": "Insausti: «Todo el mundo en Donostia sabe que en las elecciones de mayo la pugna va a ser entre PNV y EH Bildu»",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDJOVVhZRGtRQ2drNm1LZzJobTdlc19BX3RfOFRhSEM3UElxMFpuN0RjUFBFZzFkVkNFOHVwc1QzS3BNdF8yTzBpSU1Gc3BTNWFCQ1JjRTNFVFR6QV9remRjdUp3a2xNUi1YUHFwdVJGMGhsN191N1VYU2dERFZTb2FvVnUxWlhpdFRaVDNEZFZzMHR2RXlFU3dkN1F5VjFEdDBhNy1oZHMxaFlTYWZCTFNEUlhDUdIBuwFBVV95cUxOT1N0OXFjTEdiVW1ORXgxQllEbTgyOUhYMlVLLV8xa1pHa1BDMXl0RkhQd2lqd0hoRk5VM0g3Vk5GalNNUHpGWHl1ZmluT2NLN2xQOEpmWFpWcW5LNDJFMGx0ZWdDUS0xSzF2OEN1Zi1IMXN5MzBuWmIxRGk2WkNFRjFxY0syUHdlcWxRTHNxNkgtVDhQeUM2SEJlSWpKaG1Fb3B0ZmtfcHFKaUFYa2Q5cjQ0QWxOaVNBem9n?oc=5",
-    "fuente": "El Diario Vasco",
-    "fecha": "2026-12-16T09:12:29+00:00"
-   },
-   {
-    "titulo": "Chivite cree que ha llegado la hora de despejar la 'X' de los GAL y desclasificar documentos como piden Bildu y el PNV",
-    "enlace": "https://www.elespanol.com/espana/politica/20261215/chivite-cree-llegado-hora-despejar-gal-desclasificar-documentos-piden-bildu-pnv/1003744496143_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-15T19:43:14+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11425708.jpg?p=g:fp:0.52:0.33/w:1706/h:960&h=btPF29Mg"
-   },
-   {
     "titulo": "Chivite apoya desclasificar los documentos de los GAL para despejar la 'X' de Felipe González como pide Bildu",
     "enlace": "https://www.elmundo.es/espana/2026/12/15/6b211464fc6c83427b8b4578.html",
     "fuente": "El Mundo",
@@ -386,7 +366,7 @@
     "titulo": "Grupo PNV-CC acuerda seguir unido toda la legislatura",
     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOXzNpaTFPZDJJWE1haGZNVVpDdFpneHRWTnpvRk5KejR5VjlraGF3N3M1S1JGN29iTHE5THVnUXBUdkVGdnpydDU1azBQNWgtcXA3NWlRbHhveDhPMVo3OW4wVUtNc1RaUWx0TFo0MDZyb0MtaTFycGhncmNEUUxmQzVpYV9RS2dGaDVXMUEtREpaamw1bEhsQjRxbHEwa2tjbm5RdGdLb2kxQ2JPR25MaC1SNFhaN3UxZVcyWkh4cDBKSkdTcjdpVUFhXy0zMDhzTmVSMU81SUl5LW9C?oc=5",
     "fuente": "Noticias de Almería",
-    "fecha": "2026-12-16T18:32:44+00:00"
+    "fecha": "2026-12-16T18:33:20+00:00"
    },
    {
     "titulo": "PNV y CC negocian un grupo parlamentario estable",
@@ -425,7 +405,7 @@
     "titulo": "El BNG aprueba una candidatura de \"continuidade\" en Lugo para las elecciones municipales",
     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdDBub1kzWWx6TW83OGw5ZndfWGsyUUh6UFhiTnhWeGFySnhTVDAtUlV4a2lpRXA4ZUVKMVZWNUlVbFpaV1ZXS2dRcXBXVXZKdzZ1V1E3MjROSV9OMnIxZlQyRHRSX0F3OFhmTVVBUEsyQVZleXRPS0xBMkxzd0UtVGRFdFd4eWlXZFRSMGJjNEhpcEY1TV9OMVZSSWZQc2dBZTB5WEFRT1RSQdIBrwFBVV95cUxOdDNZMTRHX0lSMnpJcS1zVnpPRkNIeFR3NmlhSUVGVHNweVpOX1RhcWo3QjdBNi1JNHJ6S3pIQ01TSUVtTVJLMlZvRzRSWThjRDFmcjNxUGlOa2lQZ3FTTUFzVVJSNENfZHBWOGZTdkt5MmFGWURia183T185X0RWSDFVRThYMm1feXlqbG1PRnAyMllfR2pVdkxubnIyNjlyQ283cmhjR2NoR2xfRFNz?oc=5",
     "fuente": "El Progreso de Lugo",
-    "fecha": "2026-12-16T20:15:36+00:00"
+    "fecha": "2026-12-16T23:32:26+00:00"
    },
    {
     "titulo": "Ana Ermida repite como alcaldable de Barreiros y este jueves la arropa Ana Pontón",
@@ -469,7 +449,7 @@
     "titulo": "Grupo PNV-CC acuerda seguir unido toda la legislatura",
     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOXzNpaTFPZDJJWE1haGZNVVpDdFpneHRWTnpvRk5KejR5VjlraGF3N3M1S1JGN29iTHE5THVnUXBUdkVGdnpydDU1azBQNWgtcXA3NWlRbHhveDhPMVo3OW4wVUtNc1RaUWx0TFo0MDZyb0MtaTFycGhncmNEUUxmQzVpYV9RS2dGaDVXMUEtREpaamw1bEhsQjRxbHEwa2tjbm5RdGdLb2kxQ2JPR25MaC1SNFhaN3UxZVcyWkh4cDBKSkdTcjdpVUFhXy0zMDhzTmVSMU81SUl5LW9C?oc=5",
     "fuente": "Noticias de Almería",
-    "fecha": "2026-12-16T18:32:44+00:00"
+    "fecha": "2026-12-16T18:33:20+00:00"
    },
    {
     "titulo": "Coalición Canaria ultima sus negociaciones con el PNV para formar grupo en el Congreso",
@@ -509,6 +489,30 @@
     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzlfdzk1Zy0tTWl3SnJUcm9UVmJ6Y3BGOFhGMEVldThQNlRnS0hBVVJKQzdiODZ4RVdBZk9WWnFWeHpuZWw5N1lsbkVsSDBacXFtYWJJNTZ5QjhtVFhQYXY4aldwWkEtSDFVb0tyM0pQRGJyYmNFSUdNQTA3Z3JfaXNXZlV3eWpNOHJXN1hzNGU5OWU5eDdQbWFhZ1k2LU9Pdkg0QUc2dVgtZEFvY2ZuOEpXQjJzR2FxaGQ0NmljUmk0R21TdGFOa3laN1ZJV09wM1h5Y3RUWWlWTE9yWC04?oc=5",
     "fuente": "Pamplona Actual",
     "fecha": "2026-12-16T16:25:19+00:00"
+   },
+   {
+    "titulo": "José Manuel Terés volverá a encabezar la lista de UPN en Andosilla en 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM28tbTVXdnZyNDJHNmtHdDRuc1VqeU95cXI5cTN2cm91Z1Y4T2s1UXR6bUZORDNPNWcxME9xV0VFT2ZJYmNZSElGQTNWampWeW01QlFCbVhjd0I1aHJzU1dNZzlNLVBoYlJQOV9vX3ptRzJTUERfTm5IT0NSYkpUT3JwLWlxajRiUG9UcFhYM3kwMTJoYnlsTGhZa3JvOWg5NnhXV9IBqgFBVV95cUxNR3FJd3hQRXpNZVM2YmNjNUlvN1NDSWhtdmM2ajBiWHlJTEJmRlR3TnpkV3UzQTJUOVlqSnZsX290dXh0SDdPTmpKSUVsUnkwZFlwQUJiYTFwcmw3NDlTc0pxdVVvLWtsQ3pRQkRLT01QVWZpTEo3d2ZEbGowT3VHVkFWaExMYklNOFBwQXUyMGZoSjFFc3VhT2dIQ3RyMG54b1lHaU43RHB3dw?oc=5",
+    "fuente": "Noticias de Navarra",
+    "fecha": "2026-12-15T20:26:18+00:00"
+   },
+   {
+    "titulo": "Sergio Murugarren, candidato a la alcaldía de Azagra por UPN",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMGYwZ2R0RE1WakltQmxmODlWbkVoS1NJTjI0ZW5US0htTExMZ0E3Z21PQV9rRnlWNGVDY2ZGY2pBYS1XbmtFMjU3a1FVaHhzeWF5Q2lhSHVTczZaQUlXNmVkcURWeWhPaU1ReWE2aGQ5WnRMSUVEZGlZMmotV1c2b25VQ0dWd0RYdnE1TElJeTNXNXY5ZTlYbjNCMlFFUXgyMDNsLVRzT01ZTTVIMU8xSExZX08yS2FQd19pT2V3LXkyeGQyRjVONWxuQm56d294bXc?oc=5",
+    "fuente": "Diario de Navarra",
+    "fecha": "2026-12-15T12:21:47+00:00"
+   },
+   {
+    "titulo": "Sergio Murugarren Salvador, candidato de UPN a la Alcaldía de Azagra en las próximas elecciones municipales",
+    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkZpUWRESVlEaWxXa0RqX3l4N3pxZVExeEQ2U0lBWXM1RHVITTB2SDAxT0RJeHZYeDhMU2l3YTZKN1FqTko1ZUttcExqVGM4cGNnWHZmTjdsTkhVaUw4RWRJMVkwbzVXbk96TVctLS1vQks0NktsU2hzWlJ5Mm92TEFObUwxNDdnVnY3WHA0RmYwdXAybG1CRzBlbDVyYmRLYkZCNWlrRmZLUmd2X3ltanJHbTNxLVdLc29pd0N3X2JEWTkyY1VCUVRvMmFlcElaUTExVVJvS0xSTVRnQnBlcmhRU2d1UQ?oc=5",
+    "fuente": "Europa Press",
+    "fecha": "2026-12-15T12:20:03+00:00"
+   },
+   {
+    "titulo": "Un agricultor de 37 años aspira a ser alcalde de Azagra por UPN: \"Me gustaría poder concluir los proyectos que tenemos en marcha\"",
+    "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWtSb2gxUi04Z2pMTjdVZDNGN2QxaV9MdDVMeEdjQVJXSkVJbXVYeVNrVkVmcWxKNTZDWHF0RnJfYzZYRC1KakpEY2gxZFF0dzRjUU9lQnlkM2ZMM3h1Z1FSSlpxSWROWU10dU44OVFnWTV5MHd3VjdSS0RXWEVUU2FEaFpmN21tbEYxNzVfOF80STZRcHltMkZnRVhwZXR3QUVpUTJZNG5wYTF3RTdhOEQzZ011Y3lQdUwxUUJwZ0lNZHV3LXpjUVJFdmNlUjFYRnZWLXROSkJvT0gwbE1LU1NfZWV5ZU4zWVJWc1g2Ym9NX0VvamdyWDk1OU5NcVpKM2JJ0gGIAkFVX3lxTE9UTjAzbTFldDdFeE1FUUJ6cjZDX01QaUVXU3FTRlZnV2RBaUFyNEE1UkpwZGNpRWtGc1MxT0xCc0pVYXdJVFYwOVVBTFBLNUNpSnhBeWtxQXF6bDZ0dlh4eFRCOVRnUEJlaDFBdXBKSGNrWjdTcGx3RUJDeTBhNVloekl1bG9fb0ttR0R2VVFKRll2d1o1VGt4T2JiSVBJc3FsU3BmeGc5SnRqbDM4U1c2ZmlORUVYUGNObm4wMnVLbWlDSlMxTDJydXFUNnJkdGpPd2RRa3otbjdFblZmTU5seUEzUmVya0taOFdlNS1BY3I2MUxjamRuenNnY3F6Sk9IUHN1VTQ2cw?oc=5",
+    "fuente": "Navarra.com",
+    "fecha": "2026-12-15T11:56:33+00:00"
    }
   ],
   "AC": [
@@ -674,7 +678,7 @@
     "titulo": "¿«Ramón Espinar, ex dirigente de Podemos, se equivoca de cuenta y publica en su perfil oficial de Twitter que ha votado al PP toda su vida»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1FPLXNIUm0zVTlXQ2NJSGh4dTNkcFpYWnRSMzBIbGtPS1dDVWlaSTNtVk5YdFlOUjE1eWlqQVdFZXVkVWM1U1VfWGlfVndBa3YzRmRtU0duUlB0eTNadDVDakU2TXFBaDMzQUZzc210M1U1QUd3NU5yOFMzdWJhMmw4U1g3VnMyU0NiaVU5SnVyc2xfZUZKdlF3REZNS3E2dUktWDBCWGNBTXM5VmNhRUthTHNaMU5HSm1FVTR6V2xRWXRuck9PSVFpTFNJMEVUYkRkcXFRQVUzOVpodTNDNzZQYkZMSGstN2lOSHZhX0tOOEpsS2xTU191SjE?oc=5",
     "fuente": "Maldita.es",
-    "fecha": "2026-11-30T08:00:00+00:00"
+    "fecha": "2026-11-30T10:08:49+00:00"
    }
   ],
   "SALF": [
@@ -683,12 +687,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3ZBN0htazdHQWtaMWZoc084OVdRRkM1MWNNUGprTDFKd18wNUJ0eXVuZmEzc3dsUWlub0FmSHRudm9FbEhCREpJSzlMXzRQenhtb2pLR3NCSXk2OWFuV21kS0hkQ2E3cUg0elVGaXB5OHdveEN0dV9wVmxYTTdtWERiamdqWHliWVVFWmRxTUhPdER4elRzQ3RkSmhxSHpBM2ROSGxrWWlKNVFuMnh3VU5YVHBHbkFVbVg5MmdDUVM2MTlRTFB5OXBmTURiZlhQa0JXaEZJVTlnWmtEdHJVMHFR?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-14T10:53:25+00:00"
-   },
-   {
-    "titulo": "¿«Alvise Pérez rifa su sueldo de eurodiputado»?",
-    "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmdGTm1FNzE0WGxud0YzTDM5UXRjcUhHeEs0dkdBZ1owbTNSc3ZCU29NQzlXTHFwa3I4Nms3NlBZYWVzMG9hQ0RUSE5xY2dwd2dkLUNBRE1CZ2VaZGg5Zm9Ya2tCbDVLU0dERkpnbER6RWU2a0l3THJEREZobWpzV21GYw?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-09T13:04:58+00:00"
    },
    {
     "titulo": "¿«Se Acabó la Fiesta (SALF), el partido de Alvise Pérez, firmó en 2026 un compromiso con la Federación Andaluza de Caza después de asegurar que nunca apoyaría iniciativas basadas en la crueldad animal»? · La Buloteca · Maldita.es",
@@ -709,12 +707,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWpJNUFEYXNFTlVNTjlPQkVZejBUYmktRGI1SDdndUQySmdTODhTZHl1TlJLSXl1M3o4OS00bXpYTkNYMFNHcjVMQlZaTnFOd1llT21wRmFyNWMtblJzVlNfTVBhbXFEeG9FUGlJUjltYkFwVUl2RWIyYkI3NzEtbE9vWlc0aGhuWWdaZXpXSEkxTmZfRWczWk01NFhkV2NiU2ctNm4zTERWQktuNmxvbjlQbFlXSWd0bWt3YUxvcDZqdw?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-08T15:11:30+00:00"
-   },
-   {
-    "titulo": "FACT-CHECK: Vox es el único partido nacional que creció en escaños, pero otros territoriales como ERC, Bildu y el BNG también subieron",
-    "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80S01VTURpcEFwUmZlQ0RZMUI5TFg4MnlwaEp4WTJDRWUzRzhJQ1VqTlhuTEZOX0JKUElDM3dlM2NobmxYM25ESU00NTBIeTh0NUt6dnJRelVaSWo1NHQ1UlJRbWVmU28?oc=5",
-    "fuente": "Newtral",
-    "fecha": "2026-12-04T08:00:00+00:00"
    }
   ],
   "Junts": [],
@@ -786,6 +778,12 @@
    "fecha": "2026-12-16T13:34:32+00:00"
   },
   {
+   "titulo": "Los datos de los casi 21.000 indultados en España: Aznar concedió de media casi el doble que Zapatero y González",
+   "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mWmw3UFdUWEhEMmVFTmRBY0pRSTB3a1k1OTRDamdpNmVZVTlSeEFncTZPRU9vTnpXU3RaMlJoMTl3Rm12YzNSUXJFd1FoMTZBcTlqU3JIeG9VcTBDanF0MTM3ak5JZDFFMGxoS0loUFAyQQ?oc=5",
+   "fuente": "Newtral",
+   "fecha": "2026-12-16T12:35:11+00:00"
+  },
+  {
    "titulo": "Lidia Bedman, blanco de conspiraciones y ataques en redes sobre el origen de su relación con Santiago Abascal",
    "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GZUtIekU3SGxDclEyR2R0V1ZWeGVKcGU1TEhndl9aM3BQal9QRHVJeWJhMEhwZXBYZ2EtVUdqamMzeDJQcThqV3FyYkx1S1NSUERnbHFBc09COFpIZ3hBaUpFTmo?oc=5",
    "fuente": "Newtral",
@@ -808,12 +806,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDBleUxfMC1LS2V0RHVnNUFLUWpaUDN0VXQ1VGtMUGgtVVppcFN4WnNuNngwOVJQVnI1STVjdDZ2SG9lLWpldXRMY3lZMTNUSnc1N3RVM3F6NmJpRjlELThmUHZiUWh0dEw1bEtNamNPdjRQN2d0UTlCNXFRRlk4YTREaW5JZF9XS21BMmQwMDdaelhGV01lczBXamdLdy1sak1NcXJRd0NmQThkSUxZLUhlZXNRTzd4blE?oc=5",
    "fuente": "Maldita.es",
    "fecha": "2026-12-16T10:39:48+00:00"
-  },
-  {
-   "titulo": "¿«El 70% de los socialistas rechaza a Pedro Sánchez»?",
-   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUk9ScE9JWHlIUEZhVVJVQXZWUzNRRHZGRmtTSGlQbFpIWGxjNnVGOVRTZWRLajF4MUg1Ym9ROTJabUtzN244dXRSZXR1RlRRME43bmdYcGlUYjg2T1c5S19DRTRMTFVWc3BkN09CRG5iY3VIOXRzc1NmblhqOENOamJfQS1mR1BjZ3c?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-16T10:39:46+00:00"
   }
  ],
  "polemicas": [
@@ -966,10 +958,6 @@
   },
   {
    "nombre": "ABC",
-   "grupo": "derecha"
-  },
-  {
-   "nombre": "El Español",
    "grupo": "derecha"
   },
   {
