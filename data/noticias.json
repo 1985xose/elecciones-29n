@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-18T02:01:33+00:00",
+ "actualizado": "2026-12-18T03:01:44+00:00",
  "generales": [
+  {
+   "titulo": "La flacidez del dedo índice",
+   "enlace": "https://www.larazon.es/espana/flacidez-dedo-indice_202612186b24580aca3ee244ee06cf33.html",
+   "fuente": "La Razón",
+   "fecha": "2026-12-18T03:03:41+01:00",
+   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/09/522B7B7F-938C-42AB-8348-04E89FABFBC5/96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
   {
    "titulo": "\"Haré campaña con las manos esposadas\": la investigación que no frenó el fenómeno Le Pen y que ahora alcanza a Vox",
    "enlace": "https://www.elmundo.es/espana/2026/12/18/6b243cc0e4d4d851728b45ac.html",
@@ -14,13 +21,6 @@
    "fuente": "laSexta",
    "fecha": "2026-12-17T23:47:16+01:00",
    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/17/B09A9888-B2AF-4261-BAB1-6077A45A420A/ayuso-deja-plantada-asamblea-madrid-debate-presupuestos-firmar-libro-bar_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "Jorge Buxadé apunta a una operación política detrás de la investigación a Vox: “Pretenden influir en la negociación del nuevo Gobierno”",
-   "enlace": "https://www.larazon.es/espana/jorge-buxade-apunta-operacion-politica-detras-investigacion-vox-pretenden-influir-negociacion-nuevo-gobierno_202612176b245465187d0d4959ba646b.html",
-   "fuente": "La Razón",
-   "fecha": "2026-12-17T22:30:13+01:00",
-   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/09/24/C83CFA4E-E999-4BBD-9E3D-1749C7FF6437/96.jpg?crop=5461,3072,x0,y284&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "La regeneración democrática que prometía Feijóo se estrella contra el muro de Rajoy",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Si ayer Rajoy, ahora Vox: la 'queimada' de Feijóo",
-    "enlace": "https://www.elmundo.es/espana/2026/12/18/6b2404de21efa0b3418b459e.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-18T01:50:00+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975244436053.jpg"
+    "titulo": "El PP marca una primera línea roja a Vox tras el escándalo de los fondos europeos",
+    "enlace": "https://www.larazon.es/espana/marca-primera-linea-roja-vox-escandalo-fondos-europeos_202612186b24997f187d0d4959ba849c.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-18T03:25:03+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/06/06/FC47EB19-3AB7-4271-A9F7-C4AE1946EBEA/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Buxadé cree que la actuación de la Fiscalía intenta afectar las negociaciones con el PP",
@@ -116,6 +116,12 @@
   ],
   "PSOE": [
    {
+    "titulo": "Frente Amplio plantea al PSOE una alianza de izquierdas para la votación de la nueva Mesa del Congreso | europapress.es",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVDJzSGlZekxxVEdIOFZzMWZtNk55czJVSzJCSFhsdlVJaWJEQklLM1J5Q1BSWkVienREdENTZHlrUkdHN0dhV1F5dTN4T0hDeFBnQ2RKLUJlTmhtZjRLSG5zV25pbmNmNFFqd3B3cTFKcjIyN2h0cEgtX0hkM1NlTFhmUmRmeTdpb0pNeVVEYmRUTlUtSkc5MTFUZ2JxVE1kcEJSd085T0hJMy1tbEljT0FzOE54N0xNcksxMW1JUkx2VmtwMjUxVUZwYnZEYk1WX3pCSkhHZjV5T2trd2V0MWgwR0lfclJvbzI4T2RVYkVjZXJPSjlqUVJHQThLVTJQd2ZaYjZTbXg?oc=5",
+    "fuente": "Tenemos Noticias",
+    "fecha": "2026-12-18T01:56:05+00:00"
+   },
+   {
     "titulo": "Marlaska deja el Ministerio del Interior con toda su cúpula investigada por Ceuta y las cloacas del PSOE",
     "enlace": "https://www.abc.es/espana/marlaska-deja-ministerio-interior-cupula-investigada-ceuta-20261218012039-nt.html",
     "fuente": "ABC",
@@ -142,25 +148,19 @@
     "fecha": "2026-12-17T17:37:29+00:00"
    },
    {
-    "titulo": "El PSOE de Jaén defiende que el congreso del que debe salir el nuevo liderazgo del partido \"tiene que celebrarse después de las elecciones municipales\"",
-    "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQLWRvZ0FPbkYzWElxalR1d1BVOXNYRmVNZXoxazl0dmYycmEzVnMzY0swOU9COXY1cF9lajB6M2lLYmF3RXZlX29IZnhqMlJwcEVFemZBMWh2Mml1NFp0N0tpbTNkMnU0eWlCUGEydzl4OC1QdVRzTndNS01YcmdGdkpNSHRxeHcwdUpINlQ3N0NRVnFabnltdkk5ZVBac1N1TU1icnU1Ql9lQTM1Uy1Ya1JaajZmWGQ2MV9tem14UFZqRDB6Vjg0b2loRTRWdTYxMFprYU4zZUh3NC1kajEwdG4zN0ZxcWtUcWdwTHg2NTBEU2h4YjVzMVRmRndQWjM2c0Qzc19iQmRzOTJNNl9FTWdzT2R0NE9YSEpad3F5ek8wWjdaaW9WMzFFX0jSAcACQVVfeXFMTm5TSzItLWdMalVkbFB5VEZvZmQ5cV9mNGk5Z1dYU0pHWXNFSkp6YzFraVVhaGFCX0U2TkVRYnNiUGl5Q2dRU3Y4M0RJRUhaYWJkV1poQXhHS3pNVVVSZmFyVlRwc2NRcVNLNlhEUUtWdzFVMm1rbzhSOHFzemFaOVpqcy04OUJsV0FPMkVsbkZ4VmcwZU90aHg4ai1zRWlfbHR0a0dUV2dzaHRxNWIxNkNHcXBqR21BMHRERjhMWkl6bUJpVXp5aldfRnhwSG5TMDZocUdDcU43NklhLWU0T1dPSFV6cDNWQWhZUUhFcGk0ZXRBSWt2UVJyVTczSzRuTUFnenJEc05xd2w2eXVoV0x2V3g5aEh6REFRLVdWU0dLLXpMWVBueTU1Wlk5Y3BkWm00NG85NDVqMFBhVDNDWlg?oc=5",
-    "fuente": "Cadena SER",
-    "fecha": "2026-12-17T16:52:49+00:00"
-   },
-   {
-    "titulo": "Los representantes del PSOE en Melilla recogen sus credenciales tras el rechazo a repetir las elecciones",
-    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFRma0V6by1hanBFWHI3NUc5Y2thNUMxc2MzT3pndzhDRmtEalFHNWtrbTZFT1VsR3NZYzlQbjJMT29GR2VZdVlJcTFGRC1yOG9hQ3oxZGEtWnBQYnBESnBSVWxBVThsT0FLSEZFWml0QktFY2lfMldKQWt1MVI0OVc3RUxxMzZ0cGxiWHVMNTlHR0x6b2hBN3BUdEtPZ2czWDNncEt4OEQtN1RUcTY5dzdTMWxiRFUyWnkydWkyamRCekFPWXBYU2ltaVRCQQ?oc=5",
-    "fuente": "RTVE.es",
-    "fecha": "2026-12-17T16:12:22+00:00"
+    "titulo": "Frente Amplio plantea al PSOE una alianza de izquierdas para elegir la Mesa del Congreso",
+    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNnZHNHVW5Qb0ViRUxmazQ3R2lua2NwYWFlc1JwMmhBZFRXbk5KUE9YZGZCZVRiRDQ0WWNNVVZ5YnNVRWRTWUtRaTc1Z1pYbXhyRXVqNHNHZ2s5OXZuemFadWdJbEJrOWo0VUkyUldFSVlYc3dHcThaWE9veFBUNEwtYTVzSWlNY1NEdzZXcEFvMkhUUWhEOXQ5YzNHR29GenM1bEk1U0ZxdUJjcmtVR1pzdmRKd3pmNElRMVE0QlDSAcYBQVVfeXFMTmRkUGZadmpkYUNWRVdveUlJUTVidzA5QllNTVBGcDRrejVWeHozb2lfRXVEb25yeUY4emY4ZHNydlV5ZkdiekxsM1ZLbnV2cDg1MklkNWhZdVVSUkVWZFdlNUl6TE0tV1BkUkJsRTkzYVpnelNIcWlPU2pLZ1B4ZEhpSDJiSXVidVdVaTVoRmxiai1JdkFEZUV5TURJekluby1OeGNMR1RtUGRjVGotOHdPY1FCTzZ4MXU0cUd4U3VGN2I4VHh3?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-17T17:09:11+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "\"Haré campaña con las manos esposadas\": la investigación que no frenó el fenómeno Le Pen y que ahora alcanza a Vox",
-    "enlace": "https://www.elmundo.es/espana/2026/12/18/6b243cc0e4d4d851728b45ac.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-18T01:50:02+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975370080855.jpg"
+    "titulo": "El PP marca una primera línea roja a Vox tras el escándalo de los fondos europeos",
+    "enlace": "https://www.larazon.es/espana/marca-primera-linea-roja-vox-escandalo-fondos-europeos_202612186b24997f187d0d4959ba849c.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-18T03:25:03+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/06/06/FC47EB19-3AB7-4271-A9F7-C4AE1946EBEA/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Vox se plantea presentar a Ainhoa García como candidata al Ayuntamiento de Madrid",
@@ -249,7 +249,7 @@
     "fecha": "2026-12-17T16:03:01+00:00"
    },
    {
-    "titulo": "Seísmo en Podemos Asturies: Olaya Suárez dimite y denuncia haber sufrido «violencia, acoso y difamaciones»",
+    "titulo": "Olaya Suárez dimite de Podemos y deja su acta en Gijón",
     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFZnlGdmhmcDRkZnc5dU9hY0x5cW5NUVFsdEpBQnpIUzVzVF93cVNRUlZnbnRlQXVQZzlyS2pSZXQxUDg4Nl9Ock9MS002Q2ZBbTV1VzBtRXRvNGJDdXZMUm5iRmJMcVk?oc=5",
     "fuente": "miGijón",
     "fecha": "2026-12-17T11:23:14+00:00"
@@ -395,7 +395,7 @@
   "BNG": [
    {
     "titulo": "José Manuel López encabezará la lista del BNG de Dozón",
-    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenpqWHN5Q2NfbGdxLTJISWNIcU5tQnZZX0FYVEtqTHhjbUJGNDl5R29Zc2pKV0N2OWJrTC1zdTYyVVRwZkstQ2lkYzJPRHVGSjVaM2I2c2VSY1NmR3pjU2U5RVFVWjlCY1hPSmNSZWZQQ2huMkd2azg0T2Vsb3FZd1VFVXF1WW9MOUhtVzlkT3pQQXVzNWlFTnNWNWM2cmFteVVrRGkwaWFCVDDSAbABQVVfeXFMUFprMGNWVHZMekhkTWFzbWZhZFpRQXM0am5EeHRIOHJ2XzR4WjFNTTdmVHJsQ3E3cmhsdXV6RFBDeG1ScGV3XzlNVjJJd0NjMHVyZXBTaUNPYXpicGhsZEFPWkgyYmxpcFNfOFlnUHpmWG5EQlF5M3hfVnBfcDZHMG53X2VZR09IWUlKUHdyU2VhT19BZzlMRjdfTkJNeHlWdFRuYjlmdU50a3RqNXFTOVk?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenpqWHN5Q2NfbGdxLTJISWNIcU5tQnZZX0FYVEtqTHhjbUJGNDl5R29Zc2pKV0N2OWJrTC1zdTYyVVRwZkstQ2lkYzJPRHVGSjVaM2I2c2VSY1NmR3pjU2U5RVFVWjlCY1hPSmNSZWZQQ2huMkd2azg0T2Vsb3FZd1VFVXF1WW9MOUhtVzlkT3pQQXVzNWlFTnNWNWM2cmFteVVrRGkwaWFCVDA?oc=5",
     "fuente": "Faro de Vigo",
     "fecha": "2026-12-17T19:00:11+00:00"
    },
@@ -834,6 +834,14 @@
  ],
  "polemicas": [
   {
+   "titulo": "El PP marca una primera línea roja a Vox tras el escándalo de los fondos europeos",
+   "enlace": "https://www.larazon.es/espana/marca-primera-linea-roja-vox-escandalo-fondos-europeos_202612186b24997f187d0d4959ba849c.html",
+   "fuente": "La Razón",
+   "fecha": "2026-12-18T02:25:03+00:00",
+   "partido": "Vox",
+   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/06/06/FC47EB19-3AB7-4271-A9F7-C4AE1946EBEA/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
    "titulo": "\"Haré campaña con las manos esposadas\": la investigación que no frenó el fenómeno Le Pen y que ahora alcanza a Vox",
    "enlace": "https://www.elmundo.es/espana/2026/12/18/6b243cc0e4d4d851728b45ac.html",
    "fuente": "El Mundo",
@@ -853,13 +861,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WMXNKcm43dVFHbWxnakQxNEhhTVZPTWJGX3MtN1hWQ2h2V2VoRWQ3ZlI4UnFUMTNkaXNMcW94VUZ1Wkxpd014YXA1a2JsRFBmZm9JN3NiNDBRQQ?oc=5",
    "fuente": "Cadena SER",
    "fecha": "2026-12-17T23:43:41+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "El PP intenta encapsular la investigación de la Fiscalía Europea en torno a Buxadé salvando a su futuro socio, Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOajRWSFMxZkRYVFRYdWJha1lQMmoyZVNLLThVS2dZbVAxSjU0NHZOT0tuVVJ2TnFzLUUwOWpIeWJKV3BZWUFQcjhILXMwbWVmbUdjeUFxUHUtaG50NnBVUXNnMnpKQ2Jybnp1bWZrNDhRaGtqamxoNzZxY3RSS0Uwc282amkwbVV0V2RGZU5ZTGQ5T1hqZjJSNUZrbUNuVTJSVlpvYzhDdDZ0RDkwd0VmR2RfdUZXUDR3UTE3UXZOSHBnWVd3bzZWeDA5OW52WkRlU1lwRHVxMVh5Nnk5NWxIaDZaLVF4eHlWQlNvRlF6UTVOcFF0MHBJ?oc=5",
-   "fuente": "El Independiente",
-   "fecha": "2026-12-17T23:06:15+00:00",
    "partido": "Vox"
   },
   {
