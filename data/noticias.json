@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-18T07:01:47+00:00",
+ "actualizado": "2026-12-18T08:01:40+00:00",
  "generales": [
+  {
+   "titulo": "Aznar, contundente con lo que espera de Feijóo al frente del Gobierno: «España necesita un líder fuerte y seguro. La tarea de reconstrucción es de dimensión histórica»",
+   "enlace": "https://www.abc.es/espana/aznar-contundente-espera-feijoo-frente-gobierno-espana-fuerte-reconstruccion-20261216163322-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-18T08:42:02+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/16/newspaint-1797429387626-1200x840-kJSF-U408847326870FD-1200x840@diario_abc.jpg"
+  },
+  {
+   "titulo": "Jorge Buxadé, eurodiputado, sobre la entrada de la Fiscalía Europea en la sede de Vox: \"Yo no me he llevado nada a mi bolsillo\"",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-18/fiscalia-europea-investiga-vox-buxade-1tna-1tps_4487221/",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-18T08:18:00+01:00",
+   "imagen": "https://www.ecestaticos.com/imagestatic/clipping/fdf/ff5/fdfff560dc25f1b3e7135f02635888dd/europarlamentarios-del-pp-deberan-decidir-si-levantan-la-inmunidad-a-buxade-y-pondran-a-prueba-la-alianza-con-vox.jpg?mtime=1797524232"
+  },
+  {
+   "titulo": "Puigdemont llega al Parlament para participar por primera vez en un pleno desde 2017",
+   "enlace": "https://www.europapress.es/catalunya/noticia-puigdemont-llega-parlament-participar-primera-vez-pleno-2017-20261218081754.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T07:17:54+00:00",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218081754_120.jpg"
+  },
   {
    "titulo": "Mario Conde alerta del poder que se ejerce fuera de las urnas: \"La clase política está absolutamente controlada dentro del sistema\"",
    "enlace": "https://www.larazon.es/actualidad/mario-conde-alerta-poder-que-ejerce-fuera-urnas-clase-politica-esta-absolutamente-controlada-dentro-sistema-b50m_202612186b24cc89ca3ee244ee06fe9c.html",
@@ -16,20 +37,6 @@
    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427303.jpg?p=c:1822:1025:nowe:68:33/w:1706/h:960&h=Z-8lIWY3"
   },
   {
-   "titulo": "La negociación de PP y Vox en Madrid congela el presupuesto en Sevilla a la espera de la pugna electoral",
-   "enlace": "https://www.elconfidencial.com/espana/andalucia/2026-12-18/la-negociacion-de-pp-y-vox-en-madrid-congela-el-presupuesto-en-sevilla-a-la-espera-de-la-pugna-electoral_4486886/",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-18T05:00:00+01:00",
-   "imagen": "https://www.ecestaticos.com/imagestatic/clipping/974/b7e/974b7eaba9560ed817aa85349336e655/el-pp-apuesta-por-conservar-la-presidencia-del-senado-controlar-el-congreso-y-ceder-a-vox-puestos-clave.jpg?mtime=1797451540"
-  },
-  {
-   "titulo": "La encuesta de un dirigente socialista da a Borja Sanjuán como favorito para suceder a Sánchez",
-   "enlace": "https://www.eldebate.com/espana/comunidad-valenciana/20261218/encuesta-dirigente-socialista-da-borja-sanjuan-como-favorito-suceder-sanchez_492776.html",
-   "fuente": "El Debate",
-   "fecha": "2026-12-18T04:00:00+01:00",
-   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b23d1d50a419.r_d.2998-2000-0.jpeg"
-  },
-  {
    "titulo": "Ayuso deja plantada a la Asamblea de Madrid en el debate de los presupuestos para firmar su libro en un bar",
    "enlace": "https://www.lasexta.com/noticias/nacional/ayuso-deja-plantada-asamblea-madrid-debate-presupuestos-firmar-libro-bar_202612176b246674ca3ee244ee06dbd1.html",
    "fuente": "laSexta",
@@ -42,13 +49,6 @@
    "fuente": "elDiario.es",
    "fecha": "2026-12-17T21:11:54+00:00",
    "imagen": "https://static.eldiario.es/clip/092e0a08-baa6-40ba-96f1-e56a8411a827_16-9-discover-aspect-ratio_default_0_x232y297.jpg"
-  },
-  {
-   "titulo": "Buxadé insinúa que la investigación en su contra por presunto fraude busca interferir en las negociaciones PP-Vox",
-   "enlace": "https://www.europapress.es/nacional/noticia-buxade-insinua-investigacion-contra-presunto-fraude-busca-interferir-negociaciones-pp-vox-20261217221040.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T21:10:40+00:00",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217221040_120.jpg"
   },
   {
    "titulo": "PP y Vox negocian el poder sobre el terreno pantanoso de sus propios escándalos",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Última hora política, en directo | Buxadé afirma que la investigación contra él pretende interferir en las negociaciones con el PP para formar gobierno",
-    "enlace": "https://www.elespanol.com/espana/politica/20261218/ultima-hora-politica-directo-buxade-afirma-investigacion-pretende-interferir-negociaciones-pp-formar-gobierno/1003744499352_10.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-18T07:36:01+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427588.jpg?p=c:1687:948:nowe:234:189/w:1706/h:960&h=8XfY9R8r"
+    "titulo": "Aznar, contundente con lo que espera de Feijóo al frente del Gobierno: «España necesita un líder fuerte y seguro. La tarea de reconstrucción es de dimensión histórica»",
+    "enlace": "https://www.abc.es/espana/aznar-contundente-espera-feijoo-frente-gobierno-espana-fuerte-reconstruccion-20261216163322-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-18T08:42:02+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/16/newspaint-1797429387626-1200x840-kJSF-U408847326870FD-1200x840@diario_abc.jpg"
    },
    {
     "titulo": "La “remigración” acapara el foco en las conversaciones entre el PP y Vox",
@@ -93,7 +93,7 @@
     "enlace": "https://elpais.com/espana/2026-12-18/el-pp-aisla-su-negociacion-con-vox-de-la-investigacion-del-caso-buxade.html",
     "fuente": "El País",
     "fecha": "2026-12-18T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/J7I32UGUGFOMHEOKVP2VMKFTQ4.jpg?auth=839fdff947b91426bd04e3b146a803d0e2894b1377f014111cbad94f5c96a97a"
+    "imagen": "https://imagenes.elpais.com/resizer/v2/TMJYZEVH5RBZ3JKEM75VGUZLP4.jpg?auth=c53336c1c69c74bb1cd1fa7c04f45f199ab7daffba9917a262362fb8dcafb243"
    },
    {
     "titulo": "La quiniela de Feijóo para Sanidad: cantera autonómica, Galicia como referencia y dos candidatos que ganan enteros",
@@ -102,19 +102,26 @@
     "fecha": "2026-12-18T04:00:00+00:00"
    },
    {
+    "titulo": "La vara de medir democrática de Feijóo: elecciones para el PSOE y prudencia cuando la investigación alcanza a Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeUtMRzJsZlhrdFFSU0JNQ0c0RHhpa0wybFhYb0R2bEpIcWh4bVFKaHF1OEtwZG9faDlqN19yaVo1UkduNXJ2ZzlRcHFEUV9DQmxXYnEzODEzRjdTWlZpNXhmSXdKYTNhUi1WQzZ2THhxOHhtRjNxbXNId1JHTGNRZnlFSXcyT2l1VFdWUHhTM1lQTTJkVV9VWmRVM3VKdm9fekZyeEw5UF9zVk5EQmZqQmliVDZlRXhOT2pRV1M3QmdQZk5CdTQtX1pVSU1KcHE3UV9HWTBrMHlWWWhTVVFBaGRPVnoya2pS?oc=5",
+    "fuente": "elobrero.es",
+    "fecha": "2026-12-17T23:10:51+00:00"
+   },
+   {
     "titulo": "Lo más destacado de 2026 - Sánchez cae ante Feijóo y Abascal: ¿cómo se explica?",
     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQlV6aVRTMHpkRm5DbkpSZ0R4Q2VjQzFVOFhwa1A1eDA3QXRHM3F0Z2FoSEhRMkd1VHM3bUhwSC1FVXFHN0xRMVdvS3ozN2JXSWJNRk1lbTk4TU43WnNRRnFVWDV4QXBGQWdNa05wdDhhdW9JQTVTSFNyaTI0OW5UZ0Z0aTlUdXhyVW5CNTdkOWhveVZmQ0ZGV1ExTkV4U0hoMnF4T3VXN2JON3RaY1ZZWXdyZVMzZXRfZVpZQkZtLXRiX2lHYV9lZHpJNGl5N1hiaE96Z2pEdFM?oc=5",
     "fuente": "France 24",
     "fecha": "2026-12-17T15:08:39+00:00"
-   },
-   {
-    "titulo": "El PP afirma que Feijóo impulsará desde la UE elecciones en Venezuela y critica a Delcy Rodríguez",
-    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTRfMHJsUlB6Z2pXSnNERzRQTmwyRWU1RmxocXoyY3dmTnBZMXJhaWloc0hrZElZZEJZc2pLVTVHUUtvZ1pBQkZzQl9fUndXNzVnZ1NOcXlURlE5RkdzZjJEbHZBQTc2VEQ4aUFxaUU2T2R2S29aZ19rRmEybTNIckFOWUlxdFFHSUtaM29lbk1kdV9wQ0VwcDAyRkF2cjJGRllRU1RnU2F0YzZPaks2SFkwRXE1UFdVa1ZYRm5YYUlpR2ZyYnBEbEZiQkvSAdIBQVVfeXFMUHJSTjJlN1g0UmVlTnY5V1BQZGhKOWxVYWpYNHJycnA0cHY5WnlTMC0wUXhoWEJBbzdCVGNjMEpxS01oNGc1X1p5S05KWEcwSXpZMlZZQ3N5cnpubDAzRW9QZEU2ZnFUWG5pMGUzbTZ2QUdkSnlWVHRIZjRaRzVJSmxhMW9XYzZqQkJDdV9ScGwxOXZ4Z2ZtaFIySEwwYnVxZTMySmhTX3p1MndJTG9zTWxPUThNb3E2WlV4aXRQLVk5aUswTDdJUm1yZXQxa1FQZGRn?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-17T12:16:29+00:00"
    }
   ],
   "PSOE": [
+   {
+    "titulo": "Armengol llama al orden en el PSOE",
+    "enlace": "https://www.larazon.es/espana/armengol-llama-orden-psoe_202612186b24e666187d0d4959baa07b.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-18T08:53:17+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/11/8C11C6FC-431E-49A9-8E96-6DBD98FD8BE8/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
    {
     "titulo": "El Gobierno de Pedro Sánchez guarda silencio sobre los nuevos rellenos de Gibraltar en aguas españolas",
     "enlace": "https://www.abc.es/espana/andalucia/gobierno-pedro-sanchez-guarda-silencio-sobre-nuevos-20261218070111-nts.html",
@@ -146,41 +153,35 @@
     "fuente": "20minutos",
     "fecha": "2026-12-17T18:32:14+01:00",
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2021/04/13/archivo-imagen-de-recurso-de-la-sede-de-telemadrid.jpeg"
-   },
-   {
-    "titulo": "El PSOE de Sevilla pide celebrar el congreso federal después de las municipales",
-    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1BOTUZmbWtGWkJydURfN0t2aVg2R28tOWJzaVZRcGl5eTBXVzFnWGFNX3VYRVVod3hORGpPTm91QV94Z1hBLUlZQ1JpY2VzdkcwTm5zUi1RRm9WZUlUR1dYbklvMzktRUY5R25VM1R4TWRvSjBxZnVXQi1DM0wyVHRyMU5rYkxYTHZxSkxTTzVmUlJEQ19MdmxHMW1DZE9IM1VicGxST0VwNVFxZ3Vvd2x1UmNMSjVQSmtWbtIBwgFBVV95cUxQZmpVWTkzb0FiWWdJSVV2QjdZNkp2VFpneV8yWXFxTTJCYWxpa0NwQjFFemE0Z3ZLeGVMZXVxdXJSZW0zdFJXeEQ4WmZaUzNaNmF0MWtpSktlUG0zVjgwTHZiUWpFYkxpTXpfS2RRemYxSFFtcjdaV1JwQmZxckhQZUpxTS03OUhKWlNCRlhCSzFzcmg1c3NrUm1MVWZSMFpObDR1bFB5Z2VQRDNkc2hRU2VKN1B3aWlraFF5cHlCenlYUQ?oc=5",
-    "fuente": "Andalucía Información",
-    "fecha": "2026-12-17T17:37:29+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "La UDEF requisó los correos de Vox para evitar que se eliminen pruebas",
-    "enlace": "https://www.larazon.es/espana/udef-requisa-correos-vox-evitar-que-eliminen-pruebas_202612186b24d239e379b114e4dfcf5d.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-18T07:27:04+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/17/F382AEEE-0774-4F49-AB65-AE5332D63D5F/96.jpg?crop=5591,3145,x0,y291&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Jorge Buxadé, eurodiputado, sobre la entrada de la Fiscalía Europea en la sede de Vox: \"Yo no me he llevado nada a mi bolsillo\"",
+    "enlace": "https://www.elconfidencial.com/espana/2026-12-18/fiscalia-europea-investiga-vox-buxade-1tna-1tps_4487221/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-18T08:18:00+01:00",
+    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/fdf/ff5/fdfff560dc25f1b3e7135f02635888dd/europarlamentarios-del-pp-deberan-decidir-si-levantan-la-inmunidad-a-buxade-y-pondran-a-prueba-la-alianza-con-vox.jpg?mtime=1797524232"
    },
    {
-    "titulo": "La “remigración” acapara el foco en las conversaciones entre el PP y Vox",
-    "enlace": "https://www.lavanguardia.com/politica/20261218/11711398/remigracion-acapara-foco-conversaciones-pp-vox.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-18T06:00:00+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/17/6b245138797a6.jpeg"
+    "titulo": "Última hora de la actualidad política, en directo hoy: negociaciones del PP y Vox para formar Gobierno e interrogatorio de la nº 2 de Interior por la invasión de Ceuta",
+    "enlace": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-negociaciones-del-pp-vox-formar-gobierno-interrogatorio-no-2-interior-invasion-ceuta-21426485",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-18T08:02:01+01:00",
+    "imagen": "https://okdiario.com/img/2026/09/11/propuesta-directo-espana-gif-interior-3.gif"
    },
    {
     "titulo": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
     "enlace": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
     "fuente": "El País",
     "fecha": "2026-12-18T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/NACPGXG42FEUZMUUQBUAETV3WU.JPG?auth=c8299f5cf59865c0e66276901ce8f1f193f58e178f6a55402025682358a04c40"
+    "imagen": "https://imagenes.elpais.com/resizer/v2/LLGZR4ZTJ5GZ5EUR66JT5LS2ZA.JPG?auth=56f1fec2ffabb22bbab15f30a8d24c27b1310c2ce183cafeb46d10fa88ec73c1"
    },
    {
-    "titulo": "Vox se plantea presentar a Ainhoa García como candidata al Ayuntamiento de Madrid",
-    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbDktNEZrclJWdE81MmZmRkJjWS1PUkZHOVRMSFE5YzJlUkNLeHk2WDZGUGUzTTBRNUhQVHB1Y2ZBeEdfa01RLTJlMmQwWUJRektLZHpOX1AwbzBmaUE3RlMtTjYyaHF6Q2JwdTM4amhHTjBTTThtWVJIRkxBY2dtTFEtT2NoeDR1WGQ5bEFaNC1FYWczTHowWjNGSkY3RHo1b1lrZ0M2UGV0QjloNThGRQ?oc=5",
-    "fuente": "Fuentes Informadas",
-    "fecha": "2026-12-17T23:54:15+00:00"
+    "titulo": "La vara de medir democrática de Feijóo: elecciones para el PSOE y prudencia cuando la investigación alcanza a Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeUtMRzJsZlhrdFFSU0JNQ0c0RHhpa0wybFhYb0R2bEpIcWh4bVFKaHF1OEtwZG9faDlqN19yaVo1UkduNXJ2ZzlRcHFEUV9DQmxXYnEzODEzRjdTWlZpNXhmSXdKYTNhUi1WQzZ2THhxOHhtRjNxbXNId1JHTGNRZnlFSXcyT2l1VFdWUHhTM1lQTTJkVV9VWmRVM3VKdm9fekZyeEw5UF9zVk5EQmZqQmliVDZlRXhOT2pRV1M3QmdQZk5CdTQtX1pVSU1KcHE3UV9HWTBrMHlWWWhTVVFBaGRPVnoya2pS?oc=5",
+    "fuente": "elobrero.es",
+    "fecha": "2026-12-17T23:10:51+00:00"
    },
    {
     "titulo": "Fiscales europeos registran oficinas del ultraderechista Vox en España en investigación por fraude",
@@ -196,6 +197,12 @@
    }
   ],
   "Sumar": [
+   {
+    "titulo": "Más Madrid Pozuelo pide a la alcaldesa que medie ante Ayuso en el conflicto de la educación pública",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOUd3RTVvNGdiRWRIcTJHTkpWTUF6WlpfS2dMZnpGR3A5RkFpclQxdlJEYkpIU1UxZHNoMHNDb0k5SXNjNThtNmtBZndINEFfQ3lSU3BNOTNqS01Ed2p5RUFUWkpPS0pYdzB6WkNrSmF6VDJIRjlIRkxTZmFUbUNESXZFS2V6aGp5ZU91bVduM3cyMjhnNGRhSDRCNmRLRG4tZWVFZXcxSGg3NWhiSy1QdkJTdjFxTVd1ZXlUZGZIUjEzTEZja2diLTNDTE5SaGdRVVVmLVBn?oc=5",
+    "fuente": "Noroeste Madrid",
+    "fecha": "2026-12-18T05:01:45+00:00"
+   },
    {
     "titulo": "PSOE y Más Madrid reclaman más bomberos tras el incendio de Sierra Oeste y el PP defiende las Cuentas",
     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTEF3cEZCNVZwRHItdGU5bTdPTnpEVllDR2NRdDZ0c1dfTTFsMzdBSVc2VEg3T1kxXzBPVGRDOXpOMGcyWFByTmwtNGpWcVJIcjlqRGZMS2N6ZUVObnZwb29uRVNQdjNPMWNNZzJQWGJ4REJOYWF0YzNuaWdkRHFUZWtZQkh1REFJMS1CaUNVZ2haVmVQSEVja3l6VU9xWVA0dDFES1FaZktudlFEZXJpYWNsMUdRQ3VHaFhfUFhTcjF2NkFqX0FXQ3JEVHZWdzE4cU1lQXFOODJ0bmlUN2tZT9IB5gFBVV95cUxQNDdqalpRSmdRUklWcWFSSjVLZUpabERXbHFBcHZpa0ViMGFueTQ3aWE0YUdsNWtOV2V4dFpkT1VFM1ZuQXZPQmhLUnRoUFMxN1BnUTlrb3JRZ2xEeHpNYTI0NjdkMXhTd1NRV01yU2NuYmN2bGs5a3lLVzI0ckROWWc5b3dGOFJ2TXlPS3BvN3EyTjlJMXg4U3Y0WFM1TnlaMmVSN2xWNFZzUmVuMjlSdVo4VWk3dmNTNHpsS2VxZWlHWkxJeUVlWEdiRjhMSldhMVRWQnVhWC03V19KQ3BmaWQyYy1idw?oc=5",
@@ -226,12 +233,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMmMyekhwRHpDWnI2c2YyWjZPMDhZUk42amdTTndqVWIxUkZaR0oycER6VFlDTEZyVTM2WVlQMjFneHpIYVVHLXZ2cmx2dXN1b1ZMeWduNWhoVWNMTXIzMWRqdHRhV0F4dE91ZDVWTDRlUzVjd3FKTTBzM2wzem5xUG5LYWxRam1aRDZuY0ZQcXNzblFsM2paQmZRRUM0WloySkJGR25aNUlYVU1wY01HLU1ybnlUUWFiYnU3TngxcUdxYjFVamRheVRKRzdwZzBSRlV30gHYAUFVX3lxTE5ULTVLd2E5YnRfYnEyN1hjMmVrQXBWQjdhcnh2RlBNZ0N5WXNrTzhWVkVRQ2VIY0dDalJuemtfVERNYjUxOVk5SUxfM0hjWFpfdnZGLWZnd0hNWHpnQmdrdU5iQXRlcEhJTkpSbTVoRzFiNTZjbEhMNU1saVAwdVRwa0RNWU1MWTdyNkFyeXNhRUMtZUhtUzRJcHQ4Z2dSdDJ4OFpVQmlHVWc4eGtaUFhEU0ktb3hBU0VHaVdOaGpVZ0JTN2NCamphemw4ckVEN3R6Q21wSVFuSg?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-17T16:24:31+00:00"
-   },
-   {
-    "titulo": "Más Madrid y PSOE critican la falta de fondos para memoria democrática en las cuentas madrileñas",
-    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZjVkZ2hSSnlfODhDRDJhb1JkWWt1VDVQREl0YUZSNHJrMHlQRmk0TzgzeVF4OWdtUllwRTJOR2prWmtsR0RFb1RYUF9BYVF2RWhoWWJNNEpfcHB0N283UXRzY2l6WTZwbXRNOEZUMnlSWElVc2JVV2pfRWhqODBZTGptSGp4QTRXV1hSaEx3SEpMekVOZFJNdFpvaDJET3A3NWNPU0JtRTFSYUxCZDVVSVBRSVNnTHpqendpSWNoNDlBZ2JVcXdtZXlUalI3ZTFhaFlOaC1rLXpyZ9IB3wFBVV95cUxPVFpxa1JMa2xoUjQxQU5XWVdPMXd0Sng0eUxoa3htLXAzSjNMQVlnZ0E1cld5VEdfUGJmVlo1UlY4UmcxV1Y2QnlqbFJNeGpmTExVSEYxc3U5UWdQRUplRlBobDZOOEVxbDFTTk16RkdrZWljajJPT3R3UF9aM1pCSk56QUdMNkRUV2VqSFhpdloyVWtQY25LZ2RCZGpacFduRHh5czgzS2lsUk1TUnR0b2o0RVZRLW5rTWNHR1lrUmo4ZG9HWnVpMjhkendBcjFqOGxjZDhJWDg5RkpZeHZj?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-17T14:06:30+00:00"
    }
   ],
   "Podemos": [
@@ -272,32 +273,63 @@
     "fecha": "2026-12-17T05:45:14+00:00"
    }
   ],
-  "SALF": [],
+  "SALF": [
+   {
+    "titulo": "Qué ocurrirá con Jorge Buxadé en Europa tras la investigación por fraude con sus asesores: los casos que levantaron la inmunidad del clan Le Pen, Alvise y el socio austriaco de Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQeU9WN0w4NXF0WFdjRmVVSURFdXd3NEh6WGhvR2RGZ2VJR1I5c0F0aUhISmVsNFlVMDFEUVhpRW5HVFZQQlNoTXl2WjNUb2RFbk43aE9WMlUtLVNkVlFiR0Vwc3hvVlBkZ2ZBTXV3dGI4ZUVya2t2Um1OMUFic01palA1bXItaUhsSUt2UzMwNmJfV2Z3YmxaeklpOWM4eEltMTZxMHBzUGhhNnlOeGt4aTFuYzBMS2lUV2RZZm9laDhqLVEta3BmUENlWVUxeHhGaVJEdXVjN2l0TG9kWE9zXzIzQllGTUhDc2VQd0J5SHpNNUtjT19KNWM0Z0xVaEFjaE1SXzZnRlBhVWZHdFhrbk8xZmtBWE9uYXpJcjRlMXdQOFlnWkhHcE1MamRsZVZfbEVyN3hRSUV5aS1VVWtKSlB1d9IB3gJBVV95cUxNSzBhVmZ0MV9rRFNEaXNHM2l3V1hhQWF0YmUyR3QwcW8wNTNoX3hMbDQ1VXEydWVfMmxMSFBFQ3d4S0hLalV3N1NyYUNIZ1VVWVhPdW4yeDRWQjlmdElqUmNlUU5CZWd1Zjk4TVBnYlNmekZDcDMxTHl4Rjl2OWJRRTdKZUlqTGd0d1Bnc3NscUFsRmM0SjdKcjBJSWdBaXNQQ2Z0S0hBSlE5a0Vhb1JuVWVQcmI2LUlOMFp4ZExVMHJ2Wml1OXlBWkVRTjBGbmxGVlhmaGV1ZjBPTFE4b3NfU0dLOGhHUktfeG5WQ2dpVDd4OHJqV3JyMktuXzZBTm1fVTY3cGxBeEE3VUhzWTFjXzlnNWFrQzduOEVrZ0lfUXhoMXJRRnptWUFwazk2RnEyV0ZSblBMTHNDUzU2clUwdWRWSXpMbk9yUml6M05GOEJYd01nRjBnQVllY0ZqUQ?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-18T05:00:00+00:00"
+   }
+  ],
   "ERC": [],
   "Junts": [
    {
-    "titulo": "Puigdemont resuelve hoy el enigma en el Parlament: desvela si sigue como diputado o no",
-    "enlace": "https://www.lavanguardia.com/politica/20261218/11711384/puigdemont-resuelve-hoy-enigma-parlament-desvela-sigue-diputado.html",
+    "titulo": "Puigdemont se reúne con el grupo de Junts antes de su primer pleno en el Parlament",
+    "enlace": "https://www.lasexta.com/noticias/nacional/puigdemont-reune-grupo-junts-antes-primer-pleno-parlament_202612186b24e6e1187d0d4959baa0b2.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-18T08:55:13+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/18/55E12A42-462E-445A-96FE-B97B2E3623D1/expresidente-generalitat-lider-junts-carles-puigdemont-acompanado-presidente-parlament-catalunya-josep-rull-recibimiento-parlament-cataluna_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Los diputados de Junts ovacionan a Puigdemont en su regreso al pleno del Parlament",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNG5leWUyZk01SHhRZFQ0M3dVOGF0M1NQSkdSWG04dVR1d29STkhmeXg2WGNMdi1EanVXV21VTGFyeVFYX0p4S0JrQ3prajV6aEY2dXRIdkJqTFJmNUVkYUpZMnliVF9YZHBMVEZySlYyUVg1TUEteGlHeWtGY1c2OV9sWXk2ZXN6V1NEMHh5QWtCbkZIUHVYZmF2SlpScXdnZkduVVFDSG1VWVZNeDFxVmZXZmtLTnl2NnfSAb8BQVVfeXFMTlJmTUEwWG55djc2cUJDbktrUE5ELVUwYUZNOTNwQ1FhVDZZQUJfY3R5Q3Fsa3pWc050Sm5BVlhXTkpkS3ptT3lLcFptQW14UEVLVDJLRDlWajZRcVZfQ0p3NlBwRGx5Zm1TWFR5X2ZGODdpSmpZdE1sM2JiamNjeDJZZmFpU2tqZG1GV0xQSUhLRFZaYU5mOFFKekQ1VDR6cTlVb3lCNko2bEdncHdBY2JIY1cwVkQ0dFBTRFM3U0U?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-18T07:46:30+00:00"
+   },
+   {
+    "titulo": "Puigdemont ocupa su escaño en el Parlament nueve años después",
+    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlN3cFR2Y1hTQnF1TWJJeVZRQzlhcS04bzdnamFyVnhNOGxXSkt4TFE5cUpwS2xMMjVQQVBkMldMbUd3TGE4ZjJMQ2FhamdxSGZoME1FZFBXY0NuMlpDV0xDbWo3VEdjeHV6N0N2RGZEQi1QeHNsRm9OQmh1RHY5WUZHTVExdm1qVGJCSUhyT3VxcGVwS1BXZXRabEJ4WGZZZWV1eDk2N2Y5TkhBUmk3LTNZbGI4WUdaakRnZ9IBwgFBVV95cUxQUUNMdWE5ZkU0aWlaS3lURXFpaFg2eVFINnlXSnJmTHc2T1ZCVDdPaEpreW41aThCMlg2bU42LXNFUW1QdV9QelYtQ1ptR2lQeGs4aWlvWmNjc3ZjNVpvWEtYSGZRZlFTWnB1SDEtS0syaS0wbWVKMHZPU1Zia05pWk5fb01xSXFjTmJuTFp3WldCVzVEMW5kZ3BlVzg2cHJDc2loZWZtMlZ2TnZBVmVaWDdjTEozdS10bmo4c0thYU9qUQ?oc=5",
     "fuente": "La Vanguardia",
-    "fecha": "2026-12-18T06:00:00+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b2460262990a.r_d.2118-1205-1051.jpeg"
+    "fecha": "2026-12-18T07:46:03+00:00"
    },
    {
-    "titulo": "El 'caso Buxadé', sin precedentes en España y con el espejo del enredo de Puigdemont",
-    "enlace": "https://www.elmundo.es/espana/2026/12/18/6b244c6b21efa0fd518b45df.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-18T00:03:52+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975384040670.jpg"
+    "titulo": "Del Parlament al partido del Barça contra la Real Sociedad: el plan de Puigdemont para el finde, con su futuro en el aire",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONTFJd2tJT1A3SmliWlh3dFlvcUkybUxXZlM5cTNqNUlZbUM4cy1iUTRMVHFIQ3JSYUJYVk0wY2lza05odTFlckNHTDJGUFJEaWp1WGhDdXVGYTgyN0Zxbmh1OGlaLXMxTV9mMGpUNlkwQlNzdVpBcTgtckpTRWhCVHoxbmFxanpwdHU3V1dEUXpCYnFTY0VvMEZuRUpnZVczNDB1Y1hpcTAzY1RZSEo2dGcwdTFTWC1vRlhlaXBqZE5BbUktdFIxY1NWTWZxa29zdzIxdzh6VDJ5bDlhRUJ0bTVR?oc=5",
+    "fuente": "101TV",
+    "fecha": "2026-12-18T07:34:54+00:00"
    },
    {
-    "titulo": "PSC, Junts, PP y Vox aprueban abrir un hotel en la Rambla de Barcelona diez años después del veto de Colau",
-    "enlace": "https://www.larazon.es/cataluna/psc-junts-vox-aprueban-abrir-hotel-rambla-barcelona-10-anos-veto-colau_202612176b241834187d0d4959ba43cc.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-17T18:13:24+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/24/FD10E49C-262E-4FAD-92FF-69DECCF1C8B5/96.jpg?crop=6709,3774,x0,y349&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Puigdemont ocupa este viernes su escaño en el Parlament, dos años y medio después de conseguirlo",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMkpKQjVXN3VzZVJfa1VLMUNtN2VSbVJuTDZCT21yV0tId0dNNnFzUHpUV2gxRGxaOS1SNHQ2cjFHTWFQd0sxc3V5TXZKY0h1WnNDX0hqbHZ0bmt2SzJZczNhLXlURkh2U01JM3lXUExweVJ5WWN3NmFxQ0NFLTFhMGZSeE96ZWViZ2lCUjE5SnVOMlhxd09MRDE2Y2pJV210Yk9reUdPaVE0T2ttVlN2X29LWjZYUkNDenB0c0RlRnZUODdLN0tidk5VQWVOeGg4TnfSAeYBQVVfeXFMT29JYXl6R0JUR1FHZ3NYOW1NTDVUcFdZMF9PSlpCU2FpdnROdmFEQjViMFBPZ2hCOFVJbzhVNjgySVpjdnJhRm9uRTRnSEhaZ1RmLU5PWjRRdDhBNGtKeFh6T2JwMk9LM0RORm9yM3ZfOENsTlNreWhWNEphTnhNSURJeWJPV25MQmJGVXphcG1nWVR0WDNFbzVOOGswb0dISjN6QmNOVjZHa0hnUkdYa2dNWktNckRPSWJMVXdZdjkzd3lTVEZkcUFTZ0FWdzExem5STUgtQnRYTmZmMjk1U1VTTlk4ZVE?oc=5",
+    "fuente": "Cadena SER",
+    "fecha": "2026-12-18T07:33:57+00:00"
+   },
+   {
+    "titulo": "Puigdemont regresa al Parlament por primera vez desde 2017 y se reúne con Illa",
+    "enlace": "https://theobjective.com/espana/politica/2026-12-18/puigdemont-parlament-illa/",
+    "fuente": "The Objective",
+    "fecha": "2026-12-18T07:31:09+00:00",
+    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/puigdemont.png"
    }
   ],
   "Bildu": [
+   {
+    "titulo": "El Tribunal de Cuentas detecta desfases tributarios en Bildu",
+    "enlace": "https://www.larazon.es/espana/tribunal-cuentas-detecta-desfases-tributarios-bildu_202612186b24e34ca7447d0a78c53dbd.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-18T08:40:04+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2025/05/12/53EDE49C-F6CD-43A5-9E4B-DB8C1053F4ED/coordinador-general-bildu-arnaldo-otegi-interviene-junto-candidata-alcaldesa-ondarroa-urtza-alkorta-acto-precampana-frente-bilgune-23-abril-2023-ondar_96.jpg?crop=5144,2894,x0,y262&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
    {
     "titulo": "ELA carga contra EH Bildu por \"regalar\" los presupuestos a PNV y PSE-EE: \"Es un auténtico despropósito\"",
     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRE5LUmZYZ3JacUtkOXQ1Y3VyZWs4X1hVQ1dlS05Zc2J5SWlEVHdfcVpXVXMtZDZRek9oSUNqWFhzaXlWbkwxdktMOFdwQm5laU8zRFlMYnYxQ042TXplanBlbThpOV9fbjgwMkxXUU1nTmp0RnpTbkp4TEVBZy1KZFQ2N20wbzVXREtYZGFlLXRUX2NlVGpybUtOeTNyUVZMXzlHdzNtT1VQbHk2bDBIOGFLOVRJc1ItU2hVV1Z30gHDAUFVX3lxTFBOQ0Q0YW1JWW9jeEZHc0hrbFRQakVWRTYwWm9VcWQtVVZKN0dTY1otN0VtbmFjbGxRMlpNeE5GdHZoUkM5SEtKcTV1Rk5IMWdnWk0yTlNySnRoWEM5bEJneS1ic1FQVmRsQjdmYklCMkRjLXpDUUE1OGV4LUZzRjhWZW9rWGc0alJXbWIzcVBVWUV1aTdFOC1VUlBWODJDWFl4dUloVm9EN3BxaTJWcW1YV29VUFNpV3U2dFZzXzJpMlhwZw?oc=5",
@@ -327,12 +359,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY2pwSU5HYVNfdEhtNFJVN2ZLeWxNYUphXzRNeEJnbHVpMld4R0EyR3JwMEhfV0V5MU5fV1htVmFMWXV3cWtvZ2ExUjJNTGNkZ2h5VnpCcEtBV2RSRFc0c0VkeV95em1xLXZTWlQ1V0xZVUJtRTNKZ3hJV3FxU3pFZktuVXBoamY3ZnBzOXh3UFNWQXFEckQ2dDVrWE8tQdIBowFBVV95cUxOSExZOFpJcUdJXzJzNElpZ09QUDYyRXFEd2laanBpNXBBS1haVk1Ja2c0dWtUTFptU013Ti1XelJGcllfMDBHRHl2LWVZNmtaOTZSWk95MkxrNFUyakl3QlVHV2dKT2JKelVTTmlVVHVuWXNISGs3b3RvOXZ0dkc5eU9tR2FKYlAxZTlKSzRPR2t5cEhUalBhdWhjemVBdnV6VUtr?oc=5",
     "fuente": "El Diario Vasco",
     "fecha": "2026-12-17T11:53:58+00:00"
-   },
-   {
-    "titulo": "El Parlamento de Navarra da luz verde a las cuentas de 2027 con la abstención de EH Bildu",
-    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVHdIMkRfZVh5Q2JqTzhvQTNjZVhyQUJ0SWFRUmp6UlZyUFhFZEhCY29mTFpPSDJybWY0X1l3Z1NlR1hiOGhuQi1HSmdlbDVTdWp5V0JfbTRZdWQyZUhzMlNramgtd1RJanoxb1dybDRUT2VyS2c1SmZIU3JQLVQ5X0lZQzkyY3J6ZGU2OWRuREtES2otYVA1Tmw2b1Uta2JwUmpsUXBEdWtQQ0VMa3FxeC11b2hObDhiY3UtVHJjTC12Rk5FUFZhcWNQQl9zWG45WTdsdUhLeGlKUdIB3wFBVV95cUxQb1JEdHU0T1BPYzl5NUVZX2RZVnFDaWVnSkVpcy1xOUNkUlMzZDdRWkEtTF9EaHYyaVNwY293YTFkanBteElrLUJRVEw0RXRqdmwzZ1FGeXVKRG5TSmNDMGk5V3FiYUZrM2RtTGE3U3JybHVHN3ZMaXFTcUwzOEg4dlptUUtZUjhkb0NRVm5OdUl4QjJWdGRKNzJ6emZtSXphTHEyamN3RG1SWlhWU01QeEZySkRIOFp0QUNDcWFWOXF3V3dwc2lYYWhySVY0MVpUR0s4MGtZWEQwZm9vS19N?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-17T11:26:33+00:00"
    }
   ],
   "PNV": [
@@ -472,6 +498,12 @@
     "fecha": "2026-12-18T05:00:00+00:00"
    },
    {
+    "titulo": "Presión en Junts para que Puigdemont se quede en el Parlament y plante cara a Orriols",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR3RVazdydHdnV2dMb0tQcjVHT3I3eFJja3ZqRUVLMVVUeHQ0SW5vS3NQc0dKRzZWbXhtMXMwOEIyVlhKTGJGcExxVkhNZFdCSFJwX1d0U3g1OVJOMElveXZDaTBaMmVEV2E4NnV1eTZXQnU2RVJUbWs1ZmZQTzIwOHlFWDlpUDRDNy1QWTA4WXZyZkgxNHVXSG12SlY2TS1Zb0VRT3pCRldNWENPdWVIVWJ4TkE0UG5MYzh3Q1NXRXh2Vm0tVC1IMUJsWFjSAdIBQVVfeXFMT3hOTURkdnVRSHlUMG42cEtJYmRGTXkyZVNzbXlCdHVFVTlFUWMzemduanlESE1SOHhya1RBZHNaNDNaU3JPUE9OSm5ocDJ3b1JsaEJfWUZ5UGFoQXVEU2pYM2NSZXpWbmQwc2lJQTNJVEpIaG1kd3lIbDVFdVZvYTk0LVJGY3VoeFNJeUUxYTVTWWpGTXZnX3dNY2d5Nnd4TTZCaUsxbEFha3VXYk53YTZUWEdCajFkY1I4bTJ6OHEwWW1XS1VTcFFVLVN3WjUtNnlB?oc=5",
+    "fuente": "Vozpopuli",
+    "fecha": "2026-12-18T03:45:00+00:00"
+   },
+   {
     "titulo": "Piden una lista unitaria de izquierdas para frenar a Aliança Catalana en Ripoll",
     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFya1l1RTBHcGowN0diVHA4TWZRT19iQTc3aFAyOVZxOTJjeWdPemlpNjNXVVUyOXprc3hXTno0NEliZl9vNEE1S0pFaDFISWFPMl80NFA2ZXdSX1RjajVmbzBNQzlEQkVkYWR2OHpMUFJzUHpKNnk3eHR2Zy04cU9FRlJUdEl6LW1WVHRKRGJCQmRVU0RDTmtuSjlzU3g3YnFUc0ZpRQ?oc=5",
     "fuente": "El Catalán",
@@ -494,12 +526,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNajR1TDVKSnhZQzBsVTl3bm15UnpKSVpIcVRZemY2NWx4ZFFnQjVIb180cXpXTl9KQll6UEN0WXZMMW1aMk5hTHBsVjNRa05UclZpMi0ybDRoMmhLZ2I4dmJsQmFuVGIxQUpuMDJvUGpGSWZ5czVkcTdBZ1dSQThldTIyY214WUM4UkF2NXJ2TXhYbFQ1ZFlheFo1Ql9GXzFWMHZCRURGQUdFazhUcXBmNUtwcXdhOWhQWGRuSXdBZVAzdTgtaVl3NEtnR3hoZ9IB0wFBVV95cUxQVk9saUVRbGNkT010aFRJYlRqMUNpSjhPUUJuOG5xbnZzd0lMQl9NWEZ6LXlZb1pzeUI3TEZlSDlLbnhfRWFuM0RyTFVpdDliR2ZrdkR1Qnk2dU02MDU2VzJJY1JDem55c0I2RUtrVkEtTTBWdTlrc2NzaXBGVGEwSWZQTUlzdVBCTG5JRkQzdDBtTmRjZDlOZ1lJTDBvTWRpWWtPamNRSllkX1RFRjVScHp0TzlTTmVNUzY5U0lsLS1NMnd6LWFhd2VrVjgyT0RJdVlr?oc=5",
     "fuente": "Crónica Global",
     "fecha": "2026-12-17T12:18:34+00:00"
-   },
-   {
-    "titulo": "La pinza entre Sílvia Orriols y el nuevo Albiol complica el renacer político de Junts y Carles Puigdemont",
-    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOURkektJR2d2c1NYQ3hqZ0o1Mkd1MG9fQ29rQm9MR2V3Z0RlVVVfbDEzZ2xJeFZYNkZkQnVXMWZLODdRa3ZVeGdHRjJyUTNFNVZWaldxRkR4a3JrcE5xRm43M0dCX29iUmc2T0plWGxXWUl6d3A1YkdCMkh2WVVhcXlOaGxZMVJuaENRVkhSdS00ckludHlqdjRwZnZBb3pCQmVfXzRXQWMyaldXQlZoUTh5T0xNWVNSY0VLblRsb3RwbHphSDJfYnE4Yzd0YWFjMV9yMjdCUklCSzg?oc=5",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-17T04:00:00+00:00"
    }
   ],
   "AA": [
@@ -584,12 +610,6 @@
    }
   ],
   "Vox": [
-   {
-    "titulo": "Consulta aquí el acuerdo PP-Vox en Extremadura: estas son las claves que incluye",
-    "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVjZrVGxzU3JsX3kwejVkQWZYOVAxRWhKSkNEdmpJZUM5UDhlYUNGSW5sRkNZUGZjZ19YM29udHY0QTVLSFhCYW5ubHA5QS1PNmE3Vm03dWtSWW54cWlhTmdTWW9WOUg1MG53czVYTFdpZ1kx?oc=5",
-    "fuente": "Newtral",
-    "fecha": "2026-12-17T16:45:03+00:00"
-   },
    {
     "titulo": "¿«El partido fascista español Vox está financiado por el MEK, un grupo terrorista que actúa como proxy de Estados Unidos e Israel»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaGIyYm1DY0I3bHg1dFZTaDl5NHc5U3JKTEZ1MV9URzN2a0ZhUmc1S2pJRUhXYVRkSURkQWV2NGhCeS1ZdWl6b1paLW1qZm8xd2FKbmFhQWo0SERBcVR6US0tQkNrRkdMZ0tsU0FndGU1M1Zxb3Y0SWhGT3pHUTY3cUlTNFNybVdjckVPMzRNVFJrNU9fZ1lQdDlXaGthRVNaUDZQQm53dEpKeVhNQXNkZmRxbkpET3V2VTFoWi14T081SWxFbnZFVXEwSkE1OW9GYWZCekJGVmpEX1hfV0gya1otYjVrTTNGOFloX0JxUUExZw?oc=5",
@@ -741,12 +761,6 @@
  },
  "verificaciones_generales": [
   {
-   "titulo": "Consulta aquí el acuerdo PP-Vox en Extremadura: estas son las claves que incluye",
-   "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVjZrVGxzU3JsX3kwejVkQWZYOVAxRWhKSkNEdmpJZUM5UDhlYUNGSW5sRkNZUGZjZ19YM29udHY0QTVLSFhCYW5ubHA5QS1PNmE3Vm03dWtSWW54cWlhTmdTWW9WOUg1MG53czVYTFdpZ1kx?oc=5",
-   "fuente": "Newtral",
-   "fecha": "2026-12-17T16:45:03+00:00"
-  },
-  {
    "titulo": "¿Pedro Sánchez se va con 2,7 millones de personas cobrando el ingreso mínimo vital, frente a los 460.000 en 2020?",
    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYmRadTF4YUJrcmpfemRCUWU0clM0dDRtRGR0c1VlbnBpTHhNM0pjQ2tNSW95RER1ckFwYjd1dHRPRzhtNUh1QVdwT3pZV3dYdk5jVUF5dXFXT3RoN09nWEtJVXA1Q3FyNk5uakFwTTU4R2dWYXZTbXZtWnVjVWV0XzNZeGpXZ3Nrd3p0a2JzUFFia09MVnBpVzZ2NGFDT0VVNVRWRnU5SjlPV21aNmFQS0xuVktUR3AzOUNhVWFvVi1ZVDY2THBseTFDR2Y?oc=5",
    "fuente": "Maldita.es",
@@ -787,14 +801,27 @@
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNlJCdzJsRFJPQldpeVNZRnVaX1JVaUZGM0w0bG1GNjV6d0VaS0x3VWFRLTRNMEdnVVR3S1hTMTBIbzJ6UDF3bmt6VkxhSHVqUy1qVDZUSTB4V0lob2VueUFHdGpHOXpkWDEwWmlNenpVVXR1S2wzdGR0MlZwOVRsNG53TXNWN1pJZ3pJOWQxS2FDWFNNSnp0N2hrUDg2YnozRlo5RE5sazFSVzVfT0UyOTd0bGFRRUU3UDFwZkRFMnR0WEZ1WGZJVkVQTQ?oc=5",
    "fuente": "Maldita.es",
    "fecha": "2026-12-17T12:54:03+00:00"
+  },
+  {
+   "titulo": "Cuando Vox consideraba un “éxito” que sus denuncias provocasen investigaciones de la Fiscalía Europea",
+   "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YTjdManFTUHUzSFhpTjVJSDdKOUNqa09LckpKYXBmUXJFZTVYZ200X2lDVDB0TlA4bFhMc2pSZG5naldBMEdrNFNsalFVamI4NkhmYnE1anNHb0xCNms3Vm9FVkVqVk9ab3lKcQ?oc=5",
+   "fuente": "Newtral",
+   "fecha": "2026-12-17T12:02:57+00:00"
   }
  ],
  "polemicas": [
   {
-   "titulo": "La Fiscalía Europea estrecha el cerco sobre Vox tras más de un año de investigación en secreto",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUkVqc05jQUJDcDM4b1dDaVlCZUtLYjdzbUdCQXBobXZRRS1UOWZpelkwZk9Iam5zLUdHTXVGQU5kbVdBS2FCbV9PRjBXT3lpc1E2Rjd2eFlMRFRrQ1QyQ0hRYnc2bGdvS2dHSG9qbGxDSjZXTEFKOW5SYzJjVzBJWVpDZ1ZMczlMVVF3U0NvYzJXRWFQdlNFTmNRSC1majVqaXJwQmUtTEh4UkdiWXJtU2ZQckVOVzJXN0MyNG5hNjZBOE01R1phNThtdENFOTUzTWtvZWZpY1BfZUtUQ2l6QXlMT1hEcV9WdDFNWdIBiAJBVV95cUxOYi05U2tMTF9mU3o3aF9ibF9Yb25xSjhoT3FUaG5EU0dsWjJfd2hRbFhPRkFCaFA2LVc4QVk0MGVQZ1NnX09BYkdqWWx6NnRaZHd0WWhQdmU2RGlKVGpuX2ZNMHYwWm9WNlRXemlqQ24xeV9QM3hJYjBRMUNZUTFnZEdyRi1SRnhvNFRDWWJqSHQ3T2hlX09fbXIzWk5nMktZcFlzNHZTRk5IT0R5TU5TT3p6djQ2MEc5eGgzbHV3NE1HSG9XbjlVMVhwaU92OGhJb2FHdzFTVVhYYnZGZkJNcjhycWxiRFcxYnNaSW5WMzAwX2QzRTJrT204R29DYk00emlvQU1QSDk?oc=5",
-   "fuente": "La Voz de Galicia",
-   "fecha": "2026-12-18T06:34:35+00:00",
+   "titulo": "La UDEF acude a la sede de Vox por la investigación a Buxadé",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1Q5QVluVnJLRmg0QXVqajVaWWhyUXV5Umk3b2pxZWExbEN1VVNkRjA1VmtnM2Z3RWhzTi1Ibk1wSVZXQTZwaFFBSWc5Rno2M055Zmo2eG9zYndxZVBXcUhTbW0wWnN3NWJvdjZON1NmN09pU05LM09TWC10RERHczVsTXpPRHltTmVFdTd3SzAyV29yOExWOXdsaXRDZG05WmM0TXpDQ2tQZXctZTBjUFVMSGplYnpP?oc=5",
+   "fuente": "Madrid Actual",
+   "fecha": "2026-12-18T07:43:53+00:00",
+   "partido": "Vox"
+  },
+  {
+   "titulo": "El PP mantiene las negociaciones con Vox pese a la investigación de la Fiscalía Europea",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2h0cnlYdU5EdGZpLVhKWm1xbEQ0cm1lWF9jek5sQjVId2l0c2N2NW51bVNsV25VVkRqR0hJNV90Rm90Tl9UV0MwYXFuY3ZVQjF6enJQNTBUcm51UzVEbkMyN3dZVjVMbXJ0YzE5Q0pPSVNqVVFjcnhCMkxZRkV1TUw0cW56dEFxVmI0WA?oc=5",
+   "fuente": "Crónica de Andalucía",
+   "fecha": "2026-12-18T07:30:00+00:00",
    "partido": "Vox"
   },
   {
@@ -805,18 +832,18 @@
    "partido": "Vox"
   },
   {
-   "titulo": "Asesores, dinero europeo y un eurodiputado con inmunidad: por qué la Fiscalía Europea investiga a los asesores de Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWlpmS1ZtYlFmMlB1YTQzZFZqclp0VzBGRzFHU3FhVklSMmVNbzR0SC1xSmNQZVU3NTY4Q19oY3dfUFJBeGdKMVUzb0FVdldqcmg3Z01hczRiSjlmUXZtdVhSN1NzU0xEd2VrQmNpdjZub2VtWVJ6ekszVkZtcVJuZHBnaXpRUE5IVDZTRkNtVFRGeEF5c3JVOVh1Xzk0dUZLVkRmbUxJaGtRS1ZsZm5WdHFYaC12UlZjRmRuSHhSN0dCX2VjY3B4cWR3NDlyU3hRY0lLTmFFdTBRM1lTaVRWMlh1M0NuRzZWS1RaWDZn?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-18T05:55:00+00:00",
+   "titulo": "La Fiscalía Europea estrecha el cerco sobre Vox tras más de un año de investigación en secreto",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOczk0RExNSW5qUnY1TXVuS3VHRUVBakNzM1JSaE1qanhlRTUxOGRBVmFZUDRaTV9LX3NtTVZvdHJtUHBTYkZPVTJ5aGZtZGJJejNnUG00ZXYtVHJRWVVacWJneWluZDVxRVFPRENGRUZBVGFKbGtqaVZ2T1ZrZFZVYWZvS1pKMTVBNGNjX1BTNWVyYXRHcktZTFo4MHA1Zjkt?oc=5",
+   "fuente": "Hoy",
+   "fecha": "2026-12-18T06:00:18+00:00",
    "partido": "Vox"
   },
   {
-   "titulo": "Ismael Moreno, el juez que investiga las cuentas del PSOE y supervisará las pesquisas de la Fiscalía Europea sobre Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSGxMNmtXei1vTlpjcHM3NUdoU2tSRnlici1GWFluWE1seV91cldkY245ZGJZbVZQNFNJeEFtcVBFcU5kRmlwYjNaU19Ndkd0NnpCbzFCU1NKUWNsZzM1ODVTcVFIem1xVVF6NG1mdVlQQUR6bV83Y0g4bE5OMUNlcFdwSzhMU3A4VlZiZWx2MjhwTjVOcHJBeDVMNDR4d21kTG1BcURtVFdWZGdRT2lNMHZEc1RKdHVsRjVaSnRVU1ZNT2M0bTJucnNvemwwR2I0T0Z0U3A1bkdlOTNpTFBJQ3pKN2pmekgydkVmdHFIdnZKTnp3ZkdiUmJB0gH6AUFVX3lxTFBiQ3BXekhtbWdVd0RKNDdsaGxpQ0tDc0IxUHFmVmdTbmQ0dUZBNUtaanB3NFdublFKa0dnajdfQ1B6MDhISnVIdFlEeTBzN1N6TGNFa3JoWnNtXzF1VXpOY19NZU00MS1mcjBZQlZPVWlsUFR1MjZFYVdtNE5hRHpxcl9vWW55RVRKVDhWRk1meTBlRy1VT0VnaGl0V3R4M01YT01leE5hSHI2OWREanphd1puckRfV2ZOODVYR3BfekFlNEEwY3R3cWp3ZE82OUstM1pLRElIX1R0RnNNNGlja0M2bnEzS3p5TjRVQThtOVV1MVAtWU1aVXc?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-12-18T05:00:35+00:00",
-   "partido": "Vox"
+   "titulo": "Qué ocurrirá con Jorge Buxadé en Europa tras la investigación por fraude con sus asesores: los casos que levantaron la inmunidad del clan Le Pen, Alvise y el socio austriaco de Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQeU9WN0w4NXF0WFdjRmVVSURFdXd3NEh6WGhvR2RGZ2VJR1I5c0F0aUhISmVsNFlVMDFEUVhpRW5HVFZQQlNoTXl2WjNUb2RFbk43aE9WMlUtLVNkVlFiR0Vwc3hvVlBkZ2ZBTXV3dGI4ZUVya2t2Um1OMUFic01palA1bXItaUhsSUt2UzMwNmJfV2Z3YmxaeklpOWM4eEltMTZxMHBzUGhhNnlOeGt4aTFuYzBMS2lUV2RZZm9laDhqLVEta3BmUENlWVUxeHhGaVJEdXVjN2l0TG9kWE9zXzIzQllGTUhDc2VQd0J5SHpNNUtjT19KNWM0Z0xVaEFjaE1SXzZnRlBhVWZHdFhrbk8xZmtBWE9uYXpJcjRlMXdQOFlnWkhHcE1MamRsZVZfbEVyN3hRSUV5aS1VVWtKSlB1d9IB3gJBVV95cUxNSzBhVmZ0MV9rRFNEaXNHM2l3V1hhQWF0YmUyR3QwcW8wNTNoX3hMbDQ1VXEydWVfMmxMSFBFQ3d4S0hLalV3N1NyYUNIZ1VVWVhPdW4yeDRWQjlmdElqUmNlUU5CZWd1Zjk4TVBnYlNmekZDcDMxTHl4Rjl2OWJRRTdKZUlqTGd0d1Bnc3NscUFsRmM0SjdKcjBJSWdBaXNQQ2Z0S0hBSlE5a0Vhb1JuVWVQcmI2LUlOMFp4ZExVMHJ2Wml1OXlBWkVRTjBGbmxGVlhmaGV1ZjBPTFE4b3NfU0dLOGhHUktfeG5WQ2dpVDd4OHJqV3JyMktuXzZBTm1fVTY3cGxBeEE3VUhzWTFjXzlnNWFrQzduOEVrZ0lfUXhoMXJRRnptWUFwazk2RnEyV0ZSblBMTHNDUzU2clUwdWRWSXpMbk9yUml6M05GOEJYd01nRjBnQVllY0ZqUQ?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T05:00:00+00:00",
+   "partido": "SALF"
   },
   {
    "titulo": "ELA carga contra EH Bildu por \"regalar\" los presupuestos a PNV y PSE-EE: \"Es un auténtico despropósito\"",
