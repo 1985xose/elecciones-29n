@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-18T06:01:51+00:00",
+ "actualizado": "2026-12-18T07:01:47+00:00",
  "generales": [
+  {
+   "titulo": "Mario Conde alerta del poder que se ejerce fuera de las urnas: \"La clase política está absolutamente controlada dentro del sistema\"",
+   "enlace": "https://www.larazon.es/actualidad/mario-conde-alerta-poder-que-ejerce-fuera-urnas-clase-politica-esta-absolutamente-controlada-dentro-sistema-b50m_202612186b24cc89ca3ee244ee06fe9c.html",
+   "fuente": "La Razón",
+   "fecha": "2026-12-18T07:02:49+01:00",
+   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2019/08/08/EC4C1D35-7BDD-4FD8-8E9B-5BE8E4AEA686/96.jpg?crop=2000,1125,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
   {
    "titulo": "Los alcaldes del PSOE prefieren 'no tocar' a Montero hasta pasado mayo para no dañar más sus expectativas electorales",
    "enlace": "https://www.elespanol.com/espana/andalucia/20261218/alcaldes-psoe-prefieren-no-tocar-montero-pasado-mayo-danar-expectativas-electorales/1003744498622_0.html",
@@ -21,13 +28,6 @@
    "fuente": "El Debate",
    "fecha": "2026-12-18T04:00:00+01:00",
    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b23d1d50a419.r_d.2998-2000-0.jpeg"
-  },
-  {
-   "titulo": "La flacidez del dedo índice",
-   "enlace": "https://www.larazon.es/espana/flacidez-dedo-indice_202612186b24580aca3ee244ee06cf33.html",
-   "fuente": "La Razón",
-   "fecha": "2026-12-18T03:03:41+01:00",
-   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/09/522B7B7F-938C-42AB-8348-04E89FABFBC5/96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "Ayuso deja plantada a la Asamblea de Madrid en el debate de los presupuestos para firmar su libro en un bar",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Última hora política, en directo | Buxadé afirma que la investigación contra él pretende interferir en las negociaciones con el PP para formar gobierno",
+    "enlace": "https://www.elespanol.com/espana/politica/20261218/ultima-hora-politica-directo-buxade-afirma-investigacion-pretende-interferir-negociaciones-pp-formar-gobierno/1003744499352_10.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-18T07:36:01+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427588.jpg?p=c:1687:948:nowe:234:189/w:1706/h:960&h=8XfY9R8r"
+   },
+   {
     "titulo": "La “remigración” acapara el foco en las conversaciones entre el PP y Vox",
     "enlace": "https://www.lavanguardia.com/politica/20261218/11711398/remigracion-acapara-foco-conversaciones-pp-vox.html",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-18T06:00:00+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/17/6b245138797a6.jpeg"
-   },
-   {
-    "titulo": "\"El Reino de España va vendido al Consejo Europeo\": el equipo de Feijóo, indignado por salir de Moncloa \"sin un solo papel\"",
-    "enlace": "https://www.elespanol.com/espana/politica/20261218/reino-espana-va-vendido-consejo-europeo-equipo-feijoo-indignado-salir-moncloa-sin-solo-papel/1003744499136_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-18T05:00:00+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427554.jpg?p=c:1409:794:nowe:122:54/w:1706/h:960&h=wwhhqBAP"
    },
    {
     "titulo": "El PP aísla su negociación con Vox de la investigación del ‘caso Buxadé’",
@@ -116,11 +116,11 @@
   ],
   "PSOE": [
    {
-    "titulo": "Los alcaldes del PSOE prefieren 'no tocar' a Montero hasta pasado mayo para no dañar más sus expectativas electorales",
-    "enlace": "https://www.elespanol.com/espana/andalucia/20261218/alcaldes-psoe-prefieren-no-tocar-montero-pasado-mayo-danar-expectativas-electorales/1003744498622_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-18T06:50:00+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427303.jpg?p=c:1822:1025:nowe:68:33/w:1706/h:960&h=Z-8lIWY3"
+    "titulo": "El Gobierno de Pedro Sánchez guarda silencio sobre los nuevos rellenos de Gibraltar en aguas españolas",
+    "enlace": "https://www.abc.es/espana/andalucia/gobierno-pedro-sanchez-guarda-silencio-sobre-nuevos-20261218070111-nts.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-18T07:01:11+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/rellenosssss-RLM6XOFov8iQ90nGHNyNriK-1200x840@diario_abc.jpeg"
    },
    {
     "titulo": "La gestora del PSOE se inclina ahora por elegir sucesor de Sánchez antes de mayo y eleva la tensión interna",
@@ -156,11 +156,11 @@
   ],
   "Vox": [
    {
-    "titulo": "Ayuso cree que se pretende mostrar una «coalición fallida» tras el «circo contra Vox»",
-    "enlace": "https://www.eldebate.com/espana/20261218/ayuso-cree-pretende-mostrar-coalicion-fallida-circo-contra-vox_493040.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-18T06:43:07+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/18/6b24c70f91831.png"
+    "titulo": "La UDEF requisó los correos de Vox para evitar que se eliminen pruebas",
+    "enlace": "https://www.larazon.es/espana/udef-requisa-correos-vox-evitar-que-eliminen-pruebas_202612186b24d239e379b114e4dfcf5d.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-18T07:27:04+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/17/F382AEEE-0774-4F49-AB65-AE5332D63D5F/96.jpg?crop=5591,3145,x0,y291&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "La “remigración” acapara el foco en las conversaciones entre el PP y Vox",
@@ -174,7 +174,7 @@
     "enlace": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
     "fuente": "El País",
     "fecha": "2026-12-18T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/XEBTUSJ7SZHTJI6Z4O7BPVADSM.JPG?auth=866252c62b2a68f49897dbdae1aa01a23cc9a98fa8a73ad48b9aad4f636cbe6a"
+    "imagen": "https://imagenes.elpais.com/resizer/v2/NACPGXG42FEUZMUUQBUAETV3WU.JPG?auth=c8299f5cf59865c0e66276901ce8f1f193f58e178f6a55402025682358a04c40"
    },
    {
     "titulo": "Vox se plantea presentar a Ainhoa García como candidata al Ayuntamiento de Madrid",
@@ -529,16 +529,16 @@
     "fecha": "2026-12-16T18:52:40+00:00"
    },
    {
-    "titulo": "Los diputados de Compromís-Front Valencià se integrarán en el Grupo Mixto y descartan unirse a BNG y Adelante Andalucía",
-    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcy0tcHY3NFlWQmh1d2RBOTlhb3ZSSTZXdHBKVnRuYmxKTVQ0Wk5ROWRlSWs2eGVLM21uUV9TeDMyX1VJNGVtX2JkYmhPbzQxRGRrbldHM2lMMEl5VHZOM2Zpdl9obFhzUWFHQUQ4bUtZd2ZXZ3JvejVkQnpYMHhsX0dnUXJrNnU4MnVxRGtKUnRUdkhyOHgwR183YVRYWWdTWnJOV2h3a1VDQ0xTVjhRNU1KdVNncHd4QjRIdWFsUk81aEZfaVlNREVpbGZpNFlycERscjVaUVp2aGNVS25sdUxLLVZiWTdBSHJnOS1B?oc=5",
-    "fuente": "GC Diario",
-    "fecha": "2026-12-16T18:50:23+00:00"
-   },
-   {
     "titulo": "Adelante Andalucía necesita al BNG para tener grupo propio en el Congreso",
     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUVxQm93TnlYQjVQY083TV9pUHdhemxsX1AtdERVMDY5M0hVbnVBeWQ3eEZ2amtpRzZicHB0ZHh1eGRjVkRBQmFrMElUUHZUYUJmd3c0bHhxYUNPeW5zTzdVNmJ0ZF9EUUJETHJHdnpZOUo1WWpLV3pXaDJyUnNjMm96UnZWV0laUk1HM2hkVVlacjd2SUgwSXo3OFE4R2NIWXI0b1BDRXRCVnA1bEVYbGM1TTFTdw?oc=5",
     "fuente": "upday News",
     "fecha": "2026-12-16T18:48:46+00:00"
+   },
+   {
+    "titulo": "Adelante Andalucía necesita al BNG para formar grupo propio tras la decisión de Compromís",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0xoQmlLRVdVbHQ5eHlFNTFQMVVvRUl5bS1zV1Y4dG5wUVpNSkxoakF2NFZMNFZCV0FLSXRrVEU1YVBmSEc1Q0hkM0lEWUI3UENUMDktMWtUVVVpMWZ3UVRzWmllc3NydTNvNU95YVFMU3dWT1B3U2k4ZVNubkt6Yy1rV3IyV2s1V21aM1FTdVJ2SF9GS0t3NEZMMzJTT3ZSd1RGeWhNQ1pManpZWE1EVXFCd01ET0tqTHluQW5oOGdiaTBxcm9HQTd6R3QyOHZEUTNOUHZRVlNlUdIB3wFBVV95cUxPRGRMOXhXcGhJWk93WFNZVEpmTUJIWS1hb3o3ZXNXNnJuM2ZnSVZUUlRJa0p0Q1dPd09WOWI0U01YcDZLNm52aWVGNWp4VFZITk1xSE5QYUktWFlYUGludTFXbEhQSE5yTEpSZ2Q0cFhnVkJxVXFQWlhzM0Z5SEhNaXZCMjFLTDdBQkt5N3NqLUxRWVlqUlZIQjl5Vl9PTzJ3MXdzZzdBUnFEdjV0MXp5S1F1dncwWVhzNklac1p3SEFHMVJDWXg0Unc3N1dxOThDMDg0SWE2YWpQazVITDhn?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-16T18:26:33+00:00"
    }
   ]
  },
@@ -791,10 +791,24 @@
  ],
  "polemicas": [
   {
-   "titulo": "Vox agita el ‘lawfare’ ante la investigación contra Buxadé por fraude en plena negociación con el PP",
+   "titulo": "La Fiscalía Europea estrecha el cerco sobre Vox tras más de un año de investigación en secreto",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUkVqc05jQUJDcDM4b1dDaVlCZUtLYjdzbUdCQXBobXZRRS1UOWZpelkwZk9Iam5zLUdHTXVGQU5kbVdBS2FCbV9PRjBXT3lpc1E2Rjd2eFlMRFRrQ1QyQ0hRYnc2bGdvS2dHSG9qbGxDSjZXTEFKOW5SYzJjVzBJWVpDZ1ZMczlMVVF3U0NvYzJXRWFQdlNFTmNRSC1majVqaXJwQmUtTEh4UkdiWXJtU2ZQckVOVzJXN0MyNG5hNjZBOE01R1phNThtdENFOTUzTWtvZWZpY1BfZUtUQ2l6QXlMT1hEcV9WdDFNWdIBiAJBVV95cUxOYi05U2tMTF9mU3o3aF9ibF9Yb25xSjhoT3FUaG5EU0dsWjJfd2hRbFhPRkFCaFA2LVc4QVk0MGVQZ1NnX09BYkdqWWx6NnRaZHd0WWhQdmU2RGlKVGpuX2ZNMHYwWm9WNlRXemlqQ24xeV9QM3hJYjBRMUNZUTFnZEdyRi1SRnhvNFRDWWJqSHQ3T2hlX09fbXIzWk5nMktZcFlzNHZTRk5IT0R5TU5TT3p6djQ2MEc5eGgzbHV3NE1HSG9XbjlVMVhwaU92OGhJb2FHdzFTVVhYYnZGZkJNcjhycWxiRFcxYnNaSW5WMzAwX2QzRTJrT204R29DYk00emlvQU1QSDk?oc=5",
+   "fuente": "La Voz de Galicia",
+   "fecha": "2026-12-18T06:34:35+00:00",
+   "partido": "Vox"
+  },
+  {
+   "titulo": "Vox agita el 'lawfare' ante la investigación contra Buxadé por fraude en plena negociación con el PP",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1M1VW5KaG5YV25YYUtUbWNpUVEzTVpPYWdCS01mNHVOMWxyczVUX0U5WFFHVmxIVmRHWFpHaWw5UW12cWMtb3U5dER3RjRoV194c0tMaS1qeDlIUEJfakdUTDduVURrUTRSZDBvVTFjUThZNEpiUmk0Q214R29zMEpQcGJ2a3k0TWFwbjV3ek9xbWV5TzV4R01BNDNOWHZiV1E1ZGJR0gGmAUFVX3lxTE02Y2l5SVJxcGVRZklCRmdYRlJkS25rNW8tc19RalZnT1JoSVBndjhBTU8wb2FKZmNqTDlmeDVILWdzd25kWndMUUE3aVVQTUZTb0ttalp3UnJxZUhKQ25UZWdEUzNBek96Sk4wbmZ3VEFTb2lHQ3dkbEtmY2VPWUtCRFluLUFsWEtNMzJHejFITW5KbVhUV001ZlZXaGhLZjhYRG5VTlE?oc=5",
    "fuente": "El Periódico",
-   "fecha": "2026-12-18T05:01:38+00:00",
+   "fecha": "2026-12-18T06:14:12+00:00",
+   "partido": "Vox"
+  },
+  {
+   "titulo": "Asesores, dinero europeo y un eurodiputado con inmunidad: por qué la Fiscalía Europea investiga a los asesores de Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWlpmS1ZtYlFmMlB1YTQzZFZqclp0VzBGRzFHU3FhVklSMmVNbzR0SC1xSmNQZVU3NTY4Q19oY3dfUFJBeGdKMVUzb0FVdldqcmg3Z01hczRiSjlmUXZtdVhSN1NzU0xEd2VrQmNpdjZub2VtWVJ6ekszVkZtcVJuZHBnaXpRUE5IVDZTRkNtVFRGeEF5c3JVOVh1Xzk0dUZLVkRmbUxJaGtRS1ZsZm5WdHFYaC12UlZjRmRuSHhSN0dCX2VjY3B4cWR3NDlyU3hRY0lLTmFFdTBRM1lTaVRWMlh1M0NuRzZWS1RaWDZn?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-18T05:55:00+00:00",
    "partido": "Vox"
   },
   {
@@ -802,21 +816,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSGxMNmtXei1vTlpjcHM3NUdoU2tSRnlici1GWFluWE1seV91cldkY245ZGJZbVZQNFNJeEFtcVBFcU5kRmlwYjNaU19Ndkd0NnpCbzFCU1NKUWNsZzM1ODVTcVFIem1xVVF6NG1mdVlQQUR6bV83Y0g4bE5OMUNlcFdwSzhMU3A4VlZiZWx2MjhwTjVOcHJBeDVMNDR4d21kTG1BcURtVFdWZGdRT2lNMHZEc1RKdHVsRjVaSnRVU1ZNT2M0bTJucnNvemwwR2I0T0Z0U3A1bkdlOTNpTFBJQ3pKN2pmekgydkVmdHFIdnZKTnp3ZkdiUmJB0gH6AUFVX3lxTFBiQ3BXekhtbWdVd0RKNDdsaGxpQ0tDc0IxUHFmVmdTbmQ0dUZBNUtaanB3NFdublFKa0dnajdfQ1B6MDhISnVIdFlEeTBzN1N6TGNFa3JoWnNtXzF1VXpOY19NZU00MS1mcjBZQlZPVWlsUFR1MjZFYVdtNE5hRHpxcl9vWW55RVRKVDhWRk1meTBlRy1VT0VnaGl0V3R4M01YT01leE5hSHI2OWREanphd1puckRfV2ZOODVYR3BfekFlNEEwY3R3cWp3ZE82OUstM1pLRElIX1R0RnNNNGlja0M2bnEzS3p5TjRVQThtOVV1MVAtWU1aVXc?oc=5",
    "fuente": "Onda Cero",
    "fecha": "2026-12-18T05:00:35+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "Le Pen, Farage, la Liga o Bayrou: otros investigados como Vox por presunto fraude con sus asesores",
-   "enlace": "https://www.lavanguardia.com/politica/20261218/11711349/udef-entra-sede-vox-presuntas-irregularidades-europa.html",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-12-18T05:00:00+00:00",
-   "partido": "Vox",
-   "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/17/6b2429da6ccef.jpeg"
-  },
-  {
-   "titulo": "Jorge Buxadé, el exfalangista en el centro de la investigación a Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1ZhaGJJa3h4enViXzladC1zZVExX2owWjZDZERxbHNmRkNnOTJlSGVMTjNkbVVESU5Hdlh2QXdJemNoazNqYW9QMWt4VU1qV1JkZkctVi1iUVp0MTd6dzBtZG5rRk42My04Umo3cExYWjRyOUw4aXNwRzg3SlRmelJBRFRSN0VRby1MdWxMbk9idkpQNjJyRkpaeHlQZHRjc1VqN2RGVzVrYnp3cUpMRVZqRQ?oc=5",
-   "fuente": "La Voz de Galicia",
-   "fecha": "2026-12-18T04:09:22+00:00",
    "partido": "Vox"
   },
   {
