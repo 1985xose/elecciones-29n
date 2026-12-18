@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T11:23:01.701Z",
+ "actualizado": "2026-12-18T12:01:11.266Z",
  "media_bruta": {
   "PP": 32.57429425452143,
   "PSOE": 29.9893076911322,
@@ -26,12 +26,12 @@
  "sesgos": {
   "electopanel": {
    "empresa": "EM-Analytics",
-   "n": 72,
+   "n": 71,
    "sesgo": {
-    "PP": -0.15,
-    "PSOE": 0.18,
-    "Vox": 0.84,
-    "Sumar": -0.39,
+    "PP": -0.14,
+    "PSOE": 0.17,
+    "Vox": 0.83,
+    "Sumar": -0.38,
     "ERC": -0.1,
     "AA": -0.07
    },
@@ -354,10 +354,10 @@
    "letra": "B",
    "texto": "error medio de 1,2 puntos en 3 elecciones",
    "sesgo": {
-    "PP": -0.15,
-    "PSOE": 0.18,
-    "Vox": 0.84,
-    "Sumar": -0.39,
+    "PP": -0.14,
+    "PSOE": 0.17,
+    "Vox": 0.83,
+    "Sumar": -0.38,
     "ERC": -0.1,
     "AA": -0.07
    }
