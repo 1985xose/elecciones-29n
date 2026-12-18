@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-18T17:42:30+00:00",
+ "actualizado": "2026-12-18T18:01:34+00:00",
  "generales": [
+  {
+   "titulo": "Ramón Espinar se suma a las burlas contra Alvise tras las detenciones por financiación ilegal: “Todos entran en política para hacerse ricos”",
+   "enlace": "https://www.larazon.es/espana/ramon-espinar-suma-burlas-alvise-detenciones-financiacion-ilegal-todos-entran-politica-hacerse-ricos_202612186b2574b2a7447d0a78c5a416.html",
+   "fuente": "La Razón",
+   "fecha": "2026-12-18T19:00:18+01:00",
+   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/07/16/EE4F82EF-A5B0-46C5-AA75-7EA4D82D8C74/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "Moncloa remite 2.200 páginas al equipo de Feijóo y a Vox para el traspaso de poder, pero veta los informes del CNI",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-18/gobierno-funciones-remite-pp-vox-documentos-traspaso-poder-excluye-cni_4488096/",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-18T18:46:00+01:00",
+   "imagen": "https://www.ecestaticos.com/imagestatic/clipping/597/b27/597b27557f74d0afe22783ff351dbfe7/el-gobierno-vuelve-a-ignorar-la-exigencia-de-no-indultar-a-garcia-ortiz-y-pp-y-vox-salen-de-la-reunion-sin-informacion.jpg?mtime=1797523932"
+  },
   {
    "titulo": "Juanfran Serrano, ex mano derecha de Cerdán, deja la política tras aparecer en el informe de la UCO sobre las cloacas del PSOE",
    "enlace": "https://www.abc.es/espana/andalucia/juanfran-serrano-mano-derecha-cerdan-deja-politica-20261218174123-nts.html",
@@ -9,11 +23,11 @@
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/serrano-RortqoB54eZB6bwOlZte7BO-1200x840@diario_abc.jpg"
   },
   {
-   "titulo": "Alvise Pérez rompe su silencio tras los tres detenidos por la financiación de su partido: “Creo que soy el único tan pringado que no se financia ilegalmente”",
-   "enlace": "https://www.larazon.es/espana/alvise-perez-rompe-silencio-tres-detenidos-financiacion-partido-creo-que-soy-unico-tan-pringado-que-financia-ilegalmente_202612186b255f95187d0d4959bafa76.html",
-   "fuente": "La Razón",
-   "fecha": "2026-12-18T17:30:13+01:00",
-   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/18/A6733C61-C066-4D98-99E8-139946C48690/96.jpg?crop=1920,1080,x0,y94&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   "titulo": "El PSOE entrega al juez del caso Leire documentación sobre los abogados contratados entre 2021 y 2025",
+   "enlace": "https://www.20minutos.es/nacional/psoe-entrega-juez-caso-leire-documentacion-sobre-los-abogados-contratados-entre-2021-2025_7075482_0.html",
+   "fuente": "20minutos",
+   "fecha": "2026-12-18T17:47:29+01:00",
+   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/11/17/691b62452d38f.jpeg"
   },
   {
    "titulo": "El doble juego del PSPV: nombra a una ex alto cargo de Zapatero en Valencia y a un antiguo aliado de Susana Díaz en Madrid",
@@ -21,20 +35,6 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-18T17:29:33+01:00",
    "imagen": "https://okdiario.com/img/2025/07/03/rosa-peris.jpg"
-  },
-  {
-   "titulo": "Alvise ganó 426.309 euros como consultor de comunicación desde 2024, el segundo eurodiputado con más ingresos externos",
-   "enlace": "https://www.20minutos.es/nacional/alvise-gano-426-309-euros-como-consultor-comunicacion-desde-2024-segundo-eurodiputado-con-mas-ingresos-externos_7075452_0.html",
-   "fuente": "20minutos",
-   "fecha": "2026-12-18T16:57:33+01:00",
-   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/18/6b25553acc5649-05853542.r_d.1399-663.jpeg"
-  },
-  {
-   "titulo": "La Policía detiene a tres personas en una operación sobre la presunta financiación ilegal de Alvise",
-   "enlace": "https://www.elconfidencial.com/espana/2026-12-18/policia-detiene-financiacion-salf-1tps_4487586/",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-18T13:49:00+01:00",
-   "imagen": "https://www.ecestaticos.com/imagestatic/clipping/d15/5b0/d155b03c0ae2794724d9d0659718ddc9/el-supremo-reclama-al-partido-de-alvise-sus-cuentas-por-la-presunta-financiacion-ilegal-para-las-elecciones-europeas.jpg?mtime=1783692734"
   },
   {
    "titulo": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
@@ -75,17 +75,25 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Última hora de la actualidad política, en directo hoy: negociaciones del PP y Vox para formar Gobierno e interrogatorio de la nº 2 de Interior por la invasión de Ceuta",
-    "enlace": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-negociaciones-del-pp-vox-formar-gobierno-interrogatorio-no-2-interior-invasion-ceuta-21426485",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-18T18:31:01+01:00",
-    "imagen": "https://okdiario.com/img/2026/09/11/propuesta-directo-espana-gif-interior-3.gif"
+    "titulo": "El Gobierno entrega a PP y Vox 28 documentos y dice que \"cumple todas las peticiones\" de Feijóo salvo informes del CNI",
+    "enlace": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-18T18:56:33+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427383.jpg?p=w:1706/h:960&h=r0WxV-d9"
    },
    {
-    "titulo": "Feijóo promete \"reconstruir España\" y sitúa el 23 de mayo como próxima cita electoral",
-    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnY5cDA5T3FZZ1E5dFlIU2hwdkE0WjM3S0FGcWVrRXQ0X0I0WUdPQzBwdXRJV1BpcDAzYW1iOElmbDJva3ZVYllkbC1ENG9hRTd4R25keVFTdmNBSUdWZTBDaUp6QWt6X0FjaGxqMHJnc0N4WUNiU2pPQVh4d2FhWXd6TzNxRnRBQkNyWnYxUTBZTldHdEZjMDRtNlNSeWvSAaQBQVVfeXFMT2ktb0kxdlNXcW5zbVhpME5teklRajhYSlVjei1LWC1KdUk0ZFltdFdhTkVMajhmakNpck5CUGQyWWczMFpJdkx4VWVQQ2RFd3IzN2NRMkxCOW1pU1Q5MVZHVFF1SDljbWZPSkpjNS1xSlZjNWlxR3ZCR2VFT3BXM1lRd2xHTlFjMHZIbElIZjRxYVA3dGxIRDI2WklpUnNvUHhqWDU?oc=5",
-    "fuente": "Telemadrid",
-    "fecha": "2026-12-18T16:49:00+00:00"
+    "titulo": "Última hora política, en directo | El Gobierno entrega al PP y Vox más de 2.000 páginas de documentos sobre Ceuta, los presupuestos y el próximo Consejo de Ministros sin informes del CNI",
+    "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-18T18:50:47+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/17/31C2458F-DC56-4CDB-9CC0-388852560BCE/primera-reunion-moncloa-traspaso-poderes_96.jpg?crop=1600,900,x0,y51&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Moncloa remite 2.200 páginas al equipo de Feijóo y a Vox para el traspaso de poder, pero veta los informes del CNI",
+    "enlace": "https://www.elconfidencial.com/espana/2026-12-18/gobierno-funciones-remite-pp-vox-documentos-traspaso-poder-excluye-cni_4488096/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-18T18:46:00+01:00",
+    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/597/b27/597b27557f74d0afe22783ff351dbfe7/el-gobierno-vuelve-a-ignorar-la-exigencia-de-no-indultar-a-garcia-ortiz-y-pp-y-vox-salen-de-la-reunion-sin-informacion.jpg?mtime=1797523932"
    },
    {
     "titulo": "Aznar, contundente con lo que espera de Feijóo al frente del Gobierno: «España necesita un líder fuerte y seguro. La tarea de reconstrucción es de dimensión histórica»",
@@ -100,13 +108,6 @@
     "fecha": "2026-12-18T12:54:44+00:00"
    },
    {
-    "titulo": "Illa recela de la oferta de diálogo ampliada del PP catalán sobre ocupación, educación y vivienda",
-    "enlace": "https://www.lavanguardia.com/politica/20261218/11711827/illa-recela-oferta-dialogo-ampliada-pp-catalan-sobre-ocupacion-educacion-vivienda.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-18T10:33:25+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b24fdb503183.r_d.2136-1424-1051.jpeg"
-   },
-   {
     "titulo": "El PSOE exige a Feijóo que aclare qué «va a concederle» a Abascal para gobernar",
     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjdXSW1rNDFISDNUZlA1alRNRGpRQzQ2TWJ4UW5qNy1GSjdJOTl2YjNLNHEyekNUaHh5UVFuN01nelJfR2g2TzltSXJMZmtmbzRhNGk4VzZma1hhWFFab2hFYzl0VlRQMkxIaVo0QkZpOWttdU16S2FpUzBRY3JkSHliRUNmLTl0dlNkSHNhUGhSdVE3VzNvM1dGZjAxRWVBVndfQU1MY3lWRXhQWkZoNElKRXU4TXRHbzdObm9qSlJuaHE3Tl81ZnlBWdIBywFBVV95cUxPU0s5UDFuRGpacVhGUGtsVklzRGFHbXRrdGVYSzdxUkd0ZFVSR1JyZ1NSdE5xSzBzU3p6dHl6bmlNZVlhRkN0Z21rbUwyeXJFbGhIUUZ1bnV0cDgxVnd4VHYwN3k5VEFldmtpYm9fSzdhSXNiQldNdTctOFZWT2dfVFRKdmhOOGg1YTEtVk1OQnNaXzVYZlQzN21FclBvblREUjM5aTVMeTFMY0tUNlp2UWFmSEo1cnNrdE1LZnRwTjNmOFYtTFRDMUh5UQ?oc=5",
     "fuente": "Ultima Hora",
@@ -115,25 +116,25 @@
   ],
   "PSOE": [
    {
-    "titulo": "Última hora política, en directo | El PSOE pide anular la negativa de la Audiencia Nacional a imputar a Cospedal y su exmarido por la Kitchen",
-    "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-18T18:35:15+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/04/23/24AF5449-E0C9-4FC6-A056-935025DE24CE/maria-dolores-cospedal-juicio-caso-kitchen_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Juanfran Serrano, ex mano derecha de Cerdán, deja la política tras aparecer en el informe de la UCO sobre las cloacas del PSOE",
-    "enlace": "https://www.abc.es/espana/andalucia/juanfran-serrano-mano-derecha-cerdan-deja-politica-20261218174123-nts.html",
+    "titulo": "Vox defiende la legalidad del trabajo del diputado José María Sánchez para su delegación en Bruselas",
+    "enlace": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html",
     "fuente": "ABC",
-    "fecha": "2026-12-18T18:19:17+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/serrano-RortqoB54eZB6bwOlZte7BO-1200x840@diario_abc.jpg"
+    "fecha": "2026-12-18T18:40:43+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/1521821786-RNRfENbtbszwBJKPRR3uzXN-1200x840@diario_abc.JPG"
    },
    {
-    "titulo": "El PSOE contrató a cerca de 200 abogados en cinco años",
-    "enlace": "https://www.lavanguardia.com/politica/20261218/11712207/psoe-contrato-cerca-200-abogados-cinco-anos.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-18T16:10:33+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/05/30/6a1b0ab8c5e82.r_d.579-378-0.jpeg"
+    "titulo": "El PSOE entrega al juez del caso Leire documentación sobre los abogados contratados entre 2021 y 2025",
+    "enlace": "https://www.20minutos.es/nacional/psoe-entrega-juez-caso-leire-documentacion-sobre-los-abogados-contratados-entre-2021-2025_7075482_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-18T17:47:29+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/11/17/691b62452d38f.jpeg"
+   },
+   {
+    "titulo": "El PSOE pide anular la negativa de la Audiencia Nacional a imputar a Cospedal y su exmarido por la Kitchen",
+    "enlace": "https://www.lasexta.com/noticias/nacional/psoe-pide-anular-negativa-audiencia-nacional-imputar-cospedal-exmarido-kitchen_202612186b255fcf187d0d4959bafaeb.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-18T17:31:11+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/04/23/A0ED23F5-7F6D-492A-811B-47D24A867A24/cospedal-prestando-declaracion-trama-kitchen_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
@@ -156,25 +157,25 @@
   ],
   "Vox": [
    {
-    "titulo": "Última hora de la actualidad política, en directo hoy: negociaciones del PP y Vox para formar Gobierno e interrogatorio de la nº 2 de Interior por la invasión de Ceuta",
-    "enlace": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-negociaciones-del-pp-vox-formar-gobierno-interrogatorio-no-2-interior-invasion-ceuta-21426485",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-18T18:31:01+01:00",
-    "imagen": "https://okdiario.com/img/2026/09/11/propuesta-directo-espana-gif-interior-3.gif"
+    "titulo": "El Gobierno entrega a PP y Vox 28 documentos y dice que \"cumple todas las peticiones\" de Feijóo salvo informes del CNI",
+    "enlace": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-18T18:56:33+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427383.jpg?p=w:1706/h:960&h=r0WxV-d9"
    },
    {
-    "titulo": "Vox defiende al diputado al que Buxadé contrató con dinero del Parlamento Europeo para hacer informes",
-    "enlace": "https://www.eldiario.es/politica/vox-defiende-diputado-buxade-contrato-dinero-parlamento-europeo-informes_1_13747116.html",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-18T14:56:53+00:00",
-    "imagen": "https://static.eldiario.es/clip/11407d04-05a8-4167-9805-b0b742dd7859_16-9-discover-aspect-ratio_default_0_x1204y366.jpg"
+    "titulo": "Última hora política, en directo | El Gobierno entrega al PP y Vox más de 2.000 páginas de documentos sobre Ceuta, los presupuestos y el próximo Consejo de Ministros sin informes del CNI",
+    "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-18T18:50:47+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/17/31C2458F-DC56-4CDB-9CC0-388852560BCE/primera-reunion-moncloa-traspaso-poderes_96.jpg?crop=1600,900,x0,y51&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Vox bajo la sombra de la corrupción, ¿qué investiga la Fiscalía Europea?",
-    "enlace": "https://www.lavanguardia.com/politica/20261218/11712130/vox-sombra-corrupcion-que-investiga-fiscalia-europea.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-18T14:35:49+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/18/6b253689351c9.jpeg"
+    "titulo": "Moncloa remite 2.200 páginas al equipo de Feijóo y a Vox para el traspaso de poder, pero veta los informes del CNI",
+    "enlace": "https://www.elconfidencial.com/espana/2026-12-18/gobierno-funciones-remite-pp-vox-documentos-traspaso-poder-excluye-cni_4488096/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-18T18:46:00+01:00",
+    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/597/b27/597b27557f74d0afe22783ff351dbfe7/el-gobierno-vuelve-a-ignorar-la-exigencia-de-no-indultar-a-garcia-ortiz-y-pp-y-vox-salen-de-la-reunion-sin-informacion.jpg?mtime=1797523932"
    },
    {
     "titulo": "El PSIB exige a Prohens que adelante las elecciones tras el fracaso de la negociación presupuestaria con Vox",
@@ -256,12 +257,6 @@
     "fecha": "2026-12-18T13:29:00+00:00"
    },
    {
-    "titulo": "Podemos mantiene abierta la opción de que Alejandra Sandoval se integre en el Grupo Mixto",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDdIVFlvT0NtamIyTzBDU3JCMXBNdTVyYzNCMHpaekRITUFRRW9faWYxQUZtVVBMX05aa2xEa1FHTnl2ckdPRXJIVXpfR2pJbkdzUFhGbkJuSTdyX0FzQmhyb01GWDlNT1paeENnSTF5TWxvcDI2elRMMG9YbEh4VTdGWFR4cllmQ3Q3YmRDNlVBakk3aWh3Nzc0T2ppSHp3VkkwT0V4VVFBWjg2M0dQTzN3clR5bkppUkhpRlB5Q1hGUdIBxwFBVV95cUxOX3hvZmtaeG9CZV9xenRXT0cxczNVdXBGN1ZBdmdEZTJ0RDA3aW1acG1MZ1dQZS03dEhjYWZtaFItdjlocUlNMHFyeFpndG4xUkxYRzBUb0xUVFFibnd0ckFaQVBVd3A3X0lDLXc1TVh0QWpKcXlXdDdoVjVjOVYzdkd2YXlsU2FvNUFZcVJxZ2lOMDA4TkktaTZFajdVUmFWbzVoYnFJMmRYUWpLdllZQV9DalowUWtBSTAtVnlhLWFRVXRqZ2VZ?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-18T13:16:29+00:00"
-   },
-   {
     "titulo": "Las Juntas de Gipuzkoa aprueban la reforma fiscal pactada por el Gobierno foral y Podemos",
     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY1BwZGRSbFBPNmVFdlZzVllZY2h4UHBFT01FZ1pqN1g1cE92NS12dmthTFUwMG15cEY1OFNnc1dlRHpBUVktVnZLN1ZfbGZtN0Y1S2Y1dkZSTGFmVWxGcGoxU3BrOFVYRW1PdUhuRm9iSmE0Vk5QQ3diUmRFYTZXSm9OQjhqM2c0YXZOdXZwMXFCZXF0SUZ5Sk1sUnRfMXk0VTlvVDNUZmhZcHg2aFNNaGNGbGxYdEllLTl2LUs2ek_SAcYBQVVfeXFMUFZnTmdrVDNNSWpiLV9mTWJSVm9DWXNYWWlLODdaZDFzSUFLbmlqdE9KOVRTSFJ1WE05N005Y0VVVmJPUTBfUjIyV2M1cEpGZXpocHZXandubS1wM3FCcDVlemo1Tjdqay05Zk5LZDgyV0ItSGVIazBOOGUzNXBBZmYxTFl1SHVBUGNrR3U1WDRyWm9jSGNHOXBZU0JDT19pOC1CVmMxMldmUFF1ODRUYzBVSGNNcWx5SzhfdU4wSGVWSWRKdkFn?oc=5",
     "fuente": "Demócrata",
@@ -272,22 +267,40 @@
     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGU1S2dYeTlyZF8ydExoNUJJVFlHVDlMRnVDN3ppbFk5QTlDT2U1bDFOZVQycHpvdEdORjBZeW42WV9iWGxtSUVhSUFjR3VMTVB1R1pjYXlWd09xaDA5bm9UaWFIMTB4R0tPemJFazhScVlMeExrT0tGUDhCUXFYb3JadVBoY1A0Q3hLc2hXRkllUkNsWENmdkR1aFFpTTh4VEhPbWZXWC1NTUpJdW9mTVlHVzBlbnBUMVBiMNIBwgFBVV95cUxNYlZxQjAzcHhIZjlMOW5rSzRmZHcxellMSWxVd2dOVzZtYWJ1U3NZcmF2VUxnWnVWUmYyOVdHR19WY01QTVB0eEJNN0NXTFY0UGhOUS01UGh2bkpWRDRYb0diWmV0VzVGT1BRcEE5YmxwOEpONF9ZSWJmT19IWTl6RVBfMHNpRGZiUjROVm8xS3VXRU1CRDRQU0dsMURlMWhoVHp4S1pyU3VGWTlpenU2M242Y0pDTTBTM25ueHRSYV9RQQ?oc=5",
     "fuente": "El Diario Vasco",
     "fecha": "2026-12-18T12:38:38+00:00"
+   },
+   {
+    "titulo": "Gipuzkoa aprueba sus presupuestos forales de 2027 con 1.433 millones y el apoyo de Podemos",
+    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlBjaS1wMVdQTGFoQXB4UnZBS1lXY3hCQktyVzBzWEg1SHp0RmF2THdnM2ZReHMtOW5jUzJCS1prcnhkRUtJSFFIM3JXYWtqeE1jdzF3V2E0clBTOGVyM1pYaUpRbjE1b3JfeE1yT0I1RDd0cFhhV01BM21WSlFUczhEVnJQZ2V0NzRzZmhfY3ZJWFFIVVFYSjN2Tk9WeDF1MlBac0NaT2pCaHFmUnhQeVhtY1VYcEZZY1BJMHd0T0Jad9IBxwFBVV95cUxOQVhBVno3VHAwZzJxTEU0UXpvSVN4bkduSzVWOUd3bzhTd0czSGZMMDZMSGwxWU51TVYyUkMySGVuOEs5bUNPZkVlWXFIQmh0U1dXWVdHNjNNaGFKd1d2eDFLcU5LSzNTUGtXOVBYVWpNRkxOMUgzcGNVbU01XzFCZ0xDMFF3QU8wRlphbVM5aE5XeVVIWHJDVXlVT2U0WmZ2My0wMzNRNC1TT2hpU29fUWZsRk8wdDRWVnFyd3VoSDVfM3FRb1ZZ?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-18T10:38:32+00:00"
    }
   ],
   "SALF": [
    {
-    "titulo": "Ni son 4.000 euros declaradas ni gana siempre en los tribunales: las mentiras de Alvise tras las tres detenciones por supuesta financiación irregular de SALF",
+    "titulo": "Ramón Espinar se suma a las burlas contra Alvise tras las detenciones por financiación ilegal: “Todos entran en política para hacerse ricos”",
+    "enlace": "https://www.larazon.es/espana/ramon-espinar-suma-burlas-alvise-detenciones-financiacion-ilegal-todos-entran-politica-hacerse-ricos_202612186b2574b2a7447d0a78c5a416.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-18T19:00:18+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/07/16/EE4F82EF-A5B0-46C5-AA75-7EA4D82D8C74/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Ni son 4.000 euros declarados ni gana siempre en los tribunales: las mentiras de Alvise tras las tres detenciones por supuesta financiación irregular de SALF",
     "enlace": "https://www.lasexta.com/noticias/nacional/son-4000-euros-declaradas-gana-siempre-tribunales-mentiras-alvise-tres-detenciones-supuesta-financiacion-irregular-salf_202612186b257071ca3ee244ee076c32.html",
     "fuente": "laSexta",
     "fecha": "2026-12-18T18:42:09+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/18/C43BE989-43BC-4335-B76F-D5F48AA4ABA0/demontando-alvise_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
-    "enlace": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-18T17:44:49+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/03/19/17739274516850.jpg"
+    "titulo": "La Eurocámara elimina la inmunidad a Alvise Pérez para su enjuiciamiento por presunta financiación ilegal",
+    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjJqcUpXclIyV2Zqc0Q0QlFoUzNSTUIwc3VvWlQ5cWFSNlJicVBGT01jbGNnTV9rcVVmVU9tekVtY3JKWHM5Q2lRTEtBblRoRGw2amgxdmxvVXpiSlpCSnI5dEdUT2s4Mkhlc2R5VE5td3U1UHBsalAwbUlxQVFfbl9ib0V3WXRta0lEZFN0ell0WWNuVUNLVWJmdlY1VDlpeXpLY2NwejhpdWlYNHRpNFBxNmtTdDNVU3ozb0NjTlQtdmRmTy1F?oc=5",
+    "fuente": "Teleceuta",
+    "fecha": "2026-12-18T17:53:38+00:00"
+   },
+   {
+    "titulo": "Tres detenidos por presunta financiación ilegal del partido de Alvise Pérez",
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVgtTVdaaWl2VnRFc3Y2SnVPMTdTSURGd3NLUXZzZThqU3RhQVF3TjMtbkxibjNXczRTNFJGQzVUTHB1VE5QcGNTRmV0TElpOV9RbnViSlRzT3ZYZlJ1QXFyTDhTVFl0eDE4OWl6V1BxYmhVS18wd1QwU2V3eFEwTmZ5OUNRRzR2aGlEb0JGZEw1NDZLSG5XU0o2TzcxVEdxR2xpazNGU2dLVG1qaWc?oc=5",
+    "fuente": "La Crónica de Salamanca",
+    "fecha": "2026-12-18T17:41:59+00:00"
    },
    {
     "titulo": "La Eurocámara retira la inmunidad a Alvise Pérez para ser juzgado por financiación ilegal",
@@ -300,19 +313,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTdBUnNXTXVLc1RCaGkwTmU1aDZ1X3JGb2F2SllsazRkeXhuMkVnSHo1WTJCWHotVU50eWlBbWNmQ0ZKLUpMX1JHaWhacDZUdnJGalQyUGJYWlh4bUdCNE00NjFzOE4zSHdyLTlKYW4zRTg4V2d1TGwzZTBCTmZlUnVCWkpieEVp?oc=5",
     "fuente": "Noticias Bierzo",
     "fecha": "2026-12-18T17:01:02+00:00"
-   },
-   {
-    "titulo": "Alvise ganó 426.309 euros como consultor de comunicación desde 2024, el segundo eurodiputado con más ingresos externos",
-    "enlace": "https://www.20minutos.es/nacional/alvise-gano-426-309-euros-como-consultor-comunicacion-desde-2024-segundo-eurodiputado-con-mas-ingresos-externos_7075452_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-18T16:57:33+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/18/6b25553acc5649-05853542.r_d.1399-663.jpeg"
-   },
-   {
-    "titulo": "Tres arrestados en una operación policial contra el partido de Alvise por financiación ilegal",
-    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWndCSUdmZzFjcXJhdEg4TzdtZ0RGcFI4N1NSV2xkM1g2QmdNcUtUT3l1Y19hMnFPX3FoeGZYYThCTmVSeVZ1SE5ObEZEb2liZUxnYk9pMDdQdU94QmVLSU9CcHlUWWVRZG1yWjR2ZjVlU0hCMklzS0U2eUlQdmoxc1NKSXdTS0ZPaGJ5a21NQ0ZkZEVhcHRScDVsSjJDcDN6N3JoTlAyTlctVzhFZXA5TV9PRVg3YkliSng2SWJTeEJLQkNo?oc=5",
-    "fuente": "Jetss Latam",
-    "fecha": "2026-12-18T16:27:18+00:00"
    }
   ],
   "ERC": [
@@ -386,8 +386,8 @@
    },
    {
     "titulo": "Bildu dará sus votos a la izquierda en la Mesa del Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVHJyV3VTQWpFMHluLU5CVWIxRUMyOUtnMUNiNG1GenA3d0M2WGowaUMyY202eHYzbEFUeXkxSHo2RUZuc0dUVE9OYzJKMFNTTURvVVpRRFdDNnZvYVQtWmpBTDVyOTVWSmp2aHpMd0hQMHY1NXc4QXNSUnJPNzN5T3lyUXp5SUl1U3pBOWJmVHYwaHJ5RFRQempnV3RsQjFzdWJXYUppUHI1MU9WeEtCSzlBRERMUTF3Y18yRlJxSEVMYXhnS2NCRkFzYVNrT2lUeWVMTE44SGhOV09jdnhEVXdB?oc=5",
-    "fuente": "La Tribuna de Ciudad Real",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNDhiRUJOOHR1d01HdGx2NHhfRHJCNjJSTm92Yk5Na3VISXVYQkV6Q1JrVEZBbWQ0ZUJZYi1rQzgwbWZ0WThMY3E5NXJCNDVhWUpZbmxJbDZES0daZkxJcloxZWp0U0ZTQ3pUdFNXQ1lLRFpjNUZ6X2RlVXZjT3VpcnNNVVB5bHoxMkhkU1RJaWVKWHBneGZmLVVrSVd2dEplb1VkY2steFkxSXhBZHNySnNxTkFDRDEzS3VzMGRCT2NLdFZCeEhpX1hGZXpERkdkQmVETE54NnpTdw?oc=5",
+    "fuente": "Diario Palentino",
     "fecha": "2026-12-18T12:52:00+00:00"
    },
    {
@@ -686,16 +686,16 @@
     "fecha": "2026-12-17T06:01:12+00:00"
    },
    {
-    "titulo": "¿«Irene Montero conserva su escaño y su aforamiento en pleno escándalo por las pulseras»?",
-    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNm1ibjNLV2FmRElsQW93eTlWR2FucG5RdUs1NnktVGo3LWVjNHRsMnI1Rzk3WlZhcWIxVWphZElmSXRIaE9fOHhrRHFLQjRLbHF3T1JyT3ZNQ2d2M1dhRE9ZT05ETkRzbjNuRkZvTFVobGRzZ2h6emdwdHlRamxlQ3ZPZEJWbGo0YlhTdUdsbG16RDdzcWdkT0ZYSVJNdWs1OUNkUmx6ZGxNRGd4ODJIUTB0ZGU0Uy1fdnY0?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-09T14:04:04+00:00"
-   },
-   {
     "titulo": "¿«Pablo Iglesias e Irene Montero matricularon en 2025 a sus tres hijos en un colegio privado de Las Rozas (Madrid), por unos 500 euros mensuales por niño»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPelhqeWZVMmFFOU1lTk9hVkJBd01wYlhuT3I4Y01IZ01SbDBwUFpVU3RPM1QwSmFEeU1SblJ1dWd1SGV2cEdRSTB6cTh3MnA2dWpPTEhUUkp0dzhNaXdsMHVIM1lya0NhVTBaOEMzeXpYdV9UUnFxM3Z1elF5cHFjUkdCZGw1WWdfTmdpa0JrTlV0dFpMRUYwcFN2b1Z2eHR6SWRzOWotaVoxOTV3Q2JyN1RDR2pzclktcmFWaWFQNEtXV2FWdHJfQWFOdEt2U2RJcE0tM1k5UnlPTi1jOEpudUJfaU1pRVVybXRNSG15dS1YSVhkSjZPNHR0VVhFOHZwS1otbUF6XzlfSVRhVXhn?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-04T11:44:29+00:00"
+   },
+   {
+    "titulo": "¿«Ramón Espinar, ex dirigente de Podemos, se equivoca de cuenta y publica en su perfil oficial de Twitter que ha votado al PP toda su vida»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1FPLXNIUm0zVTlXQ2NJSGh4dTNkcFpYWnRSMzBIbGtPS1dDVWlaSTNtVk5YdFlOUjE1eWlqQVdFZXVkVWM1U1VfWGlfVndBa3YzRmRtU0duUlB0eTNadDVDakU2TXFBaDMzQUZzc210M1U1QUd3NU5yOFMzdWJhMmw4U1g3VnMyU0NiaVU5SnVyc2xfZUZKdlF3REZNS3E2dUktWDBCWGNBTXM5VmNhRUthTHNaMU5HSm1FVTR6V2xRWXRuck9PSVFpTFNJMEVUYkRkcXFRQVUzOVpodTNDNzZQYkZMSGstN2lOSHZhX0tOOEpsS2xTU191SjE?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-11-30T08:00:00+00:00"
    }
   ],
   "SALF": [
@@ -814,6 +814,12 @@
    "fecha": "2026-12-18T11:46:17+00:00"
   },
   {
+   "titulo": "¿«El Ayuntamiento de Palos de la Frontera, gobernado por el PP, ofrece 600, 400 o 200 euros extra por llamar Jorge o Milagros a sus hijos.»? · La Buloteca · Maldita.es",
+   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQXBweHVRaVktbEFCSDU1dXVMcFFEcHZkLXpxbmUzeEowa2VLZGNKY2hNWEVVbTU0QzFCNFBQZlZrT0N0VGg1Yjh6bUpZeGIyUzB5WEVXZFU4WDRfZFJ4eXFiZEQxTUJKLW9USENtZVZuMV9ycG9jX2N6QlJIc29yOWhMTThMU3ZPeXBGUnBzQ2E4OFpMODRQbTk4d0ZaQ21LcFY5Q0tvaDZqTUFXZDZpd2UtbTh6dGhtbVhhaW5EU0taUko2bU16TkJSbjhEc2ZiRmtQXzZUb3A3WnNTeUctbmUzdzNLbXl3UXRyRmVseDBEbEstV2l3WW9B?oc=5",
+   "fuente": "Maldita.es",
+   "fecha": "2026-12-18T11:16:13+00:00"
+  },
+  {
    "titulo": "¿«En España, 3 millones de personas cobran el ingreso mínimo vital y otros 1.200.000 migrantes regularizados por Pedro Sánchez pasarán a cobrarlo automáticamente al año de su regularización»? · La Buloteca · Maldita.es",
    "enlace": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNY0NqMXdXLXd6Ym1PV0ZQU1FnTVZsRUhXbHpocE1Gc19BTFNvYU1lNmlrQnYxNVNVQWQ4WnZYOFFSUDB5cTJwdm1UOUJMcDBFZ29DN29GbmxQaU91VkJPcDlxNGxwaWFZVjJsQkxtWUN3dUdkLVE1VWt2Z1RxcDlKXzkwT0J1MXBpaWQyVzlVbjROUHRjeTZJQTFqR3RfM2VuNENkbDVpMG5DWGJRenJIb1N3VUpURnc2OWhvbDdjaTlYMFJvVUdfdnpiYzJaLXhITUd6YWZ1d3lRaDZqaEYyMHJDQWxPOWd2ek4zdUM0MFdBWWFfQnlsNFFoY29tTzdiSTZmU0lFSWw1YmdwaUYtZHZpOU5yLTlBSnNQWUZSZ3pDSFVaMHM0UFJjZWprWEVjWjJ4TWYwRDBmYXNiNm1pMkRn?oc=5",
    "fuente": "Maldita.es",
@@ -830,56 +836,15 @@
    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU0JYVGgxSTZYUWt4MVZNTXBzUGw1UUQ3dXJselJ3MDJXWWFqVFNLekVXQXZHaGgwQk1jWU5lNnphQVNzbEZCX0VtMDZvanpKVElJRUpSMEwwRlRrZjdQSGJYeDhBNkVIV2hsM1plZGZMN0U4S1dfN0RYTy1Fekx6Z0RocDlKdkJVZWNFY2Y3VnlJaC1JU2lJakE1WUp6cEFlLThHdWRTTngyZHNuc0VPaEU5TXNxZU1ROWlpcFp1aThPcWIt?oc=5",
    "fuente": "Maldita.es",
    "fecha": "2026-12-18T09:19:46+00:00"
-  },
-  {
-   "titulo": "¿«Sílvia Orriols pregunta al Govern de Catalunya por los millones de euros que se envían cada año desde Cataluña a familiares en el extranjero»? · La Buloteca · Maldita.es",
-   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPeWtWc2ZXVUFJOFdxR25IQmV6eGF0N2JGWWc3dFh4SWN4R0N2WkY3cHpxaGxyUVR2Um16U2xKNllPR1RZN2pLWHNxZFF1UnhFZkdVbWwtLTFLT0JKZ29kMy1fVmplM3UtV2FUZUhITUo5QVJ1UGxNYUoyQ1JfRjlheFNaZlhOVTVfb0JEZkQ5WEszTmlpWXpLWTNwLUM0QVp2ckNjR2VWLTVSUkJXaDd5SXNzSVZWazdVRFk0VXp2bmxxdkVDTjlRTkY5QmZhM2VKa1ZRaWNxdDNPYjI4cThSTVZUT0FwZHBWZlJFNzFFX29mVmE1WFhkRzJ1cklQVjlZZUlpZw?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-18T09:19:46+00:00"
   }
  ],
  "polemicas": [
-  {
-   "titulo": "¿Qué es la Fiscalía Europea que investiga a Vox en el Parlamento Europeo y los accidentes del AVE en España?",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEpDX2N6Qzl3VVA2QmVyRTRiYl9rNk1sRDd5TVROQW41SVZTaElLMVZaY0MtcHhSRzVGdldJcEwzTTNSd1Y1cGcxYTJFVWJmMExPZ2RzNEhGbFJvTVhrNmxwSWEyUUowQ3E4S25LZUlVRTRPTmRSdG1uNXQwVjJBcEtFYmJneDdkZjM0eEI5NUVTeDlGYnF5REhVYzhyOU81VEtLUUxMM2hBYV95djBTYkVrM2RJNS1XVUVzVllpT29QSXVGQ1NybWJRTkZGMHBQdW5VUUcxOA?oc=5",
-   "fuente": "El Nacional.cat",
-   "fecha": "2026-12-18T17:26:00+00:00",
-   "partido": "Vox"
-  },
   {
    "titulo": "La Policía detiene a tres empresarios en la investigación por la presunta financiación ilegal del partido de Alvise Pérez",
    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTdBUnNXTXVLc1RCaGkwTmU1aDZ1X3JGb2F2SllsazRkeXhuMkVnSHo1WTJCWHotVU50eWlBbWNmQ0ZKLUpMX1JHaWhacDZUdnJGalQyUGJYWlh4bUdCNE00NjFzOE4zSHdyLTlKYW4zRTg4V2d1TGwzZTBCTmZlUnVCWkpieEVp?oc=5",
    "fuente": "Noticias Bierzo",
    "fecha": "2026-12-18T17:01:02+00:00",
    "partido": "SALF"
-  },
-  {
-   "titulo": "Vox niega que la Fiscalía Europea investigue a sus diputados y el Gobierno tacha de “hipócrita” su reacción",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdFVlVVNaSlphZTJsckNuT25yYW9INXFlcml1WDVtQnNXeGdNdDdHNkw4RWJQRmZDQTBsRWxaSXlCb0dQaElBOFpqLTFYZ2lWMjRaaGZ2TlRDcklLMXBDcnpHSW5HSGJqY1lvZE1vQjFrdy1QT1pBM3Q2NXdidmU3T1dpMzRVcGp5andqUE1YSFMxS3RQZDNxcXBvQVFhZ1pIeDZpNXJqVXJaMmdRLTduV29qV2tjNEhtYVRMazN0UlU2TFBBa0JlbVlrNG00dlZiNmFnNWdDTUJheE1LalNTTFVLT3DSAf8BQVVfeXFMTXpQcFFVMUJ0QmpmNTVDa0ZMOURTTVhqaWhGTWhwNzBMVG8yVnNvZE1iel9NajRwZE05anBLenZ0Tkd2LVl5SGVmR1hHYlFRelN3U3lPNVRZTU5CU0xuVi1oUkp4X3FMa0xiTklLVWgyWXE4V2NORU5vRWkxeFB1SkZxOEJFMkZ2V2xaRXV3RjV5VWdseFYwQmJNUWk1VzFmdHFKT3FlbVU3ZC1hcVFCWmJOVDk3Ym5PRFo1S2lqRnU3U0hWeXJHdmRKM2JsNFN0STMtY2JGdnZpYV9OblpFNmZaTVZWOXVRRUVEcnBVMXM5SjR6Mk5nb2YwM0pIaWpJ?oc=5",
-   "fuente": "El Cronista",
-   "fecha": "2026-12-18T16:56:07+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "La Fiscalía Europea trata de determinar si Vox pagó a asesores con fondos europeos para trabajos del partido",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUFdySlBiUTY1RzJESFZGc3FjSUhpeFRGaFQ3T1JNLW5CSk96MFFDOEh6SlV1NmQtMHN4eDkxNDlCQ2tESE4weW5aMmRaYmVpNWNQT19hYlB2RTg2T2dzWlJnN09xVkZzQ1l4Nnd3RkZHRkhoSG1HU0ZVZnJkMUpBN24wVC15VjRUWHRGNElNbFRHOU0wNEF0dXpYNTJwZTBxNjVDZWhn?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-18T15:59:43+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "La UDEF descubrió en la sede de Vox que una de las personas bajo la lupa del caso Buxadé tiene acta de diputado",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWk9yb0NvbWxpS1pqc3J2eHlZREVVd1NLeVhDUlhRNXV4bXRpaHloZkFQb25XMGZzYXhBek1Cb0NoWG1UNXllNGlVVlJwajlTRDdPajlzc2ZSVHdSMnJpc3dpWHowUkJ4VkZJeXdyX1RRd3h3ODF5VDVHSFlmdVdQNUlXRUFCaXBySmZBNno1MDRFdUNpZnNwRzlDdGI2QdIBngFBVV95cUxQVUZkYld5SllNcVppTHdlQzdhaENlRFhZMjlBeGpFYURYbTJaY09BY0F4VjBiWC1ldmJOczdOa3FBY2VzeUJteWcwN3BnUnF2bmxIb0hneUw0aF8xSUVHMzZ1bjVETVM1MGgyaUJ1cUVEZEFhajZpWkJWb3RBVXdreVN5MEh2YmlvVmJfOTZDejFuUTl6dkQyWWVxQzZ1dw?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-18T15:55:00+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "Vox acusa a Pedro Sánchez de haber pedido que se investigue su sede en Madrid, pero la orden viene de la Fiscalía Europea",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNckZDakZNWUJiQVFBbjlaTGF0OEV3Ymk4YXVmdmhHblRiZGU2MjBRR1NUcEwxWmo1SmgwY2dRZFF4Y3ZvT3hkZWItc3NjSDU4RGM1YTJVbkwzR2ZJX3JlaW9vbmZ1cDNZdDZsRDB6MUtDQzZwRUlIU1dRMVFMTXdMcXUxYkF3ZHJ2YmhpVlh1YVY2RVpSMFNwVWF1SExuV3JfNWVON25HTlFUWnJTdVRXUnJOa3hlMmI2UmliS0Vyc2xrNHpxcjdmSkQyMFNLZXppejcwZldKYl9HajlXYl9tRlpRM29BWnhoN3F0Mkt2b9IB9AFBVV95cUxOR3BMa3hGWDZ2OFNMNlA4RHVodGpqUTlEZUNwY3kwS196QmtwTlN1QUR2aGd5YTc2NE5qUXR1bzBqRXJrYUllU3FBbTI1a25iM19lcTJWLVlUWkFuVEo3Z0ZYRFhwR25aUkdqZ2VDdzY1NEFvTWpqT2JMeTNFdHExNVN1TkNPakVRdU52MU5Ed0xwN09kSTgzaDN2WVhKSDNnTVhPNUl1REpKdkRuVkNVM0R3Vk1zRU5qZ0JZQUlBRVZlOVdLQkJNcWI4akZDUlFqTGF5YnJqaXl0QTJaaURQMFRtRE5sejcwdVhHTEduZE5DbHlh?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-12-18T15:44:54+00:00",
-   "partido": "PSOE"
   },
   {
    "titulo": "ELA carga contra EH Bildu por \"regalar\" los presupuestos a PNV y PSE-EE: \"Es un auténtico despropósito\"",
@@ -894,6 +859,13 @@
    "fuente": "Diario Público",
    "fecha": "2026-12-17T20:24:43+00:00",
    "partido": "PP"
+  },
+  {
+   "titulo": "El fiscal europeo que ha ordenado la investigación a Vox es hermano de un exsenador del PSOE",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0ZSY253Z2YwMzdmdXFoM3lYS0pjMUhQTUhURzRWb1pBZ2xYMHJja1c4X19Qd2U4V2ZXWV9lWEhhU0oyWDhYS1lzWXRNQmw4M0FHR0luMnYtZTY5Q3lFSmZnVmIyTjlScW00dHpOLURrSDdDYkFoOENEc000VVRwV01nTGY2ZWRJTnZYS01Rc3lFdXEzNThiSmpRLWZKNk5vS2JRckMyZDZxck5JM3puRERTRjVOMjNi0gG-AUFVX3lxTE5leE1GRF9iRktTRWIzaENHMGYxTnk4eGl4MFBienZTdV9XbnU3ZGZ1akktMUR2QVpGUjJiRFRrby1ieFItb2NuRGFlaEtFMV9naW8tTDhFZDQtOHQzYlJ1MXlROVR3YXJBZkxRVzcxdDJBMjhNN3lmMlc5SW9uLTl4NlJNLV9wNy0xNktkc1hEZWd1aWhBNl9zWGo3bXNKcUdpblBiVUZCcnZ1SmVlOG9tcU0xTUM2MFBqZXRkVWc?oc=5",
+   "fuente": "El Debate",
+   "fecha": "2026-12-17T17:33:31+00:00",
+   "partido": "Vox"
   },
   {
    "titulo": "La Fiscalía de Madrid al servicio del PSOE: investiga unas obras de 2022 en un piso donde Feijóo no vivía d...",
@@ -950,6 +922,13 @@
    "fuente": "Diario Público",
    "fecha": "2026-12-14T19:00:00+00:00",
    "partido": "PP"
+  },
+  {
+   "titulo": "Nacho Abad: «Todo apunta a que el PSOE va a ser imputado como persona jurídica por las cloacas y financiación irregular. Pedro Sánchez, salvo giro mágico, también va a acabar en el banquillo»",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcElDcXFJenRlSlptdXhJQk9MVHhZN0tFYktBWEFNMkxXWjdnekgwZ1F1M3BsRjF6OUs3SG9fQ2JpeE1HdUtyTTVJUzgtcTdaU0VxMUcwbUNxSmhkUWl5Wmw1TFpHU25BcW1kdnQ1UF9HYWdudGlBRGVzM0RPV2phZWxPNWkzOFBwMUNmcHNwdFFTX19uZEJEbE5UT3k3T1d3U0xId1k2SkFiaFZYa3pNc0x6OUdSUdIBuwFBVV95cUxOQ0szOWVJVUhyYkpGUUlIa3U0ZjBkM2lwOEI0Mmh0T2QzS1ZoT1BpTmY2TnExWmY2UW8yRzVfN3VjYzhFZmI1eHhuRUs0dWJRMGdmeGN5R0NoSnA0c3laNWYtR0FKSy12NWxEUV9ZZEx2SDczaFdDM0xOM2w1LWlZazlxRFZGMmxWdGZJSndteDNrblVzaW1YSUc0WGx4TEg0aHNpc2xoLWw3X1BsSkRCcTlzQ0ZCQkdvRzRF?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-14T14:17:30+00:00",
+   "partido": "PSOE"
   },
   {
    "titulo": "¿Cómo se ideó el retorno en avión de Puigdemont? Equipo conocido, Air Force Cat y la Guardia Civil en la pista",
