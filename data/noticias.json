@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-19T06:15:53+00:00",
+ "actualizado": "2026-12-19T07:01:54+00:00",
  "generales": [
+  {
+   "titulo": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
+   "enlace": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
+   "fuente": "20minutos",
+   "fecha": "2026-12-19T07:43:54+01:00",
+   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/22/6b02cc4f00c1a8-70573301.jpeg"
+  },
   {
    "titulo": "El PSOE andaluz plantea ya su reconstrucción pero la pospone a después de las municipales",
    "enlace": "https://www.abc.es/espana/andalucia/psoe-andaluz-plantea-reconstruccion-pospone-despues-municipales-20261219184952-nts.html",
@@ -37,13 +44,6 @@
    "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/fac13c71/_DSC5730%20copia.jpg?v=63964722468"
   },
   {
-   "titulo": "Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra",
-   "enlace": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html",
-   "fuente": "20minutos",
-   "fecha": "2026-12-18T22:11:47+01:00",
-   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0d2eb3c39593-41798239.jpeg"
-  },
-  {
    "titulo": "Por un proyecto político progresista estatal con articulación autonómica",
    "enlace": "https://www.nuevatribuna.es/actualidad/proyecto-politico-progresista-estatal-articulacion-autonomica/20261218211657257398.html",
    "fuente": "Nueva Tribuna",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Oughourlian hace caja con Indra ante la expectativa del aumento del gasto en Defensa con el nuevo Gobierno de Feijóo",
-    "enlace": "https://okdiario.com/economia/empresas/oughourlian-hace-caja-indra-expectativa-del-aumento-del-gasto-defensa-nuevo-gobierno-feijoo-21432855",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-19T05:45:58+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/18/imagen_recortada-2026-12-18t211523.419.jpg"
+    "titulo": "Málaga espera a Feijóo para financiar los 249 millones del Palacio de la Ópera",
+    "enlace": "https://www.abc.es/espana/andalucia/malaga/malaga-espera-feijoo-financiar-249-millones-palacio-20261219133756-nts.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-19T07:30:22+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/palacio-opera-malaga-RcnReQh3rzIvbxz99CIfGHJ-1200x840@diario_abc.jpg"
    },
    {
     "titulo": "1984, versión Feijóo: siempre estuvimos a favor de la inmigración",
@@ -123,6 +123,12 @@
     "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/andalucia-montero-psoe-RQrihFp2Fv8xZgD363S3EqO-1200x840@diario_abc.jpg"
    },
    {
+    "titulo": "Francina Armengol descarta liderar el PSOE pese a la petición de varios barones",
+    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00YWRHY3JZS3dNdkk1ODN0M0RjaWlyYUViOUxkOXRvQWwxTkR2X1VxSm55OUdfYS1tZ0x2VHpMUG5ZSHVmUGNJYldscVVRcExsRW83U0NhcFl3MVU4UUowMjNNOVVDdUl0NE9BTjlib2F3X2pyWmxzekdwZW1yMXfSAYQBQVVfeXFMTXN6U21SV01tcnBvY3VKRjV4VmpsNWY4aFNOSGQ1QmNucDNqMExNRnpJRkliOWN6Rm5aeUhNZFpFb1QwOEF6RmpHQjF2NzRJbU1OcUQ4ZDhSQ0xRMEVwbmx6dS1BZW5Gc0tMX28xQXIxdTI5X2NicC1DdklLTmNWeVExTTNl?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-19T06:28:39+00:00"
+   },
+   {
     "titulo": "Pedro Herrero se perfila como candidato del PSOE para disputarle la Alcaldía a Carnero",
     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM2NaaW9VdVBWVmVNdnM1WDJwd1NqRUgtVVNUYXVPSkJzOUNnWERXMDU0QjlfOXVDUGxaR3pYb0IwT19uZ3VKNjBTS2dHbWxXQ0hVYUxJSDVjRU9iamNkak9sS2Nudzd6LURUNkxlM2ZwNTYyUW9FQzByMTBXNkYxam1NNjY2T0VIb1dET1ZLaEhvSkNuWUQ0WEdjbTU1S0h6N3JYelhKZXVaTTI0azdJZXpWQkJuc0tzSTJxYy1yZ1dYY1g2MnpR0gHMAUFVX3lxTE5OUUt2RU1qQ1kxODI3VGVHWlhuNTcxNHl3empkb3oyYnFaVVFCVi1ITHMxV21YWmVvcVFwNk4wZEhUYm1MZ05DMWVsRzk1QzBtZURvbmVGLXNka0FPQU1FV19PRVQzemI0TlRQdFVuc0kwQlM4VGdIdzI5R0hGcXZRSFZjcExlN3pqSXczSHhMOHdwa3RWVWFYdkxZWXUxY2dzYjkzWWp2YVJ5YmR3OUZoUnJFcFdBaDJTSC0yajFNOG9VYnZWOExfUDN6Tw?oc=5",
     "fuente": "Diario de Valladolid",
@@ -146,15 +152,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTXcycl9XcDR3c2xNS20zWEdzODh0QmNtbWJ3T2Y0SmdyV0ctQUh4MUV2RUtfV05KNmxmQjRVQl9wbTIwRFRBazRWZ3E1QlhfamxvOHFUWllZeWhqTkdmdEd0eG0wWXNUeFdQcnRncXNXcjNwLU04ZnhRZ201bmNOMGJUVmJSaEhXR2ltRnU4ckJOMkk5ZFhHTkN5cUEwdTNkRnBNd0dBdEN0M0pwRTZOTURtVTllYURxN3JXc3dPM0k3eGFONEJxWE0xRWdpUkdEUmpUX0VRYW44TS1hTTRLM05oVU9NUdIB6wFBVV95cUxOMl8wV2VqQzEwYVB2RUtkWW5kRmJMR0JvRllXMkdsUThzeElDeWJaN19FWmZPX0tZekVDZVNNVVFyci1HVDVRRkxoNkg4VzVwNTVkbk5aNUFYZXhwWl9TRGg1cUplc18tbUJpeHVGZTc2LUNucks5MmUyOFg4UTNLbV9mSG5wMWdndTVpR2FXRGY0aU83UWZSN2hPenRFMmtlbzVEUlVMQ25ZSjJvTjI5X0UxV29NWUFsc3dMaUI0SElUZXczaWRGMmJ2eGw1ejBTekR2MlFETnV5VzBoMW94cnVfeEduYkJBUVdN?oc=5",
     "fuente": "Vozpopuli",
     "fecha": "2026-12-19T03:05:00+00:00"
-   },
-   {
-    "titulo": "Alberto Caparrós | Borja Sanjuán mete al PSOE en un lío",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1FQQ3ZOeWg5UnZQQXNOaHhrVnZvcHhKVWliNlRIYXVtLTdubGZoUFliXzBGaVpwM1pOOVJIem5vRThUdlRmV0M3cWNsQ3FNc3QwVDRUQU9rOEl1NWpMeWFIdVUzMFU3QUF1ZVNPdGhGUU9faEdNR21BRFdfMHFhWFl1bnd3TjJEQ0NqaEpYU3lvZUhuODU1ckhtVVRoYnREOXlN?oc=5",
-    "fuente": "El Debate",
-    "fecha": "2026-12-19T03:00:00+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "¿A quién afectaría la retirada de la nacionalidad que propone el PP y apoya Vox?",
+    "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ySTR0VUVmR1JoOUViUE9TV0cyTXV2ajhxMnlndVFzam9SNkluVE9PZE43cjJUY0dfYnk1REVzT21BVHI2VFU1ZC02T2NzR1BrRkZRQ2c2eXFrcmllYjRUR0tDem5pVWt6czVuRzlmRC1vMGtCZWNqLWRKRTLSAYIBQVVfeXFMT1kwZy1MQTZEYTFtdWlqZHh2aGUxNGVTOE1xemlqbGs4TG9tWkRKdUphZC1qR2pOcWxCSThZR1k1UTlnWWo3bUdVcXFNa19yb19FdGtqN1UyY2xLX1FIX0s0LUxWNlo3N0NNNnRkWVlYeW9TR3Q3QUthWkI2Nm1DY2tNdw?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-19T06:25:09+00:00"
+   },
    {
     "titulo": "El sudoku del nuevo Gobierno PP y Vox se empieza a despejar en la mesa de reuniones del traspaso de poderes",
     "enlace": "https://www.elespanol.com/espana/politica/20261219/sudoku-nuevo-gobierno-pp-vox-empieza-despejar-mesa-reuniones-traspaso-poderes/1003744500246_0.html",
@@ -187,12 +193,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0EtWTZ1V25kSkkyU05oU29TOGE4MzhneUNEdUtDX2xuLXRIVk83LWN2cVRVNzJnRFQyN05HQ1drVXZTb0x4ZThhaWo2cnQyeW5oZzU4T0YxQzRtbC1BMldiX2R4ekMwUXh4cVIyTm5vVkxPbzUxd2dOMk01SDVza0FUZnJHZy1IZXJhcEZyeFZyMHVQYWY4Zk5oVmpSdHdVS3g4Zk40U0VxYUMwdmFpWWRDdlB5Mzh6SEhFbDkzNlp6TEo3TFE?oc=5",
     "fuente": "El Nacional.cat",
     "fecha": "2026-12-18T20:53:00+00:00"
-   },
-   {
-    "titulo": "Modelo Abascal: Javier Milei buscará pescar electores en la audiencia de Pedro Rosemblat",
-    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTdiS2c4dHQzWC1jV0NRcmM1U2xEbWpZdVB6eXFQQU1ZaDRSQ3ZJVEFaLUNIbEZveHpvelVQTDVER3BkT2NyeXkxY2w0RlhFTFpad2lETUhMX3NhN21YNy1xcm4tOVlpUktsY1BSbkNzb1FqM1ZwZVJmOVU3UlMzYVBNaUhZdTNtaXpGc2JqOVFjWHJvckRxSXNzSzlMeVoyT0c1U01idlBBLUFtNzBrdXBsd1AwSURvekpSSFQ0QUVpcW_SAcgBQVVfeXFMUHVKenR1UkxzWDBhUUo5SVpBMU56djcta3N0Rk1qOFFfZ3RoQm1tNWlfUkVWYW9VbTVIQnhkZHFpYkF0YTFPOU55MnFBenlvTjdfWjBaUTJ6b1FOYWRFQ0lILUg3T0tsOGM0Tkw5TmItWDlna29YSlhoeUFLVnhPM1hnOWxPUThIYzB2QU82amxhQWtaRkhJVFBiSFEtRl95NkV3U1I4NG90S1pMeVBYUmtnejBsdXdtNlUzdWU3Rnl0ZjlnTEJUUHc?oc=5",
-    "fuente": "Letra P",
-    "fecha": "2026-12-18T20:37:00+00:00"
    }
   ],
   "Sumar": [
@@ -275,17 +275,17 @@
   ],
   "SALF": [
    {
+    "titulo": "Investigan a cuatro empresarios por la financiación ilegal de la campaña de Alvise Pérez",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX0FOMVd3UzdXSXJmc2FpNTE2SzhTX2VKZGRHaU1SWkZvREFlM1pqbUVHbkl4MUxzLUVva3RiaTUxZUNaTThkaGdsYzBNUlhVZnpEX3RRcHJPUExCT2p5T0pEYXk2cHNtQWdFZVI4cmxncVRzU0hCYjNmVzhPZTlWUXVGZmxJNEJOVnFfQUNYOE5xTG1fOG1fN0U2ak5iSGJLU29NdzJuc3BRZ185bEJsM3oxNS1Xc0EwamRjWnZIVHNkNnNUQVdneQ?oc=5",
+    "fuente": "Diario Socialista",
+    "fecha": "2026-12-19T06:00:51+00:00"
+   },
+   {
     "titulo": "La Operación Bembézar cerca a Alvise por 180.000 euros de posible financiación ilegal",
     "enlace": "https://theobjective.com/espana/tribunales/2026-12-19/bembezar-alvise-financiacion-ilegal/",
     "fuente": "The Objective",
     "fecha": "2026-12-19T04:25:00+00:00",
     "imagen": "https://theobjective.com/wp-content/uploads/2026/12/policia-informe-alvise.jpg"
-   },
-   {
-    "titulo": "Alvise Pérez sale en defensa de Vox por el registro en Bambú 12",
-    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUp6anNkYzYyNEM0TFJJZTQ5ZWktNFFCdG1jQVF0eGdfOHdfdEdSaUVrRHMteWMyMlNlYjJ0VDh1azZKaFZGb2gtN2p2T2plRDZsMkRteV9od3VWUlpvV2NfU2pWeEVNN3ljQUkzNmphSlVCdXlJS1dZN0QtTDZhRlRaSnUzNENjZUhnYmloblhuZ1AzYmFFdVpaMDBQd3M?oc=5",
-    "fuente": "Lasvocesdelpueblo",
-    "fecha": "2026-12-18T21:12:50+00:00"
    },
    {
     "titulo": "La ultraderecha se estrella contra su discurso anticorrupción con las investigaciones a Vox y Alvise",
@@ -583,10 +583,10 @@
     "fecha": "2026-12-16T18:52:40+00:00"
    },
    {
-    "titulo": "Adelante Andalucía necesita al BNG para formar grupo propio tras la decisión de Compromís",
-    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0xoQmlLRVdVbHQ5eHlFNTFQMVVvRUl5bS1zV1Y4dG5wUVpNSkxoakF2NFZMNFZCV0FLSXRrVEU1YVBmSEc1Q0hkM0lEWUI3UENUMDktMWtUVVVpMWZ3UVRzWmllc3NydTNvNU95YVFMU3dWT1B3U2k4ZVNubkt6Yy1rV3IyV2s1V21aM1FTdVJ2SF9GS0t3NEZMMzJTT3ZSd1RGeWhNQ1pManpZWE1EVXFCd01ET0tqTHluQW5oOGdiaTBxcm9HQTd6R3QyOHZEUTNOUHZRVlNlUdIB3wFBVV95cUxPRGRMOXhXcGhJWk93WFNZVEpmTUJIWS1hb3o3ZXNXNnJuM2ZnSVZUUlRJa0p0Q1dPd09WOWI0U01YcDZLNm52aWVGNWp4VFZITk1xSE5QYUktWFlYUGludTFXbEhQSE5yTEpSZ2Q0cFhnVkJxVXFQWlhzM0Z5SEhNaXZCMjFLTDdBQkt5N3NqLUxRWVlqUlZIQjl5Vl9PTzJ3MXdzZzdBUnFEdjV0MXp5S1F1dncwWVhzNklac1p3SEFHMVJDWXg0Unc3N1dxOThDMDg0SWE2YWpQazVITDhn?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-16T18:26:33+00:00"
+    "titulo": "Los diputados de Compromís-Front Valencià se integrarán en el Grupo Mixto y descartan unirse a BNG y Adelante Andalucía",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcy0tcHY3NFlWQmh1d2RBOTlhb3ZSSTZXdHBKVnRuYmxKTVQ0Wk5ROWRlSWs2eGVLM21uUV9TeDMyX1VJNGVtX2JkYmhPbzQxRGRrbldHM2lMMEl5VHZOM2Zpdl9obFhzUWFHQUQ4bUtZd2ZXZ3JvejVkQnpYMHhsX0dnUXJrNnU4MnVxRGtKUnRUdkhyOHgwR183YVRYWWdTWnJOV2h3a1VDQ0xTVjhRNU1KdVNncHd4QjRIdWFsUk81aEZfaVlNREVpbGZpNFlycERscjVaUVp2aGNVS25sdUxLLVZiWTdBSHJnOS1B?oc=5",
+    "fuente": "GC Diario",
+    "fecha": "2026-12-16T18:50:23+00:00"
    }
   ]
  },
@@ -660,16 +660,16 @@
     "fecha": "2026-12-17T06:01:12+00:00"
    },
    {
-    "titulo": "¿«Irene Montero conserva su escaño y su aforamiento en pleno escándalo por las pulseras»?",
-    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNm1ibjNLV2FmRElsQW93eTlWR2FucG5RdUs1NnktVGo3LWVjNHRsMnI1Rzk3WlZhcWIxVWphZElmSXRIaE9fOHhrRHFLQjRLbHF3T1JyT3ZNQ2d2M1dhRE9ZT05ETkRzbjNuRkZvTFVobGRzZ2h6emdwdHlRamxlQ3ZPZEJWbGo0YlhTdUdsbG16RDdzcWdkT0ZYSVJNdWs1OUNkUmx6ZGxNRGd4ODJIUTB0ZGU0Uy1fdnY0?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-09T14:04:04+00:00"
-   },
-   {
     "titulo": "¿«Pablo Iglesias e Irene Montero matricularon en 2025 a sus tres hijos en un colegio privado de Las Rozas (Madrid), por unos 500 euros mensuales por niño»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPelhqeWZVMmFFOU1lTk9hVkJBd01wYlhuT3I4Y01IZ01SbDBwUFpVU3RPM1QwSmFEeU1SblJ1dWd1SGV2cEdRSTB6cTh3MnA2dWpPTEhUUkp0dzhNaXdsMHVIM1lya0NhVTBaOEMzeXpYdV9UUnFxM3Z1elF5cHFjUkdCZGw1WWdfTmdpa0JrTlV0dFpMRUYwcFN2b1Z2eHR6SWRzOWotaVoxOTV3Q2JyN1RDR2pzclktcmFWaWFQNEtXV2FWdHJfQWFOdEt2U2RJcE0tM1k5UnlPTi1jOEpudUJfaU1pRVVybXRNSG15dS1YSVhkSjZPNHR0VVhFOHZwS1otbUF6XzlfSVRhVXhn?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-04T11:44:29+00:00"
+   },
+   {
+    "titulo": "¿«Ramón Espinar, ex dirigente de Podemos, se equivoca de cuenta y publica en su perfil oficial de Twitter que ha votado al PP toda su vida»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1FPLXNIUm0zVTlXQ2NJSGh4dTNkcFpYWnRSMzBIbGtPS1dDVWlaSTNtVk5YdFlOUjE1eWlqQVdFZXVkVWM1U1VfWGlfVndBa3YzRmRtU0duUlB0eTNadDVDakU2TXFBaDMzQUZzc210M1U1QUd3NU5yOFMzdWJhMmw4U1g3VnMyU0NiaVU5SnVyc2xfZUZKdlF3REZNS3E2dUktWDBCWGNBTXM5VmNhRUthTHNaMU5HSm1FVTR6V2xRWXRuck9PSVFpTFNJMEVUYkRkcXFRQVUzOVpodTNDNzZQYkZMSGstN2lOSHZhX0tOOEpsS2xTU191SjE?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-11-30T10:08:49+00:00"
    }
   ],
   "SALF": [
@@ -688,16 +688,16 @@
   ],
   "ERC": [
    {
-    "titulo": "¿La hermana de Salvador Dalí fue torturada y violada bajo el gobierno de Lluís Companys (ERC)?",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWpJNUFEYXNFTlVNTjlPQkVZejBUYmktRGI1SDdndUQySmdTODhTZHl1TlJLSXl1M3o4OS00bXpYTkNYMFNHcjVMQlZaTnFOd1llT21wRmFyNWMtblJzVlNfTVBhbXFEeG9FUGlJUjltYkFwVUl2RWIyYkI3NzEtbE9vWlc0aGhuWWdaZXpXSEkxTmZfRWczWk01NFhkV2NiU2ctNm4zTERWQktuNmxvbjlQbFlXSWd0bWt3YUxvcDZqdw?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-17T15:41:09+00:00"
-   },
-   {
     "titulo": "¿«Urtasun y un diputado de ERC confiesan en un micro abierto que tenían el pucherazo \"atado\" desde el Consejo de Ministros»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU1YzUDI3dmgyaWw0eVJUbkxJbFBIR3ZucFFscjczSEo1UHdPYW1uREZTZ0hGWEF4ODVWbHFnZGtGS0MzdVh1UVNadms4dFdoOXlfYzZDcXdtTThOWjdoanV2dHp6T2lUTUZuak5FdS1uWXFXQk1BVFhySlg1b3lWLVFyNEkwUUpHOG1sbkdJSnlHdFNYU05kZmNJWlo3UW84cmJnbUtKeHZ2THZ2U0pnZGZGc1BLamw4T0I3Mm9Obl9CSTBpN3QxZFhvY2xJZ2N2Rmt1UWMxQkNpN09VQ0dNMmNaNzhxTUk?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-10T12:26:06+00:00"
+   },
+   {
+    "titulo": "¿La hermana de Salvador Dalí fue torturada y violada bajo el gobierno de Lluís Companys (ERC)?",
+    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWpJNUFEYXNFTlVNTjlPQkVZejBUYmktRGI1SDdndUQySmdTODhTZHl1TlJLSXl1M3o4OS00bXpYTkNYMFNHcjVMQlZaTnFOd1llT21wRmFyNWMtblJzVlNfTVBhbXFEeG9FUGlJUjltYkFwVUl2RWIyYkI3NzEtbE9vWlc0aGhuWWdaZXpXSEkxTmZfRWczWk01NFhkV2NiU2ctNm4zTERWQktuNmxvbjlQbFlXSWd0bWt3YUxvcDZqdw?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-08T15:11:30+00:00"
    }
   ],
   "Junts": [
@@ -708,7 +708,14 @@
     "fecha": "2026-12-17T11:55:45+00:00"
    }
   ],
-  "Bildu": [],
+  "Bildu": [
+   {
+    "titulo": "¿EH Bildu pide a Chivite 40.000 euros para poner en marcha en Navarra una \"moneda propia para Euskal Herria\"?",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYlNvZEFFQ2hrS3JaQ05uREhTU2Etc0ZVMnlWVWRRNEE1TWZKbFhBVnQ2dHFlY2FUZmVUNWltX0t4MVBCUWtidWx0NnlwLXo1SUs4OE9BeFdYZ1pEVFpIOHpQVGtsdUhlWC1JN2NvVVNuU2IwX05qdnhGNnB4MlZNNmQ3eDAtRGVXM0NCcmtHSFFGQmVQZ0RFWVVLY2ZMdmkwemVuTmtKRE0wM3lyeGhUVVo5cWdGN1gtYl9ycTdleWw2WTRVeUZWXzJERzR3d0pjSEZCZmdn?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-04T14:33:44+00:00"
+   }
+  ],
   "PNV": [
    {
     "titulo": "¿El PNV declara que no hay cordón sanitario a VOX y que está abierto a negociar con ellos?",
@@ -806,13 +813,20 @@
    "fecha": "2026-12-18T09:35:52+00:00"
   },
   {
-   "titulo": "¿El fiscal europeo que ha ordenado la investigación a Vox es hermano de un exsenador del PSOE?",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU0JYVGgxSTZYUWt4MVZNTXBzUGw1UUQ3dXJselJ3MDJXWWFqVFNLekVXQXZHaGgwQk1jWU5lNnphQVNzbEZCX0VtMDZvanpKVElJRUpSMEwwRlRrZjdQSGJYeDhBNkVIV2hsM1plZGZMN0U4S1dfN0RYTy1Fekx6Z0RocDlKdkJVZWNFY2Y3VnlJaC1JU2lJakE1WUp6cEFlLThHdWRTTngyZHNuc0VPaEU5TXNxZU1ROWlpcFp1aThPcWIt?oc=5",
+   "titulo": "¿El nuevo Gobierno de \"centroderecha\" nombrará a Vito Quiles director de Informativos de TVE?",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3hFMWxLVnVzNVc3NGRTRXYyUjJOQ3dWSlVxOW5lb1JjT3o5VWs4Uk1McTNFMTJ6b3J0UEZiYTNYOGNLZjZ4M3pvQkQtRFIzVXdJVVlaVkxqWGJpazNYckQ5QldiNmhNN3hlcGdYeXJ0RHlyaVZ2VnhRYWVKUm1JUEdXdDdEQk9FMk5XV0dCS1cxejA4MjB6M05zVnZEa2psRVNWY2sya1B5RVlBVUVQZ2doX25FbXJWY2pMY1NaYnI?oc=5",
    "fuente": "Maldita.es",
-   "fecha": "2026-12-18T09:19:46+00:00"
+   "fecha": "2026-12-18T09:19:48+00:00"
   }
  ],
  "polemicas": [
+  {
+   "titulo": "El Partido Popular no altera su negociación con Vox pese a la investigación a Buxadé",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNek1IbDRwNG1ZVUgzMnYwYnpSVEpYSVlISzlsUXY0TENtMk9KWmN4RWI5eGpUcXJlN0l1VzFrSF9tdldIWU9nRlVMYjEtUFprdVp1c0FKb19uYksyZ1Njb0VlWlN5VXozMmxPMmN1d3RIMWhxUlJKeGhhVWlmdmtuVF9LWFNzSjI1V0JsSDNqM29FQXhmNlRVWklwSllzb2xkZkx4cmxKWVIwOWItQklFNWlvVFRBVDVxNnRXM0pUUkVCVzZwR0dfNmdxbw?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-12-19T06:00:03+00:00",
+   "partido": "Vox"
+  },
   {
    "titulo": "Diez horas, nóminas y los correos de dos asistentes: así fue la investigación de la UDEF en Vox",
    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0NqRk1YVkJpZlpwV0I3eE05TE1jSUE1ZHgycXc5bVBGZTFkV3hPUGU5SU5GMnQtcWMwTmdZQmhKelRzVThHVDBNbG1DQy1TNTluNjJNSG1RYkFONGRGaVFLcElDdW1fMi1xcFVEVkxaZENZcTdqZHgwUGpwb3lVNVVObUw2N1dKZEV4Q0EtaHNUNWxNWXNfWWpWTncxeGVQTTRiMWpHSGlnd2ljNEpCVzd1RFNxSVR1NWUxMTJvbzd3Q0w2TDg0Uk1yQTNkQ3ho?oc=5",
@@ -825,13 +839,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUtHWVJUNXFCNlhZVmhjWnNScmlpYy0wYlpqTXp4eEhZcllvQ0FJd2JrRmxlaWhKa1owSmNkTFBZVmFreHRMQTR1eUJwRW1DcGhKbjJ1T015SGZaV190THk4SExjaWVFSXNhWlp6R1R6a21xaGlad2RRbzlmT2g4SzZXcHNFdXRCVFdadUFsTUVZYXVIT0g1U2ZGZ3hyeWV1dllrUFk4czJabFNod0HSAbMBQVVfeXFMTkVtN0FiQV9aUW05ZDlodnQ5T3E1aTYwMU80QjYtV2RGX3NQWUFGb1ozSnN1RWtLaVduTDEzSmVhQjdZV1M0WkliaWM1dlRIM1R2dC1DcnVrUE0zS1NBdTZKSF9nWEJLTWxid0tBd1RzeDJvbzFDSjJIMWN5bURmUHBvaFR2Qm5PNnFVaUo1aWdSaERlRXZSUlZtaXpZWEhBWlAxcWpxdFowRXhOY1l5eFAtZ0k?oc=5",
    "fuente": "Elplural.com",
    "fecha": "2026-12-19T05:00:00+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "PP y Vox negocian contrarreloj al margen de la investigación a Jorge Buxadé",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX1AxZmpieFdqZjJobjNqOWFJeEl1OHJ1RFBtRVVaSXdFbURSaUlGRC1obnNVbzZ4TnB2bVl3b1I5bzBSRVhMekVfanZtVHhtWmlrVWRkcVJFNHBwOHhKaWZzendfQW5FWWtZNXl3cFBTTDF1eXpJaVEwY3ByNGhpNkMxczdqc2RZbVkzZ1l1a0RSYWZIUW1YTWE5N3U2VF9XWGVvQzBKQTNGVl9vUFV6bWdaZE1yakVyQjZfbXAxNTVBZ25xbTBfTEg0akMwYVpXa2t1M0lFZ181ODTSAeYBQVVfeXFMT19QVHlLRzVqVE9OcHF6YnAxSktITWxoNmNic2RoeVdZemExWFdId20yVVhFaGhzeHR4ZndwQzd2WktFWlh4ajFkbXdKTUw0a05HS2lPYXRhZlVVTDVqWUpFVUNKWHFyUWN4Q0Q3YjhZYmlmN2RTbG53VzBwc0hOMzJHVnA3RGNpMDhUNGRuS2h3YnBzRjFvRzFSQjdSTzJ6b2kwU1lVY2lUdjFDRWEzbnl6Mmk5dGEzUzBacld0VWRqTVRJX21KWmdnM0Q0NzcwQzZoeVhrX3VvZHdXRS10bG1WdDNkWmc?oc=5",
-   "fuente": "Libertad Digital",
-   "fecha": "2026-12-19T04:00:19+00:00",
    "partido": "Vox"
   },
   {
