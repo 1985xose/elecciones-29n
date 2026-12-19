@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T03:02:04+00:00",
+ "actualizado": "2026-12-19T04:02:08+00:00",
  "generales": [
   {
    "titulo": "La feminización de la derecha",
@@ -14,6 +14,13 @@
    "fuente": "ABC",
    "fecha": "2026-12-19T01:22:52+01:00",
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/sanchezcabiz-k50D-U40954496603TtG-1200x840@diario_abc.jpg"
+  },
+  {
+   "titulo": "Última hora política, en directo | Puigdemont vuelve al Ayuntamiento de Girona nueve años después: \"No nos han doblegado\"",
+   "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
+   "fuente": "laSexta",
+   "fecha": "2026-12-19T00:30:32+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/18/33F8AE96-F15D-4B0B-95D0-A9029F0D9884/carles-puigdemont-balcon-ayuntamiento-girona-junto-alcalde-lluc-salellas_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra",
@@ -35,13 +42,6 @@
    "fuente": "La Razón",
    "fecha": "2026-12-18T19:00:18+01:00",
    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/07/16/EE4F82EF-A5B0-46C5-AA75-7EA4D82D8C74/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "Moncloa remite 2.200 páginas al equipo de Feijóo y a Vox para el traspaso de poder, pero veta los informes del CNI",
-   "enlace": "https://www.elconfidencial.com/espana/2026-12-18/gobierno-funciones-remite-pp-vox-documentos-traspaso-poder-excluye-cni_4488096/",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-18T18:46:00+01:00",
-   "imagen": "https://www.ecestaticos.com/imagestatic/clipping/597/b27/597b27557f74d0afe22783ff351dbfe7/el-gobierno-vuelve-a-ignorar-la-exigencia-de-no-indultar-a-garcia-ortiz-y-pp-y-vox-salen-de-la-reunion-sin-informacion.jpg?mtime=1797523932"
   },
   {
    "titulo": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Vox aplaude la propuesta del PP para quitarle la nacionalidad a los ilegales que delincan",
-    "enlace": "https://www.larazon.es/espana/vox-aplaude-propuesta-quitarle-nacionalidad-ilegales-que-delincan_202612196b25ec2ae379b114e4e06bdc.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-19T03:30:02+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/14/B44D319E-6B16-4D7C-A08A-98CDCB83D354/96.jpg?crop=8192,4608,x0,y428&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "El PP señala a una C-LM abandonada por Page: «Está a lo suyo, lo que le sucede a Sánchez y mucha televisión»",
+    "enlace": "https://www.eldebate.com/espana/castilla-la-mancha/20261219/pp-senala-clm-abandonada-page-esta-suyo-le-sucede-sanchez-mucha-television_493170.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1feef6723a6.r_d.962-732-0.jpeg"
    },
    {
     "titulo": "La teoría de la conspiración de Buxadé: señala a \"poderes oscuros\" que buscan \"dañarle\" y condicionar al PP",
@@ -116,11 +116,23 @@
   ],
   "PSOE": [
    {
-    "titulo": "El desvarío del PSOE de Palma: no hizo vivienda social durante los ocho años que gobernó ni quiere que el alcalde Martínez la haga con ayuda de promotores",
-    "enlace": "https://okdiario.com/baleares/desvario-del-psoe-palma-no-hizo-vivienda-social-durante-ocho-anos-que-goberno-ni-quiere-que-alcalde-martinez-haga-ayuda-promotores-21429123",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-19T04:00:39+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/18/psoe-no-hizo-viviendas-interior.jpg"
+    "titulo": "El PP señala a una C-LM abandonada por Page: «Está a lo suyo, lo que le sucede a Sánchez y mucha televisión»",
+    "enlace": "https://www.eldebate.com/espana/castilla-la-mancha/20261219/pp-senala-clm-abandonada-page-esta-suyo-le-sucede-sanchez-mucha-television_493170.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1feef6723a6.r_d.962-732-0.jpeg"
+   },
+   {
+    "titulo": "Óscar López rompe la tregua del 'nuevo PSOE' e indigna a barones por \"dar la matraca\" con un congreso exprés",
+    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTXcycl9XcDR3c2xNS20zWEdzODh0QmNtbWJ3T2Y0SmdyV0ctQUh4MUV2RUtfV05KNmxmQjRVQl9wbTIwRFRBazRWZ3E1QlhfamxvOHFUWllZeWhqTkdmdEd0eG0wWXNUeFdQcnRncXNXcjNwLU04ZnhRZ201bmNOMGJUVmJSaEhXR2ltRnU4ckJOMkk5ZFhHTkN5cUEwdTNkRnBNd0dBdEN0M0pwRTZOTURtVTllYURxN3JXc3dPM0k3eGFONEJxWE0xRWdpUkdEUmpUX0VRYW44TS1hTTRLM05oVU9NUdIB6wFBVV95cUxOMl8wV2VqQzEwYVB2RUtkWW5kRmJMR0JvRllXMkdsUThzeElDeWJaN19FWmZPX0tZekVDZVNNVVFyci1HVDVRRkxoNkg4VzVwNTVkbk5aNUFYZXhwWl9TRGg1cUplc18tbUJpeHVGZTc2LUNucks5MmUyOFg4UTNLbV9mSG5wMWdndTVpR2FXRGY0aU83UWZSN2hPenRFMmtlbzVEUlVMQ25ZSjJvTjI5X0UxV29NWUFsc3dMaUI0SElUZXczaWRGMmJ2eGw1ejBTekR2MlFETnV5VzBoMW94cnVfeEduYkJBUVdN?oc=5",
+    "fuente": "Vozpopuli",
+    "fecha": "2026-12-19T03:05:00+00:00"
+   },
+   {
+    "titulo": "Alberto Caparrós | Borja Sanjuán mete al PSOE en un lío",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1FQQ3ZOeWg5UnZQQXNOaHhrVnZvcHhKVWliNlRIYXVtLTdubGZoUFliXzBGaVpwM1pOOVJIem5vRThUdlRmV0M3cWNsQ3FNc3QwVDRUQU9rOEl1NWpMeWFIdVUzMFU3QUF1ZVNPdGhGUU9faEdNR21BRFdfMHFhWFl1bnd3TjJEQ0NqaEpYU3lvZUhuODU1ckhtVVRoYnREOXlN?oc=5",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T03:00:00+00:00"
    },
    {
     "titulo": "El PSOE afronta la elección de portavoces y el dilema de su congreso",
@@ -140,28 +152,15 @@
     "fuente": "laSexta",
     "fecha": "2026-12-18T19:42:08+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/18/B56F5736-F9C6-488B-B3CF-3A72042134F8/casualidad-grafismo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "González sigue siendo el míster con más victorias del PSOE: ni Zapatero ni Sánchez le alcanzan en sus estadísticas",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPREZXWXR5dFdWdlJZVGhlTkRRbXEtVWdRVldLSjlQaDZKOTRLenV0V0xaVVlZRHVBMFppX1RqbjkzbnVTTVFyUklBOVc3VDNDSGt5NFIyRk1ReXd6RVNPVWttbmdTYzdHck1XczZ5YklWeER4VnJxdDFicmlOYUlBaWU3ajZuTTZGWU5WV2wyVnpqWnFVSlZjSER2eVJCRUJDMVA5bFVueGo0N3RpeGNESEZZN3FIQdIBuwFBVV95cUxPa2VtN1ByM0R0cFJTbnFGdjNwOVdQRDB6SHVsVW5VcnR6M2dkRXB0X3piY2hySmI2b0h5aHBXM3hfaF9hOWVHY0d0MlloVHN2cTZLekRwb19wbUJSRmN1VEZkaDhwQTg0YU5LQk85VDcxWFFISlMwZkxZR1RPLWpnT1lfQVBrdnRwZU1MYWI4a0QzTmZqcnhxZHFXTFRkR19XYm9UR1VWM2lPRGlQNkRxT0E5bnFSalE5azN3?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-18T19:24:16+00:00"
-   },
-   {
-    "titulo": "El PSOE entrega al juez del caso Leire documentación sobre los abogados contratados entre 2021 y 2025",
-    "enlace": "https://www.20minutos.es/nacional/psoe-entrega-juez-caso-leire-documentacion-sobre-los-abogados-contratados-entre-2021-2025_7075482_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-18T17:47:29+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/11/17/691b62452d38f.jpeg"
    }
   ],
   "Vox": [
    {
-    "titulo": "Vox aplaude la propuesta del PP para quitarle la nacionalidad a los ilegales que delincan",
-    "enlace": "https://www.larazon.es/espana/vox-aplaude-propuesta-quitarle-nacionalidad-ilegales-que-delincan_202612196b25ec2ae379b114e4e06bdc.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-19T03:30:02+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/14/B44D319E-6B16-4D7C-A08A-98CDCB83D354/96.jpg?crop=8192,4608,x0,y428&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "PP y Vox apuran los últimos días para pactar los primeros nombres y quiénes presidirán el Congreso y el Senado",
+    "enlace": "https://www.eldebate.com/espana/20261219/pp-vox-apuran-ultimos-dias-pactar-primeros-nombres-quienes-presidiran-congreso-senado_493241.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/10/20/6ad777f4e87d2.r_d.1856-894-0.jpeg"
    },
    {
     "titulo": "PP y Vox, una gran oportunidad para España si la saben aprovechar",
@@ -236,6 +235,13 @@
   ],
   "Podemos": [
    {
+    "titulo": "Irene Montero se despide de Bruselas en el furgón de cola de los eurodiputados españoles más influyentes",
+    "enlace": "https://www.eldebate.com/espana/20261219/irene-montero-despide-bruselas-furgon-cola-eurodiputados-espanoles-influyentes_493239.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b2525bd10eba.r_d.961-494-0.jpeg"
+   },
+   {
     "titulo": "EH Bildu intenta atraer a las izquierdas a Otegi: pide \"abonar el terreno\" mientras Podemos, Compromís y los regionalistas negocian sus grupos",
     "enlace": "https://www.elmundo.es/espana/2026/12/18/6b2554a4e9cf4aa4278b4579.html",
     "fuente": "El Mundo",
@@ -266,12 +272,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDdIVFlvT0NtamIyTzBDU3JCMXBNdTVyYzNCMHpaekRITUFRRW9faWYxQUZtVVBMX05aa2xEa1FHTnl2ckdPRXJIVXpfR2pJbkdzUFhGbkJuSTdyX0FzQmhyb01GWDlNT1paeENnSTF5TWxvcDI2elRMMG9YbEh4VTdGWFR4cllmQ3Q3YmRDNlVBakk3aWh3Nzc0T2ppSHp3VkkwT0V4VVFBWjg2M0dQTzN3clR5bkppUkhpRlB5Q1hGUdIBxwFBVV95cUxOX3hvZmtaeG9CZV9xenRXT0cxczNVdXBGN1ZBdmdEZTJ0RDA3aW1acG1MZ1dQZS03dEhjYWZtaFItdjlocUlNMHFyeFpndG4xUkxYRzBUb0xUVFFibnd0ckFaQVBVd3A3X0lDLXc1TVh0QWpKcXlXdDdoVjVjOVYzdkd2YXlsU2FvNUFZcVJxZ2lOMDA4TkktaTZFajdVUmFWbzVoYnFJMmRYUWpLdllZQV9DalowUWtBSTAtVnlhLWFRVXRqZ2VZ?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-18T13:16:29+00:00"
-   },
-   {
-    "titulo": "Las Juntas de Gipuzkoa aprueban la reforma fiscal pactada por el Gobierno foral y Podemos",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY1BwZGRSbFBPNmVFdlZzVllZY2h4UHBFT01FZ1pqN1g1cE92NS12dmthTFUwMG15cEY1OFNnc1dlRHpBUVktVnZLN1ZfbGZtN0Y1S2Y1dkZSTGFmVWxGcGoxU3BrOFVYRW1PdUhuRm9iSmE0Vk5QQ3diUmRFYTZXSm9OQjhqM2c0YXZOdXZwMXFCZXF0SUZ5Sk1sUnRfMXk0VTlvVDNUZmhZcHg2aFNNaGNGbGxYdEllLTl2LUs2ek_SAcYBQVVfeXFMUFZnTmdrVDNNSWpiLV9mTWJSVm9DWXNYWWlLODdaZDFzSUFLbmlqdE9KOVRTSFJ1WE05N005Y0VVVmJPUTBfUjIyV2M1cEpGZXpocHZXandubS1wM3FCcDVlemo1Tjdqay05Zk5LZDgyV0ItSGVIazBOOGUzNXBBZmYxTFl1SHVBUGNrR3U1WDRyWm9jSGNHOXBZU0JDT19pOC1CVmMxMldmUFF1ODRUYzBVSGNNcWx5SzhfdU4wSGVWSWRKdkFn?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-18T12:58:35+00:00"
    }
   ],
   "SALF": [
@@ -371,8 +371,15 @@
   ],
   "Bildu": [
    {
+    "titulo": "¿Quién es Carme Gomila, la independentista mallorquina que Bildu bendice para la Mesa del Congreso?",
+    "enlace": "https://www.eldebate.com/espana/baleares/20261219/quien-carme-gomila-independentista-mallorquina-bildu-bendice-mesa-congreso_493226.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/18/6b251f354e2bf.jpeg"
+   },
+   {
     "titulo": "Vuelco en el Deustobarómetro: EH Bildu, el más capaz ante los retos",
-    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb2JJWS1mTFRWVjYyOVo3MHZGeG82UDg1MXVkZWhJQ0pSTGl6aHdHRlRCdEoxNG9UZXJqYzVNYmlGTkNjS2x4QVpzenh4VGJmamtFTno1bTdNcEFia2JwLU5WNG1uem1Oa1FaY0R0Mjl2aWxVUGlWVy1Ic0xGSFM0UkEwMnpuRERMTTA5RW1TZllWeTdWMzdTbXpVMFI4QWpUWkxCdHpJdVA4YVhDdXdTNlRDQmxoeUNFWTdncmxUSkV4U2VFUktzWDFrTmw1UzdjQ2l2Z2tpcm1ET3NEYnfSAeMBQVVfeXFMTm9uSnhlVGRaMXhNODNneDJCX2FBU2FpTGFGZ1g4RUpUanJ3VXppZ3VRNDB5cVNzZkVZcEdhTjJDeVhzZGJnWll0Zjd6dzIxYjN3SzYtamtHQ1Q3SzMwLVcyX19Jb2syU1lXQUNDVV8zb2NZWFBQeFVPODd0eEdGRHZXcUxDM2J5TUo0R1ZZM0wwVjRwZl90SkhRQjd0VXEtOEx6RzNRdG1UTXlFZ2c3bUQ1eHYtWkJPaFQ1Zy03MzJTYmJobjVxdGczSFBhaEhnamV1NGxVNTVCYUVxbUhtUnJ3UUU?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSFBxTFUxWVhTUE11cnNlVXQyaWtKUWNMZkpoUGJKM2lpelQyUl9PN3ZZTHlxcURjUG1aM3ZuemxyZFhSckZPRFJPUUJWWWYzOS1iYVJtSWc0UE9VcEhpelBxUGxGbzZCd0JGTU5ta3FscC1Kd19yRnZ0dkRmV014bmd2TGFSTUkwTG5LVXFRcFVWUE54QS1iRW82QXFLeDBlSUY4TGxUTWNlWmZhWXRpMlF0ZmpUVzBfY1VRNzkzdXlaZDRveng1MDgzMTR3b3VSNW05X2cxWDlmcWp5YkHSAeMBQVVfeXFMT19WWjVTby13bXhEazFreEtjb0VvWDl3RE9fU0JXOGlEaXdHMmdBUzF3ZlpJT1dKeEFROEM0R3Atd3YtdFFQRkdzWmxjdHVCR29WWjdRVmMtTVlNS2xhWUxRRDBCM3oweWhMeG5DN3N0cUE3c21LaElCZVI5LXZ5M3ZGMkdTSGppN0VkVk1WYWZWRWQ3WHBDNnpHUk5pY2FBM3JyVjRaV0NYeTB3RVBaYm50X0JXbGYwZ0xnT1g4dE16V2tDWTNpSWVmWWJ4NENRd0lBUlQxY1ppeHV2QXpfc2tDNlk?oc=5",
     "fuente": "naiz:",
     "fecha": "2026-12-18T23:00:00+00:00"
    },
@@ -400,12 +407,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnNpdExmTVZKM2FCcDh6dktZRXZlOEVmTTR6UWlmVFVUa1JfNWRGZU1nLVlhQmZsVWZqeVZEc1lZZkxJMVhLUnlZVE5zM0hiMTZrcUJDU1hSWHBqUm56QXJoTkhYZWRDU0hzMVdidHNJaWJuUnBLUVhaOUdOQWpLYVNfTF9jd2NUQmFoS3Ixb2szc2E5Q1dxay1HZGdROFZEUHFfSEVreURwQ1JDRDJpeEw5Snh1Z9IBuwFBVV95cUxOVDk1dnktR2pwRVdTQWJ5UVYxcnNNaHpXUC1aQVVtNHNjYUJjMUgyV3FwcjYyOGhzbkVZc0dwLWxSRi1WRzA0VTh5a3UyejVVc3gwWW5qZVA2SXJFY0x4UVppVzIxYTh2WVlWbm9QVU9HbkdDaUN4SHZQdUpxcWg1YzRJZEs2dkRTOVFOS0xfUk1lVG1xaU5MNFUtSlp1NWxiM0xPYk4yVmJXLUdtR3pIdmFqV25pbnFYT0Jv?oc=5",
     "fuente": "El Diario Vasco",
     "fecha": "2026-12-18T15:52:58+00:00"
-   },
-   {
-    "titulo": "EH Bildu plantea la elección de la Mesa del Congreso como el primer paso hacia una oposición conjunta de la izquierda frente a PP y Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYU91N1hqbjc0RXBSOFIxRzBpOW9ERzM0dXRzU2tQM3NVdGtaLWFxMGZGa2R3LVJfdWZ2QlZYTW1nRFRaZlVJUmdjQWs1UmhRYjZYcGc1TlRMV0dpcl8yNzB1aVJlSWFiX0Rualp3eWRrMXE1ZUQ3bnEwRG5BbHhDaTBxbFYyNG5UWVZwRTdJTVZ6N2VvaWJtazJTNFQwNjZOb1VvSGt4dXctU1VBUFFzQ2ZoTVJ6YnhrOFlfc3ZZeFRwa3FQOEpmYUp4d3pxU2gzTXc2ZXhOYlpPWFFzeE55LVR4TDRMWTJvY3hFeUc3NmlkeHPSAYcCQVVfeXFMT2ItTFZKZFhuUXlhbnlldVdERU1vclZKQmZkeGhQbl9Jbk1IY2pEMGEzX1hyTlppZTVaVlo3QW85dlM5OXk1TnM1b1dabTMzS1BrWmRzUy05NFUwQ0huVTlXcWNlUk1QLTFRcHFUYXdmWnh0NmkxM0REbUZxUEIyN1AxWkN1Z0VKOFlqS0lnaE0xeFRVQWlJZXAxVkhyTDFXS1BvWVZUV0xDRzQxanUxYWtVdEkzazJkOTU4SWRVLXRPNXQxdlhPUGx5WDE3RUREN1FLQXBYa2k1MUlONkJyc3BCdWVvSlA1eUphVUZUOE5XNTFGdnMxZGEwUmhuaXRtcDZsVlBqZDA?oc=5",
-    "fuente": "La Razón",
-    "fecha": "2026-12-18T15:23:24+00:00"
    }
   ],
   "PNV": [
@@ -706,16 +707,16 @@
   ],
   "ERC": [
    {
+    "titulo": "¿La hermana de Salvador Dalí fue torturada y violada bajo el gobierno de Lluís Companys (ERC)?",
+    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWpJNUFEYXNFTlVNTjlPQkVZejBUYmktRGI1SDdndUQySmdTODhTZHl1TlJLSXl1M3o4OS00bXpYTkNYMFNHcjVMQlZaTnFOd1llT21wRmFyNWMtblJzVlNfTVBhbXFEeG9FUGlJUjltYkFwVUl2RWIyYkI3NzEtbE9vWlc0aGhuWWdaZXpXSEkxTmZfRWczWk01NFhkV2NiU2ctNm4zTERWQktuNmxvbjlQbFlXSWd0bWt3YUxvcDZqdw?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-17T15:41:09+00:00"
+   },
+   {
     "titulo": "¿«Urtasun y un diputado de ERC confiesan en un micro abierto que tenían el pucherazo \"atado\" desde el Consejo de Ministros»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU1YzUDI3dmgyaWw0eVJUbkxJbFBIR3ZucFFscjczSEo1UHdPYW1uREZTZ0hGWEF4ODVWbHFnZGtGS0MzdVh1UVNadms4dFdoOXlfYzZDcXdtTThOWjdoanV2dHp6T2lUTUZuak5FdS1uWXFXQk1BVFhySlg1b3lWLVFyNEkwUUpHOG1sbkdJSnlHdFNYU05kZmNJWlo3UW84cmJnbUtKeHZ2THZ2U0pnZGZGc1BLamw4T0I3Mm9Obl9CSTBpN3QxZFhvY2xJZ2N2Rmt1UWMxQkNpN09VQ0dNMmNaNzhxTUk?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-10T12:26:06+00:00"
-   },
-   {
-    "titulo": "¿La hermana de Salvador Dalí fue torturada y violada bajo el gobierno de Lluís Companys (ERC)?",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWpJNUFEYXNFTlVNTjlPQkVZejBUYmktRGI1SDdndUQySmdTODhTZHl1TlJLSXl1M3o4OS00bXpYTkNYMFNHcjVMQlZaTnFOd1llT21wRmFyNWMtblJzVlNfTVBhbXFEeG9FUGlJUjltYkFwVUl2RWIyYkI3NzEtbE9vWlc0aGhuWWdaZXpXSEkxTmZfRWczWk01NFhkV2NiU2ctNm4zTERWQktuNmxvbjlQbFlXSWd0bWt3YUxvcDZqdw?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-08T15:11:30+00:00"
    }
   ],
   "Junts": [
