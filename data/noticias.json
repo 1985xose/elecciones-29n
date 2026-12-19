@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-19T17:02:02+00:00",
+ "actualizado": "2026-12-19T18:01:50+00:00",
  "generales": [
+  {
+   "titulo": "Última hora política, en directo | Puigdemont vuelve al Ayuntamiento de Girona nueve años después: \"No nos han doblegado\"",
+   "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
+   "fuente": "laSexta",
+   "fecha": "2026-12-19T19:00:28+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/18/33F8AE96-F15D-4B0B-95D0-A9029F0D9884/carles-puigdemont-balcon-ayuntamiento-girona-junto-alcalde-lluc-salellas_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
   {
    "titulo": "La crisis de Quart de Poblet amenaza con abrir la grieta en el PSPV tras el mal resultado del 29-N",
    "enlace": "https://www.lavanguardia.com/local/valencia/20261219/11712856/crisis-quart-poblet-amenaza-abrir-grieta-pspv-mal-resultado-29-n.html",
@@ -21,13 +28,6 @@
    "fuente": "El Debate",
    "fecha": "2026-12-19T16:30:57+01:00",
    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26a0ecab047.r_d.900-369-0.jpeg"
-  },
-  {
-   "titulo": "Los migrantes temen por su futuro ante las negociaciones de PP y Vox: \"¿Qué pasa conmigo si cambian las reglas?\"",
-   "enlace": "https://www.lasexta.com/noticias/sociedad/migrantes-temen-futuro-negociaciones-vox-que-pasa-conmigo-cambian-reglas_202612196b269b46182d56027db4dd47.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-19T15:57:10+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/19/910CCF24-9865-4B6D-A57A-4C76E1145FF3/migrantes-temen-futuro-negociaciones-vox-que-pasa-conmigo-cambian-reglas_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "IU Andalucía abre un giro organizativo y de bases tras las elecciones generales",
@@ -75,18 +75,31 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Illa, \"dispuesto a colaborar\" con Feijóo siempre que \"respete\" a Cataluña: \"Si no, defenderemos las instituciones de autogobierno\"",
+    "enlace": "https://www.lasexta.com/noticias/nacional/illa-dispuesto-colaborar-feijoo-siempre-que-respete-cataluna-defenderemos-instituciones-autogobierno_202612196b26bdcea7447d0a78c62e97.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-19T18:24:29+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/11/19/93FF3DFE-681F-4DAA-A95C-D2939D835566/presidente-generalitat-cataluna-salvador-illa-acto-campana_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Illa critica a PP y Vox por negociar en secreto tras avalar el pacto de la amnistía en Suiza",
+    "enlace": "https://www.larazon.es/espana/illa-critica-vox-negociar-secreto-avalar-pacto-amnistia-suiza_202612196b26bd62182d56027db4ece4.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-19T18:22:56+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/19/00279B8C-CD26-4789-A68B-9A489B5F2453/96.jpg?crop=5540,3116,x0,y288&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Mañueco apela a la unidad del PP de Salamanca para afrontar las elecciones municipales de 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVZiOHZyS3lZcFRmdG9Yamtud2xsQTZPTmF2UlN3UDdMRTUzMHV4RzhBRXAwNHlKS1FBQ29uR04wY3F6RWpiY1NjdVJGOWg1aU5rd05leVY3YVVuMDBHQl9XTDFjM3BnekwtWFZGeWVZQndmb09PcVVpRF93Yk9CSEZuWXh1ZkF3UjZlQ3A5TmtrMGRTWENna3g4c2pTZkxvdjVBSVcydTBObWF5TlE?oc=5",
+    "fuente": "Salamanca24horas",
+    "fecha": "2026-12-19T16:43:03+00:00"
+   },
+   {
     "titulo": "Celima Gallego (JJpD) exige a Feijóo no recortar derechos y ve \"aroma algo inconstitucional\" en la 'prioridad nacional'",
     "enlace": "https://www.europapress.es/nacional/noticia-celima-gallego-jjpd-exige-feijoo-no-recortar-derechos-ve-aroma-algo-inconstitucional-prioridad-nacional-20261219172722.html",
     "fuente": "Europa Press",
     "fecha": "2026-12-19T16:27:22+00:00",
     "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261219172722_120.jpg"
-   },
-   {
-    "titulo": "Los migrantes temen por su futuro ante las negociaciones de PP y Vox: \"¿Qué pasa conmigo si cambian las reglas?\"",
-    "enlace": "https://www.lasexta.com/noticias/sociedad/migrantes-temen-futuro-negociaciones-vox-que-pasa-conmigo-cambian-reglas_202612196b269b46182d56027db4dd47.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-19T15:57:10+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/19/910CCF24-9865-4B6D-A57A-4C76E1145FF3/migrantes-temen-futuro-negociaciones-vox-que-pasa-conmigo-cambian-reglas_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Mañueco celebra que el Gobierno de Feijóo será una realidad",
@@ -99,46 +112,33 @@
     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5md2k2bGpUMkVxUEVoRWF1bGdXTU5YX2tIZmRuSmNwN29ZOGl0SUtfNlNoSkE0bUdQRU9ia3h4R0xxU1NtdHhDM3Z5eEdiWHd2cmhrcjhZRGF1a0EySG0zM253bDFsUWc4TlMtb0hLOUlxMllh0gF6QVVfeXFMUE9Ha2xnN1hBM1lGcUZZOWlJQ2JaNkZTVGdUM3hQdW4xTm1ITVBOUFFMc1prQS1RcEtoRmg0SHdNWkQ2WE1oWmdqTG9nNlhieDc3LWY4OHdLY0dLVmJlY0V1YmhjQUJSdWx5dUxtRTBYdXJoNmJCM2FNdnc?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-19T15:47:49+00:00"
-   },
-   {
-    "titulo": "La izquierda abertzale agita las calles contra PP y Vox: \"No pasarán\"",
-    "enlace": "https://www.larazon.es/espana/izquierda-abertzale-agita-calles-vox-pasaran_202612196b26929dca3ee244ee07e057.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-19T15:20:13+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2025/02/08/0F97C784-A4D1-4467-9088-D6AE30FB47B3/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Feijóo recibe los primeros encargos de las comunidades: qué le exigirán sus presidentes",
-    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaHJ2cG9SdEJKWmVHbzZkRDlXazJ6YkVQaDdFUmN4dlJwcEpRRVk2UUQya2NFMUJ4VkpuSHc3Nm11dWY0Zk1LVm5qVEw5SmJqOWF0bTF1dzRjdUpSaGxiaHczNFRfM2VZQ1B0V3lPdFVpZ2p4Z0dYeHlMQ3dnMEJqRmRyVnYwV01fVHgzbm84bmpDUGR5Ym0yX0JjMnBTMTBxRjNYcDhSWHdWRVdsSFZSSU5sNEJ4VEhrUDBQaTU4RVJQX0ppOHoxTNIBzgFBVV95cUxNaXl0Z21VWlVDbUF0RTBueE1UQm40TW5kV3FKdnNRUFVVNjVWVlZvOEl4dnhlcUtjTjRTdkxDdXVCVGoxd053LTNraG9pSDFsUzNjbl9VYm1xaEI5SWFFLUU2bkpieUEwSjFUMkVzeGhhai00YlBMLTNCOVNSS1JLSnM1aFdOa012OXlfNmdEVi1ydjVHX3pBQTY2cHlBSEV5QnpienRFdlFsczdfc0ZOSElESWIxaTVhUExyMDdiclNmSGFqVWt1R253STVDdw?oc=5",
-    "fuente": "MUNDIARIO",
-    "fecha": "2026-12-19T13:42:01+00:00"
    }
   ],
   "PSOE": [
    {
-    "titulo": "El PSOE de Gijón quiere recuperar la Alcaldía para «volver a una ciudad puntera»",
-    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3dBS2FHX25wTFplNW1xN1FlTmtpdVFNaVZGalpqZVZpVnRMNkhZb2FSMlloZGFkUzhuS3c5bFFTRUZhWFJPSEVYR3BCN19lbXVFeFRUeEw1Nks4V0FMb3J1UUYxc3IxX25TV0pwTEpyUS0xeU5MMDFtRHUwSkp4OWIyMlU0aEhVYTNKMkZtMTBFcUdzVlBSbG5pWmE2MEdwcUJBUHUwOWJka3pKWXhScWxKbmExOXhuLW5QUlZHZ21yajlabHdyeXdUM0N4ek5QQ2p1cTNQWEVNZ9IB9gFBVV95cUxPZU5US3N6a3dnTGVuSmtwNjJTVS00ZVV6dmxaWURON1AwMnF1YWpCN2kyZzYxdWZWZWpNNlh1MFZ5dVNPMzZTUVVrSWVWdFloTHlCN1U1N3RqZU1iaXk1Y1JPQUtMb3JiOWx0bDBqUFZtZElnYmxMSXR2Qm1SRk5RQkpSQXh1cmtNaGl6UUJDQURwa1k4TWZ4bnR5QU9sNEtuZmtvU0JLakRoazVqWFVSUU1MMFJpeTRwYXlWSTNOY25pNzVfQWR1UUFkZXpCcVE0RWFXbDFnUU8zeWJTNHFrYWE4VmNVZ3F4eFVFTUxhblpOclk4UWc?oc=5",
-    "fuente": "La Voz de Asturias",
-    "fecha": "2026-12-19T16:23:37+00:00"
+    "titulo": "Alberto Asarta (Vox) presidirá la Mesa de Edad del Congreso, con una diputada del PSOE y otra de Vox como secretarias",
+    "enlace": "https://www.eldebate.com/espana/20261219/alberto-asarta-vox-presidira-mesa-edad-congreso-diputada-psoe-otra-vox-como-secretarias_493631.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T18:31:15+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b0e33243fc.r_d.803-428-0.jpeg"
    },
    {
     "titulo": "El PSOE de La Rioja trabaja en «una alternativa creíble e ilusionante» de cara a las elecciones de mayo de 2027",
     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUVlWWpjc3FwN1l3Wko1c3hHSUJDOTZ5NllEOUQ4SngzQjV5NXpJSEFCSE0tdkRQMmQtdF9QUjRkbUdUWW56YmdzOWRjclhkSGFUUEVVZFZ3Y2VlTEdRS0psSFRxblYwdjlFaVRkeTZ3cV9USlhWczgzYlRVaDYwbXhkX2FTVWRPYUtLemJMWkVLLW9GY3ZkbFppdVAtMU9jeEhZR2p4bmVybFlpLUxOUdIBtgFBVV95cUxOS1dtZzVfSWRZVVZTakxvNHNhd0pfNWpKZGdiWWN3Mnh4QWR5dUFnVlJqWFp3dWJQclBwR29nUWRQZ2FneTc1Q0l3eXhpZU5DRDhPaHZ4Qk1KVHdnZnI5THpEUW84b0JOVU9hcjFvVGhlWjVpRlN4ck1aQjRER3VZOXMwYmx1dlBuUUFOX1J6ZWxTZUlDakxJNlBBUWVLYjNCdnpaYmI3Mi1aekpkMDNBa0dVVExwQQ?oc=5",
     "fuente": "La Rioja",
-    "fecha": "2026-12-19T15:53:45+00:00"
+    "fecha": "2026-12-19T17:02:00+00:00"
+   },
+   {
+    "titulo": "El PSOE de Gijón quiere recuperar la Alcaldía para «volver a una ciudad puntera»",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3dBS2FHX25wTFplNW1xN1FlTmtpdVFNaVZGalpqZVZpVnRMNkhZb2FSMlloZGFkUzhuS3c5bFFTRUZhWFJPSEVYR3BCN19lbXVFeFRUeEw1Nks4V0FMb3J1UUYxc3IxX25TV0pwTEpyUS0xeU5MMDFtRHUwSkp4OWIyMlU0aEhVYTNKMkZtMTBFcUdzVlBSbG5pWmE2MEdwcUJBUHUwOWJka3pKWXhScWxKbmExOXhuLW5QUlZHZ21yajlabHdyeXdUM0N4ek5QQ2p1cTNQWEVNZw?oc=5",
+    "fuente": "La Voz de Asturias",
+    "fecha": "2026-12-19T16:23:37+00:00"
    },
    {
     "titulo": "Los microcréditos del PSOE que cuestiona el Tribunal de Cuentas",
     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEk2TW5yQmE4bF9pS1BpNTc3a1hfem9MdDI4c0taZWt2UDh0S1hmcE8xQ2VvcnpvNFlCOUZrd2FVMEp6Vmd1OG5CUUZFU3k1bmItdnhEU0xlaENBeTI0Uzdfc0xMZHVFeVh4ZnJrem1UWTMxRTFaWUw2RkZyRlNLQkd0RHg5VmQzZURzWHN3WHZSMEZtSS1HNEpwcXJkLXPSAaQBQVVfeXFMTldPWGJTUWlZZnVrQXFYTGNPQnNJck0zREhLOUVNcExLSVdaMldjVVdPS0ZzRWR6LVFsVHpKYmVOaTVKNnB6MmxVN1ZaU3c1Wkp3bHNvRUN5bmEwLTdxYjNtemNsRC1Jd09wWXlrOUUwc3BnNlVyYlJRVFFFUUJTbk93Z29nRzR5Tk51VmJkWUNTYlViZW5LUGluQVd6QjZrVlVvbUc?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-19T15:31:36+00:00"
-   },
-   {
-    "titulo": "El PSOE regional asegura que Page ha dado la vuelta «como un calcetín» a la herencia del PP",
-    "enlace": "https://www.abc.es/espana/castilla-la-mancha/psoe-regional-asegura-page-dado-vuelta-calcetin-20261219140309-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-19T14:04:12+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/Sergio%20Guadalajara-R9uenNLeSz7yBoYnwBspaHK-1200x840@diario_abc.jpg"
    },
    {
     "titulo": "El PSOE de Puerto Real pide a Ferraz que expediente a Felipe González por su deslealtad",
@@ -156,11 +156,11 @@
   ],
   "Vox": [
    {
-    "titulo": "Alberto Asarta, diputado de Vox, presidirá la Mesa de Edad del Congreso",
-    "enlace": "https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-19T16:46:21+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/1451375261-RVH4GcObupVQ9IiLOGAAD0H-1200x840@diario_abc.JPG"
+    "titulo": "Alberto Asarta (Vox) presidirá la Mesa de Edad del Congreso, con una diputada del PSOE y otra de Vox como secretarias",
+    "enlace": "https://www.eldebate.com/espana/20261219/alberto-asarta-vox-presidira-mesa-edad-congreso-diputada-psoe-otra-vox-como-secretarias_493631.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T18:31:15+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b0e33243fc.r_d.803-428-0.jpeg"
    },
    {
     "titulo": "Los migrantes temen por su futuro ante las negociaciones de PP y Vox: \"¿Qué pasa conmigo si cambian las reglas?\"",
@@ -311,24 +311,24 @@
   ],
   "Junts": [
    {
+    "titulo": "Última hora política, en directo | Puigdemont vuelve al Ayuntamiento de Girona nueve años después: \"No nos han doblegado\"",
+    "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-19T19:00:28+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/18/33F8AE96-F15D-4B0B-95D0-A9029F0D9884/carles-puigdemont-balcon-ayuntamiento-girona-junto-alcalde-lluc-salellas_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Illa celebra la «normalización plena» de Cataluña tras recibir a Puigdemont: «Ya estamos todos»",
+    "enlace": "https://theobjective.com/espana/politica/2026-12-19/illa-normalizacion-cataluna-puigdemont/",
+    "fuente": "The Objective",
+    "fecha": "2026-12-19T17:39:59+00:00",
+    "imagen": "https://theobjective.com/wp-content/uploads/2026/11/el-presidente-de-la-generalitat-de-catalun-a-salvador-illa.jpg"
+   },
+   {
     "titulo": "Puigdemont renuncia a su escaño en el Parlament y deja en el aire la candidatura de Junts frente a Junqueras",
     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVM4WWlJUkZlSUFrNmg3VnNNT3Y5dGFnajlSSHk1V0lxVF9IRWM4OVRWbnlfNEplUnJFRDNybk40allKX1FwbWNnQWJnOFgtQ0MzZWhOSVQ1S05oMGNGRTBndkw1WDdicUlxYktSVVpXbVVyUmRRbHdPUnhDYnhzYnNpaw?oc=5",
     "fuente": "MONCLOA.COM",
     "fecha": "2026-12-19T15:33:34+00:00"
-   },
-   {
-    "titulo": "Última hora política, en directo | Puigdemont vuelve al Ayuntamiento de Girona nueve años después: \"No nos han doblegado\"",
-    "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-19T13:52:26+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/18/33F8AE96-F15D-4B0B-95D0-A9029F0D9884/carles-puigdemont-balcon-ayuntamiento-girona-junto-alcalde-lluc-salellas_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Junts pide una consulta sobre el espacio de Barcelona con el nombre de Pasqual Maragall",
-    "enlace": "https://theobjective.com/espana/politica/2026-12-19/junts-barcelona-nombre-pasqual-maragall/",
-    "fuente": "The Objective",
-    "fecha": "2026-12-19T11:37:43+00:00",
-    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/el-presidente-de-junts-en-el-ayuntamiento-de-barcelona-jordi-marti.jpg"
    },
    {
     "titulo": "Junts plantea que los vecinos de Barcelona elijan dónde homenajear a Pasqual Maragall",
@@ -391,6 +391,13 @@
   ],
   "PNV": [
    {
+    "titulo": "Gamarra reivindica el protagonismo del PP en el País Vasco frente al PNV: «La agenda vasca no le pertenece»",
+    "enlace": "https://www.eldebate.com/espana/pais-vasco/20261219/gamarra-reivindica-protagonismo-pp-pais-vasco-frente-pnv-agenda-vasca-no-le-pertenece_493617.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-19T17:55:02+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26b6c553536.r_d.1862-545-0.jpeg"
+   },
+   {
     "titulo": "De Andrés señala que PNV persiste apoyando a Bildu tras el golpe del 29N",
     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPazgzdHJqNGtDLXZZQmRuVmV0SThsdWIwNzB0RWp1YkZhRGU5Tld1ekF0M1BHOHMyUjh4STJ2ajRacWI4eU80b0s3bFlRbkJZUC1ZSGRITkdCMm9LTVEzTi1OeHJac19JeEd1a0wtSXE2aXc1R0o5ZDE4SDdJVUlYZnJscU01UC1LNG5RZVZKX3ViWWItLWpqbHNmN2Z5eEFIeDBEN1gzbWowalp0YjlLZExZWUpEWmtXTktURmN2ZXhQb253dWpqd2tYMlVGa2E4YUluRVJqY1N1SDFvUnU0TkRVZGtWR1hG0gHuAUFVX3lxTE42TkI0bVdPOFRyX0pFMDNYaC1OZXluN3Z3ZlRHMjMtR1pQQ3RpSWwzRl9JOG9JS1pZQnh6OWc1c1VIbjF1WXlZcXMwYjJnVkN0UmlWSWhmcV9PZUZPVHBUOEhvbzJ1QUd6cVh1dHJaX1Job2NqdGtBbWI0Qkk2MzQ4VlJvNUM3eHE5aHlHcTlwZFRJNGdsdHBKeDd1NVZMTDhxOUVCb0R3QmNQWV9vUy1PY3JZSE9iS1hSRi1XeDNJWkh5VEtQYmMzcGJfYXhqNllOUjdMZGRnZ2xQS0RSaFIybk4xM1dYZG83QU9QSUE?oc=5",
     "fuente": "Diario en Positivo",
@@ -419,12 +426,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckM0d09TVVlqaDlFN09SMGlxLVZXSXVnVlhjeTRoVzI1RWpfYllTaVItVTBBTlNIVy1HX3lYcGctSUVvWllGYzNVVUM2Q2NsT0N2NldReWtLOHJfcnp4TWRfandkTm1ZaU9FWGJHQUtuMzRFZlhLUzlvTG9fbHhKUG90bjJRZ3dGRC1YMXdWMEhVckZSYTYxTW9hTV9RVFdia0hwa0JvcUpiUGU10gGyAUFVX3lxTE1NMDZoZTgwTnZ4Z1RpRG5uRHNYSnZpMW9lNHdGUmVlaUFjVTFYVHFHRGRXVThfRWVyYmVYR0Z3bjdHNHhHbkx1OFFOM243MVBnNVhCNGxSVVAtb3dVT0R0djZISUxNZTdUQWRRclVmSU05WHpxUy1GTERJV1U1NE15cXlxMWtXcjVJa0x6b19mVjFETWJnLTRwODNpRm5KTHVtSmVWbUZMZ3Yyb3ZUTDlPSFE?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-19T09:10:40+00:00"
-   },
-   {
-    "titulo": "EH Bildu y PNV se conjuran para defender el autogobierno en el Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOE1WZHl4TndHS0pZckM0WjFIdC1Sd0RvRkxqUVdJNHNBcjg5ZktONjQtZUlaaXNrS3RUbUtNMy1lTlVlX3VJcFJ2cDR5YU9qZTkzakhSWFJ3bjBneXByX3JGN3owdzNmdm1EbDZpOGpPbTNjY0ZjT0l6V1piSTlzZlM4d2U2b2tCV1J1VDMxLUhsOXpIVHc0TW5Pb0xLOTNGOXpHTkZvdmhQb0tiT2fSAbMBQVVfeXFMTm94UWVERVhETncyN0h0bGNRYUZzN1Y4Mm5JeXFQX0pKeWpkM1ZGRlRhWklQTlp6dktDU2xLTExpQlQyNHZpTFg1M1dkblgtelpDYjJXbHEyOHdqWW9OSWZmYWNEaUk4Z0NPeHBGckI0WDdjdGpsOXVkWW1QVjVpS0RZZ3ljeGkwNlh3NFR5ZTRxOFdaWkZEYWQ3OTFmVW9Pako1eHVQeHF6OFJDVmRRX2hUWFk?oc=5",
-    "fuente": "El Diario Vasco",
-    "fecha": "2026-12-18T19:06:44+00:00"
    }
   ],
   "BNG": [
@@ -435,7 +436,7 @@
     "fecha": "2026-12-19T11:05:04+00:00"
    },
    {
-    "titulo": "Martín Gómez Souto, candidato del BNG a la alcaldía de Becerreá en 2027",
+    "titulo": "Presentado Martín Gómez Souto como candidato del BNG a la alcaldía de Becerreá en 2027",
     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2MzTlNDQ2lxTW1PUm03bnZQMHNYVDVIUnpfdVV5RXVpYmRmNDhNd2FtMGZXalV5emdESFZqTTRwLWI0VGVNZ0wwcDBQNVE5MGFvMmxaamtNRHdSUUJnSnJGVDA1N2dPeTJ3YjN3ZDVGNmN6RjlzaGlKaVM1T0hTVXVMNWIwcmRVdFhpeEFXaW9mVHpvck9uV3JaYUtNNURCbTFBNFVsZ2g?oc=5",
     "fuente": "LugoXa",
     "fecha": "2026-12-19T10:02:05+00:00"
@@ -477,12 +478,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOXzNpaTFPZDJJWE1haGZNVVpDdFpneHRWTnpvRk5KejR5VjlraGF3N3M1S1JGN29iTHE5THVnUXBUdkVGdnpydDU1azBQNWgtcXA3NWlRbHhveDhPMVo3OW4wVUtNc1RaUWx0TFo0MDZyb0MtaTFycGhncmNEUUxmQzVpYV9RS2dGaDVXMUEtREpaamw1bEhsQjRxbHEwa2tjbm5RdGdLb2kxQ2JPR25MaC1SNFhaN3UxZVcyWkh4cDBKSkdTcjdpVUFhXy0zMDhzTmVSMU81SUl5LW9C?oc=5",
     "fuente": "Noticias de Almería",
     "fecha": "2026-12-16T18:33:20+00:00"
-   },
-   {
-    "titulo": "El PNV y Coalición Canaria negocian una alianza de cinco escaños para esquivar el Grupo Mixto y tener voz propia toda la legislatura tras el 29N",
-    "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORzlzcENNQUo0YVhqRl9jTm83azdBcTVYNXlrRkxUQ3h4QWxqMnk1R1pUVmNQU0prMndWTXJoS3FLTU5lMkRseXF4V0ZacGhzWHhENjduV1lrRk9hZnBKcUE2NmVXTGlrVm9XcGkyVXdQQUhmc3VDY2wwMzBoMFFFVVpoMUxJc0hjOC1RNlFVQ2p1bWRfYW9YaV8yMVBSMWdSZHdObEliOFdQdnc5R2tIa0RzdHlrU2tGUW8xVHhUZ29tRkN4NFdKRlFQeUlNV1RyUzBmc2xxRV9Ha3JXeFNaMTlJVU5rU0R0VnZMQ3B4X1pRdThJVXozazZ4ZkVIMnE2OTZHWGg4amt1eFU?oc=5",
-    "fuente": "El Constitucional",
-    "fecha": "2026-12-16T17:48:51+00:00"
    }
   ],
   "UPN": [
@@ -813,10 +808,17 @@
  ],
  "polemicas": [
   {
-   "titulo": "PP y Vox negocian contrarreloj al margen de la investigación a Jorge Buxadé",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX1AxZmpieFdqZjJobjNqOWFJeEl1OHJ1RFBtRVVaSXdFbURSaUlGRC1obnNVbzZ4TnB2bVl3b1I5bzBSRVhMekVfanZtVHhtWmlrVWRkcVJFNHBwOHhKaWZzendfQW5FWWtZNXl3cFBTTDF1eXpJaVEwY3ByNGhpNkMxczdqc2RZbVkzZ1l1a0RSYWZIUW1YTWE5N3U2VF9XWGVvQzBKQTNGVl9vUFV6bWdaZE1yakVyQjZfbXAxNTVBZ25xbTBfTEg0akMwYVpXa2t1M0lFZ181ODTSAeYBQVVfeXFMT19QVHlLRzVqVE9OcHF6YnAxSktITWxoNmNic2RoeVdZemExWFdId20yVVhFaGhzeHR4ZndwQzd2WktFWlh4ajFkbXdKTUw0a05HS2lPYXRhZlVVTDVqWUpFVUNKWHFyUWN4Q0Q3YjhZYmlmN2RTbG53VzBwc0hOMzJHVnA3RGNpMDhUNGRuS2h3YnBzRjFvRzFSQjdSTzJ6b2kwU1lVY2lUdjFDRWEzbnl6Mmk5dGEzUzBacld0VWRqTVRJX21KWmdnM0Q0NzcwQzZoeVhrX3VvZHdXRS10bG1WdDNkWmc?oc=5",
-   "fuente": "Libertad Digital",
-   "fecha": "2026-12-19T15:03:43+00:00",
+   "titulo": "¿Cuáles son los siguientes pasos de la investigación a Jorge Buxadé, eurodiputado de Vox?",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORGMwQTR0dFVoM0NYdDd1R29hODlPb0pQdGdSOE1hY3pkdEZiWnBQUzFLX3p4eTg5ZVZLNkl6T2NZbkRnakhyVFg2dnFJQ1pmTFhLR1lSLTh2LWVfMFcwaHYtbXhSS3BHa0dTWm4xQkE0d2NkdjNQSHdSUTJYMVhZTmlqODFtQllueEdRTUtMVTBCdGJaOVZmb0M5SlYwYjV3Zk9sa19lQUJXVmhCX2Z5MGNDbW1ZOURHQi0wMXJGSDFPNjlPZDFmNDVoY2tuQWRZaVN5QnJTMlE4emx3bFlYcDRNMNIB4wFBVV95cUxQelRfVHpzTi1ETFFfZ0QxT2ZWV2xMUTVQU2k5djBndXhVcmNXZ2RETk4xeDJ4MXVGaUZZMHZobzZuWEN0bUpQanJrNjdXUEJLNWhROWRidm5MNE5UQnYwMnlSUWppQ05uX0xiNzlNLUJmanZtbmczOXFVODNyMEVnSEVBRjdycV9YRWNFM05LZV81eTJEUVpCdVBhbVdlWDIyVEtzSV9YT0poZXRwSk8ySlhzUUREbGNEUHkwdjlWTmlZUE1NcExKUEF0alVQOE5DNTgzWFBRM0pDYWh2ZnM0ZXYwbw?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-19T17:39:08+00:00",
+   "partido": "Vox"
+  },
+  {
+   "titulo": "Negociación PP Vox contrarreloj: la investigación a Buxadé no rompe la mesa de contacto",
+   "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jSHg2M3UxU1RUVzJfUGFXblp4MDFxZkdsZFF2VFBtZGhVcEtsdms1TzJGVkhwWUlNSmRHR0NucS1QUTVxLXBVc3BheXR1T2pxUW9tdnNyZnA2T202UU9EUEs3akVUZVFDMHhHMXRNX1ZjSXZhRHEwbQ?oc=5",
+   "fuente": "MONCLOA.COM",
+   "fecha": "2026-12-19T17:38:34+00:00",
    "partido": "Vox"
   },
   {
@@ -831,13 +833,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6aTRURHplMXl6V09ReGswSFhYb3dMM2gxSGhmNl9OZHAxdVhVdGxZYWRpWVZfWHJVWERiZGRNaVZiVkVCaFgtSjRRQ21rMzZKdDNMVDVkdDFTbFZZVXRIeUtYRGd2d0VhUjRCckE3Zk0?oc=5",
    "fuente": "Qué.es",
    "fecha": "2026-12-19T12:21:37+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "Vox buscará al inmigrante responsable del escándalo del partido",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3pjZ0FnaUJRQ3VxSlg2TmZrRWR0emNQZ1hreW1JLWxBTlphN3hoMUpKX0ZaMVNrYnUtLXBUVGI0ajRlSDU5cTFFeDNySmVVTEthazFiX1lGVXZmc3J5bUhCU0xVR0M4NTMtcVc4X0NFNGFuaEdsbmxNQzQ2UjhFRm1UX1NsaHVNbkFrbjhvdk5pTWtJSlZibnhobTJ3U2RxT1Rn?oc=5",
-   "fuente": "El Mundo Today",
-   "fecha": "2026-12-19T11:17:27+00:00",
    "partido": "Vox"
   },
   {
