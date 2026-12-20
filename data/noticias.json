@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-20T00:01:57+00:00",
+ "actualizado": "2026-12-20T01:01:52+00:00",
  "generales": [
+  {
+   "titulo": "Alberto Asarta, diputado de Vox, presidirá la Mesa de Edad del Congreso",
+   "enlace": "https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-20T01:29:34+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/1451375261-RVH4GcObupVQ9IiLOGAAD0H-1200x840@diario_abc.JPG"
+  },
   {
    "titulo": "Junts se encomienda a Puigdemont para frenar su declive",
    "enlace": "https://www.larazon.es/cataluna/junts-encomienda-puigdemont-frenar-declive_202612196b2702a7182d56027db50b84.html",
@@ -28,13 +35,6 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-19T20:40:49+01:00",
    "imagen": "https://okdiario.com/img/2026/12/17/el-gobierno-crea-una-catedra-universitar-ia-de-memoria-“antifranquista-interior.jpg"
-  },
-  {
-   "titulo": "IU afrontará el enésimo proceso de reformulación tras el descalabro del 29N",
-   "enlace": "https://www.abc.es/espana/andalucia/iu-afrontara-enesimo-proceso-reformulacion-tras-descalabro-20261219163631-nts.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-19T19:17:32+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/1517394677-RDmeTv7o7glLzxNqBHbYfnK-1200x840@diario_abc.jpg"
   },
   {
    "titulo": "La crisis de Quart de Poblet amenaza con abrir la grieta en el PSPV tras el mal resultado del 29-N",
@@ -75,11 +75,17 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', el 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a desestabilizar la negociación\"",
-    "enlace": "https://www.elmundo.es/espana/2026/12/19/6b26cd45fdddff29138b456e.html",
+    "titulo": "El bumerán del 'caso Kitchen' condena en diferido al PP: la ausencia de una ruptura sigue golpeando al partido",
+    "enlace": "https://www.elmundo.es/espana/2026/12/20/6b26c03be9cf4ae45b8b4574.html",
     "fuente": "El Mundo",
-    "fecha": "2026-12-19T22:37:59+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17977050712078.jpg"
+    "fecha": "2026-12-20T01:08:32+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17977017363431.jpg"
+   },
+   {
+    "titulo": "Los presidentes autonómicos plantean “deberes” a Feijóo",
+    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdE9WamtLMlpxUXVhVkU2QXBjdV8waVdzc2p0a1h0eWlJWFRGcnFmdDBOZVItcVRqWG1OWE9YNGdLUXJWcTh2RWhoc2p2LU4tbHZvTEZUVnNoQ3ZRclpEeVVrQTdHV3JpMGEwZW10N3pNcElZR2c0VW5pdm81QzdFRkU2aVE5VzIyMVdkb2wxMTNsX3UwYklKVFZiTk44OUw5ajdpcg?oc=5",
+    "fuente": "La Región",
+    "fecha": "2026-12-20T00:00:00+00:00"
    },
    {
     "titulo": "El PP planea renovar el Constitucional con candidatos de perfil duro tras años de insultos al tribunal",
@@ -106,12 +112,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHg0WXJRSUMteWpuVlhjMUdaQnNqM1A5alBnZGJBZ1VEVXQ3WGxaZTBpSHFMQU1tYk9fX0g5aTBNY3BycDBIRkRVY2hHTkVUc1J2bXdMV0FNN0xpUTFTTF9jU2pCRUllS3A3UUdvNzJjczlydmY0ME9BUGNsZjRPZkhxdnZQMDlBSFVOZk9NMlhxRzRvMDJtZFVmM18ydFFSd3MzX3BpeW05Skk3dHFLTmF3dnRiemk4YjVrV3ZXbTNaamc0cjIzSy14QXRqZXp1TXd6ei1tQ1U?oc=5",
     "fuente": "Diario de Burgos",
     "fecha": "2026-12-19T15:54:47+00:00"
-   },
-   {
-    "titulo": "Cuándo daría Feijóo su lista de ministros y por qué importa la ficha 16",
-    "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5md2k2bGpUMkVxUEVoRWF1bGdXTU5YX2tIZmRuSmNwN29ZOGl0SUtfNlNoSkE0bUdQRU9ia3h4R0xxU1NtdHhDM3Z5eEdiWHd2cmhrcjhZRGF1a0EySG0zM253bDFsUWc4TlMtb0hLOUlxMllh0gF6QVVfeXFMUE9Ha2xnN1hBM1lGcUZZOWlJQ2JaNkZTVGdUM3hQdW4xTm1ITVBOUFFMc1prQS1RcEtoRmg0SHdNWkQ2WE1oWmdqTG9nNlhieDc3LWY4OHdLY0dLVmJlY0V1YmhjQUJSdWx5dUxtRTBYdXJoNmJCM2FNdnc?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-19T15:47:49+00:00"
    }
   ],
   "PSOE": [
@@ -142,25 +142,26 @@
     "fecha": "2026-12-19T15:53:45+00:00"
    },
    {
-    "titulo": "Los microcréditos del PSOE que cuestiona el Tribunal de Cuentas",
-    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEk2TW5yQmE4bF9pS1BpNTc3a1hfem9MdDI4c0taZWt2UDh0S1hmcE8xQ2VvcnpvNFlCOUZrd2FVMEp6Vmd1OG5CUUZFU3k1bmItdnhEU0xlaENBeTI0Uzdfc0xMZHVFeVh4ZnJrem1UWTMxRTFaWUw2RkZyRlNLQkd0RHg5VmQzZURzWHN3WHZSMEZtSS1HNEpwcXJkLXPSAaQBQVVfeXFMTldPWGJTUWlZZnVrQXFYTGNPQnNJck0zREhLOUVNcExLSVdaMldjVVdPS0ZzRWR6LVFsVHpKYmVOaTVKNnB6MmxVN1ZaU3c1Wkp3bHNvRUN5bmEwLTdxYjNtemNsRC1Jd09wWXlrOUUwc3BnNlVyYlJRVFFFUUJTbk93Z29nRzR5Tk51VmJkWUNTYlViZW5LUGluQVd6QjZrVlVvbUc?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-19T15:31:36+00:00"
-   },
-   {
     "titulo": "El PSOE de Puerto Real pide a Ferraz que expediente a Felipe González por su deslealtad",
     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU1FEZHFqZzRPMTJJenc2cWRPRlFXUkpxMnBGamRFMGJSOFBkdEpmQ3hEUmpHaTRJcGhlZndDYTMtaURhUlVPYVp3Nll3Z1lQN3Y1SkZHeGJRWUtwNEdFaW1GNGdFY28xTl8zdGhJakFQc3N4MnhXREljNFhDMF96U1c1MkJLQm9LY2J1RmZ5LW16eGtoWkd3?oc=5",
     "fuente": "Canal Sur",
     "fecha": "2026-12-19T13:56:00+00:00"
+   },
+   {
+    "titulo": "Sánchez pide prudencia por el temporal marítimo ante el aviso rojo en Galicia, Asturias, Cantabria y Euskadi",
+    "enlace": "https://www.20minutos.es/nacional/sanchez-pide-prudencia-por-temporal-maritimo-ante-aviso-rojo-galicia-asturias-cantabria-euskadi_7075675_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-19T13:28:01+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/19/6b267699142104-53891789.jpeg"
    }
   ],
   "Vox": [
    {
-    "titulo": "Vox denuncia un intento de asalto a su sede de Barcelona por parte de dos encapuchados",
-    "enlace": "https://www.abc.es/espana/cataluna/vox-denuncia-intento-asalto-sede-barcelona-parte-20261219224753-nt.html",
+    "titulo": "Alberto Asarta, diputado de Vox, presidirá la Mesa de Edad del Congreso",
+    "enlace": "https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html",
     "fuente": "ABC",
-    "fecha": "2026-12-19T23:18:50+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/Captura-RvSwFveVdNsl2wAAETUY7dO-1200x840@diario_abc.PNG"
+    "fecha": "2026-12-20T01:29:34+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/1451375261-RVH4GcObupVQ9IiLOGAAD0H-1200x840@diario_abc.JPG"
    },
    {
     "titulo": "Vox denuncia que dos encapuchados intentaron ‘asaltar’ su sede de Barcelona",
@@ -441,6 +442,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2MzTlNDQ2lxTW1PUm03bnZQMHNYVDVIUnpfdVV5RXVpYmRmNDhNd2FtMGZXalV5emdESFZqTTRwLWI0VGVNZ0wwcDBQNVE5MGFvMmxaamtNRHdSUUJnSnJGVDA1N2dPeTJ3YjN3ZDVGNmN6RjlzaGlKaVM1T0hTVXVMNWIwcmRVdFhpeEFXaW9mVHpvck9uV3JaYUtNNURCbTFBNFVsZ2g?oc=5",
     "fuente": "LugoXa",
     "fecha": "2026-12-19T10:02:05+00:00"
+   },
+   {
+    "titulo": "Luis Álvarez será el nuevo vicevaledor do Pobo con los votos de PPdeG y PSdeG y las críticas del BNG",
+    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUFiT2tUb0pTT0Z1YVRsY2V2T2tJdEtBeWlCMVBsR3dFRlp0RmdwUEc0alhhRVQ5S05CaVlKYndDNW5XSUd4VkhBRUc4RmFSTnd1dFBlcUVrUWRLa19MMGJ0N0xYZzZIRHJFUHZGQmdtb1RmOE9lbjhLNmFnVE4teUJtTDdwallaLXRHd3JNWXJaVUhkM2c?oc=5",
+    "fuente": "La Región",
+    "fecha": "2026-12-18T13:00:00+00:00"
    }
   ],
   "CCa": [
@@ -461,12 +468,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDdlVm1oOEdZTnQ0R1JvYTNhQi14UXpCTU1uSF9XWXZfLUNnQzV3NlZuaWdGVXdaZkxXYURqUlNRdXc0bVZTX0ZBRjR3QWZfREtlVWx5X0VTVVZkWk1QNHk1NUxhMFluamJIeXZRUHNDMFlkd2VzZTRIbG1mRTRJQVZVa05acmlibFRXamlpQms?oc=5",
     "fuente": "El Faro de La Palma",
     "fecha": "2026-12-17T14:18:05+00:00"
-   },
-   {
-    "titulo": "Coalición Canaria de Gran Canaria aprueba las gestoras de Valleseco, Teror, Firgas y Moya",
-    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLVhMR0tCS2EzUWVIdC01QklTMU5PcjlHdERYMVctNW9ObW90b3liNm51b01pSlBvaWFuNzBYUURuc3g4Z3phenZaT3lfX1oySXlheWMwY2o4WDN1MXpnNFVfX0VkODcyandzX2ZZc0VVeXROYV82OFV0V08zc0x2S1pFdzNnQnZGbmt0S205aWFJMVlxb2hUY0xHTTZrNURFUW1hOWUzUnh4bzZFeTZUVnRtNU5wSmRpa2NKMmg4eHY3Vl9BZ0E?oc=5",
-    "fuente": "InfonorteDigital",
-    "fecha": "2026-12-17T00:10:59+00:00"
    }
   ],
   "UPN": [
@@ -509,6 +510,12 @@
   ],
   "AC": [
    {
+    "titulo": "Orriols dará prioridad para acceder a un piso público en Barcelona a quien acredite el nivel de catalán de los funcionarios | Cataluña",
+    "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CbERRNDdCLUozN3lfS2duRnpxYlVrcVM0bEo2dFlZei02SmhYZjJrU00zSWhWc29RYzVwVzN2VEluVHNIc0tINkh5THdEODZrRW1Db3JIaEk0WnJOUWZxelZPcVE2cklGNGY3c0Q3UzVqY0Nna2tDLWhVOEg?oc=5",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-20T00:08:32+00:00"
+   },
+   {
     "titulo": "Irina Rodríguez, candidata de Aliança Catalana a la alcaldía de L’Hospitalet de Llobregat",
     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTNOSWhBWUlvWkFRQVBXdU9KMXp3UVFpYlgtQWJYOGRpOGoyektlc2p6UnMxM1oyTk1scWxPbmdYN3lFM2RuS1RhRFN5dE1Wa0RTTGxlcEo4ZTlYSmNvSHBiaHNHNXBKM2tXZ2ZrcHIxNlk2ZkRDMm9DNVRKOXp6ZEFJZnRDYWFkeGNUOW5mRkRVNmhUN0dYSFBqU1pKRnRmZjVWTHZkajBydzNUTUNLYXpkckJQN0d1NFE?oc=5",
     "fuente": "Girona Notícies",
@@ -537,12 +544,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXFqd1AtNHJSMkVoYk5aWF95SHJPaWNYNExZdmMxYkk5NVkwODl4WFhrTThiaWpXZ29VM2t3Yl9TRzBsa1BwYlRSSlY4aU9oTGt1Q0lZSTFhckJMT3VZR0htWXJ2YUVZNVg0UVJMaFhOTDdJYkpPLVpIaXJDX01CN1ExeEVyLUk3V3NRS1M2U0xPQjk2X2Zuc3NNdHZ5T3ZzRXJrSjYyYUVJdU9nOWpqV2tweDBTVVl4TG1KNGdnNlZtV0F50gHKAUFVX3lxTE9nQndyRktFSF90WjltdFNXcExhdWp4ODN3RHFMM3l4a3dHMkR4aWdXakRZSnJ6dDJrZTFZOG1DYlNyV3VNZ3RFQXF0Um8ySlZ6Z3RfRlQ4RVJlazQxam0xVmlNdUlHcmRjYS1nbDI3REl2Wnk1RDJleTYzWkhPdW01LXFET1hJUlFxN2JuOVk5ZzNFd1dDWVp3WHVxazM5eFdpbjFYM25KUnd2NXphWGItR05JdUpKbmpYQ212REVFTnB2MWtNLUpvM1E?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-18T08:50:28+00:00"
-   },
-   {
-    "titulo": "Un ex de Ciudadanos lanza la 'Aliança Catalana' no independentista en Cataluña",
-    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNzE5WkNzN0d2alZ6SklHNTBVS00xYXJheFdqcVN2SEhIbUNnTi1CS0ZEbExDbTU5N292VlBVMENzbE5uS3hiU281Z1Q1NjJhQmNwWE4xVmh4RGJkNzN2aEMta3NmalNybkRtWVNGNjhoZkR5UDI4ZGh4NjBxc0FPckpQaTlzUFFZNmh0cFFhQ1RsWTZFX2RfWE5GeTAxa0lIeW9XVUNQYlFpeUpCTjdjeGtPTm0zZmxpZms2NWRmM0tTbWtrcW9xSUtLMjRSNVk4X2fSAdcBQVVfeXFMUFBOQnZ4UmhNOGpFbWtoSFh1dHlJbk43QTdZX3pqWjdQbWVKUUlnWEN0UkhyVDhhZTRwMnhfS0ZBRkN6WXRxY3ctVklqQjJBcXdqbGtjMGJRc2E4bDhxaEpJekpNbXl0SVJ6dHp2bGREbFlFZnp0MEk0X2pPZ3lmUjRPMjUxS2JHSlFYOFJYQmI4SHhEQ1JnQ2tRWlFqX1BXNEhFYnpJT25mb3pORnVmbHV1eE96R3pmMS01dkFqSmVQZXFuNEJpUjFSXzJFS0R0N191MUd3N2s?oc=5",
-    "fuente": "Crónica Global",
-    "fecha": "2026-12-18T05:00:00+00:00"
    }
   ],
   "AA": [
@@ -815,6 +816,13 @@
  ],
  "polemicas": [
   {
+   "titulo": "La crónica de Marta Robles: Traspaso de poderes, sentencia Kitchen e investigación a Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMDZ0Zi1DXzU2aTBZWXFVWnRTMGFIeWNGVDBuaVg2dmh1cC1lbFR1RndzZVhISDQzNDVfYlJLTVA2a0ExalpfQTBJQXVKendwZ2lJbW9qamIzQXF0NGNKcVR3aXgtMVRYSjMxVDZyZDJmY2NkMWp0dzhHS0NNRm1PdHN5NlN2djR5OGp6ekRTZmpnMTNhWVUwLWNkdFVhdDRkOFFLaW5VbERpdXhzbldfWE10NHJaOGg5R3lXX01HUk9CR1RVOGdRU3hXYUgwenJQbHFRVFRSUEU2LUtZNXZ30gHzAUFVX3lxTE50QUhWQ2ozaF9uQ2ZqQlJ1NWY2dzA2dUY5RmlrMDB6ZFlvSDNrYmlYUXlJM1BYM3hQX3NTdHNET0ZwMUFNaTlsNFlldW53YTJSRFJGWGhDb2lCNjVGdVgtVTRjd2gxY1hxak9yYlp6OTl5ZllXYkF5Ny1TeHBOTlk2MktDckZCODIzZ2hick5HNWJDUXhTQm5HTmxxcENzajZlajVxb1pfUkRYcWlMeXFrQURyZUVuSDRNWWlCU1Z2dWNIQUFGTVF4U0NxYjJVV1VZZ056YUNsamNhLThaWUFTN3ZINUJldFZfY0ZXclRhdW9tWQ?oc=5",
+   "fuente": "La Razón",
+   "fecha": "2026-12-20T00:52:13+00:00",
+   "partido": "Vox"
+  },
+  {
    "titulo": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', el 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a desestabilizar la negociación\"",
    "enlace": "https://www.elmundo.es/espana/2026/12/19/6b26cd45fdddff29138b456e.html",
    "fuente": "El Mundo",
@@ -834,13 +842,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3pjZ0FnaUJRQ3VxSlg2TmZrRWR0emNQZ1hreW1JLWxBTlphN3hoMUpKX0ZaMVNrYnUtLXBUVGI0ajRlSDU5cTFFeDNySmVVTEthazFiX1lGVXZmc3J5bUhCU0xVR0M4NTMtcVc4X0NFNGFuaEdsbmxNQzQ2UjhFRm1UX1NsaHVNbkFrbjhvdk5pTWtJSlZibnhobTJ3U2RxT1Rn?oc=5",
    "fuente": "El Mundo Today",
    "fecha": "2026-12-19T19:33:00+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "¿Cuáles son los siguientes pasos de la investigación a Jorge Buxadé, eurodiputado de Vox?",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORGMwQTR0dFVoM0NYdDd1R29hODlPb0pQdGdSOE1hY3pkdEZiWnBQUzFLX3p4eTg5ZVZLNkl6T2NZbkRnakhyVFg2dnFJQ1pmTFhLR1lSLTh2LWVfMFcwaHYtbXhSS3BHa0dTWm4xQkE0d2NkdjNQSHdSUTJYMVhZTmlqODFtQllueEdRTUtMVTBCdGJaOVZmb0M5SlYwYjV3Zk9sa19lQUJXVmhCX2Z5MGNDbW1ZOURHQi0wMXJGSDFPNjlPZDFmNDVoY2tuQWRZaVN5QnJTMlE4emx3bFlYcDRNMNIB4wFBVV95cUxQelRfVHpzTi1ETFFfZ0QxT2ZWV2xMUTVQU2k5djBndXhVcmNXZ2RETk4xeDJ4MXVGaUZZMHZobzZuWEN0bUpQanJrNjdXUEJLNWhROWRidm5MNE5UQnYwMnlSUWppQ05uX0xiNzlNLUJmanZtbmczOXFVODNyMEVnSEVBRjdycV9YRWNFM05LZV81eTJEUVpCdVBhbVdlWDIyVEtzSV9YT0poZXRwSk8ySlhzUUREbGNEUHkwdjlWTmlZUE1NcExKUEF0alVQOE5DNTgzWFBRM0pDYWh2ZnM0ZXYwbw?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-19T17:39:08+00:00",
    "partido": "Vox"
   },
   {
