@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T11:01:25.936Z",
+ "actualizado": "2026-12-20T12:01:13.481Z",
  "media_bruta": {
   "PP": 32.317825292661595,
   "PSOE": 29.75490829736037,
@@ -151,14 +151,14 @@
   },
   "40db": {
    "empresa": "40dB",
-   "n": 24,
+   "n": 23,
    "sesgo": {
-    "PP": 0.05,
-    "PSOE": 1.69,
-    "Vox": -0.55,
-    "Sumar": -1.07
+    "PP": 0.12,
+    "PSOE": 1.74,
+    "Vox": -0.56,
+    "Sumar": -1.15
    },
-   "sd": 0.82
+   "sd": 0.79
   },
   "ateneodeldato": {
    "empresa": "Ateneo del Dato",
@@ -311,10 +311,10 @@
    "letra": "A",
    "texto": "error medio de 1,1 puntos en 3 elecciones",
    "sesgo": {
-    "PP": 0.05,
-    "PSOE": 1.69,
-    "Vox": -0.55,
-    "Sumar": -1.07
+    "PP": 0.12,
+    "PSOE": 1.74,
+    "Vox": -0.56,
+    "Sumar": -1.15
    }
   },
   {
