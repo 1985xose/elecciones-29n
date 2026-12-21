@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T22:37:53+00:00",
+ "actualizado": "2026-12-21T23:01:59+00:00",
  "generales": [
   {
    "titulo": "El PSOE confirma a Patxi López como portavoz en el Congreso, como adelantó OKDIARIO",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Bolaños llamó a Génova para informarles del indulto cuando la noticia llevaba horas publicada",
-    "enlace": "https://okdiario.com/espana/bolanos-llamo-genova-informarles-del-indulto-este-lunes-cuando-noticia-llevaba-horas-publicada-21446794",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-21T22:56:42+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/21/imagen_recortada-2026-12-21t193140.452.jpg"
+    "titulo": "El pacto Feijóo-Abascal para que el PP presida las cámaras aboca a un Gobierno con Vox en alguno de los ministerios clave",
+    "enlace": "https://www.elespanol.com/espana/politica/20261221/pacto-feijoo-abascal-pp-presida-camaras-aboca-gobierno-vox-alguno-ministerios-clave/1003744503047_0.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-21T23:42:36+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11429759.png?p=c:2639:1487:nowe:0:2/w:1706/h:960&h=YFjK8uyO"
    },
    {
     "titulo": "Última hora política, en directo | Armengol replicará a Feijóo en la investidura, Patxi López seguirá como portavoz del PSOE en el Congreso y Juan Espadas en el Senado",
@@ -116,6 +116,20 @@
   ],
   "PSOE": [
    {
+    "titulo": "El PSOE pacta ceder un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en la del Senado",
+    "enlace": "https://www.20minutos.es/nacional/psoe-pacta-ceder-un-puesto-erc-mesa-congreso-otro-frente-amplio-senado_7076451_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-21T23:45:19+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/20/6b27ac1f1eec19-17699912.jpeg"
+   },
+   {
+    "titulo": "Page sobre el perdón de Sánchez al ex fiscal general García Ortiz: \"La figura del indulto no está para relatos políticos como este\"",
+    "enlace": "https://www.elespanol.com/espana/politica/20261221/page-perdon-sanchez-ex-fiscal-general-garcia-ortiz-figura-indulto-no-relatos-politicos/1003744503083_0.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-21T23:21:46+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11429827.jpg?p=c:900:505:nowe:32:677/w:1706/h:960&h=V_2eO3e4"
+   },
+   {
     "titulo": "Última hora política, en directo | Armengol replicará a Feijóo en la investidura, Patxi López seguirá como portavoz del PSOE en el Congreso y Juan Espadas en el Senado",
     "enlace": "https://www.lasexta.com/noticias/nacional/ultima-hora-politica-directo-sanchez-feijoo-encaran-cita-moncloa-enfrentados-que-debe-hacer-gobierno-funciones_202612146b1fa2f29b69b52b4e400275.html",
     "fuente": "laSexta",
@@ -123,18 +137,10 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/5F1F80CB-DA18-407C-A56D-E1FA785FD733/comite-federal-psoe-ferraz_96.jpg?crop=2048,1152,x0,y107&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "El PSOE confirma a Patxi López como portavoz en el Congreso, como adelantó OKDIARIO",
-    "enlace": "https://okdiario.com/espana/psoe-confirma-patxi-lopez-como-portavoz-congreso-como-adelanto-okdiario-21447966",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-21T22:48:09+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/21/imagen_recortada-2026-12-21t224608.814.jpg"
-   },
-   {
-    "titulo": "ERC entrará en la Mesa del Congreso por primera vez gracias al PSOE, pero la derecha conserva la mayoría",
-    "enlace": "https://www.elconfidencial.com/espana/2026-12-21/erc-congreso-psoe-senado-frente-amplio_4489780/",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-21T22:12:00+01:00",
-    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/a3a/762/a3a7626fe62740879e2f85bba17b1295/feijoo-cierra-un-acuerdo-con-vox-para-el-congreso-y-el-senado-el-pp-presidira-las-dos-camaras.jpg?mtime=1797857769"
+    "titulo": "Ampliación | El PSOE cede a ERC un puesto en la Mesa del Congreso y a Frente Amplio otro en el Senado",
+    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQkhScjltam93b1IyWXF0TEtqd1k5aVZjd3F6R2FHUE9EY0dlOGpRelJxSk1FcUJLd2tGMlpIcVp5eVJLdjYyZVNPSVl2aUtYZVljQ2lPUUpRTUIzNFhYRHAyVkRlZFpkdHQ4SWxjVHdIMUJ5MXl1b2xHQ3NneEtsZHN5T1AtWGpQT2JDNEh4cGhDbzdfY2prYUlqT2dMQVlhVGhoXy1YN194U0VJaFZ0MWd4SVpmTEFhWXRYNzd3Q0RnWms2SC1fRGpvU0NZQ2_SAdQBQVVfeXFMUDB2X3M3SVFOV2UyYkxObEpFNjd4VjNtMnl2dVo2SXJnZmxqSjh6TzF5QmRzZmo4RlRWZ3ZpMHpkODBoemZBYUZKcWt0UzNzamRPUVI3aktNU2h3S29RUDZ3ZmRMMkpyTUppYS1oazZ4YWE0Q2NzWEZvQVY5RjNXR0hoa094SUR6UXZMWmdXbEU0UHgxX2t3LUNYS2RDc0J4ZkJJRUdabHB2bjQzQlo5X2EyTjZPcVI3NlNZOUhQNzJtTEctMFdPV0QyOUNoX1hYaHJEZEI?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-21T22:36:28+00:00"
    },
    {
     "titulo": "El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro en la del Senado a Frente Amplio",
@@ -147,15 +153,16 @@
     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUEJVendBa01fODFFZU5hN19lMExDbktlWHo4Z25KaWJvLVVtVEV3UmdzUzkyVXNlMm5QS2NGTFJVQmp0cWE2UVRKai1Fbmk1SXJPN0pnc0RWd3dIbkNWRE43NzZuVE9FTFRRdTFEU3ptZDhWX1cwMlpmc2lVNFJLMnEyUzlUOUxmYlgtcWpIMWRpclJNY0RWYy1WXzVfNVZFWEV3RE14LVVOa2QzdjBvWUJTVXN3cUljSlNURERCZnl3ZEVyUlhyem9mVEVoZmc?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-21T19:50:35+00:00"
-   },
-   {
-    "titulo": "El PSOE mantiene a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjJnN3JITUlZX3pjMjBGSzJ6STBNVFdQY1U4azRuYk5SbXlaQ01iUXVsU2h4V3lsaFpKZzl4eFp4a3VENG9maHprS2xXUUY4dWNkbTdOVERMMHpYZ3c4UElDbTBuSUE5SllQV25UcmgyZ1ZNdTZtWDRqRW5oV1RUNmJKN2c0TGtkM0lKSzJXMjRSdk4wejNPb2x2VTZYcktvM3ItWlc4VkI3SWpoQVl0Q3ZtZ1doQVAyNG54WjNmcGfSAcYBQVVfeXFMTUlJVWFab1lnMVVZcEt1bWdOdERXY1BVS3lzSXBhME9LSU9BZzJXN09NR0lfMmVUZjJwOHlBejJLT1hoTjh3LUhpbmx5d19GZ0lMdkVlUmI3TUxBS2Nkc0kyOHlQbFdXOXlSS0NpbC1YMzIwbnpmZzZXMU1HbkI3STdZcmxsOXEyaHVjeHlTRWpZeFAtWE5QS1hlZm1PZEFhSzRGSV94OVo0Z2h1aWtUUVZGRHVERnpVOEJzcy1xYXF3c2RfRVRB?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-21T19:10:37+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "El pacto Feijóo-Abascal para que el PP presida las cámaras aboca a un Gobierno con Vox en alguno de los ministerios clave",
+    "enlace": "https://www.elespanol.com/espana/politica/20261221/pacto-feijoo-abascal-pp-presida-camaras-aboca-gobierno-vox-alguno-ministerios-clave/1003744503047_0.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-21T23:42:36+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11429759.png?p=c:2639:1487:nowe:0:2/w:1706/h:960&h=YFjK8uyO"
+   },
    {
     "titulo": "PP y Vox alcanzan su primer acuerdo en España: ¿qué falta para formar gobierno?",
     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0hMNklmczIxYmJ1QjRiN1hhOUZSdm0wdWFKclBxbUZoSkNFS2swdVVHSnhUT1ZXbVF6SjREWE1FekdCWlBESWQxQ2tsdUhhTVVJU2NLWE1scDZsZmxyeVRFRVJuUFJRMjFyUkV4TXJnSVAweGpxZWtlTTRmV0VvLUc2TVFmaFN4QmVESVhldWNzSVFJVkVtUQ?oc=5",
@@ -168,13 +175,6 @@
     "fuente": "laSexta",
     "fecha": "2026-12-21T21:51:10+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/06/03/C7A34EED-1770-4785-ABC4-2C8EF4686E3F/manueco-vox-cortes-carlos-pollan_96.jpg?crop=1920,1080,x0,y57&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
-    "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-21T21:24:53+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963259619960.jpg"
    },
    {
     "titulo": "PP y Vox pactan que el PP presida el Congreso y el Senado",
@@ -226,12 +226,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xY0JRM2g5SWRNOEpXaFdfLW1GOUtoX3p5ZHRmZnMydWZGdFhULXlDZEcyYm1UMVBjOE1iNlJyS1lpQmF2eHF0a19zMk5mTERsUFdiM1RpRG9JLWNtbXFaUDRadEZWS0otQ2thd181eERvY1ph?oc=5",
     "fuente": "Diario de Rivas",
     "fecha": "2026-12-20T22:13:31+00:00"
-   },
-   {
-    "titulo": "La reforma laboral de Yolanda Díaz provoca más despidos que nunca en Castilla y León",
-    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMmpHdHFkbnVSMjdwTV9LM1E4c05jaXNya1ZzUm5PSENyNmtVYWI4UC1LeVJHVzNYdGk1SDQtMTRXTHhYcHNZRzhGaXhDVEVMMEUzUXBXY1dqNV9LdHRYSVlUQW85TmRRcGN4VnhSZ0NnSlV6bmpCRmNhVVIzd3Zsc2RwTmlOWHZZYVlyR2JGSW5XLXRLMWxjamdXeHRPNGxDMFUyT0xaVTNBMkowWEpCdFpjQ1BOVGlKNUZrYUZqX2wxbndUNm1DU1hDeExqdEHSAdQBQVVfeXFMT196aElUOWsxZm5qTzA1M3dnRUxUVVJ6WkxzU0t2bVJfNjBtbmFUUm5aLXBYdUJhdEJha3RIQUZqS2xISjFNZHl0bUo5WG82MDl3RWtOalRrNkpDVG5wTG5UQTlXYmxzcGEyMXZhREJQdXBlSGRHTjZjSFREWWpKbnBSSlp3b1BvVG5XQUt3MDFrVkdhczVsQ0xXVFlBQU5HMGw2NG5NS1JOZThhWHdrTFpucWRqR1VXbm5Vb08tLU5Fc1Nma2k1cGRIOFJVOXM4Sy11NXQ?oc=5",
-    "fuente": "El Debate",
-    "fecha": "2026-12-20T11:40:59+00:00"
    }
   ],
   "Podemos": [
@@ -277,17 +271,30 @@
   ],
   "ERC": [
    {
+    "titulo": "El PSOE pacta ceder un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en la del Senado",
+    "enlace": "https://www.20minutos.es/nacional/psoe-pacta-ceder-un-puesto-erc-mesa-congreso-otro-frente-amplio-senado_7076451_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-21T23:45:19+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/20/6b27ac1f1eec19-17699912.jpeg"
+   },
+   {
+    "titulo": "Ampliación | El PSOE cede a ERC un puesto en la Mesa del Congreso y a Frente Amplio otro en el Senado",
+    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQkhScjltam93b1IyWXF0TEtqd1k5aVZjd3F6R2FHUE9EY0dlOGpRelJxSk1FcUJLd2tGMlpIcVp5eVJLdjYyZVNPSVl2aUtYZVljQ2lPUUpRTUIzNFhYRHAyVkRlZFpkdHQ4SWxjVHdIMUJ5MXl1b2xHQ3NneEtsZHN5T1AtWGpQT2JDNEh4cGhDbzdfY2prYUlqT2dMQVlhVGhoXy1YN194U0VJaFZ0MWd4SVpmTEFhWXRYNzd3Q0RnWms2SC1fRGpvU0NZQ2_SAdQBQVVfeXFMUDB2X3M3SVFOV2UyYkxObEpFNjd4VjNtMnl2dVo2SXJnZmxqSjh6TzF5QmRzZmo4RlRWZ3ZpMHpkODBoemZBYUZKcWt0UzNzamRPUVI3aktNU2h3S29RUDZ3ZmRMMkpyTUppYS1oazZ4YWE0Q2NzWEZvQVY5RjNXR0hoa094SUR6UXZMWmdXbEU0UHgxX2t3LUNYS2RDc0J4ZkJJRUdabHB2bjQzQlo5X2EyTjZPcVI3NlNZOUhQNzJtTEctMFdPV0QyOUNoX1hYaHJEZEI?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-21T22:36:28+00:00"
+   },
+   {
     "titulo": "El PSOE acuerda reservar a ERC un puesto en la Mesa del Congreso y a Frente Amplio otro en el Senado",
     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGo2b0c2M3ZMWHB1YXNkaHJMVGVveDZQMkF6Q0lqcEQtMi1oVUJPX0VfVEZwa0xGU3RBUHBuU1EzSjhhbV9XYkVwTUowVUtQWVFNdnhRdEJvWGxDZnQxMU9hbnVDUzdaTTBodUZiczhjaTRUbGI0X0xzOWJUYUU5X01ScWp2TmFUU2VZZnk4OVlHcmNwZjNMa0tldEw5NGt2ald6RnAwRFFnNk0yRFlvQ3kxMUJFVVVOVWJENWFxNTA4N1lUQWdnVDRVN1I0YmlR0gHWAUFVX3lxTE9NcGpJODdhV0RYOG5Td01YOFh3M19zNk1YaFU4NzJ3OEFGbUhvVWJ1cjZ1dk5RdFJUZmxzTUdUeEF2X3BkQ1pWME45bVNmSWx2aTNaZGpQYzZFbVJ0a2JkdGRSNFBSV2pLUGJWcG1CLVdQaHY4Q05nNTlVQjBDRmFXWEpROHIza3haWUV6OEU4ckIwZ011c3JQR2lOZTBHQW9YUTEydjFRYThrZUZXUjZkNHlHYXRsZmEzcHFRcDZ2dGJNeGdsQnVWRXNOSENGZE5OUHd5ZVE?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-21T22:12:29+00:00"
    },
    {
-    "titulo": "ERC entrará en la Mesa del Congreso por primera vez gracias al PSOE, pero la derecha conserva la mayoría",
-    "enlace": "https://www.elconfidencial.com/espana/2026-12-21/erc-congreso-psoe-senado-frente-amplio_4489780/",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-21T22:12:00+01:00",
-    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/a3a/762/a3a7626fe62740879e2f85bba17b1295/feijoo-cierra-un-acuerdo-con-vox-para-el-congreso-y-el-senado-el-pp-presidira-las-dos-camaras.jpg?mtime=1797857769"
+    "titulo": "El PSOE prioriza a Rufián como socio en perjuicio de Colau y cederá a ERC una de sus plazas en la Mesa del Congreso",
+    "enlace": "https://www.elespanol.com/espana/20261221/psoe-prioriza-rufian-socio-perjuicio-colau-cedera-erc-plazas-mesa-congreso/1003744494389_0.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-21T22:02:09+01:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11429805.jpg?p=w:1706/h:960&h=mAgJ4q2H"
    },
    {
     "titulo": "El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro en la del Senado a Frente Amplio",
@@ -301,18 +308,6 @@
     "fuente": "elDiario.es",
     "fecha": "2026-12-21T20:27:55+00:00",
     "imagen": "https://static.eldiario.es/clip/f413bd0e-cc89-46f1-856e-ec019972d574_16-9-discover-aspect-ratio_default_0_x972y339.jpg"
-   },
-   {
-    "titulo": "Pisarello admite que fue un “error compartido” con ERC la alianza con Manuel Valls",
-    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOE9naHJNbjBWd3dDRnllWWJUQnUzMGFBZ0dSNnlWM2JWTGM5VFN1NUJLTUtjRzRGbXVKSGpKUUtEZ3pmV0gyQmpHaExuN1JMbkJUTGFEbXR2UDg4RFlPS2JWUlU1RU02MG50LXJyNThkVi1VZGtmN2x3YkxLUDJhN2R0WnljeXZfY1R6ckNJYVRIY1BxYU13MExkVzZYOGNkalhYNA?oc=5",
-    "fuente": "Diari ARA",
-    "fecha": "2026-12-21T12:18:05+00:00"
-   },
-   {
-    "titulo": "Quién es Carme Gomila, la dirigente de ERC que Colau quiere llevar a la Mesa del Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YUjhEaE1jeENaZzJvM084VzlldF93ems5aWRoaWczdHNWZFJmTTRnRHE4SDYzM0F2T3RPaHBZUTRNT1JyLVdxTVc5UUt2Nk5kb3ZNRXJMd2ZXdllSYXhobHR1eVBGdWo0Qy1sMThib2dwRVnSAXhBVV95cUxNWV9pbWFFMEVLaUQ1aWJBcWZSVmdkWTFvUjJFMmxJM3V2czZvM0ZIbk00eGJpN291dDk0b2dUQ2g2MGtyaEpleVQtNE4tbmxWZF9yc0x0X1VMVVByODJFQnVudG5ZQy0ydG9ZWkJKWGpqMS1GZmwyS2s?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-21T09:14:46+00:00"
    }
   ],
   "Junts": [
@@ -705,7 +700,7 @@
     "titulo": "¿La hermana de Salvador Dalí fue torturada y violada bajo el gobierno de Lluís Companys (ERC)?",
     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWpJNUFEYXNFTlVNTjlPQkVZejBUYmktRGI1SDdndUQySmdTODhTZHl1TlJLSXl1M3o4OS00bXpYTkNYMFNHcjVMQlZaTnFOd1llT21wRmFyNWMtblJzVlNfTVBhbXFEeG9FUGlJUjltYkFwVUl2RWIyYkI3NzEtbE9vWlc0aGhuWWdaZXpXSEkxTmZfRWczWk01NFhkV2NiU2ctNm4zTERWQktuNmxvbjlQbFlXSWd0bWt3YUxvcDZqdw?oc=5",
     "fuente": "Maldita.es",
-    "fecha": "2026-12-17T15:41:09+00:00"
+    "fecha": "2026-12-20T03:10:55+00:00"
    },
    {
     "titulo": "¿«Urtasun y un diputado de ERC confiesan en un micro abierto que tenían el pucherazo \"atado\" desde el Consejo de Ministros»? · La Buloteca · Maldita.es",
@@ -828,6 +823,13 @@
  ],
  "polemicas": [
   {
+   "titulo": "Karla Sofía Gascón arremete contra Broncano por su polémica en 'La revuelta': \"Hizo lo que no pudo hacer con Abascal\"",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOE5hdW9hUG5GbjFuZ0dydURFOEIwNDNfOG1qdUNuYmJSd2pQRUZaWTNKQlI1RFUzMHdENHBOSEZfUmVKUWNRNDI3WjYwQTBQTjdEMkFnUVpKbk1xcE9fWXZLY01iQ21MTlBsZ2tqeUdyX1hlYlJZaXFXUVR1RldvS1NQVWhDLTFtNkRSVUczOUl4WnlLSnNHZkxGYW9OdzYyRngxckVvRUZJbmdwcURaSC1JN0hOLXp5MHJVRGtlUQ?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-21T20:50:00+00:00",
+   "partido": "Vox"
+  },
+  {
    "titulo": "Bronca entre PSOE y Vox en Carrascal de Barregas por el presupuesto para 2027",
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXdzS0lFcnVjVFc3OC0zTy15Mk1UM0RLYUZRUFBMaEpaTmxpbXNSWDd3THZXUXlCMlFjNGE0NWhiQzRIU2hOZmZ0MmFmTm1tc2dIMExvX0VBUnBrSUt3NWNiT2JEOTJoNkVTN2l0WFZOSk9oTWk0SFVvNkV5XzA0bTYzaU9ZTmZacWdDWXJSWlM2NkdRcktKcVNtWThKSEVyaDN3NnNQdFU4bFJEZHlIdnIzSkNSeDZKMkpj0gHAAUFVX3lxTE5VVTdrakFCcGlzYllMU0pmSUk0WkFqSXluUDZXZFNyd3c3REtoS2xwZXF1aHdiZXF4eVVia1hrN25Ld1BlR2ZwYTkxNWJJbzNsS1lKWjNtc1JGZXpkaUlQV1hnMk1pWVRzb1dMYkJ1OFItZC1vT3NmZlh3MDBVb1Mya1NHNkJrVFZlUkJQamp6eDNfTnhST0xZR2M5a0ltLTkyN2d5MG1jX2RJdmItWTIzSzBhODN5ZDk3MXAzVVVIbQ?oc=5",
    "fuente": "La Gaceta de Salamanca",
@@ -860,13 +862,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RU05rYUFJWmFucnljeXk5cWs0Q2t5X2xkeTRvLUpDamNpaFNqamdrc1lBUkhPVlhmN0lYR2VhZG5FZ3VEczBJSUUtclFqY1h5SmRUTl83TkpXRjF4NEt2UkJGOWVpTUJaTDM0N2pvWVNfR0VHNFA0?oc=5",
    "fuente": "La Voz de la A6",
    "fecha": "2026-12-21T09:17:44+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "Bronca en el traspaso: PP y Vox estallan por recibir datos ya públicos y acusan de \"tomadura de pelo\"",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeXRjQ2NrV3hLTUY1VTFyRUhLUkNBREZrY1J3cUZiUTd0bjVLeDU3REpKTXJCZUN4djZHVnF3VFBkVExXNTVPNkRhb2pIOXFzSVlrRnZHd1Jkc0s5NTRleUVfSFdVbDRzOWo1QVRrTkdCcy13SUs2VkNTRG9LTFN2TDBURFgzczhGZkh0bVdKUmhQZzBsV0JzMGgyaW5uU1M2Z2dRaHhjNkh0ZkwtN1FJR2VaQ2FBaHVGYm1tS2I5dW5wRk9RVmhLdHNvVWs3NFQ2VTVfWDVvSG8zR1VJU2c?oc=5",
-   "fuente": "Andalucía Información",
-   "fecha": "2026-12-21T08:38:23+00:00",
    "partido": "Vox"
   },
   {
@@ -996,6 +991,10 @@
   },
   {
    "nombre": "ABC",
+   "grupo": "derecha"
+  },
+  {
+   "nombre": "El Español",
    "grupo": "derecha"
   },
   {
