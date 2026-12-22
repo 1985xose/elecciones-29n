@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T05:01:52+00:00",
+ "actualizado": "2026-12-22T06:01:47+00:00",
  "generales": [
   {
    "titulo": "El plan de Vox para Madrid: un fondo para la ‘remigración’, ni un euro a los sindicatos y crear una unidad de vigilancia en el Metro",
@@ -7,6 +7,13 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-22T05:45:50+01:00",
    "imagen": "https://okdiario.com/img/2026/12/21/diseno-sin-titulo-2026-12-21t193719.507.jpg"
+  },
+  {
+   "titulo": "La venganza y el odio los hace más indignos e irracionales",
+   "enlace": "https://www.infolibre.es/club-infolibre/librepensadores/venganza-odio-indignos-e-irracionales_129_2242821.html",
+   "fuente": "infoLibre",
+   "fecha": "2026-12-22T05:00:41+00:00",
+   "imagen": "https://static.infolibre.es/clip/eac22a57-b205-4c4e-a6e1-cddb8b2a5031_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
    "titulo": "El pacto programático se complica y PP y Vox no prevén cerrarlo hasta después de Navidad",
@@ -42,13 +49,6 @@
    "fuente": "20minutos",
    "fecha": "2026-12-21T20:14:53+01:00",
    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/05/24/6a12e0baece5f4-93506340.r_d.1722-532.jpeg"
-  },
-  {
-   "titulo": "El PSOE arma su oposición a PP y Vox sin despejar el calendario para suceder a Sánchez",
-   "enlace": "https://www.infolibre.es/politica/psoe-arma-oposicion-pp-vox-sigue-haber-calendario-suceder-sanchez_1_2243089.html",
-   "fuente": "infoLibre",
-   "fecha": "2026-12-21T19:47:24+00:00",
-   "imagen": "https://static.infolibre.es/clip/d3995433-95a1-4870-805d-2c3420fa1f2c_16-9-aspect-ratio_default_0.jpg"
   },
   {
    "titulo": "Armengol decide mantener a Patxi López y Juan Espadas como portavoces del PSOE en el Congreso y el Senado",
@@ -116,11 +116,11 @@
   ],
   "PSOE": [
    {
-    "titulo": "Juana Rivas, el maquinista del Alvia, García Ortiz, los líderes del 'procès'... estos han sido los indultos más sonados de la era Sánchez",
-    "enlace": "https://www.20minutos.es/nacional/juana-rivas-maquinista-alvia-garcia-ortiz-los-lideres-proces-estos-han-sido-los-indultos-mas-sonados-era-sanchez_7076103_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-22T05:00:00+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/21/6b29496f13f760-38073689.jpeg"
+    "titulo": "Sánchez lanza un último mensaje al Supremo con un indulto simbólico al exfiscal general",
+    "enlace": "https://www.lavanguardia.com/politica/20261222/11714337/sanchez-lanza-ultimo-mensaje-supremo-indulto-simbolico-exfiscal-general.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-22T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/21/6b297b2b40ead.jpeg"
    },
    {
     "titulo": "Quiénes son los otros tres indultados por Sánchez: del maquinista del Alvia a un exalcalde condenado por prevaricación",
@@ -142,17 +142,17 @@
     "fecha": "2026-12-22T02:08:24+00:00"
    },
    {
+    "titulo": "Las tres crisis del PSOE de Sevilla",
+    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnNCeXlpWDR5MXhwemtTaWRCMVpIa3pHXzVmS0ZZZmk5X3dnd05yZnhyem1JclJhd2UxSDFnemhkWHdIZENpZDFnS3ZZRFFDM2liN0xqeXlWNm01OEdFdTBxR3FvRzJPQlE4WFJQb3pTOV9oMzVJaG90cDJOWmpHbW1TTTVBVEFjcFNnenhBNGQ5cXZ1NlE?oc=5",
+    "fuente": "Diario de Sevilla",
+    "fecha": "2026-12-22T02:07:38+00:00"
+   },
+   {
     "titulo": "El PSOE cede un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en la del Senado",
     "enlace": "https://theobjective.com/espana/politica/2026-12-21/psoe-erc-congreso-frente-amplio-senado/",
     "fuente": "Heraldo de Aragón",
     "fecha": "2026-12-21T23:52:10+00:00",
     "imagen": "https://theobjective.com/wp-content/uploads/2026/12/psoe-congreso-senado-simancas.jpg"
-   },
-   {
-    "titulo": "Ampliación | El PSOE cede a ERC un puesto en la Mesa del Congreso y a Frente Amplio otro en el Senado",
-    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQkhScjltam93b1IyWXF0TEtqd1k5aVZjd3F6R2FHUE9EY0dlOGpRelJxSk1FcUJLd2tGMlpIcVp5eVJLdjYyZVNPSVl2aUtYZVljQ2lPUUpRTUIzNFhYRHAyVkRlZFpkdHQ4SWxjVHdIMUJ5MXl1b2xHQ3NneEtsZHN5T1AtWGpQT2JDNEh4cGhDbzdfY2prYUlqT2dMQVlhVGhoXy1YN194U0VJaFZ0MWd4SVpmTEFhWXRYNzd3Q0RnWms2SC1fRGpvU0NZQ2_SAdQBQVVfeXFMUDB2X3M3SVFOV2UyYkxObEpFNjd4VjNtMnl2dVo2SXJnZmxqSjh6TzF5QmRzZmo4RlRWZ3ZpMHpkODBoemZBYUZKcWt0UzNzamRPUVI3aktNU2h3S29RUDZ3ZmRMMkpyTUppYS1oazZ4YWE0Q2NzWEZvQVY5RjNXR0hoa094SUR6UXZMWmdXbEU0UHgxX2t3LUNYS2RDc0J4ZkJJRUdabHB2bjQzQlo5X2EyTjZPcVI3NlNZOUhQNzJtTEctMFdPV0QyOUNoX1hYaHJEZEI?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-21T22:36:28+00:00"
    }
   ],
   "Vox": [
@@ -198,16 +198,16 @@
   ],
   "Sumar": [
    {
+    "titulo": "El último \"regalo\" que deja Yolanda Díaz: Bruselas denuncia a España por el abuso de la temporalidad pública",
+    "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdWR1a3J0ZXM3QjUxanFMSnVvdnhwdFZBTXFRY25YQ1NkOUZlM1BTNnRDSjh5Z3k3YjBaMUhxUkFqUHVmY2FEenFLWWlXUnFCMkFuRUs1cXE3eWhPemJUd250NTU5RURXOTVUNzBwdTQ3SG9DcWFuR0JuZ3lFWjFsVEQxTFZORWxibkJrNk9JdEVqM2s5c3RtY1dUV2xQRm8xZU9zaUU4WlZjalBycVAxemFSLWNlVzNUb3BjUUE0bUVNV0hFZ05yLWI0dGhBbjZmcVlRaERJUFowVEJTMG9vazVUZ1d0VjN1b1I1RTdqWGFud3NzSklpVC10NnBUV0E?oc=5",
+    "fuente": "Libertad Digital",
+    "fecha": "2026-12-22T04:40:25+00:00"
+   },
+   {
     "titulo": "La Asamblea rechaza todas las enmiendas de PSOE, Más Madrid y Vox para Rivas en los presupuestos regionales de 2027",
     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XbFpiU19uM3RHTklVOUllUlphZXUyNEoxVWNZMjFjRTBWN1c0VGMzcVE2aXdJQkVvSFp1TldpMmZnbnJZX3QtaVJHb2U3ckl0SHFvb2pyTWVVLXJnWTZZOGNCLXJJdl9EOGlXQ0xSMC1EeWda?oc=5",
     "fuente": "Diario de Rivas",
     "fecha": "2026-12-21T21:48:53+00:00"
-   },
-   {
-    "titulo": "Más Madrid acude al Defensor del Pueblo por la Casa de Campo",
-    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd3dXZU9ZRC1zRThCWFYtSXl2NEhCdGY3c0hIRlF6VXRXeFdwUHRKdi1rQnRuMVVRaEtSUE1OVk5QczJOWm1yZHloMUY3YmFtZWY1WU5BV1VHbnBBUXpQRnNRZTQwTXNpYzFCSGNudW42VkRlc0R0QTZqUENRWmVES2lYWTJIbGJFbDlYclRxODR6S2ttSDlfcGxvWWNvb0pCOEowazljRmtKSU9MWEgxMmdzWnBMdkdsSGVCbDR5RGNCRDA?oc=5",
-    "fuente": "Madrid Actual",
-    "fecha": "2026-12-21T10:27:18+00:00"
    },
    {
     "titulo": "Más Madrid acudirá al Defensor del Pueblo ante la sospecha de un \"inmenso chiringuito\" taurino en la Casa de Campo",
@@ -235,13 +235,6 @@
     "fuente": "The Objective",
     "fecha": "2026-12-22T04:25:00+00:00",
     "imagen": "https://theobjective.com/wp-content/uploads/2026/12/irene-de-miguel.jpg"
-   },
-   {
-    "titulo": "Las otras operaciones de 'Kitchen': Sánchez, los Pujol, la falsa cuenta de Trias y el espionaje a Podemos",
-    "enlace": "https://www.infolibre.es/justicia/operaciones-kitchen-sanchez-pujol-falsa-cuenta-trias-espionaje_1_2242987.html",
-    "fuente": "infoLibre",
-    "fecha": "2026-12-20T18:20:08+00:00",
-    "imagen": "https://static.infolibre.es/clip/f851bcc0-f0d4-4d7f-80a0-ec60fded25a3_16-9-aspect-ratio_default_0.jpg"
    }
   ],
   "SALF": [
@@ -391,6 +384,18 @@
   ],
   "PNV": [
    {
+    "titulo": "Junts y PNV votarán a favor de prorrogar el impuesto a la banca",
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnJZUmoxcHpJWWl4MU9tUmhiYnZXTng1WXdKOHRBbFVLZFBzRFZlVS0zRHVJN2Eyem5HSEFRYVg4bm1PLW5MMnZDVzltN2d6eG9CU3VQV2VjTnVQcWZrNHF5S2FDTnRTUVdZSFpvaGsxZEt3S3dBN1FSa1hBN2hxSmEyVHFuVHZsbkRTY1RLOHkta3JpZE9lRmhUNGtza0ljeWFNMnNEVDFqeHZoSkHSAbMBQVVfeXFMUFlReVM2UmpRMGdOSjRXX2lCU1lGNENfYmVIaDlsd055ZDlON0s1V0hNMWN2MUluR2xIZElKY2pTUEJGSXViYTRsM2ZhU0pKeU15X1huTUhTYkVBZGllTVI3bUYyaGRtM01sUllsbmt5ZmpaUjhzZlNVbVNiYkd1a3BxQnVkd2VObkNoQzZCY0JnRjdHdEtwcWUza0ZlUmVtUjVIZUJWVy1YMDZlckNVSFZtOEk?oc=5",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-22T05:00:00+00:00"
+   },
+   {
+    "titulo": "La banca juega su ‘lotería’ en el Congreso: 1.400 millones por el ‘impuestazo’ en manos de Junts y PNV",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWXk2X1ctRDdKbkVvcl9KUHhad0dTVDFjQWxsQ0IwMGMyR2VEVzJxa1QxOVlqV3NtZU1PUXB5VFJzc2tOMklVOWFPV010WFdKZXJINWc1SkJLLVFoMXRsZTEtMXdWaXB3MWRKaG8yd3Q3STIzR3g0MlFCMUJWcVA3NENqSmYxT2t2SmxMUkpSUEU1Y1pjV3JlSDJBY2xnazY3ZHU3WGJ0M01aX3VqSFVKb01QLXd5N1BHUmJPWjdLQzIyWV9mVVVucjVhS0d5clotNnpuQ1hteFdjZ9IB3wFBVV95cUxPbldOb1ZmSHR3SUVQTjZkMnd5ZDVPajA0N3NoWk5aSC1FZURjWWRfdTNTT3RUVmlFM01Pd3R3WGxmdGJiVzlJZ0l5ZkRtM01wdHIwSzNyWHYtTmF0S2RNLWtEN0FjcUY0SkVHbnNSRFR6NEgwamJ0c3VSNnlXZG82TzRiNmdHM0JhNmZVcnJxc3JQNGNjZHJRR0lHUGhNU3VucVZJS3IyMGd0emt5bVN3NVktV25zd2RobGZ0cWVTM1F6ZHN5dWg5MGlFU0xMUnI1OV9IVTNweTU5bC1hUW93?oc=5",
+    "fuente": "Vozpopuli",
+    "fecha": "2026-12-22T03:45:00+00:00"
+   },
+   {
     "titulo": "Itxaso confirma que disputará la Alcaldía de San Sebastián y avisa del descontento con el PNV",
     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZYzlNQWVaTUc4R3ZLWWhCbzU2SGRhclFfcGtPZ1JLbVA0UllGbDlDYWhhVEdpcmZscnhTUUs0Q0NHeXYyWkx2U2t0SXUzTkxhVld3N2t1X0d5R3hTSlp4VWg4OGRQUkotT3J6X0VQaDNjSXFHeWt0amVQcDFZdw?oc=5",
     "fuente": "MONCLOA.COM",
@@ -413,18 +418,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWWZjY2x0bFNCUHlDSTBVeWp3UEQ5aEpzaUR3ZGI4ZjdyOVAyeEJyY19JZGFqb2FHTnhhSXRzYW5LVlZsaG1GRU9wTHhKNmIzclA5aDB5QVVMVGRabUlFTmFRS2NtTW9nb19MRXFUdVFPMUpnTFB0RnFKejFxT2gyZFIwUnd1SDhLd2RaSzZvQk9wNnlMek9tUU4wLU95UkRHaTFVWUhNYXpSWXItT01IS2dVc0ZQLTlTTW9qSFNFd2ZPNkY0azF6bzhXT1NEZkdVLXFCbVVYLW1BeE9M0gHiAUFVX3lxTE4wWGNtOWFnZXpOeDdraERGMk0wNGtHSzNHNE82X1lsaHpxUzdkQnFnc2dRNUhOaGRUZzd1Q2N6b244U0ZFdjBGbXF5R21pc1dCZFpHLUVMcUlNaXVkRFNpOVdhNDFILUlPTnpva0M5ZVFLRllOSzR1VGhaRjNBT2Y0b0RXcjJCOGhTZU1pdEg5Z2xwenN6d1ZRYmhFSlFEMC1CaVozSmlTcmNuVXB1eDJlRm0yRW5RSXdfOFZWaFdyQ2t5NEdSa01BUEZuQnVGZGlLaExTa240cUVZSExLNzFiTGc?oc=5",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-21T14:36:49+00:00"
-   },
-   {
-    "titulo": "PNV y PSE aprueban los Presupuestos vascos con reproches a EH Bildu por su abstención",
-    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGRfaGl4UURkd3JXa001MzFJZ0JIQ055V2xaOWNXUDVlLVA0UjVkZHBwaGNiS0VqQm8wY2ZKUE9iZTB6Z05LckNicm1UcXNvd2lzcGNiWklFMlpfVFBhbkd1N3IyRFJ5SU5xbXZ0RlJrX0MyckdTV2lfZFZOQldRNTFQMDZaZE92cTVlNXBRQkNiMVhibUctc2MySVFFZkXSAaQBQVVfeXFMT2U3OXY5azdIdWswM2Q0NE16cnY5OFRwWGw1OWJtTmtadHZDYVZycjlTRUpUNDhfQm9reWI2blVyMzNiTVI5eWlTSHpIOFdPNU1uLXFHbzRKbDB3M2FVeVRFNWZWWmhQUUxEbDVzYlEtdGgwcWQzMWdQTTNZbUNrQW50TmJqVGpuVWdNZ1hkNFdRZXd6TGxNMUktU0RaT042N1E1VWU?oc=5",
-    "fuente": "El Diario Vasco",
-    "fecha": "2026-12-21T12:25:40+00:00"
-   },
-   {
-    "titulo": "El PNV reivindica su modelo de estabilidad presupuestaria y vivienda para la clase media",
-    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaThSeWo4ZEl5MXd0dlBGbjRmMW1ZdlB5eENHWnRUVXItdE5oNE01Zk9yMkxLcm1OYjcxbWRLNmxMVHdVVVJkVE5kX3hETDFEYXJjNmNyekNYaG5rWENKVkVXeWJXX1hZUnlNeW5LSExsbkU5dUtHWkc5bTlTM2RXcHJzQVo3QnZhaXlWRXY5aU13YTNKUDl3eFViSmVBTG9zU2NLVnd6Y1hCVkZ4YUFnYWdadmliY0t2Mjc1akktbU4wbkNyMlJfQzBoY3NxQ2PSAdQBQVVfeXFMTlQ2NFRaNEs3RGdLMkVzOTNjMFlfM3g2c0hOdjBJRXM1SHkzaW5ESjVjN1VYbE13VjdDdDNYNmdtTHpoVFFyd2ZabkJ6SDh4Z1ltQURQV1JWTFpCYmlVUnBnMHpfc25ucUFhaHVFV01CRU5icGYyNlk3NmVTMzlQeW5LWEM2RERpdjI5TDdnNmZEeHd5SkUweEpkdU03RXRlZWx0M0JJVEFFV3BNRHN6SFFOaFZFRlZzRk1CNXZOQnBLNFZsd0hnclZnQWpNMWRSa1Vjd1g?oc=5",
-    "fuente": "Noticias de Gipuzkoa",
-    "fecha": "2026-12-21T12:22:42+00:00"
    }
   ],
   "BNG": [
@@ -543,6 +536,12 @@
   ],
   "AC": [
    {
+    "titulo": "Arnau Liesa rompe el silencio: \"Me expulsaron de Aliança Catalana por culpa de Alícia Fuentes\"",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdXg0b3hjejUyV1JySEk2cm5lQWNhdzRlTU5kd0V1dy1rblY5X0RIemhXX0xmc3c1a3RSSWxJUXNjY2c4aGh5Q1pOSnhtVE5iM05QNWtHaFBnUXJSNzhiOW15ZXVJd0hCQ3EtcjVBMVpHdHRPRU5oMGVONkN0eFhMR3FndElGcTE4bkFyeUc2Ty1fam1BaGoxTFJ6UFhIclNlOTMwYUdDZHBXY1Z1aHpqYkhjWVQyVTc1Ni0wSl9aZ0JJaTRPb05vZNIBzgFBVV95cUxOajVpcU95NmEybEdxNi1UTk9Tc1VROGdiZnoyZFhManNEZjVzbkZjOHpYUVd2b3N3dkMyVGpFbXJQVW94elZKbk5DVEl1UUtqUG14THdsWFJKcmtrZE1YNGMtS0pJRHhQdFoxS2ZTVnZ2NUx6WGNHR0lEU1JTcGk4QzVmRkh5c3pJSTdDQTNqeldrZnphTUNtd3R2ZzNlZ2thSFlrT19WQUplRXktZU1kX2NqY3oxQlBzaDVBa2lmU3VRbFROcVFCWVBOT3N3UQ?oc=5",
+    "fuente": "Crónica Global",
+    "fecha": "2026-12-22T05:00:00+00:00"
+   },
+   {
     "titulo": "Aliança Catalana presenta a Miquel Santiago a la alcaldía de Tiana con el compromiso de donar todo el sueldo de alcalde a las entidades del pueblo",
     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZ09JbmVIT3VlcWY0RVg4RTd4eWlHS0oyaUtKbWo5RUtTNFVrVHBPOFFzckltRlhYajhXdkhFVTNYVVNUSEZISVJaZGJiNW1zemdPYUVDcmtyd2VVZ0o5QjRvLW1OUnBvcXZMTW5LbnN5NlVRckw4U3Q5dVMybDF0eTlLMEtpdzNsV1MxUENMNGJuRzFVNTVWR0c3M1EzSnk5Q08tTV9EbFg3MTVmVE80SXQxUy0weks4OU9jZUs0ZU5MX193Z1hLR3JLR3pDQlZ1cVl1eGRlYks1bU8xN1dMck1uU3pwVUZRVGE3LXp2T2ljQXdqNWhGZWNFZnJxcHV3b085N3h0QnA?oc=5",
     "fuente": "Girona Notícies",
@@ -571,12 +570,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYWNCM3Vjd1dnNGFKN1JfWDdnaG10S0JXVERfdEFMX0dvVXl3MWdiZG1MRWdCYzExZlk2SUdvWEs0UkhaWWlFRVR3ZjB0Z0JMdl9DdDRZV0JyNW1meF9GSjV3Y29wRTNqUXJmeVZ6OUQ4cWpjLTlQbEtsenI0Z2Y1Q2g3R0s2R0hpZkVmdkV1MnpjMExWS1poNE1TaTg5SGFwNlZvNEpVcjYxTTE4aWw4NDk4eGE4Vk54M2cyMkw2cXFCRURuc2RJeGlXTWk1R0NjRHlBclBXWFZvSnZpdThFNnR0dVFpLVnSAewBQVVfeXFMUDJMOWVHalBDdHZsbWJfNlFBWjd0SXhvbF94MXFFUzZ4TkpDU1dCS1lYTlFZbldqdEhZR0VxblZGeDRWMENZcDRYMnFDcUUtZmQ5bEt4SjNPY3BHdGlhVTdTSkVjNnVGRGQ4aXNkcnQ3OFRFMm1KbDl1V0ljUjlSZE9iTC1xYWtHTlpwT1hlelc0RlZ6Vlh1RTNDbGtIdGg3cjk4b1JianlSSnJuaktMRVVGQk50bURnd19WT2lQdDdzRUtSNDREWW44Q3k5VC1wUW1GMDdtMXlXUnpIZFJRMjE1Q3E4d2FpODFhYmY?oc=5",
     "fuente": "El Debate",
     "fecha": "2026-12-21T03:20:00+00:00"
-   },
-   {
-    "titulo": "Aliança Catalana mueve ficha en Camprodon con Sílvia Orriols y prepara el terreno para disputar la alcaldía en 2027",
-    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZm9sZkVXNFhhV1VIWkxTSDcyOUdCWC1IcmdYLXlGTUZZNHBmcWFoWVhsWWN1eDV2OU5hcGxVN3hWR1c5ZkN4OFVKNXR4NXpCdkh2RXNkRW5RWC05eXE5ZF9qdVBLakxYYVpXbHo1aW1sTEVkd2pBWmdXRmowcUZqdnFIb0FFSllPT3dJOWJNSFBVSUZHNkhQOFpjMHg5cjAzX1RKaEtaWVNkTEhSU3lSMWNMc3M5a1hBWWF0MEU4SV9iM1Z2aVNuTDFMREwyOUVPWElybXVMWkxPczhJVG5N?oc=5",
-    "fuente": "Girona Notícies",
-    "fecha": "2026-12-20T17:36:37+00:00"
    }
   ],
   "AA": [
@@ -901,25 +894,11 @@
    "partido": "SALF"
   },
   {
-   "titulo": "La vara de medir democrática de Feijóo: elecciones para el PSOE y prudencia cuando la investigación alcanza a Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMlNqNF9UbHhfdGNTUXpiajBGMzJxcmpVclZ2TDFHcmx6UFNmWGRPUmdXdEt1NV9ocElKOWNuakJERlpsdE1ubDJ5NGVaeVgxUk1JNEN5WVJqOGthczFOOWUyQ3ZDS1BtVVB5SzdvSUtQck9SNktGaXBkSXFfNUlGdmEzWV9Yc2d0X3RPRWxiWDhBRmFfdG5WUXpGSEw3LXZaMWtScjMxTzlaQm11THloRks0VmlXbXREcmd1MzROUkxranFzTDhLM1d4cDZKSWVEU0VRR2VQWGhCUWRjWklyMWhYQjB3Yk9xLWFXdG9n?oc=5",
-   "fuente": "elobrero.es",
-   "fecha": "2026-12-17T23:10:51+00:00",
-   "partido": "PP"
-  },
-  {
    "titulo": "ELA carga contra EH Bildu por \"regalar\" los presupuestos a PNV y PSE-EE: \"Es un auténtico despropósito\"",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRE5LUmZYZ3JacUtkOXQ1Y3VyZWs4X1hVQ1dlS05Zc2J5SWlEVHdfcVpXVXMtZDZRek9oSUNqWFhzaXlWbkwxdktMOFdwQm5laU8zRFlMYnYxQ042TXplanBlbThpOV9fbjgwMkxXUU1nTmp0RnpTbkp4TEVBZy1KZFQ2N20wbzVXREtYZGFlLXRUX2NlVGpybUtOeTNyUVZMXzlHdzNtT1VQbHk2bDBIOGFLOVRJc1ItU2hVV1Z30gHDAUFVX3lxTFBOQ0Q0YW1JWW9jeEZHc0hrbFRQakVWRTYwWm9VcWQtVVZKN0dTY1otN0VtbmFjbGxRMlpNeE5GdHZoUkM5SEtKcTV1Rk5IMWdnWk0yTlNySnRoWEM5bEJneS1ic1FQVmRsQjdmYklCMkRjLXpDUUE1OGV4LUZzRjhWZW9rWGc0alJXbWIzcVBVWUV1aTdFOC1VUlBWODJDWFl4dUloVm9EN3BxaTJWcW1YV29VUFNpV3U2dFZzXzJpMlhwZw?oc=5",
    "fuente": "elDiario.es",
    "fecha": "2026-12-17T20:45:38+00:00",
    "partido": "PNV"
-  },
-  {
-   "titulo": "Feijóo calla ante la investigación por corrupción de Vox en plenas negociaciones de su investidura",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXFIVDZXOGEwNU9Oak9QT3NCNmsxSWV5cEtaZE1zdlJ0S2VCRURiWV9PUURWdkdELXpscXRQWW5OemdDd3dLVnV4Ny1sSkk5X1Z5dXl4MWJYckhMRlBvTVVUMzJrT3J5QVYwVmg5bF9RTmFCNTNLT1FPVkRYdmppcFMwMEprRGZFQ2x0MndINXVxUFdwbWk3clNJc1FmSkxtU0VTOTFMUDFETWtha3lnQg?oc=5",
-   "fuente": "Diario Público",
-   "fecha": "2026-12-17T20:24:43+00:00",
-   "partido": "PP"
   },
   {
    "titulo": "La Fiscalía rechaza amnistiar a los mossos acusados ​​de ayudar a Puigdemont a huir en 2024",
@@ -929,25 +908,11 @@
    "partido": "Junts"
   },
   {
-   "titulo": "La Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde vive Feijóo: \"Pueden ser constitutivos de un delito de prevaricación urbanística omisiva\"",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlVoa0E5algyRzBuTHE3ZXdwZi1tS2ZUbGNlZlU3MHFVdy1McjRzc0oycG1FMmtpQm5aOXRTVmhTY3VNalhvaHBERzN1ZXYwLW84LVNqelpJVklveXJGU3RhN21HOW9UTkpLS1lEckQ5c2NGOUdlUnVIQUlTX3V0czdCUkpwdWJ2Y3Q0U1hncjViNmlnOG5heGxpMVVwVlkxZEs3TG9JVVpLU0Z1bGktZVhXemd4Umo5dENFQmFB0gHSAUFVX3lxTFB3Q19hc1hhMGpMaWlRdmg5Q0twUGxwQl9zMVVRcS1YWXV5eTZkWnMzSWJyRmNEOXFhYXY0cTN4ZEVJblROSXVxVU1FQ1FlT0N2bVBEWXF1bmpWUDlUaXpzMV9zdTcwaVRsZkFmbVBrNXNPYzZQVkJtZUk1eHlZM1ppTHNseWI5eHlycERKQmt0QlZZVVpTVFUwcWljVmw2MVpNZ3ZQdkhSYzlWZ2pFLURSV3JSNlA5d0dVMExzQk00NGM3ckVTNEplbkN0SnRRV3hXQQ?oc=5",
-   "fuente": "El HuffPost",
-   "fecha": "2026-12-16T12:04:07+00:00",
+   "titulo": "La Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0xSeWkyUHlBNVF5cTROUm9SZ1YwZ2ZkaEczbEFTdHpreG5HZllqVG1fbG51S05QVE1NTFZpUm5yU3BxblE3NVVTYUFhWDM5UGdMUFlMUXpBckZ0WkVUYmRoaU5ERVd3M2h2SVJkNk1JRjBKdWF5WHVhUWw5V1I1c0JWZnhlRUR0aTJXVVN2WEhrbTZqME1kMjlBMkxHbHVQbUF2SDV4ZDVDUUFQaWFVWjRFOXgzZWfSAbwBQVVfeXFMTm9jZUowejlPcHFUdlNJSjdMQUpKYjBBMjF5Tmd3NHNUYlFkR25TWGJSaVdSQW4zd0RXQ0xPY2w5Z3h1YjFTRE9mb0dGRzFESEx1REw4ejVVUTRBTVRZRVA2WXVJWXhMSlVFbWFOT3hWYlJwZlNCN21WVl80TDlBTGxkUnE5cl9IbmNIX3FKRFhjNmQxcXQyWnh6ZUdHakJqUWN4cXJpM0R2SnM1aS1LVzR2TV9QZGVyRlVSRTM?oc=5",
+   "fuente": "Diario Público",
+   "fecha": "2026-12-16T10:06:52+00:00",
    "partido": "PSOE"
-  },
-  {
-   "titulo": "La Fiscalía investigará si el Ayuntamiento de Madrid desoyó una denuncia por obras en la vivienda de Feijóo en Madrid",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbjJ5bV9NTHpZelhGcGNNaFFoUllEcUxVcVVuZW9PZkZHOHZJYzB1YlJzZ0t6NGRKTDZFenNxR3R0SUdLcGJnRUVtbkZJeEJQSTZ3VjBUYmtXRG92UUUyUkw1NkVmbnBNb2cxTDF3UF8zM205NktBQklVdkVIdDRGVVNmbFZYNHdjSWJSeUNUbGJQWG5zUFF5ZGRxMm5TdVXSAZ8BQVVfeXFMTmFXRFo5UzFEZ3B0MTNlZ3pkSjVqSllob3FfNTBEV3REd0xiUXlHWl9RbnRtUWtuU1dvMWg2blk3RGJqSVgzbEYyd25DbGJGUFg3UnpRRjAwRG42aXBRVmhUSkFla1BfM0RKWVhpbERQbmJWZGFUUGIzNXdOY0dzQ0x0b0YyOTlFb19jRXgwQnA0N1RrTFQxYk9pZWJZRG5v?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-16T10:52:58+00:00",
-   "partido": "PP"
-  },
-  {
-   "titulo": "La Fiscalía investiga al gobierno de Almeida por su inacción con las irregularidades del piso que Feijóo alquilaba en El Viso",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWhsdS13azgwWEZSTWRTT0xxRFM0VjRMN1hMbnV5VjdrZDVoODlkbGZVQ2ZCSHU1ODdPOU5pRHNHekw2eUUza2ZLYl93R3BMZGtZd0lRdURfN082dDlSZVIwVUpDUzE5WUhfM2tKN0Y2SXhUWWZFNjhhV2Y3Rmd0a0RiVGM3SGhGSU1QdmdEREUwQ0N5QUcyQTJmYld4UEIwWGN1V2p5bFNLemFOb0dVTjVBYUpESlAxU3c3TWRFTkZjU09ubWEyenZ4ak1zbXNPNVd4aVRycnNQQdIB3wFBVV95cUxOeC1UN09MdGtiTzNCV1hfSTdhVHZ6ZlBFWG8taktXUjlEZTlGaTBNYThvUUQ5NExHbVhiZzdQYkhYNW90V2ZXWkxGakZjQmt5c1U3eXdiRlBXWS02VlFsbXhrSXFMdkZIX0ZKaERJaGJCMmRBNjdRWkdOcTlobjBKSU8yMThsMXZhRldITmN0a0pvZUJYdU5NYzRIUFZOY3dVVDRRS1lScF9nYjdoLVMxUHhxbGM4Vm0zNEkxdmN2NVJ3YVh1VW5VLWNUbm1CbmxSVlZzaGstWUtmMGZUYWpN?oc=5",
-   "fuente": "Elplural.com",
-   "fecha": "2026-12-16T09:24:00+00:00",
-   "partido": "PP"
   },
   {
    "titulo": "¿Le han regalado una operación a Yolanda Díaz?: polémica por unas lentes que no cubre la Seguridad Social",
