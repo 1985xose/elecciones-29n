@@ -1,12 +1,26 @@
 {
- "actualizado": "2026-12-23T05:01:43+00:00",
+ "actualizado": "2026-12-23T05:57:27+00:00",
  "generales": [
+  {
+   "titulo": "Constitución de las Cortes, en directo | Arranca la XVI legislatura con la elección de las Mesas del Congreso y el Senado",
+   "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+   "fuente": "laSexta",
+   "fecha": "2026-12-23T06:48:02+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/22/A096A110-33E7-4528-B203-5BF448EE9F71/cayetana-alvarez-toledo-imagen-archivo-congreso-diputados_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
   {
    "titulo": "La sombra de Ábalos espanta a sus señorías en Les Corts",
    "enlace": "https://www.larazon.es/comunidad-valenciana/sombra-abalos-espanta-sus-senorias-les-corts_202612236b2b5586187d0d4959bdee46.html",
    "fuente": "La Razón",
    "fecha": "2026-12-23T06:00:54+01:00",
    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/22/5565B8A2-50FC-4026-BA41-3209B996F511/imagen-archivo-sesion-les-corts-valencianes_96.jpg?crop=4724,2657,x0,y82&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "El PSOE planta cara al PP “más radical” y fía al 23M su primer gran pulso con las derechas",
+   "enlace": "https://www.infolibre.es/politica/psoe-planta-cara-pp-radical-fia-23m-primer-gran-pulso-derechas_1_2243172.html",
+   "fuente": "infoLibre",
+   "fecha": "2026-12-23T05:01:05+00:00",
+   "imagen": "https://static.infolibre.es/clip/5867b40f-2b70-4497-b98f-d4f28dd554ac_16-9-aspect-ratio_default_0.jpg"
   },
   {
    "titulo": "El PP cree que Álvarez de Toledo devolverá al Congreso «la sensatez» que le quitó Armengol",
@@ -37,13 +51,6 @@
    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2adf04ddbc40-87230756.webp"
   },
   {
-   "titulo": "Armengol pide realizar una oposición ejemplar frente al perfil “radical” del PP con Álvarez de Toledo",
-   "enlace": "https://elpais.com/espana/2026-12-22/armengol-pide-realizar-una-oposicion-ejemplar-frente-al-perfil-radical-del-pp-con-alvarez-de-toledo.html",
-   "fuente": "El País",
-   "fecha": "2026-12-22T19:37:58+00:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/23MLN5BM6VGJ3MTLVG6UJPIAQI.jpg?auth=bd1137926894af09ae61e13a1226c48a751c45a1926fcdcf46407a46ab032ab9"
-  },
-  {
    "titulo": "Izquierda Socialista ve imprescindible garantizar la participación y pluralismo de la militancia en el futuro del PSOE",
    "enlace": "https://www.europapress.es/nacional/noticia-izquierda-socialista-ve-imprescindible-garantizar-participacion-pluralismo-militancia-futuro-psoe-20261222202044.html",
    "fuente": "Europa Press",
@@ -63,34 +70,27 @@
    "fuente": "La Vanguardia",
    "fecha": "2026-12-22T13:34:11+01:00",
    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2a66fe212bf.jpeg"
-  },
-  {
-   "titulo": "Decálogo de propuestas para evitar retrocesos laborales y sociales",
-   "enlace": "https://www.nuevatribuna.es/sociedad/ccoo-decalogo-propuestas-consejo-confederal-evitar-retrocesos-laborales-sociales/20261219095659257529.html",
-   "fuente": "Nueva Tribuna",
-   "fecha": "2026-12-22T10:39:12+01:00",
-   "imagen": "https://www.nuevatribuna.es/media/nuevatribuna/images/2026/12/22/2026122206210467267.jpg"
   }
  ],
  "partidos": {
   "PP": [
    {
-    "titulo": "Los \"puntos de fricción\" retrasan el acuerdo programático entre PP y Vox con la vista puesta ya en enero",
-    "enlace": "https://www.20minutos.es/nacional/los-puntos-friccion-retrasan-acuerdo-programatico-entre-pp-vox-con-vista-puesta-ya-enero_7076859_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-23T05:00:00+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/02/6b106a01a56de4-87739632.r_d.892-246.jpeg"
+    "titulo": "PP y Vox toman el control del poder legislativo con la constitución del Congreso y el Senado",
+    "enlace": "https://www.lavanguardia.com/politica/20261223/11715255/pp-vox-toman-control-legislativo-constitucion-congreso-senado.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-23T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/10/25/6ade4d8ddace2.r_d.2896-1708-0.jpeg"
    },
    {
-    "titulo": "Vox revienta el calendario a Feijóo y aleja el acuerdo a la primera quincena de enero",
-    "enlace": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html",
-    "fuente": "El País",
-    "fecha": "2026-12-23T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/C4DMMGBHXVFBFH42TIHIQ3WQFU.jpg?auth=e502bd5fd5f694e9ed5adeae6816fe48ad7ad0d3c3df8ef464547435c0fc04a6"
+    "titulo": "El PSOE planta cara al PP “más radical” y fía al 23M su primer gran pulso con las derechas",
+    "enlace": "https://www.infolibre.es/politica/psoe-planta-cara-pp-radical-fia-23m-primer-gran-pulso-derechas_1_2243172.html",
+    "fuente": "infoLibre",
+    "fecha": "2026-12-23T05:01:05+00:00",
+    "imagen": "https://static.infolibre.es/clip/5867b40f-2b70-4497-b98f-d4f28dd554ac_16-9-aspect-ratio_default_0.jpg"
    },
    {
     "titulo": "El calendario de la investidura de Feijóo: los plazos y fechas clave para la formación del nuevo Gobierno",
-    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNU9hbkx0dC02QTZhaEp6ZUh5M1MzcmRKRTBIUGZ4OXdza0c1Ui01MHZaQXlmTjRmMTVmTkx0MTVlZ2ZzOEFidzQyWG5yc2pybWxxdjI1WmYtYXZ0SDl4VzF0U1NjXzZvWGpxWnphc3VhdFlLTEFBN2poWFIyYlFjd2U2UU1icVhxaE1NV0JQRUs5ZDg5OVJjd1BYX2hkM1ZDRmhwRlRmTTZuLWEyMHZBc2c4WWh2SURJUWtHSVdpbGhjYmE4c2hxRlJTbXFvOXctbEFBQU5jYVktWWJwaUc4?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNloyQ3pmWE4tcncxX19YajFFM3hwUnZFSXVhd0NwU2ZhTTM5VHZKRENrU1FUSXVUNGpIWTJ6MEh2UzlVS2plLWZKeS1zNVM5TTBQcjFIQ3l1amVIbVhqazk0ckxXc3FKemxxV0ZkQ2JFOU5rc3ZGdUFBOXpISmFTVDMtNHRuSGZnVG80TV9vZXlEaUh1dVZSLWVFTVVGSzFSeno5aXBudVZsMjc5ejJMODZDa0dkYkx0Q2F5SlBqSm5xMmUwN1g4ZWx1RzliTW16T3p1NzF0SGp1N3RRVm9DTTQxZHE3WXZsWGpBY2130gHzAUFVX3lxTE9lb21SQmFvSjYwRVNONG5JMENsTnE5aFJMSjd3TnVSbjQ5bTZqRktOb0JyejVla2lrYWxCQnJLWUpTS3RaMFBsSWo5blBvcF9xelRULXRET080RHpLbzFScDBBUVEySUt3M2g0WU9LVnBkZG9taUlidGNBbzdoSi15NU56TS1Na0d0dDdsNkdyRUxrbmRWc2ZSMkFRQTNPakJ5LTB6azF3bHd2Z3VEQWdkQ21UUWtCOGJuQzNtbFFkLThVSlc4Y2xOZ0RlNjFDd3dTQmZ4YWkzTU4tc3RkcFF4eHdnanpMNllhUnhtb2JwSksxWQ?oc=5",
     "fuente": "EL PAÍS",
     "fecha": "2026-12-23T04:30:01+00:00"
    },
@@ -109,9 +109,10 @@
    },
    {
     "titulo": "Feijóo aparta del Gobierno a su \"verso suelto\" y le entrega el poder de arbitrar el Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajVwODBiQktROGtVemRtZEFzNm5Ta2JCYjZJdXpvTHRObWZpYUZ5dTB2aTdHX3RqSExsbXFmUHBkbi03bnlFM3pxaDRjMGpIX3FrMXBfRkttdjFiYUJHVXl6TVFHNHpseUlxTXN0RmFXanVPMWpjdUtmRzdvS2o0SjFGX0E2SmFET2VCVzZraFhUa1lWY2djR1RaZm9mT1NVZjJvSkVrN25VejZrV3BHTjNJSQ?oc=5",
+    "enlace": "https://www.infolibre.es/politica/feijoo-aparta-gobierno-verso-suelto-le-entrega-arbitrar-congreso_1_2243166.html",
     "fuente": "infoLibre",
-    "fecha": "2026-12-22T19:16:37+00:00"
+    "fecha": "2026-12-22T19:16:37+00:00",
+    "imagen": "https://static.infolibre.es/clip/80ddbdc2-3211-4798-be88-1b7add084306_16-9-aspect-ratio_default_0.jpg"
    }
   ],
   "PSOE": [
@@ -123,18 +124,18 @@
     "imagen": "https://okdiario.com/img/2026/12/23/imagen_recortada-2026-12-22t175751.jpg"
    },
    {
+    "titulo": "El PSOE planta cara al PP “más radical” y fía al 23M su primer gran pulso con las derechas",
+    "enlace": "https://www.infolibre.es/politica/psoe-planta-cara-pp-radical-fia-23m-primer-gran-pulso-derechas_1_2243172.html",
+    "fuente": "infoLibre",
+    "fecha": "2026-12-23T05:01:05+00:00",
+    "imagen": "https://static.infolibre.es/clip/5867b40f-2b70-4497-b98f-d4f28dd554ac_16-9-aspect-ratio_default_0.jpg"
+   },
+   {
     "titulo": "Sánchez acabará su mandato como el presidente que más decretos ley ha promulgado en la historia de la democracia",
     "enlace": "https://www.20minutos.es/nacional/sanchez-acabara-su-mandato-como-presidente-que-mas-decretos-ley-ha-promulgado-historia-democracia_7076829_0.html",
     "fuente": "20minutos",
     "fecha": "2026-12-23T05:00:00+01:00",
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2aea0f80a345-72863756.jpeg"
-   },
-   {
-    "titulo": "Las ONG humanitarias piden a Sánchez que recurra el reglamento europeo de retorno que permite deportar a migrantes",
-    "enlace": "https://elpais.com/espana/2026-12-23/las-ong-humanitarias-piden-a-sanchez-que-recurra-el-reglamento-europeo-de-retorno-que-permite-deportar-a-migrantes.html",
-    "fuente": "El País",
-    "fecha": "2026-12-23T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/Q5RJPPTPE5NYRGL2QH7UWADPNE.jpg?auth=ba198a0b59083741d14e1ca1f3c19ce8819b9e0a6a9314cb4d88d31315a8c854"
    },
    {
     "titulo": "Sonia Rodríguez, candidata del PSOE local a la Alcaldía",
@@ -157,18 +158,24 @@
   ],
   "Vox": [
    {
+    "titulo": "PP y Vox toman el control del poder legislativo con la constitución del Congreso y el Senado",
+    "enlace": "https://www.lavanguardia.com/politica/20261223/11715255/pp-vox-toman-control-legislativo-constitucion-congreso-senado.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-23T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/10/25/6ade4d8ddace2.r_d.2896-1708-0.jpeg"
+   },
+   {
+    "titulo": "Vox abre expediente de expulsión al parlamentario andaluz Rafael Segovia por criticar decisiones en su partido",
+    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM1FtNnRvUUtjWVJfVWlXdmc0a21sSF9oTW9RNXJMbXp0V2tGQ2FQNWdUMk4zUE5QanZLd1ZBQnJoaGNQb0JDa1BJb25DekdSRTVvWmhFaHJWTUIxSnJiREdIaDBIWTlJREhaMlpxUWZMQ1pWaW5fdVVKZGktcGdNNmxmVHllUkZ0V29KZzh5YUlWODB5V1liZWVQbnNQbDh6QkE4TGh2a3BoX2NtbWRtMHJvR21mN19IZzg3UV9haEdJR2t3eHFSV19yMGMxTHNlaXc5TWdtUmVMcWJpSHRJNXFRNnV6dU5jN0tMT2lzdkRJQ3Iw?oc=5",
+    "fuente": "lavozdelsur.es",
+    "fecha": "2026-12-23T05:47:18+00:00"
+   },
+   {
     "titulo": "Sensación agridulce de Cayetana tras quedarse sin ministerio: ella culpa a Vox y los de Abascal dicen no tener «nada que ver»",
     "enlace": "https://okdiario.com/espana/sensacion-agridulce-cayetana-quedarse-sin-ministerio-culpa-vox-abascal-dicen-que-no-tienen-nada-que-ver-21456665",
     "fuente": "OKdiario",
     "fecha": "2026-12-23T05:47:15+01:00",
     "imagen": "https://okdiario.com/img/2026/12/23/sensacion-agridulce-de-cayetan-interior.jpg"
-   },
-   {
-    "titulo": "Los \"puntos de fricción\" retrasan el acuerdo programático entre PP y Vox con la vista puesta ya en enero",
-    "enlace": "https://www.20minutos.es/nacional/los-puntos-friccion-retrasan-acuerdo-programatico-entre-pp-vox-con-vista-puesta-ya-enero_7076859_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-23T05:00:00+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/02/6b106a01a56de4-87739632.r_d.892-246.jpeg"
    },
    {
     "titulo": "Vox revienta el calendario a Feijóo y aleja el acuerdo a la primera quincena de enero",
@@ -178,25 +185,26 @@
     "imagen": "https://imagenes.elpais.com/resizer/v2/C4DMMGBHXVFBFH42TIHIQ3WQFU.jpg?auth=e502bd5fd5f694e9ed5adeae6816fe48ad7ad0d3c3df8ef464547435c0fc04a6"
    },
    {
+    "titulo": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
+    "enlace": "https://elpais.com/espana/2026-12-23/21-anos-un-escano-de-vox-por-granada-y-estudiante-de-doble-grado-asi-es-la-diputada-mas-joven-de-la-democracia.html",
+    "fuente": "EL PAÍS",
+    "fecha": "2026-12-23T04:30:01+00:00",
+    "imagen": "https://imagenes.elpais.com/resizer/v2/PZNOOZNYHFEXXJ3Z4XTSY5HXRE.jpg?auth=2192f9c4fb7aed671fb0e6830602f43590bda2ffa4613878710f1d27bff128af"
+   },
+   {
     "titulo": "Armengol pide al PSOE levantar un \"muro de contención\" frente a PP y Vox y pone la vista en las elecciones de mayo de 2027",
     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTFpfTHJlOEZoak9FT0FQQi1fUm5LZ2JRWC1CdThHUURjdmFrTFktZFdwWXFfVXA4MzhDNmxQY3R6RTZmdm1JUTlNZW9UMmo3c3VNbTRTc00tSmRDYnd2b190T2dwYWNET1hhNmh6Qi1LU0YyQ3Y0OHBNeGxObmRtQzA5Y1lvOEpEX2hGMktCb1htMUJWdE9KQjBZOHQzNTJNRDVsejlObl9vV1FVeFp5SG1xaE1vUTJOZWtqWDRrUG4tbjdYMVZDNHFiNHZVY19vSHE1R3FHQnfSAewBQVVfeXFMUGY5dHJRVGY3QVdkZXoyTGx3SEFmNDdwaWg2QXBVZ3NNUE05SmdYZWJ4X0dxOUFMQzBlM1JsQ015OGxxQVQya3FqazJMNDBrcXkySU5YcGU0djNPa20xWGtBanNIWlRqeWxmWWpfV2c2aWxuNG8ySTlNSWg2bDVPRzVsYlQ4dXR1Q0xDaDE2Wjd5QkNRTlBSMWZwMVpKTGVtNDgtN1M0aVRoOFpyWUlNMmpIVTE2djRLb2MtRkhYYlU1azFhTmJGUVVCRWlHRjdoVWU1M3dodkVMMDhZbmEwMmk3d1g4TnFnSzNNd3Y?oc=5",
     "fuente": "El HuffPost",
     "fecha": "2026-12-22T20:32:51+00:00"
-   },
-   {
-    "titulo": "El Gobierno enviará más datos a PP y Vox tras las reuniones sobre Gibraltar y presupuestos",
-    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVUphTjZLRE9nTzFDM1N0Mjg3QVZONTFDa3BKWDdKUm84cTFLbzREcHJiYXNQTy11bjE2cWVNNGUwYWxrVnR5RU9LcTdZUUtWU2gwZVFrLXlKaGpLNjB2Y0h5aEh6bEc3WG9sZkZvTGNlR2ZlWEItSFlRLTRjamU0N1ktaDU5TnN2TWNHdUlaQ2U3Rk5CUXBIRG4waGFYT01TM0c3b3lpajBWMU9kWEZyOGh4OThaZERkeFUwQnZrM1ZVMXfSAcgBQVVfeXFMUGxBbnpBQV9Ncmk2UC1BeEEyb1VtSDlpaEE0Nm50ZmNqaVZJYmQtSEpfZlZ2ODJEV01MUlNLYm1ZM0M0VTB3eW9zbUttRDlFRnpjV3JYR2htakkzM1puY0VGS3c0NVNJLVBEQTZQX0ZkQ0JZbXBtcFNUZ1ZVQWZMV3VibUlXMGtXTXhHYjlpc3RLd3FlY2Q2OHRGMUxyZEhtdHlJR2hmVHlQd1R3M0dpT3VFR0VlX0dQU2tXT1J4WTM3QmJVckcwdXk?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-22T20:14:28+00:00"
-   },
-   {
-    "titulo": "Vox confirma apoyo al futuro gobierno de Alberto Núñez Feijóo",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd2YzTDNUT1JLdDNPdWJZdi1uVFhOUnB1N0FDakQtRy1qRmc3QURIemxXVlpYbUUwSy02TjZVeXBRd3dKTUZhdGNPRkdzUW0zcFNFV0RzZmV6ck12T0xaUGdPSmt3c3psR252NnFRa1BVWHVZQ01ZcFMxQUVoNmdZLU0tUFlncGRZTy1pNGI0MGpyVVp2anhZaHdsb0xvenV0dG5oXzRGWTVnR3NEUlp1U053TkdLSmVnZjFiSjVkNUZrQQ?oc=5",
-    "fuente": "Reporte Indigo",
-    "fecha": "2026-12-22T19:22:19+00:00"
    }
   ],
   "Sumar": [
+   {
+    "titulo": "La refugiada de 32 años, el ex de Podemos y el albañil de Frente Amplio: los tres de Más Madrid que abrirán la XVI Legislatura",
+    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbWRyaXpsX3ptZjBkbkRIY2NDZnJBbWJGSkVLZEhEMEtPcEtxZVdCUGhsZ1dISXdEMGw0VTVWamZYLUZDVmJhdUhpZ19ObGZCUnJqSWZlQ0JEOHUxZE9FdzJVZUtRWDhTT3gzSXBNZWZLbjlpeGRQdU54MlF6XzVONXZKRVUyMnZCYWE0ckxkb1VUb0E3aTdPRjM2b0E5aThNSTlDek9pUjJDYUx0Zl9vUEZ3M3VUdDA2R2VieVdHcGtiMlJ2YlBxYUlzRE5hMVV0cE1wajhEWVhhaGVvYllsMG1iSUIxZ9IB6wFBVV95cUxQbVpjdGJuN2dScEVSTWszOXh3OE9xVEpkSUZEeGRqNlRuZXNIQURqZzlZdFhkZ2VFQ3dtTzNUUF9ZQklxQ2JXVEtPNVVfaWw3aWYtbHFvU24zSk8tRDBPZlY4cFVPVXNxVkU5UWhNcFdKUjlPaHFNeWdLOFhoVUc3czRxT2NDRmFKY2VIcFdSX21pX3F4XzN1bTAzUC1zdzZUR2IySVpibXFYMnNCeUVxNG8zdTQ4cjFCZVJ6VHV6NWFEN0FtQ01pSW1Xa2g0RzdNa1NFNE5SU2F3Q0lZM2FxNUx2RVBtaEg1dzg4?oc=5",
+    "fuente": "El Español",
+    "fecha": "2026-12-23T05:30:00+00:00"
+   },
    {
     "titulo": "De la petición de Yolanda Díaz frente al odio a la reivindicación Aina Vidal: la despedida de los diputados que dejan el Congreso",
     "enlace": "https://www.lasexta.com/noticias/nacional/peticion-yolanda-diaz-frente-odio-reivindicacion-aina-vidal-despedida-diputados-que-dejan-congreso_202612226b2af829187d0d4959bdce48.html",
@@ -227,15 +235,21 @@
     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMl9zLUZEaGpVeE5WdHAzODJXRGhYMzRWSDRZMktENG53R0FvT1RBdHZ2X1ZKcS05WV9hUENFZUpLWU1FMG9wMFU5SVE2cVlIVXJtNkFJYVJTVmhLc1hrRTFmRFN3WHJSXzRBU09wblliWmoya1U3TkMtbHh0SklHckNVSXB2b2hST1HSAZ4BQVVfeXFMUFNZYnhzZjhaTmVlVlNTRk51ZDFBWmp5VEFaWWpKbVlWUVRfQVpGTHU3b09UOXExYktoUnY3OUFpaHp5UllMVWRDcVFhR3lqQkpSZTNGcnczMWF4M0htaTZ6SzBaZlp5WG5RdEhFWlE3ZDVkQTBkLW1fYXlHTGtPYzdhbkFNTTFYYnpVZHZPNnQwVUZ3bjM0SElkVVM2bmc?oc=5",
     "fuente": "El HuffPost",
     "fecha": "2026-12-22T15:17:25+00:00"
-   },
-   {
-    "titulo": "Yolanda Díaz se despide del Congreso convencida de dejar una España mejor y lanza un último mensaje a los diputados: \"Abandonen ustedes el odio, señorías\"",
-    "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZmY1Um4wUG1fQ3hPN05iU0VYNVlsWVZjaHNxMjhXX1NxbDhzQzlKZ1RZSmpJeFNXX3N4aWNKY1ZzTlAyMjFVdVBfaFRYbDdUb2o4UFBSZ2h4Y1F5azM4X1dleHd3MWVmVGJYYV95Tk9oVDNOTEttdU54cVU1NGJjaVVXZExKazREMTF1NzVRTmNMcVd2NU1LZjdIRzVETC1MZ3VBc3ppS0xvNkFzTFZUNXBwbEdpVE1SZmdOZ3hOeFFRY2l6SWFncGNWSDZhR1RfNXB3N2FWTWxyNURxb0dWOWh4bmw5ZmotcVhlYTUwTEsta3dZZmU5U19OUUhmN3NsYnpOdjF3NmNhRFZ1aWR2dHA5a1JPQlpUaXfSAa4CQVVfeXFMUHhoYWVHS0EzVmxwYTdLaFVXRWFXREVFWnVJaWVfMjRWRWpCS1JKRVhuaGd2d1B6eDAwTU9FVzlhQU11LVY2bmx2cEFjRGEwa0xseGxON3hyYkh1aXp0TUc3b0Q4UnE4YjVEZ1lnYmZrWE45akJka0FKQ2ZTRFhXNmh3Mjg2RDFScFRjTEZMTVJTSFJodFcwX1h4WjBLUV90eU8yU1UxMGZldzJ1aS1VYWRQUUZXY0ptOFRDVnN6ZkZHWnpfODVOQy1XWERZU0tRWHJYTkYzNVNETlptNktYVXgwSm9FSkczdGdjYTB4NE40ZEJmZVh0QlFNTHI0ckVyZlZOaS05Z2dWNXc1N3d0SUNFdGRyRE5qTmlDYm5CLU14MTRHcXVHNXhfMm00VEE?oc=5",
-    "fuente": "La Razón",
-    "fecha": "2026-12-22T13:01:36+00:00"
    }
   ],
   "Podemos": [
+   {
+    "titulo": "La refugiada de 32 años, el ex de Podemos y el albañil de Frente Amplio: los tres de Más Madrid que abrirán la XVI Legislatura",
+    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbWRyaXpsX3ptZjBkbkRIY2NDZnJBbWJGSkVLZEhEMEtPcEtxZVdCUGhsZ1dISXdEMGw0VTVWamZYLUZDVmJhdUhpZ19ObGZCUnJqSWZlQ0JEOHUxZE9FdzJVZUtRWDhTT3gzSXBNZWZLbjlpeGRQdU54MlF6XzVONXZKRVUyMnZCYWE0ckxkb1VUb0E3aTdPRjM2b0E5aThNSTlDek9pUjJDYUx0Zl9vUEZ3M3VUdDA2R2VieVdHcGtiMlJ2YlBxYUlzRE5hMVV0cE1wajhEWVhhaGVvYllsMG1iSUIxZ9IB6wFBVV95cUxQbVpjdGJuN2dScEVSTWszOXh3OE9xVEpkSUZEeGRqNlRuZXNIQURqZzlZdFhkZ2VFQ3dtTzNUUF9ZQklxQ2JXVEtPNVVfaWw3aWYtbHFvU24zSk8tRDBPZlY4cFVPVXNxVkU5UWhNcFdKUjlPaHFNeWdLOFhoVUc3czRxT2NDRmFKY2VIcFdSX21pX3F4XzN1bTAzUC1zdzZUR2IySVpibXFYMnNCeUVxNG8zdTQ4cjFCZVJ6VHV6NWFEN0FtQ01pSW1Xa2g0RzdNa1NFNE5SU2F3Q0lZM2FxNUx2RVBtaEg1dzg4?oc=5",
+    "fuente": "El Español",
+    "fecha": "2026-12-23T05:30:00+00:00"
+   },
+   {
+    "titulo": "Podemos denuncia que Feijóo entregue el Congreso al «ala más dura y ultra del PP» con Cayetana Álvarez de Toledo",
+    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbmc3MEw5cEx3OXFMSkJYNVNTcjdJSnQ5RWxRSzhvang4U2FNSDZsOUE4eTVNOXdOSDR6S3VXM1p1ZHNPb0lJQmc2WThpZHJ0UWNRVGY5MGVzVWJSbHEtRVNuLWVxMDl5UHhtRk41d0drSTYyRVM3MXY4NHdvRHQ0blk5TmxWaERRemdQOE5URGJoSmZrZVFFYjRGVjM1emM1a09taGFyZkRPRF9lTzlTRVZFcW9Gd1huVmNBNXFxek4tMVd3eEZFZ0tnNTg1V0xNS0U3NHZUYUxqUksxOWRLd2hXZ0dLd9IB6wFBVV95cUxQZkh0VW9uLW40Mm5TU3JlS09PU1lDNzZHQmYtZ1Y0b29ZSFpTamZYZU96UV9CdE85TmFEekNGTXl4NUdvemxYOHg5VDBEUnJaUlBiTFdfRFAzSXhTN2VLQkUyQmRqOEpuT2VVZWljbE5NZlA1T0NlalVQXzY0a2JpU00zVmRDUWZRS3IwMkFVX0NpTFAtOWpDeWh4V2lkdXpKUFRiaTJ4eG5rdXpLeDlMYmRhejJOWndzNUYyZ2t2NDhaTVZ4QTM2dEJjTm5TMlNZTDVjV1lNM2l4NkV2S3B0U0M5elJGVkR1TXpj?oc=5",
+    "fuente": "Diario Red",
+    "fecha": "2026-12-23T05:00:00+00:00"
+   },
    {
     "titulo": "Antiguos cargos de Podemos crean Agila, un partido que reivindica \"el derecho a decidir\" de Extremadura",
     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNVpxWV90NUlzbGxDMDlFSHlaa0JKOTVDTkF1UDVXZDdkOURweHpyekMzRG52bWY2cTkyb2pVUDYtRUhrbFNZVzRuY2xtdGVUdlduNW1ROEtsSG1KeHlDb3NFcm12cm81bFhwd0FsYzcwamI3SGpfajIyQ2RwVHg3RFNuclY1dVl1bUFicVk0MVVxYnpqUFpKRUQ3cXFyTTd5b2FyZGNFdWdCczZsOEtmLVlRRkxtYm8tWGxuN1Y3RzZZZ1JWS254LWpLdk5kRGJlXzM5UNIB2gFBVV95cUxPcGtuek5TYTJkZURWUUVLNmFOZjVHLUVFbHZVUjZlRlhaQjdXb054LXVEYkhtS0xvdmE0cmNSNVU2RUpyZWJHaUFRVGU3RmhCVG9zQXdPM2tSemJrOXIzcjczYkFKbDZhSGxOeGdMSEVjNUJJWV9LYlBKWXB3QVBsUHp4MjhDb3RRU2lhai11TkZ0NWZtR29lWUhiTEcwZjktYVMwbm5xNk9JcVhKREQyZEVZMjlGMl96Y2pOWDhYb3FLVW5pQXN1LU45d25jN0RSbWxpMlJlTDhEZw?oc=5",
@@ -367,17 +381,17 @@
   ],
   "PNV": [
    {
+    "titulo": "Los Archivos del Gobierno vasco prueban que el PNV jamás compró el palacete de París",
+    "enlace": "https://www.abc.es/espana/pais-vasco/archivos-gobierno-vasco-prueban-pnv-compro-palacete-20261223012557-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-23T06:39:34+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/1521949517-Rz6Bxy4RWUi1Kot4GVzznqI-1200x840@diario_abc.JPG"
+   },
+   {
     "titulo": "Eneko Andueza avisa de una campaña \"orquestada\" de \"descalificaciones\" del PNV para atacarle tras las generales",
     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORXEzbXRxM2VCY2xYblVNR21FMHVHd1V4QXJEVGhOSGF3bjlxMllNRC1LQmdTcHlvdzl2R29hYURMVGhFc0hrZWt1QXo2NnBUZ1RsSTFfTVE3SUJGbVBpMDJtVW1JWlJQQzJpQXAtTkM3U3FzQVRDQmdIdHphTm1BMW9oWTcwWTYtMU5JdjJXS2cyM2hJQWlBeS1lcmlqM1ZLLWpfWDhFdlN4WjZFcUNKcjhVZ0tyRlJ1bTFIbXIzVkZiWmVtaEHSAcsBQVVfeXFMT3Zua1ZqSmRhV1BDblhScmZDSDU1YlVtVGN4SFc2UDRLS1hEdEx0TTNkb25pRjlfSFc1Qm45WjhDOU9mVTB4TmVHcU5jNWNob0lsZ0JaU25oVGM5Y1d0U3JyMUJiZkhpRlBjWUw3cS1uUk9nVXhwMWdmTElTd21HVS1LSmF2YzNfNUpUa0F4NzNtY2N4ZXNteUtyRHp5aUdvRGNFY0RkVVdtczluYTRFSGlwRzJLM19pclRZeWt5VFpjZG5hb3ZyT24tODg?oc=5",
     "fuente": "elDiario.es",
     "fecha": "2026-12-23T04:18:37+00:00"
-   },
-   {
-    "titulo": "Los Archivos del Gobierno vasco prueban que el PNV jamás compró el palacete de París",
-    "enlace": "https://www.abc.es/espana/pais-vasco/archivos-gobierno-vasco-prueban-pnv-compro-palacete-20261223012557-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-23T01:27:13+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/1521949517-Rz6Bxy4RWUi1Kot4GVzznqI-1200x840@diario_abc.JPG"
    },
    {
     "titulo": "PNV y Coalición Canaria acuerdan un grupo propio en el Congreso con Maribel Vaquero como portavoz",
@@ -604,6 +618,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGppZTJRR09VcUh6UU1ZM3ExdG43RzdUMzFaSnkzSHNFSzhybnBaTVhpdWkzUUgxSXUxOU9rWUZ6ZnRDQkFfaWRnTWNianh0bnFxRHNJb2xUWDZsM1dqa21pWTBhYU1NdzlvQzUyX2JLUFFrSGwyUk5aQXZ3Q21IZFkxQ1BCakhUWjFRVFhzcHpNTmF6eEhMb2RUa3BFdzlUSGVaMmMwbC15eGJjeGM5cXBDQTJoYVNhWW4xcHppWjUwMDhseGJoRDJMeUpCMmJ5bzhDWjZn?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-22T14:36:25+00:00"
+   },
+   {
+    "titulo": "¿«Un audio revela que Francisco Correa sobornó a la cúpula del PP durante una década para asegurarse la adjudicación de contratos públicos y Aznar y Rajoy están implicados»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQTDNzYVE3NGxKR2pHeUViakpJTnZieVdNUW81bnZ0SElLendTcWIwMk1aNElQTzE3LVFmcndSN18yUEFYYkoxb2ZuSlY2YVBlNVcxZ3ZPNExlcTZFUWJVNHJUeUhjalptTW1sS1RKMklTSGp4TmJreGJqcDI3djh2SDF0bUpGT3dpajItcUk2NExRcWF0RXdXVXZ1U2JBWUFMOHlBa3ZUdnFmZU5kVmcwZzFzVU5JZVRUeFAxbUxPbGV1TjU4VjR2Z3psU3h6bVRQNHIyNHlid2V6dDVoNVUzem92RmZEajFrVHZ2Y25IYnlOblBCdW5QX0o0Ukp4UWl0R3JKUFFVN19ZNEdXbFEybF9VbFpfbVpnanNzTU92RTBoRHJscjNYZTllOA?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-22T09:44:37+00:00"
    }
   ],
   "PSOE": [
@@ -720,12 +740,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZWN4ZXVCVjBQLUVCc1U3SFBXNk5WYmhOWmhXMzJ4a2tVYUlVemxpSWhyQ1JRYXJDbF9pM192b19fS25SZ1VOTUpUaE03SURFZ0xQczFiYUw5MGJDcmN4T0l1MTJxRWFQSWVMdjNFVnFoTHBGQ1lzREl0c1lDVklyZWFSWWNDemJiZ2pUX1pMaFJocXFYTVpESGk4dkR6b3dwYWF0amtScVVBazRDUlJnRmpOR3NONU55RUh6NS1FMnBqMHVxcDUyOFJnWE51VU5lcXZma29jREx5QUdtX2ZHbnR5NmUzVTRQd3ZLT1UyeHRHQzdTQkEyaE1RVHU1Um84amFoOWtxQW5wdTQ?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-17T11:55:45+00:00"
-   },
-   {
-    "titulo": "‘OkDiario’ no ha informado sobre una reunión entre Puigdemont y el fundador del batallón de Azov en Bruselas",
-    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKRk14UXRyVHpUY0tZSXpZZnhXcC0zVmMwclduVlA0eTNJNUVHRXJJdHZtamJ4WktVd0lfNXVmRGtoVFBHTHVPQzdKTGtCMlFjdEJ5eDAyVDNNbUpKX0VzR0hrZU5RYnpjVnpQNXhKRnBXRFU?oc=5",
-    "fuente": "Newtral",
-    "fecha": "2026-12-11T16:50:57+00:00"
    }
   ],
   "Bildu": [
@@ -809,6 +823,12 @@
    "fecha": "2026-12-22T11:11:39+00:00"
   },
   {
+   "titulo": "¿«Un audio revela que Francisco Correa sobornó a la cúpula del PP durante una década para asegurarse la adjudicación de contratos públicos y Aznar y Rajoy están implicados»? · La Buloteca · Maldita.es",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQTDNzYVE3NGxKR2pHeUViakpJTnZieVdNUW81bnZ0SElLendTcWIwMk1aNElQTzE3LVFmcndSN18yUEFYYkoxb2ZuSlY2YVBlNVcxZ3ZPNExlcTZFUWJVNHJUeUhjalptTW1sS1RKMklTSGp4TmJreGJqcDI3djh2SDF0bUpGT3dpajItcUk2NExRcWF0RXdXVXZ1U2JBWUFMOHlBa3ZUdnFmZU5kVmcwZzFzVU5JZVRUeFAxbUxPbGV1TjU4VjR2Z3psU3h6bVRQNHIyNHlid2V6dDVoNVUzem92RmZEajFrVHZ2Y25IYnlOblBCdW5QX0o0Ukp4UWl0R3JKUFFVN19ZNEdXbFEybF9VbFpfbVpnanNzTU92RTBoRHJscjNYZTllOA?oc=5",
+   "fuente": "Maldita.es",
+   "fecha": "2026-12-22T09:44:37+00:00"
+  },
+  {
    "titulo": "¿«El Tribunal Constitucional y el Gobierno de Sánchez suspenden la Ley del Concebido No Nacido y deja sin ayudas a las embarazadas de Madrid»? · La Buloteca · Maldita.es",
    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMkxHWWJ2NzU0WElBS3Q0cVhFSjVMYVF2V0tQcFRGU3VHOHdQZHZKcmhoSUJZZms2dTdjbEZPeHRiVThqdWJqaEdTTkFla3dHb0hTd3BrUFBOUnJRdlVfSEJ2eTZNSkYzUVpkaUdFUzVTSFl0SkZQN1RFVHl5Q2RUUUotaXZ0aWpJZm5rNDBoUXJGal9zQkNJYXY2QVpBZXFIZU9oSWt2SWMycUdxQW5YNGExeWJ1eDF2Vjd6aGlkNGlQZENxalhpbk1oaVJkWXZtWTZORndqNUZQMnBEVkNB?oc=5",
    "fuente": "Maldita.es",
@@ -825,12 +845,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRnFfcXFhQTVHRHl4dDY1VWh2QXJEWmJxUGtNTktoUHdxSGprdXRhaXFwWU0xY1VMNXFqUlBGcXVxaHl6bkt3Z1ZWTW1EQlczWWJtYUMtTFFHOUQ3Y2tCbkRTUE91Zm4xR09Zd1lYMXNxWloxVlE5SHNkN243bEhYUVhwLW5qRTd2STZ0eE9xbFVKWkJuMWRqZHNQV21uZ2w5VFpMSFR6QVhreWtkcXpKN0JuWDNSUVFLaWVFSzhoVXBhUzJnRDVtOXlCOVphbHpfN0U1elA3UU82REloVmMzaW9fLXFEODRtSEdvNGVRczU?oc=5",
    "fuente": "Maldita.es",
    "fecha": "2026-12-21T12:18:36+00:00"
-  },
-  {
-   "titulo": "La regularización extraordinaria, la situación migratoria en Ceuta o las elecciones del 29-N: los principales contextos de la desinformación sobre personas migrantes en 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWjNPVlAxR0NtaUl2anhlZk43dkdzODlfS05OZFI3MlhrNFBiUVRwN3RQVG5YUW1HLW90ZU94cTE0RWtZUG5KMV9sRl9CaFN6Wmpic2F3ME5tdy12UUg0eUtZRG8yQllDY0FOaWs1Rk4yTlRXa2Vnay1veVJFR1dwaA?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-21T10:39:58+00:00"
   }
  ],
  "polemicas": [
@@ -857,10 +871,10 @@
    "partido": "Vox"
   },
   {
-   "titulo": "Choque por la presencia de Vox en las reuniones",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOalBxREF6NW9XeTdGSmoybU9rdWR6cUpMSFF0anBfWWNpb2t2RWJ1dndSbmdoVXpNMzVOa0EwUWhFMzZZdDZHUm1DdUpSNzlmbWk1akVBR1QycWVNNkptUFlVRFFBUElxX2MwQnVyLTF3UUdqc0xBbUNicDlKYks4V3luLUpsem1XQWVuV2ZIR1NmeGFOWTVmbF80c3JfVmw3OTU2S3hVcFBBR01Td2hKZEFoemlYMEJtb014NGVqSTc?oc=5",
-   "fuente": "atresplayer",
-   "fecha": "2026-12-22T18:01:42+00:00",
+   "titulo": "El pleno de Zaragoza tumba la comisión de investigación del spa de Ranillas: Vox vota con el PP en contra pero pide \"prudencia\"",
+   "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPa1Zzd0dUaXZuWDhRdmZTRWhXZ21DZlhFLVZCTUFyLTVBVGFzbld0YzJYRGJOZjVwYUhITDMwZ25la0IzNW80ZU0wWFBGNkpHNEpOODQ4THVGeVB1LS1jRGRWd0dLQmNQYkk3LWtoSE83UGM1LWgybWZQRldVdm51VFU3SFF2TUpPeXVxUmZmeTZZQjRuVWU0ZXp0dlgzTkpsd29Ca2dZdVNGTExvbGJabTZITGk3OXAxQ0liV3N5eXpseEZtek54MVFkOGpocEsxY1VFUlFoVThxaFAyOC10MWhlTEdGeTNja2NjcUwyWlJUWENhSkJyUEFEUGduVlVI?oc=5",
+   "fuente": "Heraldo de Aragón",
+   "fecha": "2026-12-22T15:42:09+00:00",
    "partido": "Vox"
   },
   {
