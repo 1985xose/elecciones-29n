@@ -1,12 +1,19 @@
 {
- "actualizado": "2026-12-25T16:01:55+00:00",
+ "actualizado": "2026-12-25T16:33:12+00:00",
  "generales": [
   {
    "titulo": "Última hora política, en directo | Vox reacciona por primera vez al discurso del rey por las víctimas de Urda y Adamuz: \"No nos olvidamos en estas fechas de los que faltan\"",
    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
    "fuente": "laSexta",
-   "fecha": "2026-12-25T16:49:23+01:00",
+   "fecha": "2026-12-25T17:30:17+01:00",
    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/25/585DA9AC-8090-4CC9-AC24-CE24D08B184B/vox-reacciona-discurso-navidad-rey-felipe_96.jpg?crop=867,488,x0,y1&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "¿Tendrá Álvarez de Toledo tanta prisa por fiscalizar a los servicios de inteligencia como Feijóo por acceder a sus secretos?",
+   "enlace": "https://www.nuevatribuna.es/actualidad/geopolitica-corrupcion-kitchen-cayetana-prisa-fiscalizar-servicios-inteligencia-feijoo-secretos/20261224065616257724.html",
+   "fuente": "Nueva Tribuna",
+   "fecha": "2026-12-25T17:09:21+01:00",
+   "imagen": "https://www.nuevatribuna.es/media/nuevatribuna/images/2026/12/25/2026122501102494865.jpg"
   },
   {
    "titulo": "De secretario de Companys a candidato de Fraga, las dos vidas de Josep Antoni Trabal",
@@ -41,7 +48,7 @@
    "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
    "fuente": "El Confidencial",
    "fecha": "2026-12-25T10:51:00+01:00",
-   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798214033&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798215332&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
   },
   {
    "titulo": "Feijóo ve \"lúcido\" el discurso del Rey, Colau \"previsible\" y Ana Redondo \"lamenta\" que no hable de feminicidios",
@@ -58,13 +65,6 @@
    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/25/6b2e2dde8b46e.jpeg"
   },
   {
-   "titulo": "El PP celebra el mensaje del rey pero obvia lo referente a la inmigración y el PSOE lamenta que no hable de violencia machista",
-   "enlace": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-25T09:39:36+00:00",
-   "imagen": "https://static.eldiario.es/clip/16dd307b-e4e9-4b17-a56a-b08b00f14f1c_16-9-discover-aspect-ratio_default_0_x1030y377.jpg"
-  },
-  {
    "titulo": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
    "enlace": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
    "fuente": "El País",
@@ -75,24 +75,24 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Antonio Sanz se descarta como ministro del Gobierno de Feijóo: «No está en los planes»",
+    "enlace": "https://www.abc.es/espana/andalucia/antonio-sanz-descarta-ministro-gobierno-feijoo-planes-20261225151207-nts.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-25T17:25:17+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/antonio-sanz-recur-RcpX20iZlOQGZAtpMGqx6lJ-1200x840@diario_abc.jpeg"
+   },
+   {
+    "titulo": "¿Tendrá Álvarez de Toledo tanta prisa por fiscalizar a los servicios de inteligencia como Feijóo por acceder a sus secretos?",
+    "enlace": "https://www.nuevatribuna.es/actualidad/geopolitica-corrupcion-kitchen-cayetana-prisa-fiscalizar-servicios-inteligencia-feijoo-secretos/20261224065616257724.html",
+    "fuente": "Nueva Tribuna",
+    "fecha": "2026-12-25T17:09:21+01:00",
+    "imagen": "https://www.nuevatribuna.es/media/nuevatribuna/images/2026/12/25/2026122501102494865.jpg"
+   },
+   {
     "titulo": "La deuda pública que heredará Feijóo: 1,75 billones de euros, unos 35.045 euros por habitante",
     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1lTVHlkMzhkRVZBOGhrYUJzZEV2Q25aRmdPU3lZZElXeWtPR2VLZm5zSnVvMkk5U2FQdkE3MVR3bEFtMWJOY3g0R3pYMmd6eGlValRvWlI0Z2VCRDNTbjlacDZ0R052QXRZaVoxMktGNDNEOVJwazR2bkU0NGN2TU5SendNWGdjUHllRkdoQjdSZGdSQkJ1MWxWY2V2Rnp2cGQ2QTFvdnNYVnBPc0dSXzExcDlxbTJrOVRfbEFfMDhpd9IBxwFBVV95cUxQSkVmdHJQV3NjQWN4LUhRbTM1X2o0ZlQ3MzlRU0JuU3JGZTdKUHFLNGd4WVlaeHhBcXZmemxRcHd5OGVNOUVvVE05TG5vUWNYa3o3WENsV251M2dIZ2xWUk5wem01YnR5TGxUZVFNS09LTmRLbkxIcjBpaW0ydGMxZHVhRGVseHVkZ29qNWtOZTBQcE54bjVtLThZLVVpbHBnTDBQOTVWN3BscXVTa3JycDZmXy1GcS1iY2lVT2dxbW1ZLVp3RHZF?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-25T15:31:04+00:00"
-   },
-   {
-    "titulo": "Antonio Sanz se descarta como ministro del Gobierno de Feijóo: «No está en los planes»",
-    "enlace": "https://www.abc.es/espana/andalucia/antonio-sanz-descarta-ministro-gobierno-feijoo-planes-20261225151207-nts.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-25T15:12:07+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/antonio-sanz-recur-RcpX20iZlOQGZAtpMGqx6lJ-1200x840@diario_abc.jpeg"
-   },
-   {
-    "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
-    "enlace": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-    "fuente": "El País",
-    "fecha": "2026-12-25T14:37:56+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/6FNGZ426WVFCHGARUZDKXOQ4TA.jpg?auth=81295ea3dde8039f8a1a18a67ba8b2ed7d1a7e59fc9bd1da41f2e8e917e8fcac"
    },
    {
     "titulo": "Antonio Sanz descarta ser ministro de Feijóo y seguirá centrado en la Junta de Andalucía",
@@ -161,7 +161,7 @@
     "titulo": "Última hora política, en directo | Vox reacciona por primera vez al discurso del rey por las víctimas de Urda y Adamuz: \"No nos olvidamos en estas fechas de los que faltan\"",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
-    "fecha": "2026-12-25T16:49:23+01:00",
+    "fecha": "2026-12-25T17:30:17+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/25/585DA9AC-8090-4CC9-AC24-CE24D08B184B/vox-reacciona-discurso-navidad-rey-felipe_96.jpg?crop=867,488,x0,y1&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
@@ -288,7 +288,7 @@
     "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
     "fuente": "El Confidencial",
     "fecha": "2026-12-25T10:51:00+01:00",
-    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798214033&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798215332&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    },
    {
     "titulo": "Junqueras (ERC) critica «la obsesión» contra el catalán de Álvarez de Toledo",
@@ -329,7 +329,7 @@
     "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
     "fuente": "El Confidencial",
     "fecha": "2026-12-25T10:51:00+01:00",
-    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798214033&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798215332&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    },
    {
     "titulo": "Puigdemont invoca el “espíritu combativo” de Macià para “plantar cara a los herederos de los duques de Alba” en el Congreso",
@@ -391,10 +391,10 @@
     "fecha": "2026-12-24T10:15:00+00:00"
    },
    {
-    "titulo": "El Tribunal de Cuentas deja fuera de su plan de 2027 el informe sobre las subvenciones a EH Bildu",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTklyb0R2SzRJU3VLRnIzYVJta3ZSMnNRa3dsc3FYYmZPUFNhVmNuUnBDU1NSRjZpV1dOZHFzZFdDZDlObktNRnE1S0JRZWtQVEFNVHJ6cGUtWTZiWjNfYlVobkc2anhUSTBHRGpRRWZ5SFdzbXY4X1hEanNhZDRRVGZXMlItSHV1YVlwOGlJLWZWbXVWNjh2ZU5iVmFRZXdRVXJhS2c4OTE2TDMwdU1GemhOWjJkMUxvcDVWdGJBRHo3M3N6QWMzV1JwOVRmTlpC?oc=5",
-    "fuente": "Revista Capital",
-    "fecha": "2026-12-24T10:10:00+00:00"
+    "titulo": "Las subvenciones electorales a Bildu vuelven a dividir al Tribunal de Cuentas, con un voto particular",
+    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMjNMeTVfdGJ5WVNCSUdidk5wdnNRUVc5NV9CTFhmR1hJRnd5S3gyRi1XZkZFVy1kU0lFSlFEdEVHLUN3SW4zblBnWHdKTHk2RjZPQkpwaklicjlpMThmOTJldk5WS2tRc01QZHJ3VkFhMEc5YWZkaExHNVQ0YkhzV0JVUGxWR3FMdFZhZUpoNjlnODJRVFBRRTdVdkRUMkpVQmc2cGtiWC1mSGxJT2FvQjAxQzhNaXpxOWM5WXVBMWRLYjZNOE95SGkwLWtrME9RQXdxYkdDR01pWXFpZG1mVTNzMEozd3PSAYICQVVfeXFMTWlBcEtRZXJGem1LbG9HNGstVHBkb3dncTlpZ0ZKSmtfRVlKSWpEZW14cDltSXdXR3YtQjZNV2MzMHkxa2VXd2F0S3BySnpnMnY2elAxbm8xaVZmemU2YTZ3NGRYbnhTX1d4eVZ0UVBEd3hZRlhVZGpGTjlRODF2bDI1RjhTNXFjTkdJQjNZRjl0WXUweE4tLWZoZEhCdFNsaWw4bjNZdElDTUpjOGlsYnFwYnpPOUNiVFlhXzZQck5kdVF5bGF1enlfVUNfTG5wdHczUzI1RUVzWXI4M2t3SGp5d1cxWEN3ajFfS0FEUGItNnZEYVBCLTBvUFVRT3ZTbkFR?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-24T09:46:00+00:00"
    }
   ],
   "PNV": [
