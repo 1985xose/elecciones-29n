@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T11:01:19.232Z",
+ "actualizado": "2026-12-25T12:01:09.803Z",
  "media_bruta": {
   "PP": 32.59851338199297,
   "PSOE": 29.702600715637427,
@@ -31,17 +31,17 @@
     "PP": -0.7,
     "PSOE": -0.63,
     "Vox": 0.43,
-    "Sumar": 0.25
+    "Sumar": 0.24
    },
    "sd": 0.84
   },
   "electopanel": {
    "empresa": "EM-Analytics",
-   "n": 72,
+   "n": 71,
    "sesgo": {
-    "PP": -0.13,
-    "PSOE": 0.17,
-    "Vox": 0.8,
+    "PP": -0.12,
+    "PSOE": 0.16,
+    "Vox": 0.79,
     "Sumar": -0.39,
     "ERC": -0.09,
     "AA": -0.07
@@ -156,7 +156,7 @@
     "PP": 0.11,
     "PSOE": 1.74,
     "Vox": -0.55,
-    "Sumar": -1.14
+    "Sumar": -1.15
    },
    "sd": 0.79
   },
@@ -314,7 +314,7 @@
     "PP": 0.11,
     "PSOE": 1.74,
     "Vox": -0.55,
-    "Sumar": -1.14
+    "Sumar": -1.15
    }
   },
   {
@@ -354,9 +354,9 @@
    "letra": "B",
    "texto": "error medio de 1,2 puntos en 3 elecciones",
    "sesgo": {
-    "PP": -0.13,
-    "PSOE": 0.17,
-    "Vox": 0.8,
+    "PP": -0.12,
+    "PSOE": 0.16,
+    "Vox": 0.79,
     "Sumar": -0.39,
     "ERC": -0.09,
     "AA": -0.07
@@ -626,7 +626,7 @@
     "PP": -0.7,
     "PSOE": -0.63,
     "Vox": 0.43,
-    "Sumar": 0.25
+    "Sumar": 0.24
    }
   },
   {
@@ -829,8 +829,8 @@
     {
      "partido": "PSOE",
      "dado": 29.2,
-     "esperado": 29.6,
-     "diferencia": -0.4
+     "esperado": 29.5,
+     "diferencia": -0.3
     },
     {
      "partido": "Vox",
@@ -877,8 +877,8 @@
     {
      "partido": "PSOE",
      "dado": 29,
-     "esperado": 29.6,
-     "diferencia": -0.6
+     "esperado": 29.5,
+     "diferencia": -0.5
     },
     {
      "partido": "Vox",
