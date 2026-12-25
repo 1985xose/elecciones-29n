@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-25T07:01:53+00:00",
+ "actualizado": "2026-12-25T08:01:46+00:00",
  "generales": [
+  {
+   "titulo": "Última hora política, en directo | Feijóo respalda el \"lúcido y reconfortante\" discurso de Felipe VI: \"Seamos parte de ese gran abrazo\"",
+   "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+   "fuente": "laSexta",
+   "fecha": "2026-12-25T08:45:17+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/03/17/EB51C144-AF9E-452D-A6DD-948010AD260A/feijoo-felipe-saludan-acto-palacio-real_96.jpg?crop=1600,900,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "La izquierda despide el año de su naufragio: la desaparición de Podemos del Congreso y el golpe de los soberanistas a Frente Amplio",
+   "enlace": "https://www.20minutos.es/nacional/izquierda-despide-ano-su-naufragio-desaparicion-podemos-congreso-golpe-los-soberanistas-frente-amplio_7074751_0.html",
+   "fuente": "20minutos",
+   "fecha": "2026-12-25T08:20:32+01:00",
+   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/11/01/6ae727fd708336-06976297.r_d.829-11.jpeg"
+  },
+  {
+   "titulo": "Las exigencias de los jóvenes al próximo Gobierno: vivienda y control migratorio",
+   "enlace": "https://www.abc.es/espana/jovenes-desaprueban-mandato-sanchez-depositan-confianza-pp-20261225013631-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-25T07:38:25+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/jovenes-kh-RGpUJybtFMrHEXRB9M35AyN-1200x840@diario_abc.jpg"
+  },
   {
    "titulo": "Sánchez abandona la Moncloa con récord de gasto en nombramientos a dedo: 149 millones de euros",
    "enlace": "https://www.elconfidencial.com/espana/2026-12-25/sanchez-de-moncloa-record-gasto-nombrados-dedo_4493080/",
@@ -30,32 +51,11 @@
    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/11/29/6b0c58818524b.jpeg"
   },
   {
-   "titulo": "Las exigencias de los jóvenes al próximo Gobierno: vivienda y control migratorio",
-   "enlace": "https://www.abc.es/espana/jovenes-desaprueban-mandato-sanchez-depositan-confianza-pp-20261225013631-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-25T01:37:29+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/jovenes-kh-RGpUJybtFMrHEXRB9M35AyN-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "Constitución de las Cortes, en directo | Bernabé (PSOE) exige al PP \"menos cortinas de humo\" con los pinganillos del Congreso y explicar qué pacta con Vox",
-   "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-24T21:36:06+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/0950A5F5-AC4B-4F57-82AD-AB6F8408230F/presidente-vox-santiago-abascal-presidente-alberto-nunez-feijoo-dan-mano-sesion-constitutiva-congreso-diputados-xvi-legislatura_96.jpg?crop=2416,1359,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
    "titulo": "Ocho años de cohabitación pacífica entre la Moncloa y la Zarzuela con algunos sobresaltos",
    "enlace": "https://www.eldiario.es/politica/ocho-anos-cohabitacion-pacifica-moncloa-zarzuela-sobresaltos_1_13758044.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-24T20:13:51+00:00",
    "imagen": "https://static.eldiario.es/clip/d192ad5f-4fbb-4b6e-8206-49e129eee1b2_16-9-discover-aspect-ratio_default_0_x988y446.jpg"
-  },
-  {
-   "titulo": "Adelante Andalucía descarta acudir a la ronda de consultas con el Rey al definirse como una \"fuerza andalucista y republicana\"",
-   "enlace": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html",
-   "fuente": "20minutos",
-   "fecha": "2026-12-24T14:16:53+01:00",
-   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/10/09/6ac8a119781841-49070563.jpeg"
   },
   {
    "titulo": "Lastra irrumpe en el debate sucesorio del PSOE: “Yo, como Page, ni me descarto, ni me postulo”",
@@ -75,6 +75,13 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Última hora política, en directo | Feijóo respalda el \"lúcido y reconfortante\" discurso de Felipe VI: \"Seamos parte de ese gran abrazo\"",
+    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-25T08:45:17+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/03/17/EB51C144-AF9E-452D-A6DD-948010AD260A/feijoo-felipe-saludan-acto-palacio-real_96.jpg?crop=1600,900,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
     "titulo": "Feijóo y los barones del PP respaldan el discurso del Rey frente a las críticas de la izquierda y el independentismo",
     "enlace": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
     "fuente": "El Mundo",
@@ -87,13 +94,6 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-12-25T06:00:00+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d713c3405a.jpeg"
-   },
-   {
-    "titulo": "Constitución de las Cortes, en directo | Bernabé (PSOE) exige al PP \"menos cortinas de humo\" con los pinganillos del Congreso y explicar qué pacta con Vox",
-    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-24T21:36:06+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/0950A5F5-AC4B-4F57-82AD-AB6F8408230F/presidente-vox-santiago-abascal-presidente-alberto-nunez-feijoo-dan-mano-sesion-constitutiva-congreso-diputados-xvi-legislatura_96.jpg?crop=2416,1359,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Feijóo apoya el discurso de Navidad de Felipe VI y subraya su llamamiento a la concordia",
@@ -172,18 +172,18 @@
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d1269b9560.r_d.882-530-0.jpeg"
    },
    {
+    "titulo": "La evolución en las urnas de Vox, el superviviente de la 'nueva política'",
+    "enlace": "https://www.eldebate.com/espana/20261225/evolucion-urnas-vox-superviviente-nueva-politica_492553.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-25T03:20:00+00:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/11/29/6b0c58818524b.jpeg"
+   },
+   {
     "titulo": "La gran mayoría de los votantes de PP y Vox cree que hubo fraude o irregularidades en Melilla en las elecciones",
     "enlace": "https://www.eldebate.com/espana/20261225/gran-mayoria-votantes-pp-vox-cree-hubo-fraude-irregularidades-melilla-elecciones_493906.html",
     "fuente": "El Debate",
     "fecha": "2026-12-25T03:20:00+00:00",
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11a578945b1.r_d.1805-384-0.jpeg"
-   },
-   {
-    "titulo": "Constitución de las Cortes, en directo | Bernabé (PSOE) exige al PP \"menos cortinas de humo\" con los pinganillos del Congreso y explicar qué pacta con Vox",
-    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-24T21:36:06+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/0950A5F5-AC4B-4F57-82AD-AB6F8408230F/presidente-vox-santiago-abascal-presidente-alberto-nunez-feijoo-dan-mano-sesion-constitutiva-congreso-diputados-xvi-legislatura_96.jpg?crop=2416,1359,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Bernabé (PSOE) exige al PP \"menos cortinas de humo\" con los pinganillos del Congreso y explicar qué pacta con Vox",
@@ -239,6 +239,13 @@
   ],
   "Podemos": [
    {
+    "titulo": "La izquierda despide el año de su naufragio: la desaparición de Podemos del Congreso y el golpe de los soberanistas a Frente Amplio",
+    "enlace": "https://www.20minutos.es/nacional/izquierda-despide-ano-su-naufragio-desaparicion-podemos-congreso-golpe-los-soberanistas-frente-amplio_7074751_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-25T08:20:32+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/11/01/6ae727fd708336-06976297.r_d.829-11.jpeg"
+   },
+   {
     "titulo": "Podemos se plantea esperar a las elecciones de mayo antes de oficializar su disolución",
     "enlace": "https://theobjective.com/espana/politica/2026-12-25/podemos-espera-elecciones-mayo-disolucion/",
     "fuente": "The Objective",
@@ -276,6 +283,13 @@
   ],
   "ERC": [
    {
+    "titulo": "Feijóo aplaude el mensaje de Felipe VI mientras Rufián y Colau tiran de humor: \"El principio ya parece un vídeo de Idealista\"",
+    "enlace": "https://www.lasexta.com/noticias/nacional/rey_202612256b2e1d92ca3ee244ee0b6758.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-25T08:38:58+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/FC978CE0-615D-497F-B19E-5400830847A6/ada-colau-gabriel-rufian-constitucion-cortes-este-miercoles_96.jpg?crop=1000,563,x0,y1&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
     "titulo": "Rufián y Colau se mofan de Felipe VI tras su mensaje de Navidad: «Un poco forzado y el guion previsible»",
     "enlace": "https://www.eldebate.com/espana/20261225/rufian-colau-mofan-felipe-vi-mensaje-navidad-poco-forzado-guion-previsible_495223.html",
     "fuente": "El Debate",
@@ -293,14 +307,13 @@
     "enlace": "https://www.elconfidencial.com/espana/2026-12-24/gabriel-rufian-frase-mas-me-ha-dolido-vida-no-tienes-ideologia-1qrt_4433677/",
     "fuente": "El Confidencial",
     "fecha": "2026-12-24T12:11:00+01:00",
-    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798182029&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798185057&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    },
    {
-    "titulo": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
-    "enlace": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html",
-    "fuente": "Europa Press",
-    "fecha": "2026-12-24T11:44:47+00:00",
-    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261224124447_120.jpg"
+    "titulo": "Adelante Andalucía, EH Bildu, ERC, Junts y BNG no acudirán a las consultas del Rey",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRExoQlBLLUFTdFFiZV9mRzJzeE5QaWw0QVF0SUg1eEFxZF9TR3pVWG1OTHY4YklBYmtuRnVhRXFOZlVsSUhqT29IMUdfOXhaY2Fkb1JvcVNteEdpbnhad1pic0ZtcWhScmwxdGlYd2Q5bEg5SklGZ24tazEtZjZ4OGI2dGVLNFJFa25yWGNTTG1GaC1MLUJydDFyMVBiRDFwRjNsTTZWN0l0NHE5eXJSa1NHNDXSAboBQVVfeXFMTzgzWmlRSVBZclUzRnMtd3NpbmE1VWRxR3lqYzI5NlVIb1FxUEdDazdiYkRacXFmTGlwT2g3aTJzcG9XMXFReTI2RmhoaUhRLVBlLTVWNHMwYzFTMmNpTDNnTGt0SmRKcTF6YWFBYWJYVHpweWN2TzgtWkNvRzUxeE9FTFFkSHZhVmhLSWpvX0Z2OF93b3ZhZTFSWmhDd19PMTZiRThmT1NzUXZBTXJqRk02N0FBc20yX1NR?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-24T11:46:27+00:00"
    },
    {
     "titulo": "Rufián irrita a Frente Amplio tras asegurar que “no haya nadie votable” a la izquierda del PSOE",
@@ -308,12 +321,6 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-12-24T08:48:30+00:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b2552a5e15c0.r_d.590-346-0.jpeg"
-   },
-   {
-    "titulo": "La dirección de Podemos maniobra para que su diputada integrada en las listas de ERC no se quede en el grupo liderado por Rufián y vaya al Mixto",
-    "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTHE0amxwcXU4aTFkTXFZaWZYNVpXQTdYVmlFZlhaMUVHX0pXMl96OVBCM05XdGpDd0JnZGdxdTFnQVE5b3AwWVhsSnZJYm45SkVZM0RranRma2ptSUE0UGlqcEpSWnhqT0cxckE0bWF1SmtKRnB1SVoxLWtoMGJTRnRjRUp0Z2VwRzBabHVGaHBzNWtQSHZnblJfZnlIc09WZ2tGX0RQbUNNUkE5b3lFeVVad0o1WERoTjVmN21teDkxeThudnZ0TnlLc2FORF9CWkRGdFVNSld2NmhpdWRRczdzTlZrTGlIZ1lWZDBSRTMtLVpPcHRFYUVuUEdFWktRcEU5bm1WWmYwazlRemlENlFXWWI4SU1PNHVmc3JLZjRjZjdr0gG4AkFVX3lxTE5GYzIwcFNnUEFsR3Q3UFBKSGJtcnJ4d1k4ZmFULV85cXMtMEhnMUk4aE9nQ2h3M2lSbDFJYVUzY2QwcjJ3UFYta0ZhX2JYenJ2Q21yY3VzQ3JwNjJPOXBIX0tjR3FMSWtrRExYQ0xTUEdwNHd3SjZJYWR5R0tBN19BZXZtRl8zeWxISjAzY1R3QlRoNll2YXczTXNVMHUtOHlDeW9PWnRDVGdReDduNVBvbXZTNlEwbHNUZ19mTjZLZ01YQVJGckZhWDRBa2NWNjhERk9YeTVaaU9GSmdfU0RDdmNaRWxyUTdpYVdkbXJQZmZ2MVVBVmlIa0duTTI3ektFb1YxWUJwNjN1ai1VajY3U3ctT3UtYWhBaFZMNm8wME5xOU80Ulo5WkhfdmNVMmZXU0RtTTVhZw?oc=5",
-    "fuente": "Cadena SER",
-    "fecha": "2026-12-24T07:09:05+00:00"
    }
   ],
   "Junts": [
@@ -350,10 +357,10 @@
     "fecha": "2026-12-24T08:27:58+00:00"
    },
    {
-    "titulo": "ASG, PNV, CC y Junts anuncian un acuerdo para formar grupo parlamentario en el Senado",
-    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWUs3eTlEUlJGQ3I5aGtPRXZ2cDZxMDZJUEZNRzYzS0NWWmZ0Q0dmUFVZOGZDT2JjaGZDOTN2ZTlFbnZZdkp2LUl5U0EtWkMzQm9SMThXUUZDbkVFTTRITXBfZHJ6SFY1LTJYcWMyRzNmdS1CVjFzQnMyZ0oxa1QtSEg2UjU0amw5TDNlNWxEaDRrSUF2SWdXVVZBMW5qS181bXZwN0ltREE4OUlHa1pDbTZROE5aSXVhQmVhRk13Tk9jTmts0gHKAUFVX3lxTE5PYWZ6QXpEVHIwQ21SSDNyamZ5WG1IbEdwOEFqX2FwbmFFTFRFcVVTTzVtaTg3WE93bWRKNlVsQ2Y1SGRWQVZfVmV0bkp6RjZfWlpNWFdBcUFUYVRycDBlT0l3dDUxQ1JjRjBkMXhwc1JMN0doQXVBX0hzZ2JaSllpZHZreGp5Tk82UUtFQmFGUmxGaVZmTnItMmhoU0E5QWdjZGJYbmV5VURhR1VlQlp3bm5oMUVXejRuYWdJd1liTzlsWW42bGtBX2c?oc=5",
-    "fuente": "Gomera Noticias",
-    "fecha": "2026-12-24T01:44:38+00:00"
+    "titulo": "¿Harán caso los alcaldes de Junts al veto de Rull a Aliança Catalana?",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONjczSVlfMm9IS2x1MjJac2F1OW4zTEJWOWNOemZxV1FldVh3Nnh0bG1tOEJITWJLdGYycWtCdlNqNk1zT2xrdGoydm1ybmt6RXpiZmtvUTFGYVJvMGw0ZjM4RXlxSGcyeC1nT1JmOW1xdEljVHBqdUhJOWx5dWVsMnRQd0VQeDQ3d0UxSmpyQXEzMGFZSzdERGFyZ05wcTRYSkhZNzFSZWxRZ2NZ?oc=5",
+    "fuente": "El Triangle",
+    "fecha": "2026-12-24T04:39:19+00:00"
    }
   ],
   "Bildu": [
@@ -390,10 +397,10 @@
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2024/03/27/6604036c3bbd9.r_d.453-282-0.jpeg"
    },
    {
-    "titulo": "Las subvenciones electorales a Bildu vuelven a dividir al Tribunal de Cuentas, con un voto particular",
-    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMjNMeTVfdGJ5WVNCSUdidk5wdnNRUVc5NV9CTFhmR1hJRnd5S3gyRi1XZkZFVy1kU0lFSlFEdEVHLUN3SW4zblBnWHdKTHk2RjZPQkpwaklicjlpMThmOTJldk5WS2tRc01QZHJ3VkFhMEc5YWZkaExHNVQ0YkhzV0JVUGxWR3FMdFZhZUpoNjlnODJRVFBRRTdVdkRUMkpVQmc2cGtiWC1mSGxJT2FvQjAxQzhNaXpxOWM5WXVBMWRLYjZNOE95SGkwLWtrME9RQXdxYkdDR01pWXFpZG1mVTNzMEozd3PSAYICQVVfeXFMTWlBcEtRZXJGem1LbG9HNGstVHBkb3dncTlpZ0ZKSmtfRVlKSWpEZW14cDltSXdXR3YtQjZNV2MzMHkxa2VXd2F0S3BySnpnMnY2elAxbm8xaVZmemU2YTZ3NGRYbnhTX1d4eVZ0UVBEd3hZRlhVZGpGTjlRODF2bDI1RjhTNXFjTkdJQjNZRjl0WXUweE4tLWZoZEhCdFNsaWw4bjNZdElDTUpjOGlsYnFwYnpPOUNiVFlhXzZQck5kdVF5bGF1enlfVUNfTG5wdHczUzI1RUVzWXI4M2t3SGp5d1cxWEN3ajFfS0FEUGItNnZEYVBCLTBvUFVRT3ZTbkFR?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-24T09:46:00+00:00"
+    "titulo": "El Tribunal de Cuentas deja fuera de su plan de 2027 el informe sobre las subvenciones a EH Bildu",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTklyb0R2SzRJU3VLRnIzYVJta3ZSMnNRa3dsc3FYYmZPUFNhVmNuUnBDU1NSRjZpV1dOZHFzZFdDZDlObktNRnE1S0JRZWtQVEFNVHJ6cGUtWTZiWjNfYlVobkc2anhUSTBHRGpRRWZ5SFdzbXY4X1hEanNhZDRRVGZXMlItSHV1YVlwOGlJLWZWbXVWNjh2ZU5iVmFRZXdRVXJhS2c4OTE2TDMwdU1GemhOWjJkMUxvcDVWdGJBRHo3M3N6QWMzV1JwOVRmTlpC?oc=5",
+    "fuente": "Revista Capital",
+    "fecha": "2026-12-24T10:10:00+00:00"
    }
   ],
   "PNV": [
@@ -408,6 +415,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWUs3eTlEUlJGQ3I5aGtPRXZ2cDZxMDZJUEZNRzYzS0NWWmZ0Q0dmUFVZOGZDT2JjaGZDOTN2ZTlFbnZZdkp2LUl5U0EtWkMzQm9SMThXUUZDbkVFTTRITXBfZHJ6SFY1LTJYcWMyRzNmdS1CVjFzQnMyZ0oxa1QtSEg2UjU0amw5TDNlNWxEaDRrSUF2SWdXVVZBMW5qS181bXZwN0ltREE4OUlHa1pDbTZROE5aSXVhQmVhRk13Tk9jTmts0gHKAUFVX3lxTE5PYWZ6QXpEVHIwQ21SSDNyamZ5WG1IbEdwOEFqX2FwbmFFTFRFcVVTTzVtaTg3WE93bWRKNlVsQ2Y1SGRWQVZfVmV0bkp6RjZfWlpNWFdBcUFUYVRycDBlT0l3dDUxQ1JjRjBkMXhwc1JMN0doQXVBX0hzZ2JaSllpZHZreGp5Tk82UUtFQmFGUmxGaVZmTnItMmhoU0E5QWdjZGJYbmV5VURhR1VlQlp3bm5oMUVXejRuYWdJd1liTzlsWW42bGtBX2c?oc=5",
     "fuente": "Gomera Noticias",
     "fecha": "2026-12-24T01:44:38+00:00"
+   },
+   {
+    "titulo": "Vaquero reitera que PNV no pactará con Vox pero tendrá que haber relaciones institucionales si ocupa ministerios",
+    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa3E5a0lRZUdBZl9xdFQxZmFNSXJuUUZ5VHF2a3cya25YeTVZVTBVck5kMDZvUm9aSzVwOWpQUHBIV1VXSTU0ODJaeW1RSzlsd1NEUWVyckhSM0NLV2M1NDUxdGdhZEdCeWhhem13SGt2SEo4bGsza2V1Z2ZSWFBlNzE3cHU5VlVRTE54WmdYdHBoaGtKWmJfMkItTnZvcWdwXzZwckVWTnVjeEFNV3JjSEItUUNueW9qeTlHVU95WXM5VWpLUFlhNWxZWE5zeERKdEoyUjNTZTZEQWJSVnB6aDcxUExYaTRIb1dZVjhnQ1lwc3E3?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2026-12-23T21:40:00+00:00"
    },
    {
     "titulo": "Elecciones municipales en Bilbao: el PNV caería a 6 ediles",
@@ -427,12 +440,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczAyb2V6X3ZaenJzT1pOeUoybDlBX0JVanVMLTNsTG5JTDl1WEdrWW1qU2FjRFBTZVpzdFRreGZKM0lQZko5cTRIcTlXUjhETC13NElCR0tmYjdjeE9aR0d1Q2g0RWNjaWdFWjJieGtWdkJkUjA5bXZ5NVh1b3lpMEt3cWQzM0RlZWNrZW9vajhia290VWtRc2V0NGNoRXplVnFDMVpkSzFkUEJDME1BSUN3d9IBuAFBVV95cUxNeGpNbzhYOHBLRF95YjVYTWlsYjRlRXh0Sk94SlhzR0R4a25nT3VsU0E1SlB1cHFzUjdjOExBQlRkT0lrRnc5LVBJZjFVN29qRVFMNDMwUm8zaWdJbXlvQUtocTMwdzhMRElxcFJhZEs2Y285M0VTcXpnRjFHSU9DbEpiXy00aTdndXVpSDcxOHl5MzhaU0x5UGxOOFBzcEZaRHFTQkZ0WHlpZUJwT3pkUXpPUmdtX3dz?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-23T17:12:33+00:00"
-   },
-   {
-    "titulo": "El PNV reivindica ante Álvarez de Toledo el derecho a hablar en euskera en el Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa19od0NUSDNxc2l6bWs4TEg1dUdhZzZ6S0JuVTdLeDJCZzJPcmEtS193ZmsyUUg3Rmc1aXhrTzBXQy1jTl9USVpsekZMODZWNTI4LVJJM3JaWU50U2Rfc0xCTUl4enF1VEFTOGliVFdLaG5zOW5HSDZaZjhwX0VwaWNyV21KamhuNkZ4cHhQZTJfTy0wNXhRX05DX2tWWkZZV3ZzbVppSnHSAa4BQVVfeXFMUFQwQjJDeVl5eWlvbno1eWdtdHFiOHZmVjJYZ0lFU3NVUlBTMWIzd0RnS0JXLVMzclZQeG5XMDFvT2t5a2llNFRxZFBVYWE4eDBVOW4xbjFkV2dkNGpvOE1HbUx4ZjA0c3ozUFd5dkprTDVQNG9GNkphckhQTnprekc0TjMzR3VxQzFFRVh2V0dacWctelc1TEwtS21TZDA1dkVhbl9yMXdERm1NQTVR?oc=5",
-    "fuente": "Noticias de Navarra",
-    "fecha": "2026-12-23T15:39:07+00:00"
    }
   ],
   "BNG": [
@@ -507,10 +514,10 @@
     "fecha": "2026-12-23T12:42:50+00:00"
    },
    {
-    "titulo": "Yessica Pérez será la candidata de Coalición Canaria a la Alcaldía de Santa Cruz de La Palma",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRlp0ZzI5Y1hnaHdIcDJab0plQm5Ma1U5NVVncmYwNlVRVEkxajRaY3JZb2VTTWFtZGxKQ1h2c3ZNeGlqS1NXR2UxRlZQZVl2ODJheTVUZ1VXZV94cHNhOWljMmZyZllNR2YyNFQ5UTFOcWphLTVVRDNzLUx0Y1JCVm1kRzJ3ZnBneTdsRmJFNjVjb1EwNk5KcXB3elV5bDJicW9ZY3dYdU5WSXRhbTNDOUxiNHNGSnA2Qm15MmhmS2pTXzhlcFhwLWFRZGxtZ3N6V0hPcHhQV2ozMDc0ZXkxSFZR0gHnAUFVX3lxTE1DR3QtdmE2UXc2LTlXVzkzUnNvS2NNQlRXLWRrVzd2dFdxYTYweG1mcEtjNmRIa29XYklYX0YxbVQzOWpDZHh4dHBzNW8wb2xtT1hZNzE5U2wteUdoTDJxc0NPb3loT2UtUXcyOGdHTDFnOFI5R3dqQ2NfTkMwNkhBVzNvaGpzbUJSRjhtaXRaNnN4a21LNUxmbjVPX2hxcGFGODdodjA1ajM5U2lxeDFvdGR6ZnV2RVZ1LVprUVB5ZmRMNWNsUlltUTJ3WVpDTExOcGVNTE5yd25BdHNKdnlLYjI0WWxkWQ?oc=5",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-23T09:19:23+00:00"
+    "titulo": "PNV y Coalición Canaria sellan una alianza parlamentaria",
+    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbUNqY3VFbVlybEtXVlhJaUVUem0xUGNGdkZlSTRQS1ZUZi01NDhjSExTdDRlU3IwNDdZa1ZVVm5RNXFPTkJQYURqVHAzRHFKNzhUc2NTdUFLRTRvZW1MZG9HQkp3c2lNQWVCS1lsRElhUi1YYkNsbHJSWmNiejNaQ0VpVXlsU0phTi1RTGNPdTJHb1dzRFU1QmQ3RFJUbG1oOUl5TUZ3?oc=5",
+    "fuente": "Noticias Fuerteventura",
+    "fecha": "2026-12-23T10:31:49+00:00"
    }
   ],
   "UPN": [
@@ -545,13 +552,19 @@
     "fecha": "2026-12-23T15:44:00+00:00"
    },
    {
-    "titulo": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso con los votos de PP, Vox y UPN",
-    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQkhmaUlFeWJEMzU3QUtZd1A5ZUowOGNJbS1lYWlSQjdCTTRHaUh3OENpSDlGVFZmUWRPbDZmTGR4bEt6dFNkTHVPUTFEazFNODY2R0MxZ25fWUR0OWR5YmJDQ205TWVEWktmdC01b3ZacGd4ck5OVXNLRVFYT0hoLW9tdDRzekhxVTZwYWlZRXd6SzJCY0R1WDh2dDBJMXZPWmpTMF9XaU1lbjVGUUMxLTd1dU5jMXA2djJuNEN1MnpBajhiOFlyVW9aLXBFaFAyVDhvbXJkYUtCbzQ?oc=5",
-    "fuente": "Valencia Plaza",
-    "fecha": "2026-12-23T15:06:48+00:00"
+    "titulo": "Rumbo a 2027: Cristina Ibarrola pide el voto para UPN con la promesa de bajar impuestos y recuperar los servicios en Navarra",
+    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSTBDUWdHdlhBZkZaTURTeVBCc2pnQVg2ZjJ4QmFsTFlKNnpRWGd1RV9HSElLa1l0RkNEWmEyTDdfOXlDQUROUnRKdHZ2Q2QzVzRkcFprdlFPWGxmbXBuMEdtamI5NllYbDNuekhqaVNBUHJzcERpZ2ZNYkNPc3VLazNvNGNWb2dYOXE5S3YyMjJWam5yMGIyVTRTOS12ekhnQTc0elpLOVdDS1UzOTBOWGRuc2EwcXJKaGh6TXBTZnBWNE9TTnRaV1pzOGp2M0tWVTZuTGFQUHljaC1MZnZQd1FfSUxhWUM1c3BKbzZ2Q1hQV2R40gH6AUFVX3lxTE1rU0hGTzNwZEhycTdodUpuc1ZITzB4b2d6UWpzbGJsd2s2aENILTB1Y2JveG1QWlMwVGtuRXhod1VrZHJVdWlQQ3lZX3RrdjRIU3FIQThoWHUtamtIcEdyVWR1TU9Pb1Y1cmdXQ1NNMm5hcVNvb2lEWklYajllMHRHUDdZZktyanF1bWRTakU0UUlSaFdxS0V6YzFpQzAwRm5xRFpYWHdqSkJRWUVOU1FWLVFzV0VQbFNrTlRianhMYTZKTE56bTgtbUJ6aDhVLXVMOVp5amc5Z0lLWExNTmpsUFo0X25hTGpwTWpVOWRYOFpwbUEwM2N6ZFE?oc=5",
+    "fuente": "COPE",
+    "fecha": "2026-12-23T12:28:48+00:00"
    }
   ],
   "AC": [
+   {
+    "titulo": "Por qué puede beneficiar al PSC la irrupción de Aliança Catalana en las municipales?",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdGpmVkJuYnVreWctZEZBNy1ubWh6eFZRT21VaVJ2Z21na1pDZ0hLZExCeU0tVllGbXF0SHVpYjlOQmFvUDdoQnZWdFg5UjVHNTdZcXpEYmx4cnNPcU1TdnlQTXJaSVJnT3JoTi0tN01Xbkx2cS1ZNEtBdXQ1ZklDT3VmOUV1dElFZWxKS3NzWFQzeDNtU3VtWnZNUHo?oc=5",
+    "fuente": "Diari ARA",
+    "fecha": "2026-12-25T07:08:50+00:00"
+   },
    {
     "titulo": "El independentismo cierra su año más difícil: dividido, sin influencia y con el reto de Aliança Catalana",
     "enlace": "https://www.larazon.es/cataluna/independentismo-cierra-ano-mas-dificil-dividido-influencia-reto-alianca-catalana_202612246b2cf554ca3ee244ee0af882.html",
@@ -582,12 +595,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmtYSUtpaTlCVXRFcVQ5T0JxaEcwT2NHaGxna21tR09jRWl3SlBDcEUtU1E3OHk3T3FJQUZYQ2xYOUZPVURCakcxNmpxOXRwbV9mNTJ4VFcxSko1SUYxOUdNejJHaHJ5a3drMTZnQWFyRGFMaGtyQmdmOS1GSURNZmdmN2dkb1hYeWlR?oc=5",
     "fuente": "Diari ARA",
     "fecha": "2026-12-23T19:03:14+00:00"
-   },
-   {
-    "titulo": "El excandidato a la presidencia del Barça Jordi Majó, alcaldable de Aliança Catalana en Cabrils",
-    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLUVwVVRwMkw5ZmFUMDB6Sk4tLTMzUm9TMnJQYmlQbC1KV290SGdmbENqVFRuM1h5U19GTDJ5dDNpYW0tbWVxblpGbWE1cWg5ZVVrTGdTRjlPaDlBTUZzTFBPTFM5WXRncUNQZ2hLbnhPVkxOdXh1S1d4S0F3dFBjMWRyeDB2NVRjbkd6enlIRHkwV042Ny16NWRxWHlIeHBWRlpEdnp0YWNiU3dTZnRDTXY4RHlYNk9adDVKOUhqeU5uaUFidnZj0gHMAUFVX3lxTE9ObnM3b3U3Zk9TblZ0dzlGMEVfeUk2TkgyU3hBR3hDa2dqelVWLS14N0xFVWZqSkl2WkNGdUZCNlF2WGhjcjQwbEdXMGRsSTV5blMtOXdfdTRiRTQ4eUl4UHFRd19MSHFaamQ2eVRwbjM4a0NobUJsWUk0OTRTcFR4ZjNLblJ2UWhGSkV5dk93ekRvX0NNWVNxb0w3QmdpWTY0ZXpVQVlGdXV3andDeUpLSWpUb3VDRU9INXJvek5GdWdkalcyLWVGdXFpeA?oc=5",
-    "fuente": "Crónica Global",
-    "fecha": "2026-12-23T18:36:08+00:00"
    }
   ],
   "AA": [
@@ -632,14 +639,7 @@
   ]
  },
  "verificaciones": {
-  "PP": [
-   {
-    "titulo": "¿«PP y Vox votan en contra del matrimonio igualitario, las adopciones, la diversidad familiar y los derechos LGTBIQ+ en las Cortes Valencianas»? · La Buloteca · Maldita.es",
-    "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWTVjSlQ0NGRhaDhFeC1HTldVeDFZNGg5N2JPWk1TVVF3ZzdGUVhZVFZxb3YzaFhFYjBzWFZmTXhpU0otbWd2czhTeUpUbzdQWTZZU3hfTXJDX1dSMmE4SHR4T2wtVmg0ckhqTFN6dVhfX0VlbnItckdWQ3FQelV5MEpyRHFZYnlVWUlFRkJLdnhQa0Z4WGxYX2ctT3V6djgtRXhqZUVjWll6cnFGYWFDS0YyakRBYk1Nd3pNT1cxaU9SMTZtTDYxeUhCREcya3djMllpOWpaTGxDeGhwLVpGZnhIaWdBZTREa1ljUy1HQ2FkeEVMNEI0ZHR0eFlWMUNR?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-24T10:45:10+00:00"
-   }
-  ],
+  "PP": [],
   "PSOE": [
    {
     "titulo": "¿«La Justicia abre una investigación en España por un supuesto soborno de un millón de euros para perjudicar a Pedro Sánchez»? · La Buloteca · Maldita.es",
@@ -783,12 +783,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWRMcllSdldFVVREQVB2UURQMksyS0M1N0N0TDBTRldQQnFBMWg2T2lrRzRkN2xHSXhkZS1xMlJUSlZUZXJ1R3dDWFlUb2xNTWZnX0xHWGJENmp4S0JtelFSWU1JWDhEdzdfb0p0T2JJVjA3QTRfU2cwdUpiVEZLYldsYVlGUC1LUW94ZEgtR1h0WjlSUHhXcG9aRURaUVhCaFRaaHM5TklTMlUwREZaZlFhLVNFamVTR1prVnJIZjNnUmNIZ2hpNg?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-14T08:52:53+00:00"
-   },
-   {
-    "titulo": "FACT-CHECK: Vox es el único partido nacional que creció en escaños, pero otros territoriales como ERC, Bildu y el BNG también subieron",
-    "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80S01VTURpcEFwUmZlQ0RZMUI5TFg4MnlwaEp4WTJDRWUzRzhJQ1VqTlhuTEZOX0JKUElDM3dlM2NobmxYM25ESU00NTBIeTh0NUt6dnJRelVaSWo1NHQ1UlJRbWVmU28?oc=5",
-    "fuente": "Newtral",
-    "fecha": "2026-12-04T08:00:00+00:00"
    }
   ],
   "CCa": [],
@@ -890,6 +884,13 @@
    "partido": "Vox"
   },
   {
+   "titulo": "El chat de los socios del portavoz del PSOE en Zaragoza imputado en el ‘caso Forestalia’: «Me darán 50.000 ...",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNTRYdHUwaUJMSHlYc0FPTGZmX0NGYU9adTJzODhHWDhrNTd2R0tPZHZkNF9Kc2g5c1BrYkpNWEQ1QTBSendsejJZUWM0d3RMUDBLeU9qWVRYRk83WU9ERmpZanRJbDM0bFZ3UGktVmhDTWtRWEZuck5tNWFkOVVlWXgzYjhIaG9qcjlaMXZ6SzRTcXk5WGtlRnRXRmNJNWx2bEpSUVlzR0MwbXQzM05DUGxqY3ZTcHVwdGJLZ0x4b0hMdHEy0gHKAUFVX3lxTE4yTXdiMVlZdVA5RlI4dzQ2Sy1wenZWaFhHRlloYnJETmp6cFlKUEdIWmdsaDBoSTd0VEhZdnBPNld1aFAxR25HMHhiU2tfd2t1WlZjMHlfXzZudGw3UkpXYVpRbFBabUJycmIyX05qT3BpZ1hsVkZ6NzR4RlQwVFlfR0UtdTdrQ1ZIWVJNV29UZG83MHNJT3FTMGRNeFFOUUtxV05QU21xc1A5OVpuQlVJWU81SzhIQ3BrdzBRS2hGSDU0a085cnlQSmc?oc=5",
+   "fuente": "OkDiario",
+   "fecha": "2026-12-24T04:45:44+00:00",
+   "partido": "PSOE"
+  },
+  {
    "titulo": "¿Harán caso los alcaldes de Junts al veto de Rull a Aliança Catalana?",
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONjczSVlfMm9IS2x1MjJac2F1OW4zTEJWOWNOemZxV1FldVh3Nnh0bG1tOEJITWJLdGYycWtCdlNqNk1zT2xrdGoydm1ybmt6RXpiZmtvUTFGYVJvMGw0ZjM4RXlxSGcyeC1nT1JmOW1xdEljVHBqdUhJOWx5dWVsMnRQd0VQeDQ3d0UxSmpyQXEzMGFZSzdERGFyZ05wcTRYSkhZNzFSZWxRZ2NZ?oc=5",
    "fuente": "El Triangle",
@@ -902,6 +903,27 @@
    "fuente": "El Obrero",
    "fecha": "2026-12-23T23:10:44+00:00",
    "partido": "Vox"
+  },
+  {
+   "titulo": "El Tribunal Constitucional ampara al PSOE y da un nuevo varapalo a Ayuso por el veto sistemático a investigar Madrid Network",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaS1OUmRPa1JacTNYRVlYZ21lWWg4N0Q2RWM3b0dJaXNTZmNXUGxjbUxxZnQ4dWVKcjBrUWY3R0ItbHFCVGRrUmttOUdUdWxkLWdlUzl0MnFPelJBQXl2M1cxV2RSRGVOXzRIRzdVN1VqRjBTcWVFcVpDRHRwN1hibktfYXhDVExoTWlvcG9wdHNkdnhHdXJ2Zk83M082T0tzS096MFgwT0RQUkV2aE0yY2lGa3BTYUJlRU9uSGJoMHVsWTVxa2xSRDFoQWNSNFFtVGMwT2VHbmFqY2ZxYTNDbXpXOXRQM0xmYjJV0gHwAUFVX3lxTE9Md3FCbkxCLXV6bUN6Zm5EaDctYkxUT0xNMVI0Yk5MWTNJa3JUY2JMUG5TNEpjUF85cTBMd3I5UzFuYk9CZV9mTEVUaUJJX0pLS0RpR01BVjBJUGVnNmdyU1BCYzlBZGFpcHh3X2xKc0MwbnFUNjZuamZIX25Sa0p2STg5Z19uYUxldE1ZSnZSVUt5MW52clJrVzdaV3B2V1pIZ0Zjb3hMRnhuY2hFVUhaNV9LNWltc2RzQWVETkp0SUQ0YkNqek9zSmQtWnhyVzJMVWIxaG9yNnVFaUMydEI5WEJJLWRfbnllblpZMHVJZQ?oc=5",
+   "fuente": "Elplural.com",
+   "fecha": "2026-12-22T07:24:00+00:00",
+   "partido": "PSOE"
+  },
+  {
+   "titulo": "Feijóo responde al indulto a García Ortiz: blindará la Fiscalía frente al poder político",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOREZHc0ppVDhhbHpjTWtCQW4tTGNEbkRFM0R2Z0c4c3VVTHBFMVM3QUFXRzZFZjNybTBoNGlfSUFleHpLQU9WZjNqRUR0TFFad3FlRE5BLU9WOUladGlXX0N0cm1WRHZkRzAxOFFHQ3d6ZFVsS1VPejh1a0I2Yk5aUjdPb3E4SVF4Z3h6d0FsX1kzU2g2SlMwZ3lOR2QzMy1ldU5nREpxcHlOQk5JUk1LRWtpU05ZUUMzdjNLX2tLWFLSAcYBQVVfeXFMTkQ5LV9tdHZpMEQ2MWRwSUs0VWtaSXlpS2g0YXg4emNVeTJFVENKU3ZrMFVvU0tNQVVjNVVYbkIyMVVqTktpbWVyUWNSUHFIVTBDaDJQNVZnamVfdWluYkMxdXh6MVBPb0lYbUxtNW9rdVBSMzFIelVqdWFWNko5bUNKSU9NaUhkR2xSZkUtOU5PMXpsTkY2OF9HU2o2X2xKS1MzcWQtdTd3eFR3ckpOYkN6QjRkYzJ2djJERXVOUmVHeTF5X1RR?oc=5",
+   "fuente": "ESdiario",
+   "fecha": "2026-12-22T06:28:54+00:00",
+   "partido": "PP"
+  },
+  {
+   "titulo": "La última decisión polémica de Pedro Sánchez: indulta al fiscal Álvaro García Ortiz, condenado por la Justicia",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeGFWSk41LVdZVWRPSXR4X3hhekxLbk9kaVJxSmlEbzVyRERjNURQc1BlYU9TZlBYOWt4aVlxcWlObmQ2MzM4X2N0TlY4VmNCc1BlRnBNSzZOcWFJTDFHVl81WWRsUHBlX2l3cjE4aWg3bGNGaUZ5eDh4SWhwdTF2Vm9RSUE4bTBiLTBiMnRNM1pMdmF0dHQ3RlBPTW1lVURlUWVwMUNkRmtTd21IcjM0aHgtR1FCQ3NvcjBNUXlSSGE2UlpYWlk2YTR0eHlodXVpbEtQbE5FNnVuRWcxUFJrWkRSb9IB6AFBVV95cUxNUVBKYXNQak5UTlRtVTc2UEdxMTBOZExpRnlJMHgxY2VKYmdYY0NodkVURDVlcy1wclJScWF5T29vVWFxSVpEX3lNdGl6U0NXQ2JlMzNzQjlQdFdZc2dObkhqclVXc01PSWtEOG51ZGRZUWdWaGw2VFJWdFNtZ2VJcFZURElJSml5ck4xRDZ0TDdEdG82NTk4WTVVaXhtcGtOMjZ6S0NwbmxfVjhReWh2VlhHeDFWYmFPeEs0SElBdFNnaVVpLWRoRkpoekdCNktFNzhPbHJVb1hEREc2ZF9vS0N6eExwMnp1?oc=5",
+   "fuente": "El Observador",
+   "fecha": "2026-12-21T10:46:00+00:00",
+   "partido": "PSOE"
   },
   {
    "titulo": "La Navidad de VOX y SALF: Fiscalía Europea y carbón para Abascal y Alvise",
