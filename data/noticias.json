@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-26T20:01:38+00:00",
+ "actualizado": "2026-12-26T20:51:54+00:00",
  "generales": [
+  {
+   "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
+   "enlace": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-26T20:29:37+00:00",
+   "imagen": "https://static.eldiario.es/clip/19e4cc92-42c4-4845-bdca-8bf3e96aac1c_16-9-discover-aspect-ratio_default_0_x1064y404.jpg"
+  },
   {
    "titulo": "Martínez pide que el PSCL tenga «voz» dentro del nuevo Partido Socialista para que la España interior «no sea la gran olvidada»",
    "enlace": "https://www.abc.es/espana/castilla-leon/martinez-pide-pscl-voz-dentro-nuevo-partido-20261226192614-nt.html",
    "fuente": "ABC",
    "fecha": "2026-12-26T20:11:39+01:00",
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/martinez-zamora-R8rVelB8KqO7aFDVEJDREnL-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "El PP exige explicaciones a la alcaldesa socialista de Ejea tras las adjudicaciones a la empresa vinculada a Sumelzo",
-   "enlace": "https://www.eldebate.com/espana/20261226/pp-exige-explicaciones-alcaldesa-socialista-ejea-adjudicaciones-empresa-vinculada-sumelzo_495545.html",
-   "fuente": "El Debate",
-   "fecha": "2026-12-26T18:42:37+01:00",
-   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/26/6b2ffc73b5ed8.jpeg"
   },
   {
    "titulo": "La izquierda, ante la misión de posicionarse en una legislatura con el PSOE en la oposición y en busca de un nuevo liderazgo",
@@ -75,31 +75,24 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
-    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-26T19:59:32+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Illa se acuerda de PP y Vox en su mensaje de Navidad: \"Reforzaremos el autogobierno y nuestra lengua\"",
+    "enlace": "https://www.larazon.es/cataluna/illa-acuerda-vox-mensaje-navidad-reforzaremos-autogobierno-nuestra-lengua_202612266b302051e379b114e4e4d801.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-26T21:15:13+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/C089CEF7-0C7B-4AB1-AD53-CC7009F27005/salvador-illa-presidente-generalitat_96.jpg?crop=1280,720,x0,y63&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "El PP exige explicaciones a la alcaldesa socialista de Ejea tras las adjudicaciones a la empresa vinculada a Sumelzo",
-    "enlace": "https://www.eldebate.com/espana/20261226/pp-exige-explicaciones-alcaldesa-socialista-ejea-adjudicaciones-empresa-vinculada-sumelzo_495545.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-26T18:42:37+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/26/6b2ffc73b5ed8.jpeg"
+    "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
+    "enlace": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
+    "fuente": "elDiario.es",
+    "fecha": "2026-12-26T20:29:37+00:00",
+    "imagen": "https://static.eldiario.es/clip/19e4cc92-42c4-4845-bdca-8bf3e96aac1c_16-9-discover-aspect-ratio_default_0_x1064y404.jpg"
    },
    {
     "titulo": "El PSOE pide a Feijóo que explique qué consecuencias tendría la remigración pactada con Vox",
     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1R0U1gwd2FDQnkyRm16a2UtQU9ValBtWnNWMEZzdnB0b3BrYUROVjJuWHZXbHhMVlBraFAxLUl4YVU3TnNnZUgzMVowUjlJNmdGVzRWekNqVkpSMGRldFpFc3ppYjBfYmhxeEJaXzR3RjJ0SDNIWDJNYnJqQWlpWkpad3BUUm1zcUNZNTIzaHJxR3RQeDhfWlJTQ0FENkFmRkZPTW5xUkNTV2dqY1U4R1lMZV9BUGloRTJsOU9WUjI5UdIBxwFBVV95cUxOX19BUlhHU1NCdzl4STBCTEpLWk9RZDlSd2wxa1lGZ3B1ZS1vRVdHZmk1WWFPVTJ3eGJ3bVRZRGpsQ2RONWtsampHVm1TRTZfS2owQWNFU0hvN1JxUmdkZG5HMnpQVkIwU0VKckluXzZmRmxPbmJmUzdZYWlwUV9MR0xMMHhBR2tvQ2ZYYnNLalFpSHpWeEdsUVpXbkV6YWlDUTJDdnI0SW9uTlBGdnlPdUN1T0ZiVFJTbTVvSTA3V2JFcnNocGdj?oc=5",
     "fuente": "El Diario de Madrid",
     "fecha": "2026-12-26T15:18:35+00:00"
-   },
-   {
-    "titulo": "Bildu pide convertir \"el miedo en rabia\" contra el Gobierno de Feijóo que intentará \"reespañolizar\" el País Vasco",
-    "enlace": "https://www.elespanol.com/espana/politica/20261226/bildu-pide-convertir-miedo-rabia-gobierno-feijoo-intentara-reespanolizar-pais-vasco/1003744507823_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-26T13:46:54+00:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11391430.jpg?p=c:3999:2249:nowe:0:163/w:1706/h:960&h=uwfT9drX"
    },
    {
     "titulo": "PP y Vox alargan su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo",
@@ -112,16 +105,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ0JFc19LaGFYcTFBWHd1Z3VRQXhlZ2xtS2lteXlxV3lXOERaU0JPMEZmUWs3dkZWTHYzQTByZmZOOGVfYnEyMW9SRExNNEdJbnlvU01CMGhiY2REdEJRZzk4dDd6NWxwVmRoMmFtekxBZ1VIVmN3Nm5qR2p2V1RzUGwwQnRJSVBja1hPNWxyaUxLN0FxeUJIMEhpbnY1S3JqNDlqMEx6aGJTSG9RWFdKY3hzS3FrSjRrREZrOGp2cTRLal9pT3A0S3hrOA?oc=5",
     "fuente": "Servimedia",
     "fecha": "2026-12-26T12:31:00+00:00"
+   },
+   {
+    "titulo": "Los 10 protagonistas de 2026 en España, de Feijóo a Maricarmen, Noelia Castillo o Silvia Intxaurrondo",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQekV0ekZwSm9adXdva0dQdGFvbHMzU21HVUt0N3hKWmtjazVnX0hvNTJYMTdHX1IwQTFULS1RZ3p4Q1EzR2xXU01QNUl6dXRpeTBZUy1ZQVN2Q0x1UmxJcnBTRzQ1NVRtQ1psZVdPWjYyVVJpX09qVW9XT1huMDYxZzcyMkNLLU1DZTlaZFZrbEtOVG0tUWM3SURHbUxhVmR2WDBUcXJKdzFscDBsZW53TW5qbWNBOXptdmI3QWpzTk1JbkxEQW5tQ2cyQnRUdUJhWDVXWmxZMW9SQdIB9AFBVV95cUxNejJDTFNaNVc2LXVwdXJxWE9vV0d3clo4b1Q0ck1sbG82VFlaTzhXSm1kVjJVUkJUUWlsRE9PalNXRS0tR1MtbzN0Mk1mOXZLMnJ0M2RrcTVkUUJyZHltckYzVHU4SURuR1dxRDVQZGhERW1teWxlSmU4MFd4cGFpeGVPSmZMZURfMVJtVHhoQlJsZlFoVmxfeU51cGdhdm12Y1VIdXZXcnUtbWRVMFVHOUM1d3VRS2lZWDctOHZNNDF6ZkhobVBBdm5WWXhnX3NIQWVmUzlJTmFRck5yRWF0VGtRX1RPT0VvS0lBZ0lhZHg1WmQ0?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-26T09:57:00+00:00"
    }
   ],
   "PSOE": [
-   {
-    "titulo": "Martínez apuesta porque Castilla y León tenga \"voz propia\" en el nuevo PSOE",
-    "enlace": "https://www.larazon.es/castilla-y-leon/martinez-apuesta-porque-castilla-leon-tenga-voz-propia-nuevo-psoe_202612266b3006e9e379b114e4e4cfb9.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-26T19:40:13+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/232131B2-AEAC-4CAE-BE0E-AC2D8A0BD245/carlos-martinez-visita-mercadillo-navideno-ciudad-zamora_96.jpg?crop=6000,3375,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
    {
     "titulo": "La izquierda, ante la misión de posicionarse en una legislatura con el PSOE en la oposición y en busca de un nuevo liderazgo",
     "enlace": "https://www.lasexta.com/noticias/nacional/izquierda-mision-posicionarse-legislatura-psoe-oposicion-busca-nuevo-liderazgo_202612266b2ff532e379b114e4e4c9b3.html",
@@ -142,6 +134,13 @@
     "fecha": "2026-12-26T15:18:35+00:00"
    },
    {
+    "titulo": "El PSOE considera que no permitir banderas nacionalistas en las aulas es propio de «regímenes autoritarios»",
+    "enlace": "https://www.eldebate.com/espana/galicia/20261226/psoe-considera-no-permitir-banderas-nacionalistas-aulas-propio-regimenes-autoritarios_495482.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-26T14:32:48+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b195c4d72b05.r_d.1218-912-0.jpeg"
+   },
+   {
     "titulo": "Voces del PSOE creen que el rumbo de la gestora dificulta cerrar la sucesión de Sánchez antes de mayo",
     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZkRWWHNyRk1SNC1PUUk1d2dmckNQQTROSDVuOHJJZXVMS002RFJySHlkYktwVThhOFhUckZ3MFlBVVZ4aUU3bzZ3N1JkVU1yTG1UVTltcFh5TGtxTkVQbE9NRGRDOVBleXpLNXdyeTZFNWZMSm5Ea25LZjlsYTgza05xd3RhN2Y1LVhhZVJtS0JkR3JXdUJXR1NNRG12cDFWZlE5ZFF6X0UyaGNnTEdqSFZQVDZDaUlyd04yc1dlbWdHMklfQU9kXzdfWEFnWUVMNjdTM1BweGxfUmJwUnRnU2lORW8?oc=5",
     "fuente": "Artículo 14",
@@ -155,6 +154,13 @@
    }
   ],
   "Vox": [
+   {
+    "titulo": "Illa se acuerda de PP y Vox en su mensaje de Navidad: \"Reforzaremos el autogobierno y nuestra lengua\"",
+    "enlace": "https://www.larazon.es/cataluna/illa-acuerda-vox-mensaje-navidad-reforzaremos-autogobierno-nuestra-lengua_202612266b302051e379b114e4e4d801.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-26T21:15:13+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/C089CEF7-0C7B-4AB1-AD53-CC7009F27005/salvador-illa-presidente-generalitat_96.jpg?crop=1280,720,x0,y63&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
    {
     "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
@@ -185,13 +191,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1R0U1gwd2FDQnkyRm16a2UtQU9ValBtWnNWMEZzdnB0b3BrYUROVjJuWHZXbHhMVlBraFAxLUl4YVU3TnNnZUgzMVowUjlJNmdGVzRWekNqVkpSMGRldFpFc3ppYjBfYmhxeEJaXzR3RjJ0SDNIWDJNYnJqQWlpWkpad3BUUm1zcUNZNTIzaHJxR3RQeDhfWlJTQ0FENkFmRkZPTW5xUkNTV2dqY1U4R1lMZV9BUGloRTJsOU9WUjI5UdIBxwFBVV95cUxOX19BUlhHU1NCdzl4STBCTEpLWk9RZDlSd2wxa1lGZ3B1ZS1vRVdHZmk1WWFPVTJ3eGJ3bVRZRGpsQ2RONWtsampHVm1TRTZfS2owQWNFU0hvN1JxUmdkZG5HMnpQVkIwU0VKckluXzZmRmxPbmJmUzdZYWlwUV9MR0xMMHhBR2tvQ2ZYYnNLalFpSHpWeEdsUVpXbkV6YWlDUTJDdnI0SW9uTlBGdnlPdUN1T0ZiVFJTbTVvSTA3V2JFcnNocGdj?oc=5",
     "fuente": "El Diario de Madrid",
     "fecha": "2026-12-26T15:18:35+00:00"
-   },
-   {
-    "titulo": "Vox propone cerrar la frontera de Ceuta hasta que se expulse a todos los invasores para que no \"entren más espías\" de Rabat",
-    "enlace": "https://www.elespanol.com/espana/20261226/vox-propone-cerrar-frontera-ceuta-expulse-invasores-no-entren-espias-rabat/1003744507763_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-26T14:03:15+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432719.jpg?p=w:1706/h:960&h=BymzsWEL"
    }
   ],
   "Sumar": [
@@ -261,15 +260,7 @@
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2ce7de1eb77.r_d.1066-657-2340.jpeg"
    }
   ],
-  "SALF": [
-   {
-    "titulo": "La Policía sospecha que un gran empresario inmobiliario financió a Alvise para tener \"influencia\" en el Parlamento Europeo",
-    "enlace": "https://www.eldiario.es/politica/policia-sospecha-gran-empresario-inmobiliario-financio-alvise-influencia-parlamento-europeo_1_13756630.html",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-23T20:38:38+00:00",
-    "imagen": "https://static.eldiario.es/clip/995e435b-26f5-421f-9f1e-a7a2128783fb_16-9-discover-aspect-ratio_default_0_x957y762.jpg"
-   }
-  ],
+  "SALF": [],
   "ERC": [
    {
     "titulo": "Ara Més desprecia al Rey y se une al plantón de ERC, Junts, Bildu y BNG: «Nuestro mandato no emana de ninguna corona»",
@@ -366,10 +357,11 @@
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/26/6b2f9b5e36ec9.jpeg"
    },
    {
-    "titulo": "EH Bildu cree que es \"el enemigo a batir\" de PP y Vox y encara sin miedo la nueva etapa porque \"el muro acabará cayendo\"",
-    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc2ZzRWw2bGx5U28xNXBUR2dRRUpkWDZxR0x3dEthUVZUUjEtLXU3LWN5aUFjQkNCS3hBV0VBNHBMdEVRcFF1M29YOGRRTFJ5ajdZQmVDdjh0SkphOEswZUFzQTZqTWRfeVk5SndQd094djFuYlBWTm9tVVJoUWtmRmJQU0xEN1RSSS1RdlpvNTFaT09lNlVEY2lXNVFFM1ZOdTV3blRkUUxJT1ZOa3pISU9nelJ5Yk9XWEwzcVM1WG1yQ0kyRTRvalNBVjJpOGRQNjZ3VlhMUm52WjRiZFczb2k1ZDg?oc=5",
-    "fuente": "Europa Press",
-    "fecha": "2026-12-26T11:02:02+00:00"
+    "titulo": "Bildu se proclama \"el enemigo a batir\" de PP y Vox y apela a \"convertir el miedo de mucha gente en rabia\"",
+    "enlace": "https://www.larazon.es/espana/bildu-proclama-enemigo-batir-vox-apela-convertir-miedo-mucha-gente-rabia_202612266b2f9ea6187d0d4959bfc534.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-26T11:01:58+00:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/BA5F72F2-33D1-416E-B72D-7EB120184BAC/96.jpg?crop=1920,1080,x0,y55&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Oskar Matute sitúa a EH Bildu como objetivo de PP y Vox y confía en que ‘el muro acabará cayendo’",
@@ -473,18 +465,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1owMmxDcF9sWHlNSmRqRndWUnoxTGpxSDFLWnFjekMzOF9STEpPY1R1dzdEamc4Skd5TGhhaVZDM0g5ejE4eG8xQVYtdkpHZ3VsRG9IbzZMWElENjB3ejBaMnIwUlNBcVZ0WnBMWndCVVo1N09VbUx2YWNxdXA0Z1FhNnM5cEdvX0hvbUpuenRDZ2RmakVEX29SWXBiMUFPWDRudTVxaFFBcHFXZmJQNjBYeWxrV1ZjdnhnYXdwdGrSAcYBQVVfeXFMTnRJR2pYUmJQMFZRWkxJaGpyYTl3UXZUUklhQkl1a2R4eTZENkVWc082T3F6WkhsdzliZHJ1NTdQSzhESUlEMGNmSEFVZ2NqSTZWOEZzTURPQmw4RURUWFEzeXpDaUtqc1ozN1puaHpEOWt6UzRPRmFBS1JCam92bHJLWE11NEZMTTFiVGczTFZRbnlPMTdnSmNsa05yTG9iN2c0OWxIMlkzZE40M3BBU3ZBRHZiVmVsdGFHdTBUTlBXSzVDQVl3?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-25T11:24:30+00:00"
-   },
-   {
-    "titulo": "CC comparte el llamamiento del rey al diálogo y reivindica la cohesión territorial",
-    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWnFmZDZrbVJ2RmxaYnRuRzNtME9xVTF1enUyLUVSTm5RXzJBVXRBTmVkNlIyNkVBMDVvQUl1V2tQU2lIYldSWUg3RG9reHZmLUpsUGl1NjNMdmVoaDRqNkdGYU1LaDRFWTNhaW9QQXFnT2dLZ0kyNTQydVo0a3VUc3R5T1YzSUpGcENZZjFKWmx0MEhfSWx6dUsxbU9CQVFzOFpqQ0NqZEZVVldwbHowcjhR?oc=5",
-    "fuente": "coalicioncanaria.org",
-    "fecha": "2026-12-25T10:22:13+00:00"
    }
   ],
   "UPN": [
    {
     "titulo": "“Deberíamos reeditar la coalición UPN-PP, no tendría sentido ir juntos en noviembre y en mayo separados”",
-    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX292RDhXcjBTRmpjNzl0Z0t2bkpJR3ZLSG0yRDRyVTEtWll3Mlp3LVVNZUpLa0tvNl91QUdfOHgtT1F1TE9ReGN0NDdzbjBzMTUxbG9MYUJaWElSbVg0QzItOEw5dDFhSkc0TVoyTG5zeE14RWRoTS1vaEJUTzkxRVhTM0JhTEk2OEdIMUc1TlA0U09mMEtSZHAwYjBqdk1oTzE1a0FqWDBDemxHWkZV?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX292RDhXcjBTRmpjNzl0Z0t2bkpJR3ZLSG0yRDRyVTEtWll3Mlp3LVVNZUpLa0tvNl91QUdfOHgtT1F1TE9ReGN0NDdzbjBzMTUxbG9MYUJaWElSbVg0QzItOEw5dDFhSkc0TVoyTG5zeE14RWRoTS1vaEJUTzkxRVhTM0JhTEk2OEdIMUc1TlA0U09mMEtSZHAwYjBqdk1oTzE1a0FqWDBDemxHWkZV0gG0AUFVX3lxTE4yeEFKVmYwb1llN0lWRVNiQ29TZ3d5VkxfaEZ6ek9OYW52bHg5UE9sY1ZtYTNOT21QSTZ0U1NGQVpQWnYxMk5ycVM3ZlFQTVVSMllDRE9peS02T1ZIaEpYTDRGbXdWelZLQm1ZQm5heWVzcU16MjNwdXN0WHlpS0dOZzJFOXd4YUhJRVVHVEVNbjRrbXdnV0hMNnJobF8tV2NqR0dRRGktSmhTSndSWEhUSXRzMQ?oc=5",
     "fuente": "Noticias de Navarra",
     "fecha": "2026-12-26T19:42:40+00:00"
    },
@@ -560,6 +546,12 @@
   ],
   "AA": [
    {
+    "titulo": "Adelante Andalucía y su sorprendente desplante al Rey",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEV0a0kwMVNxeUJoTkNUQkhQV3V3dkE5OWxLMERvcWtvN0NMeG5JZEFjbWczU0ZnM1FRQXhrUWdiYllaN3NObHJTdnJlcjU5WTB5RnFtZll1UlJUQ0VKVl9YN3I1LUw3WEtCaFp2YmFDMU12cWhlRUN4SkstWmFjVGhkN3U5SUhMbmY5aVUwU3JaZ0Z0ZURpbnh5bVE?oc=5",
+    "fuente": "La Voz de Almería",
+    "fecha": "2026-12-26T17:21:15+00:00"
+   },
+   {
     "titulo": "Del activismo por la vivienda al campo de la enseñanza: el perfil de los cuatro diputados de Adelante Andalucía en el Congreso",
     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaXFKUEhmSnhhUlVCY0hoY3o5WktuZWlMTXRZdmFpUDNUQjlYakZ2UDNRaF9HRWVJY0wzNDg0SG1TdU41aFk1d1lvelNTcVQ2WjJQcWtNaEN6bzlzMmZpSi1oUHZubXFBQmJLWHVWejZPUldQVmo3QkNDcmZTdGhNRndhOS1UVVE2OFNSdW1hRlkyMkNhMUxZQkc4WUpfLW81WWhXTWJiR2k3dGlhbUxQcmJEVnI2OFlWMFdQNWRBeGMzSVpvY3dYUkZLYTA0Tnd6S1dLRzFiM0dsU0UxZjczRHlMUHlDUUgtTnI0RUdfQ1Q5dTV5MWR5R3F30gH6AUFVX3lxTE4zR29Bakp3UEEtMkdYTHRsaGxkc0ZpNUtkR1VxYlZ2UVNBYUJRRmtGLVFhem5Hamowa1ctd21pdjFUX3RldFR4eTg2SkwteVNPazluV0RMbVhIR1NDQVR2dmIzNThBU0NHYkNCaEdNZy01b21hTm84TkJSSVgydWZQVGRycW5pbTA3WmIybzYwR0hFdjJFSENJN2liMDNSTW9uY1F1VC1RMlhyVjlGTzJ0eV95S2F5ZndpZzF2ZzVWU2ZvRW5pWXhWWjI4SFRkdXdhc1RBNHZCOUdaR21uRHBzSklGOXJLUGZTcG5nRGxvR0dqVUNON1VQT3c?oc=5",
     "fuente": "LaSexta",
@@ -589,12 +581,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWTA5X05US3c5WGt1QzAwYTJoT0plcVByVUg2dGpaUXBwZFBPRkFpMWljelVQNV90WVFlbFJmYXpYRDVSR1d4M3g2QWp1cURyWEdPeGg1UFp4c0R4dnJocGhUUnZfd0hTUXFIMjI5WFl6dnYtM3F0MXBnRUtrdDRLdVhVbXo1cjZEWVdBV1BaQWhvb0Zn?oc=5",
     "fuente": "Radio Televisión Canaria",
     "fecha": "2026-12-24T12:27:40+00:00"
-   },
-   {
-    "titulo": "Adelante Andalucía no acudirá a la ronda de consultas con el Rey: \"Somos una fuerza republicana\"",
-    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzdTNnU4QjdpZFRKWUxFMm1TRERRZW55SEJwTmJlRlY4Wlo2RlhiS0V6X1VBRW9IeFUzOUVzeW02Q2RhRnNSMVJpaGFSYXZ1cmRIZk5KbF9ZM3VFa1lvcndGNzFJWDBSUG5xTENiby1jN2h6OHhPa09STGxDMEs0MVJXY01vbVVCaUtONWdIc20xWTJaakdiaE96SXgxeDVja01Hanpxb9IBpwFBVV95cUxQYzc3TzFRdUZ0dXpucDdfYTUyUlhGblpmektpWnFQRHVoVFZHanpoWWNFeHFHd2UzbU9UQmhVNUMxcEZGbld0Z01zSmNHeThfNVNHeDlwWVV6dWtnMm93bHRQYXFkMlFxU2p3d2s4TlpDMDFONWJHVTJCZVdnSEszalZDNXN0dTRPR2czMzgyWXlyX0p3c05POUo1aUU0NEVzRmYza21FWQ?oc=5",
-    "fuente": "El Periódico",
-    "fecha": "2026-12-24T12:24:01+00:00"
    }
   ]
  },
@@ -621,6 +607,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWTVjSlQ0NGRhaDhFeC1HTldVeDFZNGg5N2JPWk1TVVF3ZzdGUVhZVFZxb3YzaFhFYjBzWFZmTXhpU0otbWd2czhTeUpUbzdQWTZZU3hfTXJDX1dSMmE4SHR4T2wtVmg0ckhqTFN6dVhfX0VlbnItckdWQ3FQelV5MEpyRHFZYnlVWUlFRkJLdnhQa0Z4WGxYX2ctT3V6djgtRXhqZUVjWll6cnFGYWFDS0YyakRBYk1Nd3pNT1cxaU9SMTZtTDYxeUhCREcya3djMllpOWpaTGxDeGhwLVpGZnhIaWdBZTREa1ljUy1HQ2FkeEVMNEI0ZHR0eFlWMUNR?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-24T10:45:10+00:00"
+   },
+   {
+    "titulo": "¿El Congreso convalida la subida del 3,5% de pensiones con el voto a favor de todos menos Vox?",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaWJoM28weUk1aDVwdkN1U1AzM1k3T1JUUDFqeXpsa256VmlnOU5qOTNMM09UYWxIOTAxZ0JKX0tDbjRJdERrQWp4Tm1QdmJWS3lxSDhpUWZncWtBZVdiTXU3UlBSYUthMFNERzRCTjFodHM1ajF3MmhLYmxOMEJNRmRsYXRsaWw4bDFsSHlwZk1BVFdLVVlTM0RSYW45SDd1a2t5VWpEZ3lSUnltRjN3b2NQaVQxNnpMYU00YlN5NjhMdUk?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-24T09:33:04+00:00"
    },
    {
     "titulo": "El fiscal europeo que “investiga a Vox” y el “registro” de la sede del partido: preguntas y respuestas",
@@ -748,6 +740,12 @@
    "fecha": "2026-12-24T10:31:08+00:00"
   },
   {
+   "titulo": "¿El Congreso convalida la subida del 3,5% de pensiones con el voto a favor de todos menos Vox?",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaWJoM28weUk1aDVwdkN1U1AzM1k3T1JUUDFqeXpsa256VmlnOU5qOTNMM09UYWxIOTAxZ0JKX0tDbjRJdERrQWp4Tm1QdmJWS3lxSDhpUWZncWtBZVdiTXU3UlBSYUthMFNERzRCTjFodHM1ajF3MmhLYmxOMEJNRmRsYXRsaWw4bDFsSHlwZk1BVFdLVVlTM0RSYW45SDd1a2t5VWpEZ3lSUnltRjN3b2NQaVQxNnpMYU00YlN5NjhMdUk?oc=5",
+   "fuente": "Maldita.es",
+   "fecha": "2026-12-24T09:33:04+00:00"
+  },
+  {
    "titulo": "Así funcionan las comisiones permanentes del Congreso: los grupos tienen 10 días para configurarlas",
    "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KbjRrTHg2WkJCYmwwRldYZm9fLUlmVzdhNGxxek52c3I0WUp1VlNzV01QeVk2OEpUcW96a2dDX2kxMWE0dzgxNkNYam1CSnE4LTRSQmZJMnVlQ1M3R2dYd3dVVmxELUpXa2ZvS2YtbVFfUQ?oc=5",
    "fuente": "Newtral",
@@ -764,12 +762,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN0JnTW9VdWRyd3BCZ3JraFpScmFkRUlkN0s5UmZzXzN5U3JrRnV2UVFoMGtaVDJ5QllJR3QwX1Ruak51aktEM0FBRFVaaEI5RWhKa0c0NmwxTW16eE9lNzlGWG9hQ3Y0Ym5MMUtENEVoS1F4eUV2b1dHYnJUNi04R3FScGlfYkE?oc=5",
    "fuente": "Newtral",
    "fecha": "2026-12-23T15:06:03+00:00"
-  },
-  {
-   "titulo": "FACT-CHECK: Los expresidentes Adolfo Suárez y Felipe González fueron diputados tras dejar la Moncloa pese a lo que dice García-Page",
-   "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZVGpXSW9SanJocFdQM2JQajh3OHg5WUlody1jdzFTVlljN0psckJZb0paaE9JbTNoV2dTYjdrVWR1a1BEWnBNTW5Qd0J4MGxWc2otZXF6STB5cUZ2Q19CSVpJRGtIWDNqMnV0aUQ5S3FpOXh0?oc=5",
-   "fuente": "Newtral",
-   "fecha": "2026-12-23T14:51:03+00:00"
   }
  ],
  "polemicas": [
@@ -888,10 +880,6 @@
   },
   {
    "nombre": "El Salto",
-   "grupo": "izquierda"
-  },
-  {
-   "nombre": "Nueva Tribuna",
    "grupo": "izquierda"
   },
   {
