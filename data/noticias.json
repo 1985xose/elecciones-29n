@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-27T01:01:38+00:00",
+ "actualizado": "2026-12-27T02:01:44+00:00",
  "generales": [
+  {
+   "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
+   "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+   "fuente": "laSexta",
+   "fecha": "2026-12-27T02:59:23+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
+   "enlace": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-27T01:59:35+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1520905374-R8xBuHd2n1xNYjAPGaYN38J-1200x840@diario_abc.jpg"
+  },
   {
    "titulo": "La fecha de las primarias del PSOE",
    "enlace": "https://www.lavanguardia.com/politica/20261226/11717398/fecha-primarias-psoe.html",
@@ -14,20 +28,6 @@
    "fuente": "elDiario.es",
    "fecha": "2026-12-26T20:29:37+00:00",
    "imagen": "https://static.eldiario.es/clip/19e4cc92-42c4-4845-bdca-8bf3e96aac1c_16-9-discover-aspect-ratio_default_0_x1064y404.jpg"
-  },
-  {
-   "titulo": "Martínez pide que el PSCL tenga «voz» dentro del nuevo Partido Socialista para que la España interior «no sea la gran olvidada»",
-   "enlace": "https://www.abc.es/espana/castilla-leon/martinez-pide-pscl-voz-dentro-nuevo-partido-20261226192614-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-26T20:11:39+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/martinez-zamora-R8rVelB8KqO7aFDVEJDREnL-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
-   "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-26T19:59:32+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "Hazte Oír pide acusar por separado en el \"caso cloacas\" porque para el PP Sánchez es \"pasado\"",
@@ -75,25 +75,25 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
+    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-27T02:59:23+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox",
+    "enlace": "https://www.elmundo.es/espana/2026/12/27/6b2fdb53e85ece7e608b4590.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-27T02:18:09+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982984048024.jpg"
+   },
+   {
     "titulo": "La competencia entre PP, Vox y Aliança Catalana",
     "enlace": "https://www.lavanguardia.com/politica/20261226/11717399/competencia-pp-vox-alianca-catalana.html",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-26T23:29:17+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
-   },
-   {
-    "titulo": "Feijóo avisa a sus socios del PPE de que España debe influir tanto como Alemania: \"Vamos a tirar del carro\"",
-    "enlace": "https://www.elmundo.es/espana/2026/12/26/6b2fda7dfdddff380e8b45b0.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-26T22:41:49+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982982031015.jpg"
-   },
-   {
-    "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
-    "enlace": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-26T20:29:37+00:00",
-    "imagen": "https://static.eldiario.es/clip/19e4cc92-42c4-4845-bdca-8bf3e96aac1c_16-9-discover-aspect-ratio_default_0_x1064y404.jpg"
    },
    {
     "titulo": "El PSOE pide a Feijóo que explique qué consecuencias tendría la remigración pactada con Vox",
@@ -102,20 +102,26 @@
     "fecha": "2026-12-26T15:18:35+00:00"
    },
    {
-    "titulo": "Bildu pide convertir \"el miedo en rabia\" contra el Gobierno de Feijóo que intentará \"reespañolizar\" el País Vasco",
-    "enlace": "https://www.elespanol.com/espana/politica/20261226/bildu-pide-convertir-miedo-rabia-gobierno-feijoo-intentara-reespanolizar-pais-vasco/1003744507823_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-26T13:46:54+00:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11391430.jpg?p=c:3999:2249:nowe:0:163/w:1706/h:960&h=uwfT9drX"
-   },
-   {
     "titulo": "PP y Vox alargan su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo",
     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSEJqY1pfRDM1OFloXzdQY1pxaVRnamRpeXQwTkZySVlvQ2RGWTlzS2xCTlczRkhoOXJDRDJzc3l3N3pQR25jekszSXk3c3F0ekNTQ2V3TlBuZEEwRFNMeEF0ajl5ZjdKMWR0a2hpVW0xaEEwZ0dJN3NkdlN6THBvLXJObWN6WVFyRnNGMERCZ1NkVlVobjFYWnBZTlc3OU9YLU14M1hPYnhhMUJkSk9WdVVQX3JQcXJ5dDh3bmVhRGJ6dXh0eUNkeWFQU3RSVkFrRm9KR05yT1dLQ1BVNEhSRW54VDdzOHFVN2NERDNTWGdGNWvSAfMBQVVfeXFMUHI4WnE3TU44QWl5eFVCNlVyVWxfZ1JGeGxSVnZJSjcxX08tYXNQNWI0UmN3aHgtR1BnTEUwRkN0NWtRSHNaUlFmMUtiVERDcnVad2RHNUZ6MktRNVFtMzVCZWtGLWxmRlpFUGg5TU9rSlNLR3Z2cjVIVWE5LXdVd1pkeVcwd19tTFc3c2Z1LTR1dkphSjdGZ2U0UGFDS3hDWE1STmhjcUFXeF8xUEFlZFN0MERVRHdHeDlSV2dNWFJvc0l4N3RrdFBJTWotb3FhV1VIa3NEWHZrRkJZemZwTVZ4WlVhZFpTWE1QeEVBcS0wOG9J?oc=5",
     "fuente": "Antena 3 Noticias",
     "fecha": "2026-12-26T12:35:51+00:00"
+   },
+   {
+    "titulo": "El PSOE exige a Feijóo que explique “de forma inmediata” qué significa y las consecuencias que tendrá la remigración",
+    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ0JFc19LaGFYcTFBWHd1Z3VRQXhlZ2xtS2lteXlxV3lXOERaU0JPMEZmUWs3dkZWTHYzQTByZmZOOGVfYnEyMW9SRExNNEdJbnlvU01CMGhiY2REdEJRZzk4dDd6NWxwVmRoMmFtekxBZ1VIVmN3Nm5qR2p2V1RzUGwwQnRJSVBja1hPNWxyaUxLN0FxeUJIMEhpbnY1S3JqNDlqMEx6aGJTSG9RWFdKY3hzS3FrSjRrREZrOGp2cTRLal9pT3A0S3hrOA?oc=5",
+    "fuente": "Servimedia",
+    "fecha": "2026-12-26T12:31:00+00:00"
    }
   ],
   "PSOE": [
+   {
+    "titulo": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
+    "enlace": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-27T01:59:35+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1520905374-R8xBuHd2n1xNYjAPGaYN38J-1200x840@diario_abc.jpg"
+   },
    {
     "titulo": "La fecha de las primarias del PSOE",
     "enlace": "https://www.lavanguardia.com/politica/20261226/11717398/fecha-primarias-psoe.html",
@@ -142,13 +148,6 @@
     "fecha": "2026-12-26T15:18:35+00:00"
    },
    {
-    "titulo": "El PSOE considera que no permitir banderas nacionalistas en las aulas es propio de «regímenes autoritarios»",
-    "enlace": "https://www.eldebate.com/espana/galicia/20261226/psoe-considera-no-permitir-banderas-nacionalistas-aulas-propio-regimenes-autoritarios_495482.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-26T14:32:48+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b195c4d72b05.r_d.1218-912-0.jpeg"
-   },
-   {
     "titulo": "Voces del PSOE creen que el rumbo de la gestora dificulta cerrar la sucesión de Sánchez antes de mayo",
     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZkRWWHNyRk1SNC1PUUk1d2dmckNQQTROSDVuOHJJZXVMS002RFJySHlkYktwVThhOFhUckZ3MFlBVVZ4aUU3bzZ3N1JkVU1yTG1UVTltcFh5TGtxTkVQbE9NRGRDOVBleXpLNXdyeTZFNWZMSm5Ea25LZjlsYTgza05xd3RhN2Y1LVhhZVJtS0JkR3JXdUJXR1NNRG12cDFWZlE5ZFF6X0UyaGNnTEdqSFZQVDZDaUlyd04yc1dlbWdHMklfQU9kXzdfWEFnWUVMNjdTM1BweGxfUmJwUnRnU2lORW8?oc=5",
     "fuente": "Artículo 14",
@@ -157,25 +156,25 @@
   ],
   "Vox": [
    {
+    "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
+    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-27T02:59:23+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox",
+    "enlace": "https://www.elmundo.es/espana/2026/12/27/6b2fdb53e85ece7e608b4590.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-27T02:18:09+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982984048024.jpg"
+   },
+   {
     "titulo": "La competencia entre PP, Vox y Aliança Catalana",
     "enlace": "https://www.lavanguardia.com/politica/20261226/11717399/competencia-pp-vox-alianca-catalana.html",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-26T23:29:17+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
-   },
-   {
-    "titulo": "Illa se acuerda de PP y Vox en su mensaje de Navidad: \"Reforzaremos el autogobierno y nuestra lengua\"",
-    "enlace": "https://www.larazon.es/cataluna/illa-acuerda-vox-mensaje-navidad-reforzaremos-autogobierno-nuestra-lengua_202612266b302051e379b114e4e4d801.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-26T21:15:13+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/C089CEF7-0C7B-4AB1-AD53-CC7009F27005/salvador-illa-presidente-generalitat_96.jpg?crop=1280,720,x0,y63&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
-    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-26T19:59:32+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "\"Vox se interesa por la nación\": así ven los futuros votantes a la extrema derecha a través de TikTok",
