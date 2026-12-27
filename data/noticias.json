@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T05:01:34+00:00",
+ "actualizado": "2026-12-27T06:01:55+00:00",
  "generales": [
   {
    "titulo": "Un empate a 6 dejaría el Constitucional en manos de Ramón Sáez, el magistrado propuesto por el PSOE",
@@ -7,6 +7,13 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-27T05:48:51+01:00",
    "imagen": "https://okdiario.com/img/2026/12/26/montaje-ramon-saez-y-el-tribunal-constitucional-interior.jpg"
+  },
+  {
+   "titulo": "El tijeretazo de PP y Vox golpearía a los grupos pequeños del Congreso",
+   "enlace": "https://www.infolibre.es/politica/tijeretazo-pp-vox-golpearia-grupos-pequenos-congreso_1_2243307.html",
+   "fuente": "infoLibre",
+   "fecha": "2026-12-27T05:01:40+00:00",
+   "imagen": "https://static.infolibre.es/clip/471bbcd7-2816-4ee3-9d21-60f1b7950434_16-9-aspect-ratio_default_0.jpg"
   },
   {
    "titulo": "Almeida pisa el acelerador en las grandes obras que cambiarán Madrid",
@@ -37,18 +44,11 @@
    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/isa-serra-con-ione-belarra.jpg"
   },
   {
-   "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
-   "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-27T02:59:23+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
-   "enlace": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-27T01:59:35+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1520905374-R8xBuHd2n1xNYjAPGaYN38J-1200x840@diario_abc.jpg"
+   "titulo": "Armengol decide no ser candidata a presidenta y el PSOE entra en una larga guerra fría",
+   "enlace": "https://www.elsaltodiario.com/psoe/armengol-decide-no-ser-candidata-presidenta-psoe-entra-una-larga-guerra-fria?utm_source=feed",
+   "fuente": "El Salto",
+   "fecha": "2026-12-27T04:00:00+00:00",
+   "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/36863d50/photo1692282675.jpg?v=63859502090"
   },
   {
    "titulo": "La fecha de las primarias del PSOE",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "El tijeretazo de PP y Vox golpearía a los grupos pequeños del Congreso",
+    "enlace": "https://www.infolibre.es/politica/tijeretazo-pp-vox-golpearia-grupos-pequenos-congreso_1_2243307.html",
+    "fuente": "infoLibre",
+    "fecha": "2026-12-27T05:01:40+00:00",
+    "imagen": "https://static.infolibre.es/clip/471bbcd7-2816-4ee3-9d21-60f1b7950434_16-9-aspect-ratio_default_0.jpg"
+   },
+   {
     "titulo": "Feijóo heredará una creciente crisis migratoria en Canarias, que cierra 2026 con el doble de irregulares que el año anterior",
     "enlace": "https://www.elespanol.com/espana/politica/20261227/feijoo-heredara-creciente-crisis-migratoria-canarias-cierra-doble-irregulares-ano-anterior/1003744507378_0.html",
     "fuente": "El Español",
     "fecha": "2026-12-27T05:00:00+01:00",
     "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432598.jpg?p=c:4001:2254:nowe:0:114/w:1706/h:960&h=GHuaJeLh"
-   },
-   {
-    "titulo": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
-    "enlace": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
-    "fuente": "El País",
-    "fecha": "2026-12-27T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/WR6WD7IDSJJZXOL7NQOOQZ6DTU.jpg?auth=e60c7e311f4879d817fba8507a3681acca9e9fe500edf06c469cfc61d9c43911"
    },
    {
     "titulo": "La hipoteca que Feijóo debe pagar sí o sí",
@@ -117,11 +117,30 @@
   ],
   "PSOE": [
    {
+    "titulo": "Las pesquisas sobre el asalto de Ceuta ponen el foco en Marruecos y la respuesta de Sánchez",
+    "enlace": "https://www.lavanguardia.com/politica/20261227/11717253/pesquisas-sobre-asalto-ceuta-ponen-foco-marruecos-sanchez.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-27T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b300271a27fb.jpeg"
+   },
+   {
     "titulo": "Un empate a 6 dejaría el Constitucional en manos de Ramón Sáez, el magistrado propuesto por el PSOE",
     "enlace": "https://okdiario.com/espana/empate-6-dejaria-constitucional-manos-ramon-saez-magistrado-propuesto-psoe-21472896",
     "fuente": "OKdiario",
     "fecha": "2026-12-27T05:48:51+01:00",
     "imagen": "https://okdiario.com/img/2026/12/26/montaje-ramon-saez-y-el-tribunal-constitucional-interior.jpg"
+   },
+   {
+    "titulo": "Varios barones del PSOE creen que el calendario pactado hace \"muy difícil\" celebrar el congreso antes de mayo",
+    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWUxna1UzZGZBNmFLcVhkRHZsQUFqS1lyckJmT1BscklMWnFTTlk5QmpBNnV3TUtENjdESmNUMzUzdFNwWE1hWTVaWWZZcUxLZnVTSFdVT1J6aWhlUlpMcGFFSmpxSEMxZjB2VDFGbzJnX3NWMTAwMkdHbFdOZThybWFoWDBxam84U0k1YzdNM2tESjdYNnNkYkZZd09Jem9tOEVhUF9vbkJpNVdtaTlJSFdLVnZiSnBNSmx2Q01RczJ2TUVSaTBj0gHHAUFVX3lxTE9hVWg1eWZvZ093TG1ZTXZlSDVFbm1MR3hycTZNZEJsUHNJNFY5M19pWjZFTHE4ZzlBTDJSZW12cHBXeTdvTlZnb1FNSkMzX2I2anZzVUVqRzdLVjJlUnI1bFRSOTFSY2RuR0FlN0syR2JEcVhZN0dSV3pLS3laU211UW9VVEplbDBEQV9KUGpncFJWMkxhM2VwUWplVUk3ME1ZUS0zQ0x2T3JoWkROdXBPRWVhWVgwem5jZkQ4RjNJUV9OV3BkZkU?oc=5",
+    "fuente": "El Periódico",
+    "fecha": "2026-12-27T05:00:51+00:00"
+   },
+   {
+    "titulo": "El PSOE en la encrucijada",
+    "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEFIWHRkYUstV24xbTExeG9JTDB5a2FqMGhXOUJZa0NZSU9iamNfcUdtbDJiWG0xTENRM2NqRU1kSVl2bGlYeXp5cjRrNWhtUmV4RWlxOTk5YmpBMElfMnVpZHFsMWdlWG5aVXVVOWh2WnhBZlBndW5KT2tCQlVBM2pvaW7SAYoBQVVfeXFMTkR5VGp2MTNaaGF5TWVXUFpOUlJ6OHVtYzhtYjRvek5jMWVGZHN4Z1hSZWhwYWxKc2RHV0xSYzVlVFRtZERtRmZuazFDR214Ul93anNqWDQ5RDZPVGZuV3RtWklJdDZnaXlGRVp4YWlvcEtQRTMxNUVMOEY0ZmpYRDE5UlBzeVI2am53?oc=5",
+    "fuente": "Levante-EMV",
+    "fecha": "2026-12-27T05:00:27+00:00"
    },
    {
     "titulo": "El PSOE aparca en Navidad el debate sobre la fecha de la sucesión de Sánchez",
@@ -135,35 +154,21 @@
     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSlp6V0pSREtKM2ZEWjRubzU3UE1UZWVxUldYOERMZ0tfZG4yOU5UQXdpelBFOWpsV0hLSHlEazRmSGZuLS1TVkVwNDdRXzBCVkNWS0RuYjJPRk92VzU5ZXRwOUNodTl5Z1J6SFVrWjE3SGVnM2Q5dVVpa3NITU5Zcm9WUS1vYU95YThCNzViaHdoMGs3ZWVoSlMwVW03S2FDMUx0VkVkdFFNUG5DREc5MWhJN2RjQl9tRV8yMFVnLThGOFJuVG1YUFpsNExtVWNYUEZhd2R2R0dRNGFZT1BkQjZWNnhJb29iSXpGWmcxVkhrWEVWdk9ieNIB_gFBVV95cUxNOXZSYWNJbmswWVBCMV80dUw4YnJHdUcwc3d2Qy1sSW5IZlNnTEN2LTR2QUpfNnFNYnRsMXljVGhHWmx6S1N1c3ZRVWptV3hzemlsVkZVREptMTU4OEx3VTczSHI2S2stVlRxSTZuWFlZRHpJU1d5aC00OGFvUUZOTW1kUlZVZk1Vd25WUmM2UGIwbFJtOS16OXk5bEVDZ0NLMTZjREQ1eWllbEtRRkxjdmZBaFMxdWJYaEw0NWV3djhNY0lxcVFpaXBLUzJhZHBEREhOMW05U0EwSWIwNlVoTl9qZVdaQlFOcHhwZ1lObURKVkdqTW1MUVlEWmx5QQ?oc=5",
     "fuente": "Vozpopuli",
     "fecha": "2026-12-27T03:45:00+00:00"
-   },
-   {
-    "titulo": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
-    "enlace": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-27T00:56:58+00:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1520905374-R8xBuHd2n1xNYjAPGaYN38J-1200x840@diario_abc.jpg"
-   },
-   {
-    "titulo": "La fecha de las primarias del PSOE",
-    "enlace": "https://www.lavanguardia.com/politica/20261226/11717398/fecha-primarias-psoe.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-26T23:29:14+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
-   },
-   {
-    "titulo": "La estabilidad del pacto PP-Vox y el relevo en el PSOE: las dos incógnitas de la nueva legislatura",
-    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeUFYa0dmN2liaWQ3YTlzVHd5TzI2Nk1kMTQzOXg0NlVoS3JMaWZRZVQ3Z3RpcTV2bnFlNUlQa2FXUDVzT2VrZUlhSjhpTzcya2NWWVl1d0pmSktMSnR1RUY5Sklmdmgxa2JHNm9MdlRFS2ZZZmg0OVRCNUVoR0pOeTdLMHNzSS1MdkN1M0dqX29DdWEwUFBXWkFBN1dncG4tTkwtNWM5ekJTaTdaMVFfaGZIWFBoRUhoZXg5anNJSDlLSnZrV2tLczhDQnVMa3ZWeThXbFJKcFZDWEdvYmxCWXFUdmlMUdIB-gFBVV95cUxNcU5JLXFseXdjeEZVbTJZcjhyWEpNZUJwekhvSnhZRnJlWjg2SVZtdTMtNXhhZXYzZFlhUzFQVTl0YTdrblV1WklKVE5HSC1PTEJLdXNvQ2U2bjhjbTRoQ3FabW40bEIzQmRaWWZya3RZelctR2U3VlZTSUhUUlNDYzRJT19PdmtuSDYycmRlSDRNdmx6S1lkbDgwQnZQZERmNC1RN1Zrb0VwZWJsOTQ3cktvTkQyWG9YanZsR2RIdHpGV3NNajJGT2lNLUtqeWY3blFsSzhxVFQwcmlLVWhrTzNhSlZoOG00V1YzalVucDIybkNqTjNJQjZ3?oc=5",
-    "fuente": "Cadena SER",
-    "fecha": "2026-12-26T17:15:41+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
-    "enlace": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
-    "fuente": "El País",
-    "fecha": "2026-12-27T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/WR6WD7IDSJJZXOL7NQOOQZ6DTU.jpg?auth=e60c7e311f4879d817fba8507a3681acca9e9fe500edf06c469cfc61d9c43911"
+    "titulo": "\"Coherencia frente a pactos de conveniencia\": Vox convierte su récord en Cartagena en plataforma para 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRWxhRFpuMUFlcDVSYmRFRHpGUDZnN2pFUFpidG5wdXVhRl8ydTIwdG9oZy1tZzFQRVFnbS1wWjBtbEpjemNrQTV5MTVodEtuWmhhWldISEl5OXAwQmROVGJtdlJWcEpwWV9mRTY2UHZ2LUhDUW4wXzg2a2pHcWI0TjIxeGEyc1E1RlFuc2hjMHdpY2JEb1NMdE5WYjNOYWVOYzJfRXpvTjFGeE1WM2p3VVJLVUt1TmZuU0ViWjJxa3B3bkFBSW8zalZRM3gxdXdxUTA4d3R2MlItVzhaOTByWl9WOA?oc=5",
+    "fuente": "Murcia Plaza",
+    "fecha": "2026-12-27T05:03:49+00:00"
+   },
+   {
+    "titulo": "El tijeretazo de PP y Vox golpearía a los grupos pequeños del Congreso",
+    "enlace": "https://www.infolibre.es/politica/tijeretazo-pp-vox-golpearia-grupos-pequenos-congreso_1_2243307.html",
+    "fuente": "infoLibre",
+    "fecha": "2026-12-27T05:01:40+00:00",
+    "imagen": "https://static.infolibre.es/clip/471bbcd7-2816-4ee3-9d21-60f1b7950434_16-9-aspect-ratio_default_0.jpg"
    },
    {
     "titulo": "PP y Vox pondrán coto al «coladero» de pisos patera de inmigrantes ilegales en Castilla y León",
@@ -190,12 +195,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeUFYa0dmN2liaWQ3YTlzVHd5TzI2Nk1kMTQzOXg0NlVoS3JMaWZRZVQ3Z3RpcTV2bnFlNUlQa2FXUDVzT2VrZUlhSjhpTzcya2NWWVl1d0pmSktMSnR1RUY5Sklmdmgxa2JHNm9MdlRFS2ZZZmg0OVRCNUVoR0pOeTdLMHNzSS1MdkN1M0dqX29DdWEwUFBXWkFBN1dncG4tTkwtNWM5ekJTaTdaMVFfaGZIWFBoRUhoZXg5anNJSDlLSnZrV2tLczhDQnVMa3ZWeThXbFJKcFZDWEdvYmxCWXFUdmlMUdIB-gFBVV95cUxNcU5JLXFseXdjeEZVbTJZcjhyWEpNZUJwekhvSnhZRnJlWjg2SVZtdTMtNXhhZXYzZFlhUzFQVTl0YTdrblV1WklKVE5HSC1PTEJLdXNvQ2U2bjhjbTRoQ3FabW40bEIzQmRaWWZya3RZelctR2U3VlZTSUhUUlNDYzRJT19PdmtuSDYycmRlSDRNdmx6S1lkbDgwQnZQZERmNC1RN1Zrb0VwZWJsOTQ3cktvTkQyWG9YanZsR2RIdHpGV3NNajJGT2lNLUtqeWY3blFsSzhxVFQwcmlLVWhrTzNhSlZoOG00V1YzalVucDIybkNqTjNJQjZ3?oc=5",
     "fuente": "Cadena SER",
     "fecha": "2026-12-26T17:15:41+00:00"
-   },
-   {
-    "titulo": "El PSOE pide a Feijóo que explique qué consecuencias tendría la remigración pactada con Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1R0U1gwd2FDQnkyRm16a2UtQU9ValBtWnNWMEZzdnB0b3BrYUROVjJuWHZXbHhMVlBraFAxLUl4YVU3TnNnZUgzMVowUjlJNmdGVzRWekNqVkpSMGRldFpFc3ppYjBfYmhxeEJaXzR3RjJ0SDNIWDJNYnJqQWlpWkpad3BUUm1zcUNZNTIzaHJxR3RQeDhfWlJTQ0FENkFmRkZPTW5xUkNTV2dqY1U4R1lMZV9BUGloRTJsOU9WUjI5UdIBxwFBVV95cUxOX19BUlhHU1NCdzl4STBCTEpLWk9RZDlSd2wxa1lGZ3B1ZS1vRVdHZmk1WWFPVTJ3eGJ3bVRZRGpsQ2RONWtsampHVm1TRTZfS2owQWNFU0hvN1JxUmdkZG5HMnpQVkIwU0VKckluXzZmRmxPbmJmUzdZYWlwUV9MR0xMMHhBR2tvQ2ZYYnNLalFpSHpWeEdsUVpXbkV6YWlDUTJDdnI0SW9uTlBGdnlPdUN1T0ZiVFJTbTVvSTA3V2JFcnNocGdj?oc=5",
-    "fuente": "El Diario de Madrid",
-    "fecha": "2026-12-26T15:18:35+00:00"
    }
   ],
   "Sumar": [
@@ -245,10 +244,10 @@
    },
    {
     "titulo": "Un año de contrastes en la izquierda: del auge territorial a la crisis de Podemos e IU",
-    "enlace": "https://www.elmundo.es/espana/2026/12/26/6b2f7ca0fdddff2b668b456e.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-26T09:42:05+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982739336886.jpg"
+    "enlace": "https://www.larazon.es/espana/ano-contrastes-izquierda-auge-territorial-crisis-podemos_202612266b2f95f1e379b114e4e4a588.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-26T11:25:23+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/18/351FD29D-772B-4C34-83C5-CCFB099FC86F/96.jpg?crop=4000,2250,x0,y208&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "De 335.740 votos en 2016 a apenas 5.069 el 29N: las claves del descalabro de Podemos en Euskadi según el sociólogo Imanol Zubero",
@@ -368,9 +367,10 @@
    },
    {
     "titulo": "Bildu se proclama \"el enemigo a batir\" de PP y Vox y apela a \"convertir el miedo de mucha gente en rabia\"",
-    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGRwVTcteVgydGdkVWNuN3Jlc2g1dzhDcmx4UjlSNWVYaXFLWkdrRm81dFowMEtHNEVEaWU0Y1VTR2pfbFNoa25veXZ0M2hlV3hON1pSZlZqdTNvWWxDa1JHd3NfSUVLTUF6bEVUTlNhbWdGdmN1TVM0NVRVckRoRURfVjdXT3l3OWIya1ZmV1lZdVFYRTJObkZRODRreEtsdDY3VHRYb2JsbU1FUWtZU3dXZHVMU19KMXpSTWVCT05YU0NJTnJMRUhocUU1eWdZdHJ2Q1FHTdIB6wFBVV95cUxPb2RZT1JYU3o4eG1VcnYyN3dBUEJpY05NNlJPb3pYVGw3aVllLWd0SDFJaWlnSHg5b0ljVzRKZ1ZNU3VyT1JVa2xqWFhzRHdsX19YM3B5VWZQZzM5bWNFWE1pd1YwZHV2WlE4RXh2R3AyOFhhTlljRzBFbFU1VWlvS0xBZHViVm12WXRzMjhGTVpjSjhQdlRHa3VFQ1NfQnhUdVduNTY0REVjLWVkU2s1OEM1NW11LXdVWUQ1d0RGdzUyMEV3WEVMQXFRYlpnX2pWakZ3VS1sM1U5TWh0QW1WRHFJcGFCUjg0LXBr?oc=5",
+    "enlace": "https://www.larazon.es/espana/bildu-proclama-enemigo-batir-vox-apela-convertir-miedo-mucha-gente-rabia_202612266b2f9ea6187d0d4959bfc534.html",
     "fuente": "La Razón",
-    "fecha": "2026-12-26T11:01:58+00:00"
+    "fecha": "2026-12-26T11:01:58+00:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/BA5F72F2-33D1-416E-B72D-7EB120184BAC/96.jpg?crop=1920,1080,x0,y55&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "Oskar Matute sitúa a EH Bildu como objetivo de PP y Vox y confía en que ‘el muro acabará cayendo’",
@@ -631,12 +631,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcmp3eW12UzY0MnJTd1dyamxNYVMyNEdUcnhoZXlUMUFBSjRYNFg0N1lqd0E5bGJ4Z2loUlZUNnVDUzRWbXBUTy1LTWdKemo5SlhaWXNUNXUyV1ZTcXl0SzFaalZULVBucDEtLTZiZjIxLXNqdEtFeFRDNGtUQkNWOW4tNWVkajlhQlM3WmFzQ0FrU0dRNURKUHk2WlpESmV4RzFXRERzNERkdmtsUWtadHg2SW1KRjlOSUEyMUs2VUM4S0JhNklrTzJETU9KTmpNX3dMdGdjTmdPMnc?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-14T16:45:53+00:00"
-   },
-   {
-    "titulo": "¿Yolanda Díaz quiere marcar los productos israelíes que se venden en España para señalar a sus clientes?",
-    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOFJ3MHRiNm4xU01WT2VROEt5TFZqRTdJTV9HLWhBVjQwY1ZiZHZyenZjdTFWQ3RhVm5vejdabkdYUkdsRUZmZ3NPeXJnMmNtN1lyZ2twaFpTb0VYaUNUMS1sYXZBNFhjRU1iSjliVEN4R2N1djA4LW5zbENtS0JKNWdXNHJqNDFHOTI0Vl9zbmtncjVjYnZGNno3UGJHbVlCdFpJb0xOenlrWEVmRERLd3NnQjZhNWxNWHhKaTB1RXZ6NzgwWEUzQTlSSHlVY0NIQnc?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2025-09-15T10:23:02+00:00"
    }
   ],
   "Podemos": [
