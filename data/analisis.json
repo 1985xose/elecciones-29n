@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-27T12:01:18.262Z",
+ "actualizado": "2026-12-27T13:01:13.856Z",
  "media_bruta": {
-  "PP": 32.59851338199298,
-  "PSOE": 29.702600715637416,
-  "Vox": 16.183626309657203,
-  "Sumar": 6.522135617129245,
-  "ERC": 2.90208586703492,
-  "AA": 2.124065923980755,
-  "Bildu": 1.6494427163436147,
-  "SALF": 1.6979295795246714,
-  "Junts": 1.3873029542745412,
-  "BNG": 0.9348781590798005,
-  "PNV": 0.8391134953052671,
-  "CCa": 0.4542444304119901,
+  "PP": 32.62357396635578,
+  "PSOE": 29.677579731803032,
+  "Vox": 16.15857463435354,
+  "Sumar": 6.522082703578089,
+  "ERC": 2.8044583185630927,
+  "AA": 2.175374549367561,
+  "Bildu": 1.6494593853891824,
+  "SALF": 1.7518039109095302,
+  "Junts": 1.3873154315997482,
+  "BNG": 0.9348855897453732,
+  "PNV": 0.8391202363934204,
+  "CCa": 0.454249756330256,
   "Podemos": 0.9217493439937906
  },
  "principales": [
@@ -24,6 +24,19 @@
   "AA"
  ],
  "sesgos": {
+  "electopanel": {
+   "empresa": "EM-Analytics",
+   "n": 72,
+   "sesgo": {
+    "PP": -0.1,
+    "PSOE": 0.15,
+    "Vox": 0.76,
+    "Sumar": -0.39,
+    "ERC": -0.08,
+    "AA": -0.05
+   },
+   "sd": 0.73
+  },
   "targetpoint": {
    "empresa": "Target Point",
    "n": 13,
@@ -31,22 +44,9 @@
     "PP": -0.7,
     "PSOE": -0.63,
     "Vox": 0.43,
-    "Sumar": 0.24
+    "Sumar": 0.25
    },
    "sd": 0.84
-  },
-  "electopanel": {
-   "empresa": "EM-Analytics",
-   "n": 71,
-   "sesgo": {
-    "PP": -0.12,
-    "PSOE": 0.16,
-    "Vox": 0.79,
-    "Sumar": -0.39,
-    "ERC": -0.09,
-    "AA": -0.07
-   },
-   "sd": 0.71
   },
   "ncreport": {
    "empresa": "NC Report",
@@ -156,7 +156,7 @@
     "PP": 0.11,
     "PSOE": 1.74,
     "Vox": -0.55,
-    "Sumar": -1.15
+    "Sumar": -1.14
    },
    "sd": 0.79
   },
@@ -314,7 +314,7 @@
     "PP": 0.11,
     "PSOE": 1.74,
     "Vox": -0.55,
-    "Sumar": -1.15
+    "Sumar": -1.14
    }
   },
   {
@@ -350,16 +350,16 @@
   {
    "clave": "electopanel",
    "empresa": "EM-Analytics",
-   "encuestas": 188,
+   "encuestas": 189,
    "letra": "B",
    "texto": "error medio de 1,2 puntos en 3 elecciones",
    "sesgo": {
-    "PP": -0.12,
-    "PSOE": 0.16,
-    "Vox": 0.79,
+    "PP": -0.1,
+    "PSOE": 0.15,
+    "Vox": 0.76,
     "Sumar": -0.39,
-    "ERC": -0.09,
-    "AA": -0.07
+    "ERC": -0.08,
+    "AA": -0.05
    }
   },
   {
@@ -626,7 +626,7 @@
     "PP": -0.7,
     "PSOE": -0.63,
     "Vox": 0.43,
-    "Sumar": 0.24
+    "Sumar": 0.25
    }
   },
   {
@@ -727,6 +727,54 @@
  ],
  "ultimas": [
   {
+   "id": "electopanel-2026-12-25-1975",
+   "empresa": "EM-Analytics",
+   "encargo": "Electomanía",
+   "fin": "2026-12-25",
+   "veredicto": "movimiento",
+   "texto": "Movimiento real: Vox sale 2.5 puntos por debajo de lo que cabía esperar de esta empresa.",
+   "nota": "B",
+   "margen": 2.2,
+   "detalle": [
+    {
+     "partido": "PP",
+     "dado": 33.6,
+     "esperado": 31.8,
+     "diferencia": 1.8
+    },
+    {
+     "partido": "PSOE",
+     "dado": 29.4,
+     "esperado": 29.6,
+     "diferencia": -0.2
+    },
+    {
+     "partido": "Vox",
+     "dado": 15.4,
+     "esperado": 17.9,
+     "diferencia": -2.5
+    },
+    {
+     "partido": "Sumar",
+     "dado": 5.6,
+     "esperado": 6.5,
+     "diferencia": -0.9
+    },
+    {
+     "partido": "ERC",
+     "dado": 3,
+     "esperado": 2.6,
+     "diferencia": 0.4
+    },
+    {
+     "partido": "AA",
+     "dado": 2.4,
+     "esperado": 1.9,
+     "diferencia": 0.5
+    }
+   ]
+  },
+  {
    "id": "targetpoint-2026-12-18-1016",
    "empresa": "Target Point",
    "encargo": "El Debate",
@@ -805,8 +853,8 @@
     {
      "partido": "AA",
      "dado": 2.3,
-     "esperado": 1.8,
-     "diferencia": 0.5
+     "esperado": 1.9,
+     "diferencia": 0.4
     }
    ]
   },
@@ -816,7 +864,7 @@
    "encargo": "Electomanía",
    "fin": "2026-12-11",
    "veredicto": "movimiento",
-   "texto": "Movimiento real: Vox sale 2.5 puntos por debajo de lo que cabía esperar de esta empresa.",
+   "texto": "Movimiento real: Vox sale 2.4 puntos por debajo de lo que cabía esperar de esta empresa.",
    "nota": "B",
    "margen": 2.3,
    "detalle": [
@@ -835,8 +883,8 @@
     {
      "partido": "Vox",
      "dado": 15.7,
-     "esperado": 18.2,
-     "diferencia": -2.5
+     "esperado": 18.1,
+     "diferencia": -2.4
     },
     {
      "partido": "Sumar",
@@ -853,8 +901,8 @@
     {
      "partido": "AA",
      "dado": 2.2,
-     "esperado": 1.8,
-     "diferencia": 0.4
+     "esperado": 1.9,
+     "diferencia": 0.3
     }
    ]
   },
@@ -864,7 +912,7 @@
    "encargo": "Electomanía",
    "fin": "2026-12-04",
    "veredicto": "leve",
-   "texto": "Algo fuera de lo habitual: Vox baja 2.2 puntos respecto a lo esperado de esta empresa.",
+   "texto": "Algo fuera de lo habitual: Vox baja 2.1 puntos respecto a lo esperado de esta empresa.",
    "nota": "B",
    "margen": 2.8,
    "detalle": [
@@ -883,8 +931,8 @@
     {
      "partido": "Vox",
      "dado": 16,
-     "esperado": 18.2,
-     "diferencia": -2.2
+     "esperado": 18.1,
+     "diferencia": -2.1
     },
     {
      "partido": "Sumar",
@@ -901,8 +949,8 @@
     {
      "partido": "AA",
      "dado": 2.4,
-     "esperado": 1.8,
-     "diferencia": 0.6
+     "esperado": 1.9,
+     "diferencia": 0.5
     }
    ]
   },
@@ -1191,42 +1239,6 @@
      "dado": 2,
      "esperado": 1.8,
      "diferencia": 0.2
-    }
-   ]
-  },
-  {
-   "id": "psoe-2026-11-27-0",
-   "empresa": "PSOE",
-   "encargo": "",
-   "fin": "2026-11-27",
-   "veredicto": "movimiento",
-   "texto": "Movimiento real: PSOE sale 4.4 puntos por encima de lo que cabía esperar de esta empresa.",
-   "nota": "C",
-   "margen": 3.1,
-   "detalle": [
-    {
-     "partido": "PP",
-     "dado": 31.5,
-     "esperado": 31.3,
-     "diferencia": 0.2
-    },
-    {
-     "partido": "PSOE",
-     "dado": 33.5,
-     "esperado": 29.1,
-     "diferencia": 4.4
-    },
-    {
-     "partido": "Vox",
-     "dado": 14.1,
-     "esperado": 17.8,
-     "diferencia": -3.7
-    },
-    {
-     "partido": "Sumar",
-     "dado": 6.9,
-     "esperado": 6.8,
-     "diferencia": 0.1
     }
    ]
   }
