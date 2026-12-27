@@ -1,19 +1,26 @@
 {
- "actualizado": "2026-12-27T08:01:42+00:00",
+ "actualizado": "2026-12-27T09:01:34+00:00",
  "generales": [
+  {
+   "titulo": "La Junta de Gobierno Local, a punto de aprobar el presupuesto del Ayuntamiento de Córdoba para 2027",
+   "enlace": "https://www.abc.es/espana/andalucia/cordoba/junta-gobierno-local-punto-aprobar-presupuesto-ayuntamiento-20261227091750-nts.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-27T09:21:32+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/presupuesto-ayuntamiento-cordoba-RU15zIeBf0TNyuxXmny4TMO-1200x840@diario_abc.jpg"
+  },
+  {
+   "titulo": "Última hora política, en directo | Felipe VI abre este lunes la ronda de consultas con los partidos antes de designar candidato a la investidura",
+   "enlace": "https://www.elespanol.com/espana/politica/20261227/ultima-hora-politica-directo-illa-reivindica-normalizacion-cataluna-promete-reforzar-autogobierno-lengua/1003744508010_10.html",
+   "fuente": "El Español",
+   "fecha": "2026-12-27T08:14:12+01:00",
+   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432451.jpg?p=c:1082:609:nowe:314:55/w:1706/h:960&h=jCUtA2bP"
+  },
   {
    "titulo": "El traspaso de poderes en Moncloa se encamina a un cierre en falso: dos reuniones, escasos avances y sin citas a la vista",
    "enlace": "https://www.20minutos.es/nacional/traspaso-poderes-moncloa-se-encamina-un-cierre-falso-dos-reuniones-escasos-avances-sin-citas-vista_7077465_0.html",
    "fuente": "20minutos",
    "fecha": "2026-12-27T08:08:27+01:00",
    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/14/6b1fb405d428c6-27858249.r_d.1021-680-11493.jpeg"
-  },
-  {
-   "titulo": "Un empate a 6 dejaría el Constitucional en manos de Ramón Sáez, el magistrado propuesto por el PSOE",
-   "enlace": "https://okdiario.com/espana/empate-6-dejaria-constitucional-manos-ramon-saez-magistrado-propuesto-psoe-21472896",
-   "fuente": "OKdiario",
-   "fecha": "2026-12-27T05:48:51+01:00",
-   "imagen": "https://okdiario.com/img/2026/12/26/montaje-ramon-saez-y-el-tribunal-constitucional-interior.jpg"
   },
   {
    "titulo": "El tijeretazo de PP y Vox golpearía a los grupos pequeños del Congreso",
@@ -28,13 +35,6 @@
    "fuente": "La Razón",
    "fecha": "2026-12-27T05:00:13+01:00",
    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/23/0FF80BFD-3610-4024-8097-BEAD548DBE45/96.jpg?crop=5364,3017,x0,y279&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "Rodríguez Ibarra: \"O cambiamos la ley electoral o en 20 años sólo habrá partidos regionalistas y España será ingobernable\"",
-   "enlace": "https://www.elespanol.com/espana/politica/20261227/rodriguez-ibarra-cambiamos-ley-electoral-anos-solo-partidos-regionalistas-espana-ingobernable/1003744498849_0.html",
-   "fuente": "El Español",
-   "fecha": "2026-12-27T05:00:00+01:00",
-   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432778.jpg?p=c:3184:2393:nowe:397:147/w:1706/h:1280&h=nhp-YnJi"
   },
   {
    "titulo": "El PSOE aparca en Navidad el debate sobre la fecha de la sucesión de Sánchez",
@@ -75,6 +75,13 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Última hora política, en directo | El rey comienza mañana la ronda de consultas para la investidura, que concluirá el martes con Feijóo",
+    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-27T09:15:21+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/D1E539E5-0FD6-4B35-8BCB-642A33D5198A/rey-felipe-alberto-nunez-feijoo-ronda-consultas-2023_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
     "titulo": "Juanma Moreno le reclamará a Feijóo un fondo de compensación autonómico",
     "enlace": "https://www.abc.es/espana/andalucia/juanma-moreno-reclamara-feijoo-fondo-compensacion-autonomica-20261227200432-nts.html",
     "fuente": "ABC",
@@ -88,13 +95,6 @@
     "fecha": "2026-12-27T06:22:45+00:00"
    },
    {
-    "titulo": "El tijeretazo de PP y Vox golpearía a los grupos pequeños del Congreso",
-    "enlace": "https://www.infolibre.es/politica/tijeretazo-pp-vox-golpearia-grupos-pequenos-congreso_1_2243307.html",
-    "fuente": "infoLibre",
-    "fecha": "2026-12-27T05:01:40+00:00",
-    "imagen": "https://static.infolibre.es/clip/471bbcd7-2816-4ee3-9d21-60f1b7950434_16-9-aspect-ratio_default_0.jpg"
-   },
-   {
     "titulo": "La hipoteca que Feijóo debe pagar sí o sí",
     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbU4yY3F3VUhiay05eE1pWkpqQXVLVHZrN3VKSG02ZnJGSkN3aW1vMEQ1dGNfMFFrR3cyTWJUVHNIVVNuTHozNFZua3luVkNIWFhBOXZZblkxQXh2RHZCVWZFNXFoYkt6cGNSU09oanpHYmptRVhrMWczMm1pcjJJLVUwMDhRS0FTNDdSZmlnMklMZnBMZ3VicU5qY29pZlJVVjZtM1FvVmgzVnNzN2RGZFlBT1JMQmxyNHFMWA?oc=5",
     "fuente": "El Confidencial",
@@ -102,10 +102,9 @@
    },
    {
     "titulo": "Cádiz pone a Feijóo ante su propia lista de deberes",
-    "enlace": "https://www.larazon.es/andalucia/cadiz/cadiz-pone-feijoo-propia-lista-deberes_202612276b307aa4ca3ee244ee0c98db.html",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbTJoNDFVcHFkTVFuWGlqNnpIblVGZmhyM0hDTVN0NmZ1dWZmeUxCTHBTZ1F1M0ZDb09IWTl5VnZwaDdIV1Q1VUNUaXdFS0ZTUC03XzNtQS04c3h1dHYxRW50YlVwYk9GZkZQcWtsYUppLWlqOGdITzZTTGpoWDQyMnp2SDFxM3FUaTNtQUE1aHpzRC1UUGJkYTI2SDFEY0Q5MzdHMlhWMWtFa2pkc0RLYnpha205Z9IBygFBVV95cUxPdDhtOXhXNWNfTkNLOU8tZURSNVRhYXdOV0JZNThiYkVWaDlkZzFZeDZienlzT2wteERvYWh5X3V6aWlhN29KRXhiaEZBV0VSN25lTHl6NlZycXI4dmw5ckJueHp3VGJzUFBfTjBKQTdQdzhQRlNZdFFEbndONUpraUdJdVI1eEp3M1VQcVBoZ0Q4ekV1Y25KMk9TVzVSQzdEcW1QVXpySXZSdHNud3VtV2thSWtNblNEbjltSXJzX2VHYnRDSFFIenNB?oc=5",
     "fuente": "La Razón",
-    "fecha": "2026-12-27T02:40:36+00:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/141A1496-9117-4FF8-A02A-92D5FB12F318/96.jpg?crop=1703,958,x0,y52&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "fecha": "2026-12-27T02:40:36+00:00"
    },
    {
     "titulo": "La competencia entre PP, Vox y Aliança Catalana",
@@ -116,6 +115,12 @@
    }
   ],
   "PSOE": [
+   {
+    "titulo": "Dura acusación del PP contra Pedro Sánchez en plenas fiestas navideñas: ‘Está en…’",
+    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWpmbHVfZVQwRURmallYQkpkOGwtaWk4R1g5cjlRWERoNUZUTm94djJFUmE3V190ckxiMF9OZUpxNlUyX2gyb3ZabFpOLUpVVkNxbEJtU1M3OHNUa2F1ZU9haXVuVmw5UkFweEtHNDBhTHU0QjJlVlZFMzM4OHhYcEs3TENTa3hVUHIwZE8xVFcwZExSWGl4R1N3?oc=5",
+    "fuente": "Catalunya Diari",
+    "fecha": "2026-12-27T07:00:00+00:00"
+   },
    {
     "titulo": "Sede vacante en el PSOE de Andalucía",
     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTdiYnUxeVpTWjY5ZWxWRml4Ny1lbFNtWUhMeHpndThRM0t1WkxkQU9EUXA0dFlaR1d2eDNCekV3UkRUcUZoZHBJM3pNcXp4VlpEN1ZOQlhLSDlkZVc3RU1uSnRzUkN6aEhMTjllZG5LY2dKMkI0YmJKbFZVOTdUaGw1Z3E1RmNWMlEtOEdIcw?oc=5",
@@ -136,13 +141,6 @@
     "fecha": "2026-12-27T06:00:00+00:00"
    },
    {
-    "titulo": "Un empate a 6 dejaría el Constitucional en manos de Ramón Sáez, el magistrado propuesto por el PSOE",
-    "enlace": "https://okdiario.com/espana/empate-6-dejaria-constitucional-manos-ramon-saez-magistrado-propuesto-psoe-21472896",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-27T05:48:51+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/26/montaje-ramon-saez-y-el-tribunal-constitucional-interior.jpg"
-   },
-   {
     "titulo": "Varios barones del PSOE creen que el calendario pactado hace \"muy difícil\" celebrar el congreso antes de mayo",
     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWUxna1UzZGZBNmFLcVhkRHZsQUFqS1lyckJmT1BscklMWnFTTlk5QmpBNnV3TUtENjdESmNUMzUzdFNwWE1hWTVaWWZZcUxLZnVTSFdVT1J6aWhlUlpMcGFFSmpxSEMxZjB2VDFGbzJnX3NWMTAwMkdHbFdOZThybWFoWDBxam84U0k1YzdNM2tESjdYNnNkYkZZd09Jem9tOEVhUF9vbkJpNVdtaTlJSFdLVnZiSnBNSmx2Q01RczJ2TUVSaTBj0gHHAUFVX3lxTE9hVWg1eWZvZ093TG1ZTXZlSDVFbm1MR3hycTZNZEJsUHNJNFY5M19pWjZFTHE4ZzlBTDJSZW12cHBXeTdvTlZnb1FNSkMzX2I2anZzVUVqRzdLVjJlUnI1bFRSOTFSY2RuR0FlN0syR2JEcVhZN0dSV3pLS3laU211UW9VVEplbDBEQV9KUGpncFJWMkxhM2VwUWplVUk3ME1ZUS0zQ0x2T3JoWkROdXBPRWVhWVgwem5jZkQ4RjNJUV9OV3BkZkU?oc=5",
     "fuente": "El Periódico",
@@ -161,6 +159,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3lfZUp6c3dnRUxHcF83dGtGSFplMXFTRTdKdGp6X1BWVy1zZ2FPdTBGb2dGbGtjN0V5R2NUMV9SUERPZXdZMjBWLXVteWozM045enYxaWtkcWREUG9aRFF3VXZZVTY4YnpXQW9ORFE3VWZaamNhaGlsRVY3LWQtdnBPeHRKekIxTHpBeExKWVdGam1P0gGaAUFVX3lxTE1zaUpLSU0xNXpaYWNaNDRCdkVwcTBGcnU2bHd4ejFZVlhoZ0txalhFTmVtZ2dBRnlRNzhOSmdJMnROdE9ud0pNY204QlFrcllGSTB6V1VzZWRBNHFxc05MY0l5WkpGMEZQeE13Z3dFcW5rQjQ2S0xxSEVPaTQzOWVneVU1MzJsUk1yZGt0RzlsYUJITXNTdG50Vnc?oc=5",
     "fuente": "La Rioja",
     "fecha": "2026-12-27T07:11:27+00:00"
+   },
+   {
+    "titulo": "PP y Vox disfrutarán las campanadas y los Reyes antes de zanjar las incógnitas",
+    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGJVWExfZGdzYUtSdUVvLXllLTlkWVhCQlY3dGlSNkJQcWc0RVZKd1JaZnhuZS1sbXhqM1NRNjFYZHBPZnlReElLTTZtX3F2VjJsbHU3WVlDb2p5RF9yVGpkb1BhcVp3SGRsZi14YzJlcmZJRGpObFdGenB0TUs2YndZR29aQ2RjbExud1llcjVsWERUQWfSAZsBQVVfeXFMTXBqZk1qZ0Q2Ulo2Q1ZLVHUwNlBHWURySDNXQVFGTlpVbG1FVDNJOFc2TVFQRTBSYW5YRDVJV2otQlBfZmtZR083QkwtdmlQcDZJUHBSbGJMRjRTcXgxWUd0OTM0dGhnQm8tX1JFd09sUnlOUXljQ2Y1Z2VJcDlWa0NvTHZoRDFRaFpYbHpKZ3dvb3ViZDdXTUs4STA?oc=5",
+    "fuente": "Diario de Sevilla",
+    "fecha": "2026-12-27T06:00:52+00:00"
    },
    {
     "titulo": "Hablan los líderes del PP y Vox tras triunfar en las elecciones",
@@ -187,13 +191,6 @@
     "fuente": "El Debate",
     "fecha": "2026-12-27T04:30:00+01:00",
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2e6021863ea.r_d.3528-1672-0.jpeg"
-   },
-   {
-    "titulo": "La competencia entre PP, Vox y Aliança Catalana",
-    "enlace": "https://www.lavanguardia.com/politica/20261226/11717399/competencia-pp-vox-alianca-catalana.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-26T23:29:17+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    }
   ],
   "Sumar": [
@@ -461,6 +458,12 @@
    }
   ],
   "CCa": [
+   {
+    "titulo": "Coalición Canaria y PNV se turnarán en las comisiones para defender sus intereses territoriales",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbV9WZGFXOFVfcE9JRDRISjFZUVFNNlUyUkNidzh0RVNDZ2JJTFpoYm1FZWtuWkxJcjNZckdqbTJQeThPdG1OU2FNblg5UWVsXzZ3RHhpck5haml2NGlEZ0dkRm5uSnVZZmxNR3MzcmFvTWlKalJHZW81empDclU3alZKRGJZOUdjQkR3NW4wd1BBUWUyS3VPc0l6UC1YZ3BPWWx5WjVHbXNwWEJIc2dCTHd2YW56a3dkSG5iWXNyYThFSFRIVWl2SXBXSzhLczc3ZV9FSGJOenEzd9IB3wFBVV95cUxNZWwyYUZrcTNsaENtNGxSc1pjWHBhbkhwdGdsb0FhWHBoZXlJekFLUVc0R3pUZjhYSExsWUVNcUVrZjRHSll5blZqazVUQWVZZ01NUElKdTlIeUpFVmlSV2ZyNm5jb2VCaG1NWTh5SVNzNjh1aFB5Q0F4M2tjM09OVm1QVnh6WTYtdWE0VU5aTVduT3dzTzBKXzdvVWxPX2xsbENVSXpQVkNOWDd1ckR2MkZiTUYtNUNLSXNhdkM4WElvTEk0WjBXSXlReE1FZ1lwRE9sZkRSMWtncFRzSDI4?oc=5",
+    "fuente": "La Opinión de Murcia",
+    "fecha": "2026-12-27T08:54:56+00:00"
+   },
    {
     "titulo": "Coalición Canaria respalda la petición de Felipe VI de superar la confrontación política",
     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1owMmxDcF9sWHlNSmRqRndWUnoxTGpxSDFLWnFjekMzOF9STEpPY1R1dzdEamc4Skd5TGhhaVZDM0g5ejE4eG8xQVYtdkpHZ3VsRG9IbzZMWElENjB3ejBaMnIwUlNBcVZ0WnBMWndCVVo1N09VbUx2YWNxdXA0Z1FhNnM5cEdvX0hvbUpuenRDZ2RmakVEX29SWXBiMUFPWDRudTVxaFFBcHFXZmJQNjBYeWxrV1ZjdnhnYXdwdGrSAcYBQVVfeXFMTnRJR2pYUmJQMFZRWkxJaGpyYTl3UXZUUklhQkl1a2R4eTZENkVWc082T3F6WkhsdzliZHJ1NTdQSzhESUlEMGNmSEFVZ2NqSTZWOEZzTURPQmw4RURUWFEzeXpDaUtqc1ozN1puaHpEOWt6UzRPRmFBS1JCam92bHJLWE11NEZMTTFiVGczTFZRbnlPMTdnSmNsa05yTG9iN2c0OWxIMlkzZE40M3BBU3ZBRHZiVmVsdGFHdTBUTlBXSzVDQVl3?oc=5",
