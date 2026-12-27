@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-27T21:02:00+00:00",
+ "actualizado": "2026-12-27T22:01:53+00:00",
  "generales": [
+  {
+   "titulo": "2026: entre elecciones, incendios y un broche lotero",
+   "enlace": "https://www.abc.es/espana/castilla-leon/2026-elecciones-incendios-broche-lotero-20270102221422-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-27T22:17:26+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2027/01/02/1515340300-RSeVztrcRum40Fc8COuVPaP-1200x840@diario_abc.jpg"
+  },
   {
    "titulo": "Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
    "enlace": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
@@ -42,13 +49,6 @@
    "fuente": "infoLibre",
    "fecha": "2026-12-27T05:01:40+00:00",
    "imagen": "https://static.infolibre.es/clip/471bbcd7-2816-4ee3-9d21-60f1b7950434_16-9-aspect-ratio_default_0.jpg"
-  },
-  {
-   "titulo": "Rodríguez Ibarra: \"O cambiamos la ley electoral o en 20 años sólo habrá partidos regionalistas y España será ingobernable\"",
-   "enlace": "https://www.elespanol.com/espana/politica/20261227/rodriguez-ibarra-cambiamos-ley-electoral-anos-solo-partidos-regionalistas-espana-ingobernable/1003744498849_0.html",
-   "fuente": "El Español",
-   "fecha": "2026-12-27T05:00:00+01:00",
-   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432778.jpg?p=c:3184:2393:nowe:397:147/w:1706/h:1280&h=nhp-YnJi"
   },
   {
    "titulo": "El PSOE aparca en Navidad el debate sobre la fecha de la sucesión de Sánchez",
@@ -103,8 +103,8 @@
    },
    {
     "titulo": "Pilar Bernabé pregunta a Feijóo si va a \"entregar España a Meloni, Le Pen y Abascal\"",
-    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0xSSFF0R0VLa1I1clE2cW1raTZ1Tzgzanc0aXFXU0FoNXRHZlJPR053ZDdDWnJJZTZ5OWxJQlU2MnZDbTItUUl4eHdoRXp4dGZaaHdlZHloamVMUWpvMDI1LXJFdUR0NGdTd0ZUNGU4d1NkeWR5bVhCMlFDY2Roa1l6QzdrZk9KcEpBYl9VUFRFNHRySEFvNWRxc3BySjh50gGmAUFVX3lxTE8tWHFPeHRISGFvR0haRURfZlZ3dEJDdkZSa3Y2TFVMSXlzSzU5Rlk2N2xDUlFjMnJZaktrUWNXOTFIeGZtMHhnbV9GalcwYTZvc3k3NkRyRktjTS1QSzJJSzI4TDE4dy1vZ0tQbTgyRDhnc293UmRvSHNzWXRjSzd1UEFtS3g1TmxEVkJteDVadnJpQmpxUUMtNzUzbmNNT1RRdWpDOHc?oc=5",
-    "fuente": "Levante-EMV",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEhEU284SFBBYlpOcjg1ei0tQVRpYllWSF91Qkw1Qks2bnBmLUdzWnVRcEpRTGNfS2NyeUNKb0tDMDZLdUtxNHZZLU1ZRWwtRGFIT3cyWWluVmt3RTBlWS00Q3pNUGhQdU5PYWpIb25yLWR6Mm9GajlyUEJXTnpDSVpyQ2V3LVJCY0RkTmw2Tk5rRl9wMVh3MjVsNFRPNER1TUVv0gGjAUFVX3lxTE01dy0tS2xTNUNodkl0ZnBZT3d4NlpFVnBjS0F5TG9Pd1RrZWFtZVY4T2FNbEhMckVKRDhucXNvRVlfX1hNM3hpdzlySHdTY2NQSGFVMHBwNUNNWGRLMklBQk5VUFZqcXN3NXJaRVcwME9fQ2IyeG45Vm1RYTV0QjVyWnpfQ1diU1BjR1hoeFJFV2NBZ1FxczBremJBY0tjVF9xS2c?oc=5",
+    "fuente": "El Periódico",
     "fecha": "2026-12-27T15:54:33+00:00"
    },
    {
@@ -164,6 +164,12 @@
     "imagen": "https://static.eldiario.es/clip/a5d56e9e-ff66-4ad8-96b8-e18a149476af_16-9-discover-aspect-ratio_default_1158654.jpg"
    },
    {
+    "titulo": "El rey abre las consultas con los partidos para la investidura de Feijóo mientras PP y Vox negocian el futuro Gobierno",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNm8yT2ZfR2pqUnFZdjhnaFR3d2VEX1pMLUVicHNUdFJYbHJISkZrRW00R2xqdWs5dUdTczhLazhWaFkyUTR0ZWVuMXlCQmtULXZpY3UwdE5pRkdZMnZQQ2hNa3FyN0NqMWdISlgta2dNVDVEMDRrX01aZ0RXdFJQbXV6dEVYZjM1SlRaRVlRT0JIX19YVGlPN2psaW0ySlA4VWhwZ0x5NExDUHJ4MEZZ?oc=5",
+    "fuente": "RTVE.es",
+    "fecha": "2026-12-27T18:33:28+00:00"
+   },
+   {
     "titulo": "El futuro de Vox en Europa se juega en el año electoral de Le Pen, Meloni y Kaczyński",
     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUZTOGdvRmFkU25wQTBncG9QQXJRU0JTZ2lQdU1yNkFaRC0wdDFmU1YxU1JRbElUOHM1MkFwTTdvb0hJZEwwV05rNGtKUGhzTV9naHlmdHZ5am5jYkptWElTRWFPN2hnN2o3RFlDMVhmNXAtVlhpWmVTTGdRLXJkOVNwYzdMMG0wdzZocGJ1R005RmRBTlp3cXhGVkF3cFdodVhJd2twdDUyb0JSeE9WN0VJOTBqUQ?oc=5",
     "fuente": "infoLibre",
@@ -188,12 +194,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGlGQUpGVE92djNGVV95X2Z5eF93MVVUWElxcWhXWEJPM2lqcjh0dFdKRkJISnFWeXdFN0FaVUFpOUxHNW5HRV9ZcmZydVJOZVdtMkhQaEtfSFRKd3hCR1F2dDRuRGZWMVdqU2hwZnBhSUNOLW9Od3MzREVRSV8xYk9KQTExSzhwSUZOVnVBdEVDX2E2dTk3dTFvemx1MnVwMEIyUVpsOVlUXzk3clNTTjlMTWtkVEtKWU43TVJXbktWbWVMRHVz0gHMAUFVX3lxTE5McG1xUDMzdUZXX0htNWJHLXJWeXhYWUxnZU1KbERjdHZHVGxYMmU5enQ2cmRNSkFKUGNTODRBclFSNFE5MDR0UjJtQk04V0dPWEFDWFViYWthNy1fWTNCeXR0VE0zZGU4Q2gxVWFhQ2VtTWJLQS1RSnlOQ0x0ZDhDUXJhV1hHdkdTbWhhSmZVV0p2UHhwMDFGMV9oTER2ZmpjaDE4TGdEZzdBRjA5S3ItaFdVdTlKcEczVWZhUUtuUEgxYlNrWTBhSkJPOQ?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-27T09:04:28+00:00"
-   },
-   {
-    "titulo": "La gran mayoría de votantes del PP y Vox cree que hubo pucherazo en Melilla - El Faro de Melilla",
-    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQldhT0FDN1V4LUlOVTBrTTYya0ExeDh5dUtmR2VhWVoyTENkdUVHRVo0cGpMb2xWUE5maUMxZVUtWERaaFBwcFVXNzFCLXZKcjl3RElFTWdKLU9WMm9sRGxaNGFOeGdneG5mcE1LQUg2cUhNUlZNb2Z3OGtZNllRTzFERkJLWkd4Vmo5S2did0N0MEhUMzJoMVZzZDVoUFdvTzF1M3pn0gGrAUFVX3lxTE5XVjQ4NG9zSDZpTndUY0NjUkhuNktHYnpIQU1hUU9wem82b3phdzU1eU1MaTVscmF2ZTNpRFBJZGFZSEFteWM4eW1qS184WWZfdXFjQmFUc3pIbDAxT0E3TVZjSkFfd3NtVjlzWG9MQnkyUVNRSEh1dzNPR09RbzhWWUl2SC14Wkl6QlcyZUstM0dMaVNoM1RpNVowTUE1VnE2YWpDNlAwZ3ZETQ?oc=5",
-    "fuente": "El Faro de Melilla",
-    "fecha": "2026-12-27T08:23:37+00:00"
    }
   ],
   "Sumar": [
@@ -496,12 +496,6 @@
     "fecha": "2026-12-27T14:30:32+00:00"
    },
    {
-    "titulo": "Cristina Ibarrola abre este lunes la ronda de consultas con el rey para la investidura de Feijóo",
-    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1VBc2owajNndHA0ZUtIeVJzU2ZGYmttZW1jWnktUExWZXJpajJQUWlfZmZXaXU0OWFOTFFJbnJUalJ4TUxNNXFsSUxYQkc1SXNBdEI0amtjdnljWXE5WW9PYWxFdlc5U1VzcnpKUmg5bVR6VW5Eck9yRWFOYUxmcFoxT1dqcEdsMnZ6aG5Gd1B1LVVYbzdR0gGcAUFVX3lxTE1adE5TenJwd1g3NE9udldhMGN2OFVIZ3kzTnU0ajBKNlFEZFpxSllXeGNZZjVxMUdqaWJXWGNZdWFTZjFrMy1rVm5NOGhSQ1llQ21OWEdibXppdFp1YS1IZmhNX1dlbnNnWHNrSWF5bmNyVExSQ0czbnhhbHQ5NDlGVGdhZzBfYTVPSTZfX2FkM0FpbGpFelNiSmt0SQ?oc=5",
-    "fuente": "Noticias de Navarra",
-    "fecha": "2026-12-27T13:53:49+00:00"
-   },
-   {
     "titulo": "“Deberíamos reeditar la coalición UPN-PP, no tendría sentido ir juntos en noviembre y en mayo separados”",
     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX292RDhXcjBTRmpjNzl0Z0t2bkpJR3ZLSG0yRDRyVTEtWll3Mlp3LVVNZUpLa0tvNl91QUdfOHgtT1F1TE9ReGN0NDdzbjBzMTUxbG9MYUJaWElSbVg0QzItOEw5dDFhSkc0TVoyTG5zeE14RWRoTS1vaEJUTzkxRVhTM0JhTEk2OEdIMUc1TlA0U09mMEtSZHAwYjBqdk1oTzE1a0FqWDBDemxHWkZV0gG0AUFVX3lxTE4yeEFKVmYwb1llN0lWRVNiQ29TZ3d5VkxfaEZ6ek9OYW52bHg5UE9sY1ZtYTNOT21QSTZ0U1NGQVpQWnYxMk5ycVM3ZlFQTVVSMllDRE9peS02T1ZIaEpYTDRGbXdWelZLQm1ZQm5heWVzcU16MjNwdXN0WHlpS0dOZzJFOXd4YUhJRVVHVEVNbjRrbXdnV0hMNnJobF8tV2NqR0dRRGktSmhTSndSWEhUSXRzMQ?oc=5",
     "fuente": "Noticias de Navarra",
@@ -518,12 +512,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX0xmVC1PN1Rxd0RmRURvZThQYVZZT1FoQ2NGcG9EWEZrQnJyQ1VSQjV6MnBIcVRaS1RadkJCNFNGN0ktanpUNnNZNmw0ZWtjbnROUW4ta2VDdTNzWlhuclZfNVgyU3ptLVR1c1l2d0tUMG9aOHFtUi15X1dRaFBIdEJnaTVseWxkMDdGSVVOUmdidFBFVXB3Sm5KcXRCRG1kVFRwbmtUOFo0SjR5Q0tZTjY3WTlfNDVqRVNvTi1MSnlLNWhMT1FoWTdtZE9EMTVYYkNjaDJMdlI2YUlBMTlFakVDb0VQN09ObHZmVzdJbw?oc=5",
     "fuente": "Pamplona Actual",
     "fecha": "2026-12-25T09:27:10+00:00"
-   },
-   {
-    "titulo": "El Rey abre el 28 la ronda de consultas con UPN y la cierra el 29 con el PP de Feijóo",
-    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42YXkwd096dlJiTHdJZHRuVF9sYTU2eExqQ3B6eDNzdlE2X2k0QXlvdU1NWEQ0Vmo2ZFMzLS1fNnA1dHFKcWkwWEI4TTNlNzdDREZPb3VyTUV6QWNWR3l6TjM5UEd6bXdRZXhkNGtpWlVjYjdQbmtIc0EycDMzOHc?oc=5",
-    "fuente": "MONCLOA.COM",
-    "fecha": "2026-12-24T21:20:48+00:00"
    }
   ],
   "AC": [
