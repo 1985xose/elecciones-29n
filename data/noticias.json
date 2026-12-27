@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-27T02:01:44+00:00",
+ "actualizado": "2026-12-27T03:01:59+00:00",
  "generales": [
+  {
+   "titulo": "El alcalde de Palma deja encarrilados los grandes proyectos urbanísticos de la ciudad que tiene previsto ejecutar la próxima legislatura",
+   "enlace": "https://okdiario.com/baleares/alcalde-palma-deja-encarrilados-grandes-proyectos-urbanisticos-ciudad-que-tiene-previsto-ejecutar-proxima-legislatura-21469623",
+   "fuente": "OKdiario",
+   "fecha": "2026-12-27T04:00:41+01:00",
+   "imagen": "https://okdiario.com/img/2026/12/25/el-alcalde-de-palma-acaba-el-ano-dejando-atados-interior.jpg"
+  },
   {
    "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
@@ -28,13 +35,6 @@
    "fuente": "elDiario.es",
    "fecha": "2026-12-26T20:29:37+00:00",
    "imagen": "https://static.eldiario.es/clip/19e4cc92-42c4-4845-bdca-8bf3e96aac1c_16-9-discover-aspect-ratio_default_0_x1064y404.jpg"
-  },
-  {
-   "titulo": "Hazte Oír pide acusar por separado en el \"caso cloacas\" porque para el PP Sánchez es \"pasado\"",
-   "enlace": "https://www.larazon.es/espana/hazte-oir-pide-acusar-separado-caso-cloacas-porque-sanchez-pasado_202612266b2f9d5aca3ee244ee0bf427.html",
-   "fuente": "La Razón",
-   "fecha": "2026-12-26T11:56:26+01:00",
-   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2025/06/05/749EA9F8-A61C-4EB7-BC6D-E3F426A56480/exmilitante-socialista-leire-diez_96.jpg?crop=6000,3375,x0,y317&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "Un año de contrastes en la izquierda: del auge territorial a la crisis de Podemos e IU",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Cádiz pone a Feijóo ante su propia lista de deberes",
+    "enlace": "https://www.larazon.es/andalucia/cadiz/cadiz-pone-feijoo-propia-lista-deberes_202612276b307aa4ca3ee244ee0c98db.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-27T03:40:36+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/141A1496-9117-4FF8-A02A-92D5FB12F318/96.jpg?crop=1703,958,x0,y52&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
     "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
     "fecha": "2026-12-27T02:59:23+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox",
-    "enlace": "https://www.elmundo.es/espana/2026/12/27/6b2fdb53e85ece7e608b4590.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-27T02:18:09+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982984048024.jpg"
    },
    {
     "titulo": "La competencia entre PP, Vox y Aliança Catalana",
@@ -102,24 +102,32 @@
     "fecha": "2026-12-26T15:18:35+00:00"
    },
    {
+    "titulo": "Bildu pide convertir \"el miedo en rabia\" contra el Gobierno de Feijóo que intentará \"reespañolizar\" el País Vasco",
+    "enlace": "https://www.elespanol.com/espana/politica/20261226/bildu-pide-convertir-miedo-rabia-gobierno-feijoo-intentara-reespanolizar-pais-vasco/1003744507823_0.html",
+    "fuente": "El Español",
+    "fecha": "2026-12-26T13:46:54+00:00",
+    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11391430.jpg?p=c:3999:2249:nowe:0:163/w:1706/h:960&h=uwfT9drX"
+   },
+   {
     "titulo": "PP y Vox alargan su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo",
     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSEJqY1pfRDM1OFloXzdQY1pxaVRnamRpeXQwTkZySVlvQ2RGWTlzS2xCTlczRkhoOXJDRDJzc3l3N3pQR25jekszSXk3c3F0ekNTQ2V3TlBuZEEwRFNMeEF0ajl5ZjdKMWR0a2hpVW0xaEEwZ0dJN3NkdlN6THBvLXJObWN6WVFyRnNGMERCZ1NkVlVobjFYWnBZTlc3OU9YLU14M1hPYnhhMUJkSk9WdVVQX3JQcXJ5dDh3bmVhRGJ6dXh0eUNkeWFQU3RSVkFrRm9KR05yT1dLQ1BVNEhSRW54VDdzOHFVN2NERDNTWGdGNWvSAfMBQVVfeXFMUHI4WnE3TU44QWl5eFVCNlVyVWxfZ1JGeGxSVnZJSjcxX08tYXNQNWI0UmN3aHgtR1BnTEUwRkN0NWtRSHNaUlFmMUtiVERDcnVad2RHNUZ6MktRNVFtMzVCZWtGLWxmRlpFUGg5TU9rSlNLR3Z2cjVIVWE5LXdVd1pkeVcwd19tTFc3c2Z1LTR1dkphSjdGZ2U0UGFDS3hDWE1STmhjcUFXeF8xUEFlZFN0MERVRHdHeDlSV2dNWFJvc0l4N3RrdFBJTWotb3FhV1VIa3NEWHZrRkJZemZwTVZ4WlVhZFpTWE1QeEVBcS0wOG9J?oc=5",
     "fuente": "Antena 3 Noticias",
     "fecha": "2026-12-26T12:35:51+00:00"
-   },
-   {
-    "titulo": "El PSOE exige a Feijóo que explique “de forma inmediata” qué significa y las consecuencias que tendrá la remigración",
-    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ0JFc19LaGFYcTFBWHd1Z3VRQXhlZ2xtS2lteXlxV3lXOERaU0JPMEZmUWs3dkZWTHYzQTByZmZOOGVfYnEyMW9SRExNNEdJbnlvU01CMGhiY2REdEJRZzk4dDd6NWxwVmRoMmFtekxBZ1VIVmN3Nm5qR2p2V1RzUGwwQnRJSVBja1hPNWxyaUxLN0FxeUJIMEhpbnY1S3JqNDlqMEx6aGJTSG9RWFdKY3hzS3FrSjRrREZrOGp2cTRLal9pT3A0S3hrOA?oc=5",
-    "fuente": "Servimedia",
-    "fecha": "2026-12-26T12:31:00+00:00"
    }
   ],
   "PSOE": [
    {
+    "titulo": "Junta de Andalucía y PSOE se enzarzan por la gestión de la dependencia",
+    "enlace": "https://www.larazon.es/andalucia/junta-andalucia-psoe-enzarzan-gestion-dependencia_202612276b307649a7447d0a78caf86e.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-27T03:22:01+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/9501901F-C1C0-4967-8F7B-9B1A413CF420/96.jpg?crop=1772,997,x0,y29&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
     "titulo": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
     "enlace": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
     "fuente": "ABC",
-    "fecha": "2026-12-27T01:59:35+01:00",
+    "fecha": "2026-12-27T00:56:58+00:00",
     "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1520905374-R8xBuHd2n1xNYjAPGaYN38J-1200x840@diario_abc.jpg"
    },
    {
@@ -146,28 +154,22 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1R0U1gwd2FDQnkyRm16a2UtQU9ValBtWnNWMEZzdnB0b3BrYUROVjJuWHZXbHhMVlBraFAxLUl4YVU3TnNnZUgzMVowUjlJNmdGVzRWekNqVkpSMGRldFpFc3ppYjBfYmhxeEJaXzR3RjJ0SDNIWDJNYnJqQWlpWkpad3BUUm1zcUNZNTIzaHJxR3RQeDhfWlJTQ0FENkFmRkZPTW5xUkNTV2dqY1U4R1lMZV9BUGloRTJsOU9WUjI5UdIBxwFBVV95cUxOX19BUlhHU1NCdzl4STBCTEpLWk9RZDlSd2wxa1lGZ3B1ZS1vRVdHZmk1WWFPVTJ3eGJ3bVRZRGpsQ2RONWtsampHVm1TRTZfS2owQWNFU0hvN1JxUmdkZG5HMnpQVkIwU0VKckluXzZmRmxPbmJmUzdZYWlwUV9MR0xMMHhBR2tvQ2ZYYnNLalFpSHpWeEdsUVpXbkV6YWlDUTJDdnI0SW9uTlBGdnlPdUN1T0ZiVFJTbTVvSTA3V2JFcnNocGdj?oc=5",
     "fuente": "El Diario de Madrid",
     "fecha": "2026-12-26T15:18:35+00:00"
-   },
-   {
-    "titulo": "Voces del PSOE creen que el rumbo de la gestora dificulta cerrar la sucesión de Sánchez antes de mayo",
-    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZkRWWHNyRk1SNC1PUUk1d2dmckNQQTROSDVuOHJJZXVMS002RFJySHlkYktwVThhOFhUckZ3MFlBVVZ4aUU3bzZ3N1JkVU1yTG1UVTltcFh5TGtxTkVQbE9NRGRDOVBleXpLNXdyeTZFNWZMSm5Ea25LZjlsYTgza05xd3RhN2Y1LVhhZVJtS0JkR3JXdUJXR1NNRG12cDFWZlE5ZFF6X0UyaGNnTEdqSFZQVDZDaUlyd04yc1dlbWdHMklfQU9kXzdfWEFnWUVMNjdTM1BweGxfUmJwUnRnU2lORW8?oc=5",
-    "fuente": "Artículo 14",
-    "fecha": "2026-12-26T05:15:00+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "Curvas peligrosas en las negociaciones entre PP y Vox: los pactos entran en su fase decisiva",
+    "enlace": "https://www.larazon.es/espana/curvas-peligrosas-negociaciones-vox-pactos-entran-fase-decisiva_202612276b2ffc25a7447d0a78ca7d73.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-27T03:11:07+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/23/524FFC4E-979E-4332-A68D-1FDA21FA5F14/96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
    {
     "titulo": "Última hora política, en directo | PP y Vox alargan los plazos para su pacto mientras Abascal mantiene la incógnita sobre si entrará en el Gobierno",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
     "fecha": "2026-12-27T02:59:23+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/6B19FA8E-991A-421B-8CF1-ED2D99BA2C46/presidente-partido-popular-alberto-nunez-feijoo-conversa-lider-vox-santiago-abascal-termino-este-miercoles-sesion-constitutiva-congreso-diputados-xvi_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox",
-    "enlace": "https://www.elmundo.es/espana/2026/12/27/6b2fdb53e85ece7e608b4590.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-27T02:18:09+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982984048024.jpg"
    },
    {
     "titulo": "La competencia entre PP, Vox y Aliança Catalana",
@@ -243,10 +245,10 @@
    },
    {
     "titulo": "Un año de contrastes en la izquierda: del auge territorial a la crisis de Podemos e IU",
-    "enlace": "https://www.larazon.es/espana/ano-contrastes-izquierda-auge-territorial-crisis-podemos_202612266b2f95f1e379b114e4e4a588.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-26T11:25:23+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/18/351FD29D-772B-4C34-83C5-CCFB099FC86F/96.jpg?crop=4000,2250,x0,y208&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "enlace": "https://www.elmundo.es/espana/2026/12/26/6b2f7ca0fdddff2b668b456e.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-26T09:42:05+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982739336886.jpg"
    },
    {
     "titulo": "De 335.740 votos en 2016 a apenas 5.069 el 29N: las claves del descalabro de Podemos en Euskadi según el sociólogo Imanol Zubero",
@@ -360,10 +362,9 @@
    },
    {
     "titulo": "Bildu se proclama \"el enemigo a batir\" de PP y Vox y apela a \"convertir el miedo de mucha gente en rabia\"",
-    "enlace": "https://www.larazon.es/espana/bildu-proclama-enemigo-batir-vox-apela-convertir-miedo-mucha-gente-rabia_202612266b2f9ea6187d0d4959bfc534.html",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGRwVTcteVgydGdkVWNuN3Jlc2g1dzhDcmx4UjlSNWVYaXFLWkdrRm81dFowMEtHNEVEaWU0Y1VTR2pfbFNoa25veXZ0M2hlV3hON1pSZlZqdTNvWWxDa1JHd3NfSUVLTUF6bEVUTlNhbWdGdmN1TVM0NVRVckRoRURfVjdXT3l3OWIya1ZmV1lZdVFYRTJObkZRODRreEtsdDY3VHRYb2JsbU1FUWtZU3dXZHVMU19KMXpSTWVCT05YU0NJTnJMRUhocUU1eWdZdHJ2Q1FHTdIB6wFBVV95cUxPb2RZT1JYU3o4eG1VcnYyN3dBUEJpY05NNlJPb3pYVGw3aVllLWd0SDFJaWlnSHg5b0ljVzRKZ1ZNU3VyT1JVa2xqWFhzRHdsX19YM3B5VWZQZzM5bWNFWE1pd1YwZHV2WlE4RXh2R3AyOFhhTlljRzBFbFU1VWlvS0xBZHViVm12WXRzMjhGTVpjSjhQdlRHa3VFQ1NfQnhUdVduNTY0REVjLWVkU2s1OEM1NW11LXdVWUQ1d0RGdzUyMEV3WEVMQXFRYlpnX2pWakZ3VS1sM1U5TWh0QW1WRHFJcGFCUjg0LXBr?oc=5",
     "fuente": "La Razón",
-    "fecha": "2026-12-26T11:01:58+00:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/BA5F72F2-33D1-416E-B72D-7EB120184BAC/96.jpg?crop=1920,1080,x0,y55&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "fecha": "2026-12-26T11:01:58+00:00"
    },
    {
     "titulo": "Oskar Matute sitúa a EH Bildu como objetivo de PP y Vox y confía en que ‘el muro acabará cayendo’",
@@ -529,16 +530,16 @@
     "fecha": "2026-12-25T07:08:50+00:00"
    },
    {
-    "titulo": "Rufián: “Es una mala noche. No somos marcianos. Porque los Milei, Trump, Netanyahu y Orriols están contentos”",
-    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0hCVWE3R3RNbU9zX19PdzZ2Y1FnTjVXbDFMQUtMU0hQN2tqZlVTdUtlMjRtSzV1dEh4R3B4NU5xaTYyb1ptLUh4bnBMQ3RKdGpFcWhVeW1BR2RPTGdVTXpqdTVEeGVaUEFhcDNab3VtbzlKel9qdmdpWTVhZ0JkdGNwZ21PcGRmYUE?oc=5",
-    "fuente": "Agencia Atlas",
-    "fecha": "2026-12-24T20:27:00+00:00"
-   },
-   {
     "titulo": "Aliança Catalana apuesta por Miklós, nacido en Rumanía y arraigado en Cataluña, para la alcaldía de Tornabous",
     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTFnN29GWmhrN1NaRmZDdk05N21JSzNCcVMzckdFTFdkcWR3dnhDZnJOYVJkR0V4Yk04Qm04NmNSV3FiWXI0cVY2ci1qQi1jZ0FVS3hSMHdhWGZ5aTJidWhKb3Jicl94WEhnajRDMThkaHQzZFJfRGNzWWUteVJmUWdRakhIZ3ZIaEtwV0F6RWVON2Z1SmJyUFZCbE9VclFOUTZhN29xLW5fZTZBNGwwNW1EVEpITnhHWk40VDJRZ2VHQ3VXbFhtLWU4WnF3ai1MTzlvWg?oc=5",
     "fuente": "Girona Notícies",
     "fecha": "2026-12-24T10:55:03+00:00"
+   },
+   {
+    "titulo": "Jordi Majó, excandidato a la presidencia del Barça, será el alcaldable de Aliança Catalana en Cabrils en 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT3czWEprYXdkQzJyU3JobnA1TzdmT3E1TDFsT1lYekc3Sk5TV05MUVRsaloySjJjOVc0RlNkLXZWZExiZXVZQnJIWmxuRDRDamtlZzYzcmZELXVVNHdWZ3hfOUNnTVk5QmtMQ3BoSzlfbDRFQTRGTFlDZ09CMVdNVjRPdzFpVEVZREs3ajdIdzVIMVU4VzdJYzd5ZkdMb1pXNHFFUk84bnpkbzVSaVFYWFpZN21xa2NsLU9jc0c0STdwb2_SAcMBQVVfeXFMTlRzMkNlRmhQcFcteGRLOVhxY1lyVmYtNWp4TmUzVEJrYW1ZcFR1bFhpbTQ2a2JUZlhrdjBhaW1zQnNOZFQybkFRcEluR3FDbFRxbE03dnpiVTZuMkFQbTVTRGJqZjFvSTFPZXRocmlEM05mSUF1SXBGQVAwR1IzX0RnTHo5cE5xUEhPdXNkQm9zOFllN1d0ZXNTRWtLc3gxNVp4al94SXVsMVBWcVlKVFQyb2FMMkNaNDJFdGtZbUNoYVlN?oc=5",
+    "fuente": "SPORT",
+    "fecha": "2026-12-24T10:44:49+00:00"
    }
   ],
   "AA": [
@@ -610,12 +611,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaWJoM28weUk1aDVwdkN1U1AzM1k3T1JUUDFqeXpsa256VmlnOU5qOTNMM09UYWxIOTAxZ0JKX0tDbjRJdERrQWp4Tm1QdmJWS3lxSDhpUWZncWtBZVdiTXU3UlBSYUthMFNERzRCTjFodHM1ajF3MmhLYmxOMEJNRmRsYXRsaWw4bDFsSHlwZk1BVFdLVVlTM0RSYW45SDd1a2t5VWpEZ3lSUnltRjN3b2NQaVQxNnpMYU00YlN5NjhMdUk?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-24T09:33:04+00:00"
-   },
-   {
-    "titulo": "El fiscal europeo que “investiga a Vox” y el “registro” de la sede del partido: preguntas y respuestas",
-    "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNZHNEMjhvVUYxbjN0a0xOMWVpeTB3b1QwVWpVSzhrY2U4NElPRWRMTVg4UkEtOWRqUHRDVFdSZDZoMVJIMk12YWpMazFhLV9kbWtnNV9UU2k2N1pRYWdBSU9VdWhXSllfQTZtU0ZGVkVIb2xhRTZLajVtSjJYV0l5anV6MlozQjNkMnJOei0yUlhZUzQ2MjdhVm1FNGQ4UzdDLW43dWJMOUk1NnBNT0llbWVfOVhKQlp6ZWpFRXA4SkFnZ3Bzb2VTLWpZdlNCM0NfeW9MTWkzV1lsUGhxZzczcXFmc1NKdjFORFFvdWNpWHhoZGRlOXB5aUxLcUhHdjBoenRRcVlEZ0FwVHRyankybTZlczBoRC1P?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-23T16:40:29+00:00"
    }
   ],
   "Sumar": [
