@@ -1,12 +1,19 @@
 {
- "actualizado": "2026-12-27T15:02:06+00:00",
+ "actualizado": "2026-12-27T16:01:34+00:00",
  "generales": [
   {
-   "titulo": "El PSOE responde a Feijóo por sus críticas a los partidos que no acudirán a la ronda del Rey: \"Sonroja escucharle pedir educación\"",
-   "enlace": "https://www.20minutos.es/nacional/psoe-responde-feijoo-por-sus-criticas-los-partidos-que-no-acudiran-ronda-rey-sonroja-escucharle-pedir-educacion_7078053_0.html",
+   "titulo": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
+   "enlace": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
    "fuente": "20minutos",
-   "fecha": "2026-12-27T13:41:08+01:00",
-   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b310663546eb0-32412212.jpeg"
+   "fecha": "2026-12-27T16:49:04+01:00",
+   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b3130825fad55-80079531.jpeg"
+  },
+  {
+   "titulo": "El PSOE pide a Feijóo aclarar «la agenda ultra» que pondrá en marcha el próximo Gobierno",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-agenda-ultra-gobierno/",
+   "fuente": "The Objective",
+   "fecha": "2026-12-27T15:38:54+00:00",
+   "imagen": "https://theobjective.com/wp-content/uploads/2026/12/pilar-bernabe.jpg"
   },
   {
    "titulo": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
@@ -28,13 +35,6 @@
    "fuente": "La Razón",
    "fecha": "2026-12-27T10:08:28+01:00",
    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/29/0560594A-104B-4C06-A5B2-81CBCE5547E7/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "Albiol cree que Illa podrá entenderse con Feijóo si actúa como presidente de la Generalitat",
-   "enlace": "https://theobjective.com/espana/politica/2026-12-27/albiol-illa-feijoo-cataluna-pp/",
-   "fuente": "The Objective",
-   "fecha": "2026-12-27T10:02:35+00:00",
-   "imagen": "https://theobjective.com/wp-content/uploads/2026/11/xavier-garcia-albiol.jpg"
   },
   {
    "titulo": "El tijeretazo de PP y Vox golpearía a los grupos pequeños del Congreso",
@@ -75,11 +75,24 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
-    "enlace": "https://www.abc.es/espana/feijoo-insta-grupos-nacionalistas-replanteen-planton-rey-20261227130005-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-27T15:10:50+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1522007872-RHwewvyg0Kkgrf9jfK4BSrN-1200x840@diario_abc.jpg"
+    "titulo": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
+    "enlace": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-27T16:49:04+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b3130825fad55-80079531.jpeg"
+   },
+   {
+    "titulo": "El PSOE responde a Feijóo por pedir respeto ante el Rey con acusaciones de «bulos» y una supuesta «agenda oculta»",
+    "enlace": "https://www.eldebate.com/espana/20261227/psoe-responde-feijoo-pedir-respeto-ante-rey-acusaciones-bulos-supuesta-agenda-oculta_495679.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-27T16:29:54+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/09/6b1959ca5323c.jpeg"
+   },
+   {
+    "titulo": "Óscar Puente salta ante las críticas de Feijóo a los partidos que no irán a ver al rey: \"Mala educación, dice este ser zafio y vil\"",
+    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTGN1MWFvclFJM3labjlQWXB4Vk5vVUZaRlZWQ29SeG9FN2tvV1dlYUpFODRPSmFFQ1Q0TjhTYWtrT21fSXhHdDVYVFBaRnVPUGdxTW1WcWVCOTJZWjlsdWxXOGE3R0FDYi1ZcGlpZTRNcmo3N25ZbVlPckZYMktzb2xWRUNhVjRhVlpxMFRtczBoNnQyd05QU0JhS0JQMUdTVGo3ZDBKMUNhZnR0RVJlZ0lYemljWi1tSFpFSHVqSEJ4aHlpck9Udl8tVDlESEHSAeMBQVVfeXFMTkc4dlRHZW9pdHROcHhKVk9pcGdGVTJoZHVhQkJocHpqQVpmSWlEb1BzOEJocWR5a2FEemVBQTM5S1MyQVk2MWV6Y2JaeGtnSlROMzh1U2dMc2FDeGZqdEhZSHdsVm0xTkZ4MXh1bi0tQ2IwY2tGV1J4OG1CbkNYaHFxZUI0MnVHM1JuWmd1ZFFpYkZmdFhzdXpOTmNQTU1nNjA3M0sxRERvWjJYMk1zU0hvbXdidzc4S0xDZE1zalNrd1YxSUhMU0lMYlk4RzlUT0tIcE1FVFJ2WEFyX0d6QkdqNEU?oc=5",
+    "fuente": "El HuffPost",
+    "fecha": "2026-12-27T15:49:42+00:00"
    },
    {
     "titulo": "El calendario aprieta a un Feijóo que podría no ir al Consejo Europeo mientras Vox no tiene prisa en cerrar un acuerdo",
@@ -95,19 +108,6 @@
     "fecha": "2026-12-27T14:01:03+00:00"
    },
    {
-    "titulo": "El PSOE responde a Feijóo por sus críticas a los partidos que no acudirán a la ronda del Rey: \"Sonroja escucharle pedir educación\"",
-    "enlace": "https://www.20minutos.es/nacional/psoe-responde-feijoo-por-sus-criticas-los-partidos-que-no-acudiran-ronda-rey-sonroja-escucharle-pedir-educacion_7078053_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-27T13:41:08+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b310663546eb0-32412212.jpeg"
-   },
-   {
-    "titulo": "El Rey Felipe VI llama a superar la España \"enfadada y dividida\" de Pedro Sánchez: lo elogia Núñez Feijóo y la izquierda lo llama Spielberg",
-    "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOM1NTVXZsaUlfUGVFaEdxVEpvLW9rU3VEY29pRkNLcEVOZGh2bzh4TzJBLU9rbkJpNndHV043dG8xR1QyMDNvcjlybFZQWnBOSjRJTmZVN2lYT05uRGVsSE5DV2gzeXB4eUpUX0VybC1ScEFUcGZnbXJ1TjZYb0lNMXNsZ0VCVnFpNFdxUEsweTB6T3FneU81OHIwdHRSeWtVQXF3bkxYanNwNFRNdEhZeWR2NnhHOVFlU2hIN0JFYVVNSkdNTzNXNEtNaVpGOEI0MkZLMm1Ea2RZTXNoVWlTbENEVHNVZkV0VVZHSlBHUHpjSnZwVERhMUNudXRFYTYxSmlWUWFlTC11Z2l5U0NfbmY5THZ4c2lqWnfSAZ8CQVVfeXFMUFdNbkNvbEJmQ24zdkU4VGxaaTllalhRNG5wLVBqaGpRTE9jRFdRQkk4Z19ZdHQwT3N5UEFhRHc1QW5UX2VobUdrQnU2N0JLMmgwMmM4UlBaVEVpcDJKVXpOdGZOcXZkNTZ1MGt2NU5XUjJiakxhY014VjhGX05EeWNQdDZvWEt2ZXhYdzg1NVVjdDdHV1hLamI2ZFVuZExISXJRbnRFblpETnViaExLc3RrWE5fWHRGcFE4VncxVjRqVGlzcXlmWTVEVGdGd0N1cWMzMkZJTkVVTWNKN2RQdTFMZ0dUeGpOb0hFVWxqcjdZYXRfaElQWWtnREpqTFNnVXFHdzZ4YWpqSmRoNkdvY0RtME56Zmp5b0pxcExxUjA?oc=5",
-    "fuente": "El Observador",
-    "fecha": "2026-12-27T13:27:00+00:00"
-   },
-   {
     "titulo": "El Rey inicia las consultas para una investidura de Feijóo encarrilada por el apoyo de Vox",
     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUHhRYnJ5VXlhUHJVWWFDTzJkUnQ5STIwQjNvX3JGVnplN1V0OXBwUWNzcG4wckFfRXlQNWJDX0NGZFBmSEptbjRZZmJEZ0FpWktfRDlaYU52TUZjRlYwS3g4M2xKcTJTWlBhYmpua2tuM294M2ZHODBOc3BxSGlpNk9ZdVVoSklXeHdpUGtpOEhXcHUwcWtaWnlHeFdRM1ltNXk5aUJ2UHFUTXBFNDBuc2J2aUM0OFdSbU1lTEtQaGhERWs1RG11WFBzVnNvSlNWUDVmYi1ab0bSAd4BQVVfeXFMTmdlUFVJbEhka0Y2SUNWWDdWU09ub3VrTy1BLUNRVFNURGZPSWZuVDQteVZwb18wcFBncGRQalV4S0JFbHN0YmJNZEwyNDJ1UG53WDJWV2N3LUlzc0NIMzhvTGJmOWFmcXUxQkhFZnFlTzRQVXFycm5ZM2gzSngtMnhEY1VjNksxUFhVeTdObVUyZVhzVjNCU3Z0akk4OWVXTGZUVjh6bE8wWjVqSThJY21YMEZNazRqYUxJZ2hMQVUtcXJmb0VuN285VXFpVmw4WmQ4V08wYXRvZmpSamtn?oc=5",
     "fuente": "Diario de Pontevedra",
@@ -116,25 +116,25 @@
   ],
   "PSOE": [
    {
+    "titulo": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
+    "enlace": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-27T16:49:04+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b3130825fad55-80079531.jpeg"
+   },
+   {
+    "titulo": "El PSOE responde a Feijóo por pedir respeto ante el Rey con acusaciones de «bulos» y una supuesta «agenda oculta»",
+    "enlace": "https://www.eldebate.com/espana/20261227/psoe-responde-feijoo-pedir-respeto-ante-rey-acusaciones-bulos-supuesta-agenda-oculta_495679.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-27T16:29:54+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/09/6b1959ca5323c.jpeg"
+   },
+   {
     "titulo": "Última hora política, en directo | El PSOE dice que \"sonroja\" que Feijóo pida educación tras años de \"insultos y bulos\" y abrir el Gobierno a Vox",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
     "fecha": "2026-12-27T14:15:04+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/09/B2F3BB70-58F2-4238-AC79-7809AA89525C/pedro-sanchez-imagen-reciente_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "El PSOE sale en defensa de los separatistas que plantan al Rey: «Sonroja escuchar a Feijóo pedir educación»",
-    "enlace": "https://okdiario.com/espana/psoe-sale-defensa-separatistas-que-plantan-rey-sonroja-escuchar-feijoo-pedir-educacion-21474276",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-27T14:10:07+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/05/armengol-ok.jpg"
-   },
-   {
-    "titulo": "El PSOE responde a Feijóo por sus críticas a los partidos que no acudirán a la ronda del Rey: \"Sonroja escucharle pedir educación\"",
-    "enlace": "https://www.20minutos.es/nacional/psoe-responde-feijoo-por-sus-criticas-los-partidos-que-no-acudiran-ronda-rey-sonroja-escucharle-pedir-educacion_7078053_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-27T13:41:08+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b310663546eb0-32412212.jpeg"
    },
    {
     "titulo": "José Luis Corcuera, exministro de Felipe González: «Pedro Sánchez ha cambiado el PSOE. La idea de socialdemocracia ha desaparecido para transformar el partido en otra cosa»",
@@ -257,6 +257,12 @@
   ],
   "SALF": [
    {
+    "titulo": "Alvise Pérez: 202.000 euros bajo sospecha en su campaña",
+    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGtIQ1dWWEFpUzBDY1VzNjBvUTQxUW5vM3NHQ1Ywb18teHFiSEI4ZEJZTU9mVGEzQXp5Sjc1eWFPWTh1Y1l5QWtudmF5SHdaNFcxQnJnYU5Mc2pfWW5KUk5YdDBWMmpJTjU1Q3NMVWpkd3dJMG14bC1uZVgtOHBNMl9oVlZTR080VUdZaGZKb0ZZNHh6ekE?oc=5",
+    "fuente": "BilbaoHiria",
+    "fecha": "2026-12-27T13:02:00+00:00"
+   },
+   {
     "titulo": "SALF: actividad y resultados reflejados en el archivo",
     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONTIyd0Y4TmEwM0g4WkRrOUF0UGlWS20wUlMxaG1EaDRkUUNmcDJudzdKUXZmUGU2Tjc5YzQ2MFBuRTNRN0NZZmZvOW9oaUdIWUVzVk8zY2ozeXpmemVoWTNqYlM1RkNhek1yc0pRT3prZDBRSlBpUHAyWkVpVUh1U3hnVXY0ZXBRSXdTbA?oc=5",
     "fuente": "Melilla Hoy",
@@ -264,6 +270,12 @@
    }
   ],
   "ERC": [
+   {
+    "titulo": "Qué gana la alianza de Bildu, ERC y BNG al superar a Vox y convertirse en tercer grupo del Senado",
+    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLUIxZUMxRDJ6VlFLM0JMMi1zc2Q2ZVJ5T2hlemRFdm9CNVo1d3dsZVBaY0VQYXpXb1JNUFJ6azF6MVhOZ2ZyY0RCMjNPQXNVM294VTFxWWxTRzB2czFoN0F5dk1vaTNVdnk1NkZWcGZ4c1hwaTlYaXFaM211eXloVkdxYWREdVlsUmFyNUxYd2hLbVRmcTR5b2E0RDFnN00xSWYzTmw3MEdnSjV3SFIxVWxCWkZrUDhMREVKQ1lwaTFYQ01KZFBTUnpTWkhYQdIB0wFBVV95cUxQMGNxLVJ1bURycVNTZ3NvN0Y5cFB0LWFjY3VYM1dvYUxhTGRnVHU2LXFiaTMzWTZwVnJXM2V0MDlKaFlQUTVvZmJjUkljMEhyTmtVMl9VZFY3MUlUenRCRlRESGU0ZUdIOWdBUjJHZzJrZUNpSGxHV0FuY1BpNDZjcGhJTlFieVN4eEI5bDZaQzNQVWJKZjhGRXRudDRScXBDUWJyNVZqbU1oaDI2S1pKZW5LV2xWU19OcnZXTFZXSnp3MG90ZEprVnRZTDd0ak5LR0hV?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-27T15:39:45+00:00"
+   },
    {
     "titulo": "ERC, EH Bildu y BNG cierran un acuerdo para constituir un grupo conjunto en el Senado",
     "enlace": "https://www.lavanguardia.com/politica/20261227/11717622/erc-eh-bildu-bng-cierran-acuerdo-constituir-grupo-conjunto-senado.html",
@@ -295,12 +307,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeDdxbklfOWZFRFMwdG92aUc4VVVqZWIzYXVkRjJ4M1J3d2lENFlPaUJFY0FfSjFVMHdKUFcxV1ZTaG9STDY3OEJJU0xUeW9OYmFfamtDcUx6Sm45R29QNWpWR1BjUWlROGdpNjlLTGNMLXAzUmFTM0Z0ejlqdVg0N2ZBSDZwUFhEYTJYRUVJWU5Vd292ZEJyNVNWWEdqNFlBNGVyUkxiSWFoQUJVaFdoR1prV0psYVJRbUpUaDhPU0p2Y0EzNHp6NllGTTdta0xnVWgxUU5R0gHbAUFVX3lxTFBpZEczLXFDQ1NnbjhVR1VlejU3RFNVQkYzOGpEamlnVzRBTzBMd3UwcGh6ZDk5aE1ZQnA3d0w0QUlRMjkwSjJ3N0VvdHpqTzBKV2xpTXF6WEZYWFZrVHB5SmxDR2RsWXF0bnJlS195dVFIS2dYZW10S2JQUW5UYUlwdFEtcnVIeUJvSWZMb0VQaE9EcEoxQkd1Qm9rd1cwWTFBeHNCb2EyY1psSmxIdFlKbEptQjBYSFVOSWpKQVNRVWNrRDJoTEpaMUxXOHQyaUoyQ0NYRlFQNF92Zw?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-27T10:50:41+00:00"
-   },
-   {
-    "titulo": "EH Bildu, ERC y BNG se alían en el Senado bajo el nombre de 'Naciones por la Soberanía'",
-    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHFkaEJ0dmhma0NZcUJuMFdzdE9iNGZOaTRtYkhoVDVTRDVrQ21QYnRNS2QtUWctelp6YWVLQjc3eERONTNuLXlDZU12RjNDWllzUnBHYTZkZmpCWTViVkV5OFFpLTNhekljT0RKdGlzQklxUnVodHU1ZXZrbkhNNDNyWEw4Y0NaZWF3MnhXRTfSAZYBQVVfeXFMTVJPbndIbEpGNHdRVndURjYtSXRFZGl0T29SSnJoRkp3b2xPUXRNX0wyVlFZSmJVS25aSmdnVUJOUHJVTGFNTFJwTTg0U04taHJFWmxSSnRsNmhMVG9rZGpiXzNyUVJnazVmWE10dFdSdVpqTTIxd2ZiUnJySG5UcDBXM19DdzFQcXFOLVJ6QW05Z2EyOVR3?oc=5",
-    "fuente": "ABC",
-    "fecha": "2026-12-27T10:06:18+00:00"
    }
   ],
   "Junts": [
@@ -345,18 +351,18 @@
   ],
   "Bildu": [
    {
+    "titulo": "Los socios de Adelante Andalucía allanan la entrada de Bildu en el Senado",
+    "enlace": "https://www.abc.es/espana/andalucia/socios-adelante-andalucia-allanan-entrada-bildu-senado-20261227121909-nts.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-27T16:42:31+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1521003860-RqjeeY7cOdFRm5ju3Rnnf8H-1200x840@diario_abc.JPG"
+   },
+   {
     "titulo": "ERC, EH Bildu y BNG cierran un acuerdo para constituir un grupo conjunto en el Senado",
     "enlace": "https://www.lavanguardia.com/politica/20261227/11717622/erc-eh-bildu-bng-cierran-acuerdo-constituir-grupo-conjunto-senado.html",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-27T12:07:48+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/12/16/694129b0c8f66.r_d.2121-1474-1169.jpeg"
-   },
-   {
-    "titulo": "Feijóo pide a ERC, Bildu, Junts, BNG y Adelante Andalucía que \"reconsideren\" su plantón al Rey: \"Es mala educación\"",
-    "enlace": "https://www.larazon.es/espana/feijoo-pide-erc-bildu-junts-bng-adelante-que-reconsideren-planton-rey-mala-educacion_202612276b30f13d187d0d4959c0e327.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-27T12:07:14+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/14/1F353552-3268-4FAB-A43C-10071ACF4A65/96.jpg?crop=4118,2316,x0,y195&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "EH Bildu, ERC y BNG constituyen en el Senado el grupo conjunto 'Naciones por la Soberanía' para hacer frente al Gobierno de PP y Vox",
@@ -423,6 +429,12 @@
   ],
   "BNG": [
    {
+    "titulo": "Qué gana la alianza de Bildu, ERC y BNG al superar a Vox y convertirse en tercer grupo del Senado",
+    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLUIxZUMxRDJ6VlFLM0JMMi1zc2Q2ZVJ5T2hlemRFdm9CNVo1d3dsZVBaY0VQYXpXb1JNUFJ6azF6MVhOZ2ZyY0RCMjNPQXNVM294VTFxWWxTRzB2czFoN0F5dk1vaTNVdnk1NkZWcGZ4c1hwaTlYaXFaM211eXloVkdxYWREdVlsUmFyNUxYd2hLbVRmcTR5b2E0RDFnN00xSWYzTmw3MEdnSjV3SFIxVWxCWkZrUDhMREVKQ1lwaTFYQ01KZFBTUnpTWkhYQdIB0wFBVV95cUxQMGNxLVJ1bURycVNTZ3NvN0Y5cFB0LWFjY3VYM1dvYUxhTGRnVHU2LXFiaTMzWTZwVnJXM2V0MDlKaFlQUTVvZmJjUkljMEhyTmtVMl9VZFY3MUlUenRCRlRESGU0ZUdIOWdBUjJHZzJrZUNpSGxHV0FuY1BpNDZjcGhJTlFieVN4eEI5bDZaQzNQVWJKZjhGRXRudDRScXBDUWJyNVZqbU1oaDI2S1pKZW5LV2xWU19OcnZXTFZXSnp3MG90ZEprVnRZTDd0ak5LR0hV?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-27T15:39:45+00:00"
+   },
+   {
     "titulo": "El BNG constituye en el Senado el grupo ‘Naciones por la Soberanía’ con EH Bildu y ERC",
     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnpadVNXUmZTQ25YMVdCUDlkS1JBSGlvMlhOZ0k4UlNqZkVpdTRkOGhSMURrZThYQ0VBUzU1UUpIOFR2bzhuSTQ5Z244eGE5UEVDemxQWjdobE10TmJsUkhfLTZNaFdvQnBzbVl4QXNYVWZkNThyWXo4cEU5UXZ4NFZsMEx6QQ?oc=5",
     "fuente": "MONCLOA.COM",
@@ -453,12 +465,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMnRkUmpPenZlaWZyYlhPWG1aVHVhRmdGOTJJQXFQYUZveU82Q0hYM25xTEEyay1sZkd0eFNqMjc4SVlnNzEyNThvclhZczRPT2pXbk02R08yWjJYdzNGelZaUElnTWpSaHFCWVV1ZFVLR0pvNXJGT3EzTWxHWUNSc2RHQkFueGRqZzFlN2tkeXkxeGFUMFZmVklJbmVBbmpjNkxhQWl5RUxzbmvSAbABQVVfeXFMTWJ4Y1V2U3pQNXdNWlEtLXBQSk9DUW1TTWllS3pZV2FaZlRhNDc3azJnVWktb05wcDBMRC1mejVqc1BQYjBaSDEwT2VRRkx6Mk9nMy1BWm5kMGtpTkROYmJOdWRlaF9YdEQwXzRXWGVackNtTmZzUHh1T0ZhZ0JrS05HeGNuYndGMUpwNGt2WlhpTmJvRWVWRkZoUUUyM29UeXlsYmRtYnlXVzRJLVhLUFk?oc=5",
     "fuente": "El Diario Vasco",
     "fecha": "2026-12-27T11:23:45+00:00"
-   },
-   {
-    "titulo": "ERC, Bildu y el BNG se alían y superan a Vox como tercer grupo del Senado",
-    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnk2anJ3Uk1ZWjJkaXBFRmExSVhfbnNfd0RKZko5QU5JY3dXbDBZUmNNUExTZ3dZWEFZV1V2c0V5VEdTMVJUaXh4VUtTTkpncVVMUGZfSzNQNHZobTl0SHMxUHhMWHpJUDhTeTUtN0ltekJ0THIyc1FxUDRRdVpnaVpSQzV6b3pBY2V3aXVfX2dxMDI1UXZ1aw?oc=5",
-    "fuente": "Ideal",
-    "fecha": "2026-12-27T11:04:27+00:00"
    }
   ],
   "CCa": [
@@ -524,12 +530,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX0xmVC1PN1Rxd0RmRURvZThQYVZZT1FoQ2NGcG9EWEZrQnJyQ1VSQjV6MnBIcVRaS1RadkJCNFNGN0ktanpUNnNZNmw0ZWtjbnROUW4ta2VDdTNzWlhuclZfNVgyU3ptLVR1c1l2d0tUMG9aOHFtUi15X1dRaFBIdEJnaTVseWxkMDdGSVVOUmdidFBFVXB3Sm5KcXRCRG1kVFRwbmtUOFo0SjR5Q0tZTjY3WTlfNDVqRVNvTi1MSnlLNWhMT1FoWTdtZE9EMTVYYkNjaDJMdlI2YUlBMTlFakVDb0VQN09ObHZmVzdJbw?oc=5",
     "fuente": "Pamplona Actual",
     "fecha": "2026-12-25T09:27:10+00:00"
-   },
-   {
-    "titulo": "El Rey abre el 28 la ronda de consultas con UPN y la cierra el 29 con el PP de Feijóo",
-    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42YXkwd096dlJiTHdJZHRuVF9sYTU2eExqQ3B6eDNzdlE2X2k0QXlvdU1NWEQ0Vmo2ZFMzLS1fNnA1dHFKcWkwWEI4TTNlNzdDREZPb3VyTUV6QWNWR3l6TjM5UEd6bXdRZXhkNGtpWlVjYjdQbmtIc0EycDMzOHc?oc=5",
-    "fuente": "MONCLOA.COM",
-    "fecha": "2026-12-24T21:20:48+00:00"
    }
   ],
   "AC": [
@@ -567,6 +567,13 @@
   ],
   "AA": [
    {
+    "titulo": "Los socios de Adelante Andalucía allanan la entrada de Bildu en el Senado",
+    "enlace": "https://www.abc.es/espana/andalucia/socios-adelante-andalucia-allanan-entrada-bildu-senado-20261227121909-nts.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-27T16:42:31+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1521003860-RqjeeY7cOdFRm5ju3Rnnf8H-1200x840@diario_abc.JPG"
+   },
+   {
     "titulo": "Feijóo pide a ERC, Bildu, Junts, BNG y Adelante Andalucía que \"reconsideren\" su plantón al Rey: \"Es mala educación\"",
     "enlace": "https://www.larazon.es/espana/feijoo-pide-erc-bildu-junts-bng-adelante-que-reconsideren-planton-rey-mala-educacion_202612276b30f13d187d0d4959c0e327.html",
     "fuente": "La Razón",
@@ -596,12 +603,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdWhXcE1MUWdvSUU1QlktTFpCeUxtWXpBY3N4Wmg5a0MzYXExSHpGUXlDRWdSd0NoRnlmQWZMRE05M2liTFVVREVoMDlSUHVaalpTeXI4Rm9Xb2tGS3NyVnY0OE9RQWxhOTFZQ0VRWnBuaVd3aWtHV2xORHFiajhmY3N1RGI2Nzg4Ni10U0g0OEZBcXJTT2hWdVVXcEU4dTlRNG1zVXFiUjloUmoxWnRHLXQ2NS1reE5udmZqOXo0cFVKdVYxaDZISDQ3RkxNZnAtZGZic19n?oc=5",
     "fuente": "El Nacional.cat",
     "fecha": "2026-12-27T10:31:18+00:00"
-   },
-   {
-    "titulo": "José Ignacio García, portavoz de Adelante Andalucía, retrata la relación entre PP y Vox con una sola frase",
-    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjNqWmVWSzRMa1dSc0F5ZTdrd3N6V0J0ZmVDYnJkZkZSa2dKd1ptUFFzdllrWURTU2MtM1l3cDJGVmpZUVlWSTRad3J3ZnFjYldyZEtLMm9UZU5Xdjd6VTBzbE5JRm9Fc0hoMm5tLXY3V0MxWFViNFo2eUtsazJoeEhHSGFFUWZOejhINTFMWHh4NnZfY25FaFhkWkh1ZXZ0eFp4cm04RTZRM3FueWJhdzBNeURHcXV3bmxaLVo1dl9KNl9zUmhqNXJ3QmdxUdIB4gFBVV95cUxQdFJUVm5nbEc2eEotVlZVRWNhTFRtNXVKQmR2OGUyM0xRWHpjSHNpNjJ1Z0JmaWFVaW05cHhyX25BNWtLM2hUVmdYaUhVYUZ4RVhNcmQ4MF9HcF9ubUNOdXhJTjZqMllxRzVNQXRiNi1rUXpjWnRucEpDVkZxZS1BdFo5Y0RlVnRpajgyYmowWjV6V2dpTlBmMDFZbVFBN3h3SnBqQjROY0R6a1ZrYmJMNTMyXzhyWmVWNHBpYVFDUnVOcVk5aE1IcjhjTlp3RjFibExqWTNJb25hMGQybVo2Mzh3?oc=5",
-    "fuente": "El HuffPost",
-    "fecha": "2026-12-27T09:54:53+00:00"
    }
   ]
  },
@@ -807,13 +808,6 @@
    "partido": "PSOE"
   },
   {
-   "titulo": "La Guardia Civil investiga las pintadas de Vox en Tales",
-   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzJfVmt3b1pFX1RSRDdUZjh5WmtCaWljU1JSblE3WGdvZHZCd2Vfb2pYNklBWHVKNmtFazFwMHFDdlpTcTBsclF6UmhCTW5VNFQ3cW5ULTZJU3JHMGs0NDZJeTViY2psWWNsOFlwbVhnd3BiMFdWbEhIeHl0blhjU1Z1U2w0TFAyV1FsSWJKYUM?oc=5",
-   "fuente": "Noticias Ciudadanas",
-   "fecha": "2026-12-24T12:17:00+00:00",
-   "partido": "Vox"
-  },
-  {
    "titulo": "El entorno de Buxadé se fija en el precedente de Le Pen ante la investigación judicial a Vox",
    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWdXeWw0MlJ0RkRFaGtHNTJSXzVtMzUwNWdFN3N0X0d6X294V29WeVMzWDRYWDBOdlJZN1VTLVR1TFFaaG9jNTQ2QzdkdXVWZmk4djdlQmdnc1BGaWx6d0t1d2xhbWxpRmdDMDJuMDhfT3J2Z3N6bnd1SUt4MVFRMnI4TS1LQ2F6TWg5QzFMZWJTc0xXWkh3ZWFtRTNDU05ybkJadWJVUm82YmVkQl9FYVZvMDlSeHVTVUdqMkJXZmpEb2JlVnpWQUxJc3ZmQjky0gHWAUFVX3lxTE1xa3l5eVdXQm9tN0xUR3F5WWEtdGJlam1CTFE2b0dsWFZTczBCQzJsU3AxV1MxeEFKcGJNZ05HRXc2TW1laG14cFZPbGFlc1BURW0zQ1RtMGhEbVA2cVJmYS0xaGRXYnJ4OVNSU2hxMzdRSDZYQ3BiWUlJcllxcHAtWjhlQVhBajNIdTBmN09fTWtUWHhDVUh6d212NzhXbS1yQWgtUTdidXo4NTctM091TE41RklKREJUdHRXRE1NUE5OWDhNbVZMNldfN2lVZDdsRmc2a2c?oc=5",
    "fuente": "Confidencial Digital",
@@ -833,6 +827,13 @@
    "fuente": "CatalunyaPress",
    "fecha": "2026-12-24T08:40:00+00:00",
    "partido": "ERC"
+  },
+  {
+   "titulo": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox salpicado por el presunto fraude de fondos comunitarios",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdE55SXpSMm1GWE1OYTdtTTlRbVlNLXJKcDRMQjNNOVJuYnlaRXNwTVVUVi1DSjVCeEMwSEQyVDVKZnFrMlRQeGY4RE9YQW9ZcldGRUxwbEV5QzM2OVZEQmFfQUQyNTlYUXpCemRrX3U1YWtGVEx3YTNISEVqUE5Gd29LWkVIN3lTUHpoY3hqcFpWZEJHZG5QT3FpMjJSNm1JeHREOG1heE1ncnBrSGt6eTJKemp4akZKZW42QU1VVHZDM1hvY01BS1M4WGhFRnRTdE5fMWV0dUlXYU8tOGF3UEJ4dUwzNkc2d2RueDVsZzBoY253dlE?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-24T05:55:00+00:00",
+   "partido": "Vox"
   },
   {
    "titulo": "¿Harán caso los alcaldes de Junts al veto de Rull a Aliança Catalana?",
