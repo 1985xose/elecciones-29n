@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T23:01:53+00:00",
+ "actualizado": "2026-12-27T23:49:58+00:00",
  "generales": [
   {
    "titulo": "2026: entre elecciones, incendios y un broche lotero",
@@ -14,6 +14,13 @@
    "fuente": "elDiario.es",
    "fecha": "2026-12-27T20:56:47+00:00",
    "imagen": "https://static.eldiario.es/clip/a5d56e9e-ff66-4ad8-96b8-e18a149476af_16-9-discover-aspect-ratio_default_1158654.jpg"
+  },
+  {
+   "titulo": "Adiós a las leyes de Memoria Democrática y Vivienda: así será la acción legislativa de Feijóo",
+   "enlace": "https://www.lavanguardia.com/politica/20261227/11717667/adios-leyes-memoria-democratica-vivienda-asi-sera-accion-legislativa-feijoo.html",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-12-27T16:58:15+01:00",
+   "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2cc2777bdcb.jpeg"
   },
   {
    "titulo": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
@@ -63,17 +70,17 @@
    "fuente": "El Salto",
    "fecha": "2026-12-27T04:00:00+00:00",
    "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/36863d50/photo1692282675.jpg?v=63859502090"
-  },
-  {
-   "titulo": "La fecha de las primarias del PSOE",
-   "enlace": "https://www.lavanguardia.com/politica/20261226/11717398/fecha-primarias-psoe.html",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-12-26T23:29:14+01:00",
-   "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
   }
  ],
  "partidos": {
   "PP": [
+   {
+    "titulo": "Tijeretazo a los grupos del Congreso: la oposición pierde un tercio de sus ingresos y PP y PSOE ganan dinero",
+    "enlace": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-27T22:45:45+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983947229357.jpg"
+   },
    {
     "titulo": "El PP de Valladolid pone deberes al nuevo Gobierno de Núñez Feijóo",
     "enlace": "https://www.larazon.es/castilla-y-leon/valladolid-pone-deberes-nuevo-gobierno-nunez-feijoo_202612276b317557e379b114e4e61a13.html",
@@ -106,15 +113,16 @@
     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEhEU284SFBBYlpOcjg1ei0tQVRpYllWSF91Qkw1Qks2bnBmLUdzWnVRcEpRTGNfS2NyeUNKb0tDMDZLdUtxNHZZLU1ZRWwtRGFIT3cyWWluVmt3RTBlWS00Q3pNUGhQdU5PYWpIb25yLWR6Mm9GajlyUEJXTnpDSVpyQ2V3LVJCY0RkTmw2Tk5rRl9wMVh3MjVsNFRPNER1TUVv0gGjAUFVX3lxTE01dy0tS2xTNUNodkl0ZnBZT3d4NlpFVnBjS0F5TG9Pd1RrZWFtZVY4T2FNbEhMckVKRDhucXNvRVlfX1hNM3hpdzlySHdTY2NQSGFVMHBwNUNNWGRLMklBQk5VUFZqcXN3NXJaRVcwME9fQ2IyeG45Vm1RYTV0QjVyWnpfQ1diU1BjR1hoeFJFV2NBZ1FxczBremJBY0tjVF9xS2c?oc=5",
     "fuente": "El Periódico",
     "fecha": "2026-12-27T15:54:33+00:00"
-   },
-   {
-    "titulo": "Óscar Puente salta ante las críticas de Feijóo a los partidos que no irán a ver al rey: \"Mala educación, dice este ser zafio y vil\"",
-    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTGN1MWFvclFJM3labjlQWXB4Vk5vVUZaRlZWQ29SeG9FN2tvV1dlYUpFODRPSmFFQ1Q0TjhTYWtrT21fSXhHdDVYVFBaRnVPUGdxTW1WcWVCOTJZWjlsdWxXOGE3R0FDYi1ZcGlpZTRNcmo3N25ZbVlPckZYMktzb2xWRUNhVjRhVlpxMFRtczBoNnQyd05QU0JhS0JQMUdTVGo3ZDBKMUNhZnR0RVJlZ0lYemljWi1tSFpFSHVqSEJ4aHlpck9Udl8tVDlESEHSAeMBQVVfeXFMTkc4dlRHZW9pdHROcHhKVk9pcGdGVTJoZHVhQkJocHpqQVpmSWlEb1BzOEJocWR5a2FEemVBQTM5S1MyQVk2MWV6Y2JaeGtnSlROMzh1U2dMc2FDeGZqdEhZSHdsVm0xTkZ4MXh1bi0tQ2IwY2tGV1J4OG1CbkNYaHFxZUI0MnVHM1JuWmd1ZFFpYkZmdFhzdXpOTmNQTU1nNjA3M0sxRERvWjJYMk1zU0hvbXdidzc4S0xDZE1zalNrd1YxSUhMU0lMYlk4RzlUT0tIcE1FVFJ2WEFyX0d6QkdqNEU?oc=5",
-    "fuente": "El HuffPost",
-    "fecha": "2026-12-27T15:49:42+00:00"
    }
   ],
   "PSOE": [
+   {
+    "titulo": "Tijeretazo a los grupos del Congreso: la oposición pierde un tercio de sus ingresos y PP y PSOE ganan dinero",
+    "enlace": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-27T22:45:45+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983947229357.jpg"
+   },
    {
     "titulo": "Pedro Sánchez y Manuel Azaña",
     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aZjJiMWc3U2VsN2pVdnlmOXdlR2lmMHhFR09xRVlxRVVRTW9Lb2ptOW5ZWC1zUTJ5aGFZNVRBeFhBc2JBTHJyQkJnQlhETVBjM1FMbVNfN3phWXlQR3Npay1IQXQ4N3ZsV0pFWHhLQkllUkxs?oc=5",
@@ -147,12 +155,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc2YybEk4TzVJeUhzdjU3ZkV1aUN6SnBHUDJvU054TjlFWUdTSmxpTkJrODRyc3k3OEdWMXpjQVg0UWRGN3pFT2ptdkRBbTdLVVU3TDNOUGYzYWp4VGs2d3lzN2dDMDl3OE1PVzUzMFBTdUhtS3VSTDE3cEk1OU9LMm0zaWlLNnJwc1lfWkF0WkRtT3JBdlpsYWVhRnRTcHY1U0ZLSTNIR0NDemRKMDJmS0xCc0hSemxZenZpaWZ5U1VKRHM5QkUxcGkxc1jSAdIBQVVfeXFMTnNka3hkRVBZMTBONXdneFhmcmNPcEhfU3l3M2dsUjVvbGw2Vl9RdDRDWFVQOG9SU194WDBnR0FXMTVZN01pSzM1SFBEdzk1MW1yQ1VHa1NVNWVwdGtCcE1nV0pyWS03aUhqVFNJZmdGamM3UzIyMmVRejh4TFZkdHdPQlk5ejdyZW9yMFhtQkJjZXNzam1xWnNGOFBwemJGZWwtOWdzUWQzNWJLdGZQMkVOVjNCYlRnMTZiVm5CZFdRaXJjOElJOUNfc3BJUjRjR21B?oc=5",
     "fuente": "ABC",
     "fecha": "2026-12-27T11:30:03+00:00"
-   },
-   {
-    "titulo": "¿Cuántos avales necesita un candidato para sustituir a Pedro Sánchez al frente del PSOE?",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXBCSi1oLWU4ZnZLeTN3TGZSWlJnQkE0aE42T1U3ZlE2RjJEOWQybHkzTEFlbF9VeDZaWlpnemxvZDg5MjZteDBVWUpmenpoS0JnVDhQY3NSOU1wbldfRTRXcW0zYS1KdDBxam1GYmJYSTVqZk9HMTJiOWVkLVVadnNBTDNQLUlYY2lsMXRqYmRYQV90S05nSk5BQmUyVThGcUhPUGVtUzR2OU1tT1NKWnYxWDM1OXZCQjN1YWRRYjXSAcYBQVVfeXFMTmhLNU9mNGZoRC1aZkRnSG45RUF6c2hMVkh5b0V4QXJ3TER1TEZkbmNlekxaTThfTm5TRzZtY2wtRjVlMjVBRWhtUDJJcFNDWEwxa0xnZ0U0TVJMMHVKaG1rcEhEZW1uOU1hYk1jY0JnTTFIZ2tLMkJNMTVCOUNrdjFTZW5uQ0hqb1RxNXZYNmNoZTJtT3hnem1PVHkwTXFUUjc3d2gyNjlYQkRQelJwanVOZ2dEblBXYmxFazZ2M251VXNEYlRn?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-27T10:48:08+00:00"
    }
   ],
   "Vox": [
