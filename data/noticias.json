@@ -1,12 +1,19 @@
 {
- "actualizado": "2026-12-28T11:01:47+00:00",
+ "actualizado": "2026-12-28T12:01:51+00:00",
  "generales": [
   {
    "titulo": "Última hora política, en directo | El rey abre la ronda de consultas sin un acuerdo cerrado entre PP y Vox y la investidura de Feijóo en el aire",
    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
    "fuente": "laSexta",
-   "fecha": "2026-12-28T12:01:42+01:00",
+   "fecha": "2026-12-28T12:51:39+01:00",
    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/D1E539E5-0FD6-4B35-8BCB-642A33D5198A/rey-felipe-alberto-nunez-feijoo-ronda-consultas-2023_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "El alcalde de Algeciras destaca el \"orgullo\" del \"paso\" dado y \"la unión\" de los 12 concejales del PP",
+   "enlace": "https://www.larazon.es/andalucia/alcalde-algeciras-destaca-orgullo-paso-dado-union-12-concejales_202612286b324523182d56027dbafc85.html",
+   "fuente": "La Razón",
+   "fecha": "2026-12-28T12:16:51+01:00",
+   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/28/6F1AD320-3D4A-462A-BCD6-0F7E92D10A1E/nuevo-alcalde-algeciras-jacinto-munoz-madrid_96.jpg?crop=1907,1073,x0,y147&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "El Rey inicia con UPN la ronda de consultas para proponer candidato a la presidencia",
@@ -30,18 +37,11 @@
    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/680/e3a/680e3ad1d16c2a092bb9de076bc1422e/cuando-seria-la-investidura-de-nunez-feijoo-plazos-para-formar-gobierno-votos-necesarios-y-que-pasa-si-falla.jpg?mtime=1796020470"
   },
   {
-   "titulo": "Ronda de consultas con el Rey, en directo | Felipe VI abre la ronda de consultas con los partidos recibiendo a la presidenta de UPN, Cristina Ibarrola",
+   "titulo": "Ronda de consultas con el Rey, en directo | UPN confirma su apoyo a la investidura de Feijóo: \"Estamos ilusionados con el cambio de Gobierno, pero el sanchismo aún pervive en Navarra\"",
    "enlace": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
    "fuente": "20minutos",
    "fecha": "2026-12-28T08:15:53+01:00",
-   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b32327436abb5-72991108.jpeg"
-  },
-  {
-   "titulo": "España gira a la derecha: el año en que Feijóo y Abascal sepultaron al sanchismo en las elecciones generales",
-   "enlace": "https://www.larazon.es/espana/espana-gira-derecha-ano-que-feijoo-abascal-sepultaron-sanchismo-elecciones-generales_202612286b2c299ce379b114e4e36588.html",
-   "fuente": "La Razón",
-   "fecha": "2026-12-28T07:00:13+01:00",
-   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/23/C61105A7-847F-415C-8288-8620DB92C15B/96.jpg?crop=5116,2878,x0,y336&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b324413d9fc85-52704616.jpeg"
   },
   {
    "titulo": "La Lista Estudiantil serbia elige a su candidato a primer ministro sin definir aún su rumbo político",
@@ -75,56 +75,61 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "El sustituto de Landaluce en Algeciras (PP) declara su «orgullo» por el «paso dado» para desalojarle",
+    "enlace": "https://www.eldebate.com/espana/andalucia/cadiz/20261228/sustituto-landaluce-algeciras-pp-declara-orgullo-paso-dado-desalojarle_495890.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-28T12:59:55+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/28/6b324f1b112f2.jpeg"
+   },
+   {
+    "titulo": "UPN llamará esta tarde a Feijóo para protestar por el tijeretazo de Álvarez de Toledo a la asignación de los grupos",
+    "enlace": "https://www.elconfidencial.com/espana/2026-12-28/upn-feijoo-tijeretazo-de-alvarez-de-toledo-asignacion-grupos_4494922/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-28T12:58:00+01:00",
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798459250&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   },
+   {
     "titulo": "Última hora política, en directo | El rey abre la ronda de consultas sin un acuerdo cerrado entre PP y Vox y la investidura de Feijóo en el aire",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
-    "fecha": "2026-12-28T12:01:42+01:00",
+    "fecha": "2026-12-28T12:51:39+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/D1E539E5-0FD6-4B35-8BCB-642A33D5198A/rey-felipe-alberto-nunez-feijoo-ronda-consultas-2023_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "El PSOE exige a Feijóo defender el derecho internacional tras el ataque de EEUU a Cuba: \"¿Dónde se van a situar el PP y Vox?\"",
-    "enlace": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-28T11:57:24+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984491861403.jpg"
+    "titulo": "UPN confirma su apoyo a la investidura de Feijóo tras abrir la ronda de consultas de Felipe VI",
+    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQU9kbVlvckV4S3JRUTRwd2RzakV4V0swM0tWWUZRSDVlb2QxdlMxVnY5c3lpYzBkSFZjTkRFenJibkgzNDljaEFDSTdEbGdIUDladlBkUjhIM3NSb0VmU1gzeGRVR3dabnNWU2RfOFpZZWJCa091dnM3SnhCcGlZLXhQYUxaQ0QwQS0tdjF1aVBMVjc3Ym5MdGNkQW9aVVVJdkU3UFA2MHI0Vk5ZSjRuNWJvSjdxMFhvZWVoVzdQTmdHZVo1cU9fTG81WDdsQdIB0wFBVV95cUxPbkFkSnBZR3VCUk1VcXNqN2I2MHlaUUxCUjB6WmpXdC1FVFdxV1p5c0R2WUlHb1dxbm0tVGNsQmg0WXlzWHRMY3VqWm5DU19JUklzdkdxWnFSczBOajVlN01zbE5EamR1UHk2N29ROFdSR0k1eDZ2V3lkMVNCeTRtS0hYNUdwWmIzaUdaWnZpemI5U2lta0xCbG8wdldpY2Q4UVp2bHFTZjd1R0hydHJTeVlvZTZhaGZMbmFkV0RlTm9fU0IzWHJKTG9nZ05teGF4YU1Z?oc=5",
+    "fuente": "Estrella Digital",
+    "fecha": "2026-12-28T11:49:42+00:00"
    },
    {
-    "titulo": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo",
-    "enlace": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
-    "fuente": "Diario de Sevilla",
-    "fecha": "2026-12-28T10:47:18+00:00",
-    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228074540_120_v2.jpg"
+    "titulo": "Antón Losada advierte a Rueda ante la llegada de Feijóo a La Moncloa: \"Se va a quedar sin excusa\"",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRHNSUEFTc05WZmFoejFVeWw5b2dBMUxQRTVnY092ZGRqR0U3bXViRmdBQ3l3cWFHeFJlOEhjYmFvUUlzNTRKemYtdjBNNXVpRHlPQVVabmtiZTJMaE8zRlZCLXh2bXNyWGNiMlNIdldEbm5rOVBUX3VMMjFjOFFkMFRwR0NobXBEMF9UOGRPT2E5ODR2QzVFTk9GTk1yQWlNTHJiOHR4cWtPTDhqSEFYc3BfRTlndjU5M1FGRHhCWTMwZHdjUFZrVnJfLU05Sm5JdGw5SmNJUFRYZlZCR29KbHh0RdIB9wFBVV95cUxPZlhERzlSNGpPSWhnWG1sNGFHZW9mdlpMZjczdWZRY21vVzNuajVEb0lyaF9ybk15SjQ4a2dRLWhSSnNib3B1WTZ2Z1dFVzZyRmFEZkNrbmU5b3BsOXFDNmNDZXpxM1FJc0pKUHAtRUR2Tm8zR1RCMEU0MHJ6SDNBZ1BNUXF3UGxUYjBTTHc0OFM1cXdVMG5FTGpFbll5Q01yZDlwM1dNYXg1YlJmN2RPYm5jcmh5dHFDSTZuQlhKQ0VkRlVodnZUMVBMUENWZ3UtRVBLWVR3WFU4MXRjbVRCcjJTcE9BblBlelRNeEFmR3RtVzRxeU9v?oc=5",
+    "fuente": "Cadena SER",
+    "fecha": "2026-12-28T11:41:26+00:00"
    },
    {
-    "titulo": "Torró acusa a Feijóo de cinismo por criticar a los partidos que no acudirán al Rey",
-    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUxia3EyUzNNQk91eWFtaWhrcmFOcGExS3BadWxCb1JGUmNmUTZBVWJpNWUyaF9CYUZ5cExIem9tSWxCUjZPblhtcUVjejZ5eGs5SHpiWUg1Y0xtcHpHS3JIenYtM3YtZl9XZlZrSjdTLWVScjlyNWNTM1lKVWNKYTByY2tyR0lrRTNoMjA2bjJ1MFNySW16NkJ6eDdKMTJkNXhDRUxrdFQzejNhdWx2RzBLbTRaSE1q0gG-AUFVX3lxTE9tUFhJLXR3V1B2RXlfcGczZlZIdWx3bVBaTTNfWUZGYVJYMmxOeEYzTkV4SHA5eHMzeHU2RkI3blZlT214RC1COFVXM3lDMjV0TmJ4TjBTMUlUMHMwMDVBTy0tck5PZVltZllvcXFrWHFDZEFRRkV6NlM0Mkd5UUh4bVpiMzBMRHVrWm1hVEU2WFYtQ0ptNUFYWGxTai1SSjVmcWwzUmlQM0ZmcVZVemV6clFsY0VERFd5V2lWOGc?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-28T09:52:25+00:00"
-   },
-   {
-    "titulo": "Torró reprocha el \"cinismo\" de Feijóo por atribuir \"mala educación\" a los partidos ausentes en la ronda con el Rey",
-    "enlace": "https://www.europapress.es/nacional/noticia-torro-reprocha-cinismo-feijoo-atribuir-mala-educacion-partidos-ausentes-ronda-rey-20261228105035.html",
-    "fuente": "Europa Press",
-    "fecha": "2026-12-28T09:50:35+00:00",
-    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228105035_120.jpg"
-   },
-   {
-    "titulo": "Consultas del Rey para la investidura de Feijóo",
-    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMVFLQzg1N2JXWUdUWVdCTml3RjVBcFIxQ1lGamdkYThXdm5mcW5rTmFBSWlJaFRxZkJKVEJPeGRVQWwxU2Nia0ZzVWpYYk9MZ1FyN3pmUWN1UlNNYkRhSUVBZWdOUkc3RmpjUHpYMkMzR196TEdPanF4ODV3eUpFV1BPY1FPT2phTTkySzZSLWVuU2F1M0FmTWFWUHRnWmt4T19lSkl3OC1Pb01DT0k0Nklra3VMLU83c0xoalhwRGc1TVV5RVMyNGNxTWM3eXI4ODVVN0N5Zw?oc=5",
-    "fuente": "Noticias de Almería",
-    "fecha": "2026-12-28T09:27:06+00:00"
+    "titulo": "El Partido Popular de Ceuta organiza Torneo Solidario",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRHZQbWRYMXMxNl9HOG14TlhUeFNjdjlNdm55RUxhSklRaTVOcjRxYTdxQlYwdVB2bXNZSlcyUElaQkRhdjFZdFZEZlp0YWNFbTV5MmJuVWJHN0s1aXpLNURLelhKRVBaNzI1Q2xhYnhBUjNFbERaT3pRZ2Y4RlJfb05IN3Y0cmI0ajRDeU5WY2JlUQ?oc=5",
+    "fuente": "El Periódico de Ceuta",
+    "fecha": "2026-12-28T11:35:24+00:00"
    }
   ],
   "PSOE": [
    {
-    "titulo": "El PSOE exige a Feijóo defender el derecho internacional tras el ataque de EEUU a Cuba: \"¿Dónde se van a situar el PP y Vox?\"",
-    "enlace": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-28T11:57:24+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984491861403.jpg"
+    "titulo": "Reacciones desde España al ataque de Estados Unidos a Cuba: el PSOE se sitúa en el «no a la guerra» y exige lo mismo al futuro Gobierno",
+    "enlace": "https://www.abc.es/espana/reacciones-espana-ataque-estados-unidos-cuba-izquierda-20261228102518-nt.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-28T12:47:07+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/28/1521416779-R0oDbv5bLzkx2UjM6rtprgM-1200x840@diario_abc.JPG"
    },
    {
-    "titulo": "El PSOE se sitúa en el “no a la guerra” y la izquierda condena el ataque de Trump a Cuba",
+    "titulo": "El PSOE denuncia la falta de transparencia y las reuniones \"clandestinas\" de PP y Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1h1U3lMVWNXOW1XaUJvYUk4MmFkVHFyVGJ6aEJNZl9ValVIaXl6ZHJ0TjVKNDVpLUNISVlWWl9mZFhMa3BiMEVLbkJ5NE81bURtcFBWamRIRFo1ZWFfUmw2XzZweDJoOHV4X1NpR2JVZGtKOUFUTjc3emJoSmxhZVh6MF9fRHFLUnQwRWpLVFB2bm9KTGxWcjlZNFBkS2daTS1XT3NNVkpFMGt1T1NkVtIBtgFBVV95cUxPME16WVFZcGE5V3ViS093OEtmc0d0ZjdHdkFKYlYwVERwQVdIa1N3dmI1UTlzT2szalBOdnZURUhucEZvUTBRNkUzdFV0cFV5RU5CaGlOQmVCWXAwLUpUMFhuMkJzVGdhempkOFRWYjQzODkxdmRDX0pQclRGUWdUQ2M1WkpSS0dmRjlvalRmVmhOdWtjc3pZQmR6N2FmWTRCZW12dXpGcGoyT3ZJWDcxQTN3RVJFUQ?oc=5",
+    "fuente": "Noticias de Navarra",
+    "fecha": "2026-12-28T11:27:51+00:00"
+   },
+   {
+    "titulo": "El PSOE exige a Feijóo que se sitúe al lado del “derecho internacional” tras el ataque de Trump a Cuba",
     "enlace": "https://www.lavanguardia.com/politica/20261228/11718047/psoe-situa-guerra-izquierda-condena-ataque-trump-cuba.html",
     "fuente": "La Vanguardia",
     "fecha": "2026-12-28T11:02:20+01:00",
@@ -147,56 +152,56 @@
     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWJIUHJ1WFlxZ2pMOGtOTWxQcGkyOVhrT1lSS0EzZnFpeGhMN1ozYkJNdUI3VlVmNm0xTEZPYkxxT09pQlJpQ2dLZUxwaHpRMXl4bHFHM0VXcUhBVmdxQUFNTFpLcDU3Rm9XWTljUEx0UUhTcExJdFUwVDVxLXhOM0d3c3BhRU95ZG95UmNJRnVCek5SejhWbVdBanZZZ2xjNWloZnhwaG9hLWRKOGgzYjZZVzRtUnk3blRJbGZn0gHDAUFVX3lxTE9oRlplcDFLT3hraG8yeWN2dTlqME9EcDNUcndIOVFqMnBsRm8wZ05TSFdHUjJXbzVncWlNdWcyM3lzN0tWdF9qUkRqUWlkanpTbmZnU01ZRjA1aVlvUEh3ZUVVUTNhRGlaRGdKTVB1d1lRaEZJWWVmOVgtcUZtbnlYeVIzOWt1bFZHU3FqcG8zdFhzUGdQRnJXckJxVmFVeWJ5UjVCbHg5LTc5YmNoZDkycWhOUEpUdU1oY1BiczJlc3hVYw?oc=5",
     "fuente": "Elplural.com",
     "fecha": "2026-12-28T08:04:00+00:00"
-   },
-   {
-    "titulo": "El PSOE de Madrid reniega del exdelegado de Sánchez y de su sucesora ante las elecciones de mayo",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0hBZENDeGJhWFJia29XZkVTREFjbFRFdTFnN29LbWpNZTlVTExDZjBQRXR3UEJVQ2k4S2RsdlBpdE5LN3FjY3hiX1ZuZFhfMlFVbXV6WkVwOUhMejNPSml5dkFsTmtqOVFVR2xmZC0zd3VPbm5lbE04OU5CN1hVemVCVk1ZQWJHbHlITjQ2VmxVOVNvS1lubDM4MzBKbnVyVnpRZk1jRVJId0xr0gGyAUFVX3lxTE11RG5MeDVzRk00WXV3TVdISGJ3QVpBZDR1c2ZvT0Z3Wmhmd3NKYmxLSW5XTklDZVpHTUlXSTBZOXF2VnUweWJFbTlLa29WWnRBSlJiZ1VmVHBnUG5hT01rWVNhdEd0Si1CVGxaUnU4cFphWFpIMzJxV2k1MHpFb0lJamF2WUx2Y01hcVJQUGNldnBWTkxmMWNtbXlWNjd5YlZDbU1MaGNadFBRWG1BR0VJelE?oc=5",
-    "fuente": "ABC",
-    "fecha": "2026-12-28T00:49:51+00:00"
    }
   ],
   "Vox": [
    {
+    "titulo": "Abascal apoya «cualquier acción» de EEUU que ponga fin a la «dictadura criminal» que sufre el pueblo cubano",
+    "enlace": "https://okdiario.com/espana/abascal-apoya-cualquier-accion-eeuu-que-ponga-fin-dictadura-criminal-que-sufre-pueblo-cubano-21478674",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-28T12:53:23+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/28/santiago-abascal-en-atreju-convencion-politica-en-roma.jpg"
+   },
+   {
     "titulo": "Última hora política, en directo | El rey abre la ronda de consultas sin un acuerdo cerrado entre PP y Vox y la investidura de Feijóo en el aire",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
-    "fecha": "2026-12-28T12:01:42+01:00",
+    "fecha": "2026-12-28T12:51:39+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/D1E539E5-0FD6-4B35-8BCB-642A33D5198A/rey-felipe-alberto-nunez-feijoo-ronda-consultas-2023_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "El PSOE exige a Feijóo defender el derecho internacional tras el ataque de EEUU a Cuba: \"¿Dónde se van a situar el PP y Vox?\"",
-    "enlace": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-28T11:57:24+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984491861403.jpg"
+    "titulo": "Abascal, tras el ataque de EEUU, apoya \"cualquier acción\" que devuelva la libertad a Cuba y limite su capacidad ofensiva",
+    "enlace": "https://www.elconfidencial.com/espana/2026-12-28/estados-unidos-bombardeo-cuba-1tps_4494916/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-28T12:49:00+01:00",
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798459250&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    },
    {
-    "titulo": "Vox recibirá más de 448.000 euros al año en subvenciones por constituir grupo parlamentario propio en el Senado",
-    "enlace": "https://www.europapress.es/nacional/noticia-vox-recibira-mas-448000-euros-ano-subvenciones-constituir-grupo-parlamentario-propio-senado-20261228105232.html",
-    "fuente": "Europa Press",
-    "fecha": "2026-12-28T09:52:32+00:00",
-    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228105232_120.jpg"
-   },
-   {
-    "titulo": "El PP y Vox logran la mayoría el 29-N y Sánchez dimite tras un convulso 2026 en España",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWkxVllRcEpLS2ZlODBia0N3M0JvMG9ldGhTbWpBRFp6TnhkTk5fdlBxZ1hYXzBvVkotT1Y5Q1JzWjQ3VVRnQkJweHlOVzlXcVFzVjlzbXo0R1FIWXVDM2g3Q1F6WE9ZTXZicUF4LWNlSEJzdHp1U1F1NVRFVzBmMFZacks0TFQ1YTNSMXFveU9NQnJHMXJQbi1Sa2g0MUFpOXVheWJUMEdPRHFBUFZoR1hmLUxGbTM1V3RrSThn0gHDAUFVX3lxTE9zQ0pyMDJGTDF3Wk8wbUFVenNJc1l4TXZJTlYyUWNsQWNRX0d5bEVKU1Nhd2k5X0wwY2FxV1NhT19pakhnbnFmRW5XbDNlQVJVczBHRnFnYnZEOHVZUHNQY2R3MFlzRllVUl8tS2d5QnJxSnViY1VKbWI1aW5JVXkwN1pGdWV0M2E4TTFpQllhZ0xTdmljUzdWUmkyckhaNTRlOW5relhtRENJNTV3U08tYnpEdHN0TDVQNVdrYWlnMzI3dw?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-28T09:32:28+00:00"
-   },
-   {
-    "titulo": "Zoe Valdés, la novelista cubana que celebra el ataque de Trump a Cuba y fue candidata de Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeElSSlJWa2xUUmNWX1RjaE5kc0hNZlNRbkFlWm9XNVdCcTJ5ekhrUFlnYjBrSzB2d1hGUTU4QlFWMXdVb0otako5LTVUN2dyLXRiSFVqV0hNVVNnRlUtd2pHSnhFQnk0d1BWYlMxTTh4MEVHSXRxX3hNNnBxckhmLUhDYzg3V04xaGhCLTFTS1pRMGd0MGFpVFMxc2tKWDJOUDdmVDN5RGI5RS1KOWgzQTBCaXc0bS1YX2k3WTBUOEI3RlE1QUHSAcsBQVVfeXFMTjMzenE3YlY3YllaS0RXdkgtUzlYcEczS1kxMl9Kd3NFMnRudlB3TFB0eUdGZEtXUzRzVDVuZktJMGhPalg5cDlRVEdkRFRnT0U5ODJyZVE1aGc0QmJ2VTdZVWwtTmxnSm9fb2JLckpnbjZtYjZuWkJiTXd2Ylp4X3U1Qy0tLUx3aWhRd1lKd0lNN1BiWFplWUxTVDk2dGpwdVVIWGxEa1NwLXJELUFkc2FKN210di10QWFEV1R4SG1LSFhyLU04NHRBcTQ?oc=5",
-    "fuente": "Elplural.com",
-    "fecha": "2026-12-28T08:51:50+00:00"
+    "titulo": "La investidura PP Vox aprieta el calendario: el Rey abre las consultas con el 11 de enero en el horizonte",
+    "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12OEN1bXRzdFlSNkFycjFFX2dSR2VLSmVDS2VodWdWTzRGXzJaQUMwbWlfT29xemN2WUcxWnBmbDA0R1JuNkhQZ0R6aUFvQ0E0dmtZMzd5OUhmVFhJSlhHNENsaE1GdWEtNHc?oc=5",
+    "fuente": "Qué.es",
+    "fecha": "2026-12-28T11:48:30+00:00"
    },
    {
     "titulo": "El Rey abre este lunes las consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbWhITkxNSEZzVE5hZ0c0R3ZBdWpSMG02dFJXcDU1RncyaTNwT3liOHZ3NzF1dGJrMzd1aElRZ1RQbXY0OXJicVVhdkdFbF9lYXY3VGZXenV1a2tHY3FVYXI4NkMwZlhnQlBmd3lLVU8wUWNrTWEyM1ZQbFotNFhtVVlvMU9pQTJOZlNwdThWdEFpX2xyQXJwdUJCTmZvVmdlZFVjMzN3LXZVWWhPTEtHNjVQa3VOQWNON2VxNWxGZXBRcmRxZms4OEE5Tk16RDlDcExGdkx1V0xadw?oc=5",
     "fuente": "PressDigital",
-    "fecha": "2026-12-28T06:50:00+00:00"
+    "fecha": "2026-12-28T11:26:00+00:00"
+   },
+   {
+    "titulo": "Comienza la ronda de consultas con el Rey que allana el camino de Feijóo a La Moncloa: qué pasa si no consigue el respaldo de Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTmFMcDBKZW40cjBzbDlkenpIdVBrUzRuMzBWRWJ5Z2dPaDltN1NHejlyd3dnWDdvNzlCM2Y3TTNrS2NWWFc1RUpHWkdzWWdUcXhveU5Xell0RU5xU2ZIZE5taHpzT242M1N6RVE3TVN1S0VybW9SOTVIRWVoQ20tWF9EZTZxdkNhNjJ3MEZZbmFYNzVydlliclhSVmRfV3ZmZUM1TnFXSktWN05FYTRoUlJjOE5SMUk4M0lwQVQtQjJiWlp0N0FucEJXdzFCcjU1MVR1a0RUV2U1OXNocDVkLUxvNnVuS3VuaHpEMHBYRFI3MEliYTZRNXBJckZVdmNsSlczdm5paFI1YkhWeWJXekJaZGpCLWZtR3hnadIBogJBVV95cUxQS1dUMnBvcDJMUE1sVGYtWUpwWjBnZVZMRE1neVR1N0JucWxiOFBoZ3FsWXJNdkFXbVJEVjRzQ0stLXNfVTVCWllVM2pIMGpOU09Zc0Z0MHRCcXFmTVBmN0VCdWNFamVtZmE5ZC1ZUm5VWjNqUVBJeGNqOGpMcFVaWjRiS21LOGtxOFg4NVduYVZ3T1dRX1BJTzBnWmowUGg2c2JFVmg3d0ZsTEpXX3BUcjdkbHZ4WG5LbFU3ckNmLWkxS0ZrS0VGNE1vMEhnR2Zsb280YzJRRGJPbWpKOTVXdUJSa1ZHYVRDRkxTRWNOdmFnZWYyV2RqWnhZOUFsb0VITmdDTi11dVRBaFhsV01KQ0hhTVgwVEhFLUh2RnRXdHV2QQ?oc=5",
+    "fuente": "Noticias Trabajo",
+    "fecha": "2026-12-28T11:12:42+00:00"
    }
   ],
   "Sumar": [
+   {
+    "titulo": "Más Madrid tilda de «incapacidad de gestión» las obras de Collado Villalba",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObGwwMUJrNW9BQ1hoeFNjMkFwdFM3bTE1b2pUME8zYjVLVE9NcFJNcHFTLXFEc0VKLXNpb2l3UzJjYlFhSXVZVmlvazEzcHJ0V0ZPTUN3NWVmRjhvLXd2M3l4dGprY3cwaFliOXZ6TGpUdjJsZVRtQ1A0ZHpBckNiVlVtVlhCVjRlQUo0U3BYQ1VhSjNfMGpaY3VlZEowNTBER3MwcVpPbWg5U2lNU1BOdnUwVkpiU2J5SllaWG9hVG5MbjctZnVBcFNjMFXSAeABQVVfeXFMTUo3NUJZOU1jVW4wVzRUUDctLWlKZ0t1ZEZobWxNY0hzdG5aSUFqdHJaRDhzeG1ZYUZqWGtEbkpfZEtXSXJILUs2RHpiUzdscVJFdlZpeFl6X1A5aC1leHRieDlWNFp4T2xYTk1SUUJSLUo5UXkyWnV3XzJfVkdEbUpEQXllRnAtaUxLa0ZIeTJXbEtaYUpjUnNCdWxicVpqWmxWTHVVSVJUTjZJTnl6a0tUcnoza3gzTkVDXzNWOWZEWUlZUmhtNndXbk9aMzhuOWxobkd1SGVMLUFHR1ZEV0w?oc=5",
+    "fuente": "Cadena SER",
+    "fecha": "2026-12-28T11:46:01+00:00"
+   },
    {
     "titulo": "Rubiño, el hijo de filósofo de Más Madrid en el Congreso: \"Mis padres sabían que era gay. Un día llevé un chico y ya está\"",
     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV09xR2FnVFVtcjJ1UzlKUjJ0LXNrZ1ZUTGt6THV6NGVHUmJwLWZCMDh4NjB1MFBYbVlHZmMyVkJOMkxQTUIxTW9LWTlmOVRISmN2SWlsQWtVa3RYUUVRcEJxZ2IzY2hmUXBtc1lFaDc3dkFNREd4T2ZUNWkyZ3dpNkUwZEp6ZWxHZTRwelR3WHhqbHhsWmpLQVNmVy1PZ1FzV00yX2dYdUhOWmpWTkdUTElncG5TVG5DVTlpVUljTzlhNnlibGdUckpDR1RtUjBlQ05MVGRfaDFTUdIB3wFBVV95cUxNRG9zSWJGaDFyME5oSDBSdTNqRmlySExFT19lZGY4Szlrc0JWcnEtNERhZlNQMDZHVXlfV21QbnRiZTFSVzNCXzRiUVBMVVQ1X2lTekZORXRTeGR2UVdSRUdVbEFDYnhrNlpZdGM5YmxSLWUxOFJNZzljODhXOVI4UkpOU25TUnNBVzFFbGNtVkR6OGtwYncxcHlkcHd1Y2s2V0tFVWZROVoya0pHejZCaHBxYUxVTnJLakl6cTllTXVTWUZncVR4LWFhVkg5N0FFaTg3dkRNQzUzbG13eGVB?oc=5",
@@ -226,15 +231,21 @@
     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUFJKVGxzVHJvOFFIb1J1eVVvcTZuWGxqUy1XdWJzbHp2Um9mMnplRm5zWHV1clotZ3BLUU1GTTZBWUc5RWJoaktnUF9qYVhiaXhuMi1aYWxyekFYNTVvbWpKRk1sZFNzNW1kSVY1V3U1S05EYTl2SEhKb05EVGg1TVRncmpiUQ?oc=5",
     "fuente": "MONCLOA.COM",
     "fecha": "2026-12-26T17:37:18+00:00"
-   },
-   {
-    "titulo": "Más Madrid pide a la ONU una auditoría sobre la gestión de las residencias durante la pandemia",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQall3RWJpVXk2czI0bVVlUFVnaVpzTWFUVDhtMkstZkhmc1Jmc253dThWYXN4NF9nNVA3VUVyUGMyWHJLSkZUUndOSURnelVFTWZkMnlLUkpOLWoyY2V5Zi1yOHZZd2kzVGdGMUNpUUsyQnZxUzE2VklNUGxmaGtOTzd5V2lidkZaQnlUa1JtQXdEY1hXQ3RWQTN2cVZIdENkTURZaDZRMVBVV3JRZ214TldNNW9XcmY3VERNdHpR?oc=5",
-    "fuente": "Madridiario",
-    "fecha": "2026-12-26T11:49:00+00:00"
    }
   ],
   "Podemos": [
+   {
+    "titulo": "Irene Montero arremete contra Trump por el ataque a Cuba y reclama respuesta de la ONU y la UE: ¿A qué esperáis?",
+    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXZGcDllQmhlajU3eEVTWERpckV4SEhzcWhRZXd4b3d5Yi1sbWZMVkNqSW9SVGVIWllCVTdseVdmVTJDT1M2OUNrVFdfQkVNVi1MbFhnTXdwVVBIRk9SS3A5MTZjVVJnZFE0dnBVX3lqNlVDZWc1cHZKS2gwU1N0NEU2YTJxYTZmcU9VVjc5RHRXTXoyOXdKVVV1T0dDWlhS?oc=5",
+    "fuente": "El Distrito",
+    "fecha": "2026-12-28T11:24:00+00:00"
+   },
+   {
+    "titulo": "Podemos condena ataque a Cuba y tilda de \"criminal\" a Trump por agresión",
+    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTi1wT091cDRvOEFqakczT2I5WU8wMjJIaTEyUmwxeHBUdWJHc1N4YXlkMDdpZ3BWZjFfc0c2UDVaZG5ZM0xnTUlkdVhWYkYzMmQyaVlXUm5LVUhONmxCbWhZRzFlNGV3UkJnWFZaZ21QczVzb1ZWd1YtZXhHdTBBNklmVjg2VWU1NW5mQkxfRWJYUDVVeC1xdGhIYXpRYUZTOHNQblIxTVZaVGJwVGdDM0RyZmp2VG9RMS1mTXg3UkdVVXdkREVEQ3R6bG5ZUEp4d1RKNmJVN0xVb1ZOSzdXM3JWRXIwdW_SAewBQVVfeXFMT1BveWdONGhJYUx1V2Y2WVNMWnlhWXVBTEwwS0ppbDlrTEpZWUV6V25VQ2RodEo4VlE5UGg1WHcydWVlMC1mc1oyVHpwTUF3N1BDSUthYzAzQVYzUGFYRV80S09QTlh3VDZSMkdhS0wyTUFCQ3N3ZkNCbnBBWUVfbFp4OE1iZE0zYnVlQ29FTzNZOEROZUFJblJxZUNud3JCbk5kOU1Uamd3aHlLNTRxdG91N1dyejFGYnRNWlhONGZFRERLa0lnQkhCY0h1Nl9sNzJqaGtXV21QdmlOOG4zV1NieTVweUFiWC05T3E?oc=5",
+    "fuente": "Diario en Positivo",
+    "fecha": "2026-12-28T11:06:32+00:00"
+   },
    {
     "titulo": "Ampliación | Podemos llama ‘criminal’ a Trump por el ataque a Cuba y reclama apoyo internacional a la isla",
     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc3dmMnlFNEs3dUxzYmw5LS0wYk1XMmpmTmpROUdOeXVqYlRjbmNaMGVoXzZ5bjNYcDVobWpUT21XdGtfZ1Q1NzFwU1pGOWdjam5GeVY2NGN1Yklud1hoT3hEd25aemoyQzNZMldvNWRRZjN5ZE9tN3ZTQTdiQ18wZVp3SENnTzdjQW5RYkZYcjhPX1hQeUI0TXhwMXJSN2R0UmtPQXM4Q0p4YzE4eGM3OXk1VUJMVEVUMDFIWUxxMElOY0c2ajBHR1U5RmxwbHgxbExF0gHYAUFVX3lxTE1DZHpMQjVZbkhENkVGaHBpeG5CVXJKV2QyS2ZuWm1QSzR0SlhVcHdpRFpmUmFPRE03aXIzdDV6RVZYNFctWDZzb1VGb3VLeXJ0dUo1enZnTTRfa21DcWFRTzI1SFJCcE54aVhtRjVKMVFmVS1IVFAyalhtMDZfZFlmRW9KTGM3SHNYODN0dFFKa1ZlcDZZLTU0WWhvQzltVGNpZXZtSFBvRm5ENEE3VWZwcEM0VTI4cTJJWDVHLXVnV3ZSeFhzVFUzZVJmUFhmRVR3enljMjR0OQ?oc=5",
@@ -248,13 +259,6 @@
     "fecha": "2026-12-28T10:29:54+00:00"
    },
    {
-    "titulo": "Irene Montero señala a EE UU por su ataque contra Cuba: \"Nace de un bloqueo terrorista\"",
-    "enlace": "https://www.larazon.es/espana/irene-montero-senala-ataque-cuba-nace-bloqueo-terrorista_202612286b322775a7447d0a78cc6bcb.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-28T10:15:13+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/29/2DC7DC3F-69A6-445A-9C21-246C2EDEFCB9/96.jpg?crop=1920,1080,x0,y97&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
     "titulo": "Podemos llama ‘criminal’ a Trump por el ataque a Cuba y reclama apoyo internacional a la isla",
     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQclVuYTZybDRLVk54Z0FXazJPb056dzRaWE11Uzh4am5ha3liVF9iTmpvNEhoelctTDZmRmY0blpuV3JjX1NpaTJwY001OWtMUjdXTGUxZ2RXZDRQdmRmUUd3Wl9kWU1JNTJIX0FUaFBlbTh3cTVIb3FlWF9aanBhQ3RiWGwyVDNIdG9fY2VQWFY5dU9NN2xpNWp5TmZLMWNJZmZuUVVTbjVjRXlRMGdYWVRHeUd3d0VZSkR0X1lIN0dDSGpk0gHKAUFVX3lxTE91WjZFSE41cTMxMFVUWkVibk1TT1JnN0NPUU93TW40UHdXcEZXenhGVTRxNmNKaE9odU1iUnY1dEJWeWhPc251MDRfSkdmTWJnMTUzOTdnVnhLMVFvb2JORXJaanh2bmZIdmVQVW9tVDY3UTI1NVVHMDJlZ241bURiNXZZR0NkcVFYQnhQeTF6QlVvX25BcWlwcEVhaFVXRGFiblc5ZnZmdGFhV0dVSTNCbm9jVWJtcTVSR3dzRWdpa1U2WHlQT2d3bVE?oc=5",
     "fuente": "Demócrata",
@@ -266,12 +270,6 @@
     "fuente": "Europa Press",
     "fecha": "2026-12-28T10:02:48+00:00",
     "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228110248_120.jpg"
-   },
-   {
-    "titulo": "Irene Montero, después del ataque a Cuba: \"Europa, Naciones Unidas, gobiernos del mundo, ¿a qué esperáis para actuar?\"",
-    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUkR2UDdvQUFtZTdMSUZuVHZrY3VSeXVYeUNpVzNEMEc1STB1T2dJMnU4c3I2RlJBRzFTZWxKS1BicjJub0I5SzAwbzM4NkRxdU9ndjVrajQ1MHoyTVVVSTFtaFhBZi1XdEJQRVNHTFBBdVZOZ3Y4MFZPdUZvS1lrM181aG9XT3pkcGNiWTRLNjdtUmx3bUpmOTQxY1ZVZktJT2ltVWI3RDdQRV9rc0FRa056TVVEdTTSAbwBQVVfeXFMTzJ1eEhlaThzSnBOdk01d180b0pjdTd4cnc5VDZ5eWVWVkpNSTNkcU5QNldYUy1yTzFIcFE3OFpxMHVhM2JoMUR3a1RtWmkxSURrNktsU29waWlvRE94d2NvZEc5aTlYeDU5cGtNc25FY1VuYVVOR1hjMlNETnhWcmlwOTUzV0RzLTJISFliamVKd2ZyaEVIRzBWRjVnNUo3MEpCc3d4ZTBBUGdqbGc4M3lDUmxEeUtQUnRjRWw?oc=5",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-28T09:13:47+00:00"
    }
   ],
   "SALF": [],
@@ -376,6 +374,12 @@
     "fecha": "2026-12-28T06:57:40+00:00"
    },
    {
+    "titulo": "ERC, EH Bildu y BNG acuerdan formar un grupo de 12 senadores",
+    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGFGd180NmViTVJ6U19DUFFBVmJMdTRQaWxNWE8yN01NRWhJcVI0V25hUm9yQXZwNkNEYV8xMHdfUlRMVXN0NUw4WjU3bTI2cWF0aldoQVZCNG92S1JmM3FWdS1NVWRnc3pMVXJPVC0tVFJyUml0UTlZTnRHcGFzeDFtVWpPWGM?oc=5",
+    "fuente": "Diario",
+    "fecha": "2026-12-28T06:06:40+00:00"
+   },
+   {
     "titulo": "La desconfianza jeltzale ante la relación EH Bildu-PSE",
     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHBXbEc2enVDQ1pMbk9sM2lyOWpwYzN4SzZ6Mk9Qc01XYlg0WVBxYjQyVzcwbVdudUNoRWg2ZENUTDZIMy1wWUwyN1V6ZzRnZ2YxcGJkd1AtbUNOYU1QZU1aMV9iUGk0eXlzNzJvc21QeW9UX05oVHdxNTlGOFJfQmJyNldLaV82OGkwR3hfY3RCLU5NZWFWVlRjbHpyUVR4cHBlOFVYUdIBrAFBVV95cUxPOWZCdzl1cUFKWXlKWlNGTE91aDk2b0lxcVZ6RXRQb0kzWUpoNWJMcllDNGdJWmk0YVpZU2QzQzZqUEZXUURKdkliYUhBVDF4QWdQX0ZmNW5sZmlRM2R0aXpOT2dkVWI5RmhQdkJEZUhBNExibVhCQVEzbWZ6UlphRTJMTlVHV3lUSk5maEdlSnFwWEZybDVDWDlPTmxyREl0Q2owdnZTMHRJUGtF?oc=5",
     "fuente": "El Diario Vasco",
@@ -386,18 +390,18 @@
     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2RBSjZRNVE5ck1UbEtWU1JtTTRHWXpqWFBUdnpCQU42d1lsczJyanUxUWdoX0lwdW1tcGt2U1VNSURDRmVrMVFBYjJaSmRvNGJwQzZTc1RxWDVwS2p3a1c5SF9iX2pabXhwZDJCSEVyYldlWnZpeHRqbktKUkZrZGRJNS12RTY5bXZhbzgwMks5SUVpdlFzZUVYc3Y2UE9CYU0wZw?oc=5",
     "fuente": "El Catalán",
     "fecha": "2026-12-27T23:00:38+00:00"
-   },
-   {
-    "titulo": "ERC, EH Bildu y BNG acuerdan crear un grupo conjunto en el Senado",
-    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1BUa2dnR0pTUlFtRnZpdmFIc1AtLWFYOVo4emg1bnB3b0lmTnBCejlucHlpdVBOSVZ5OU9INDFVaFRZSTV6OWpzSGJZREg0UjNfTkhucWxTeUtyUk1uMHgyZFp3UjFBMUJYek91QThsX0toUXJpRTI3UzdOTEpvZjRGMkFtN0JBakhZVWhIdUYtMHFQanpMbzVfUlB2Zw?oc=5",
-    "fuente": "Jetss Latam",
-    "fecha": "2026-12-27T16:25:47+00:00"
    }
   ],
   "PNV": [
    {
+    "titulo": "El PNV apuesta en Balmaseda por el exconcejal Asier Orio para mantener la Alcaldía",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYmtJUTlQWVl0aHFNZXgxc1l4cmg4ZmpiYURCR2tLcGpwN3NwZ0dySjFIRDdfelFjam1KS1o2VkRpTHQ5a0dMTnFiU2lJYkdmc05EeXBKTUJTSzU3RFZuVzZ0NFpuaTkzRjRWMXZ6MDcwN1E5WFMxSGdublgwTm91clBXdjRyQUZ6ZGVyTHZCeTFsRHppME91T2cyV2xpbERvcmVXbWRiZWFlYUZmeWlHdUxVVFVkWHF5QlhaRWVuVXNVVzjSAcgBQVVfeXFMTTBzVjVZRFRhdWlrQ0w4LVd2TVZXUXdjRF9rZ0U1WlRTYnNDdHNBRmkwbTRaU2drUG4tbVlKbTNhVW1aeU5Cam9ibGt6X1U4d19xejRQUnZ3MWdfSDlzWE1KTEk1LXNqZGRlZ0FqRnpFa3N3ZHBfOE5xWksxQm9WVE41dVlBVVZ6TDRtek11YmlPZ19vSVhQckN3ZmlFRWJYZjJGaTFnenZBdy1wYnJUV1U0Y2c2eEVuUl84QWpJMlYtN2dNR0dZb2w?oc=5",
+    "fuente": "El Correo",
+    "fecha": "2026-12-28T11:49:31+00:00"
+   },
+   {
     "titulo": "Sara Zearsolo encabezará la lista de EAJ-PNV en Abadiño para las elecciones de 2027",
-    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmpuWDM4aDFBeTYyN2lXUHlsZ3VvZk01ZDdGQmZDbmtpU0ZrcUR0QVVwaDRTOEpJYzVic3RlR2pTckdCTllnRmlVV1NIQXFhYnRvRnR2X0tuMl8xbWh2aTJSbGx5dGdYLU1seTVvTnY1c1NneUxiVDk1b2QyWUl4bGlkWndMbmRDVHB5MVpFTFFKdw?oc=5",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmpuWDM4aDFBeTYyN2lXUHlsZ3VvZk01ZDdGQmZDbmtpU0ZrcUR0QVVwaDRTOEpJYzVic3RlR2pTckdCTllnRmlVV1NIQXFhYnRvRnR2X0tuMl8xbWh2aTJSbGx5dGdYLU1seTVvTnY1c1NneUxiVDk1b2QyWUl4bGlkWndMbmRDVHB5MVpFTFFKd9IBlwFBVV95cUxNWjVETTVnRmlyLW52RGlWaG1EaUFsbmZ2b0lELUhFMmluMzZMbWdENEZ1ZUYwYVpta2ZXQnFQOGNyUUpnUHlkMFVzeVdfVjVOeEZtQjdmUDFvNW9xSFZwVVRTWGNydUhMbzIxX2d3ejJxenlPc1ptT1AtSmJEcWpKVFp5dW9MZjFrNS14VW9rbjdVb0tRenpn?oc=5",
     "fuente": "Deia",
     "fecha": "2026-12-28T09:59:18+00:00"
    },
@@ -424,12 +428,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR0ltMkx6YjJXS3cyUkhIWm5JQjU2RUFRR004U2RoSG9ZaGZ4bzZ5VDQ1OUl5emlFXzNWUjBzRWgyd2licDRnRzl1QnRrQ205UkJNalFhbFVvek50dlk2SFYxSmpUMDRybW5GYnRpM0Z3QVY3a3FveVhKeHVoS1RkNjlMaGIyVDY4XzhzMlo3ZHNKbWJzRU1MYzh6UW91NHh3SDJHYTRJaFdBMzdNSkg1X3RtVnJYRXhMMXNvUld6b3BNQ21HODlXVQ?oc=5",
     "fuente": "Lasvocesdelpueblo",
     "fecha": "2026-12-27T13:41:44+00:00"
-   },
-   {
-    "titulo": "El PNV critica que Felipe VI apele a la unidad y a la convivencia y se olvide del derecho a decidir y de esclarecer lo ocurrido en la Transición",
-    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDRvMVc2ekJ3dE5VaGtYdTdBeVVOb3RyY19VY2JZa1dnUm9veUVqWkRJTjVrWVJoaUpOSHhORmNKUWdHRGhBQVZhMGxMYXdqRWZnckVxYi1ZcmNFQ0ZHVWZPY1BXcTBhUzl0Z3NyeGM5b29DSV9yWU5iRVJnbDFBZDVCTDk2UG1JcjVLMXJoX2VFT25CdGZYWFR1Tjk0d9IBowFBVV95cUxPUVdSQ0o5SEpSNVBZaUpWa3oyNkwtTFBoTHlxazJBRk9sanVHQ19YUXpUYlZfX2lQSG1HQjlBd1d4Nm1qSlVQS2dKZllQUC1YVDFSdFZmWHNlRjBEWVJDSGNEX3hUS2hIcW9SdXVKckFOMTZKM25RN1ljTnBXSzUyWnpaNTBFMTZfZ0ZBQmRsTGZwMnJzYTVUQkxyaHVjXzV2NUJR?oc=5",
-    "fuente": "El Diario Vasco",
-    "fecha": "2026-12-27T08:39:40+00:00"
    }
   ],
   "BNG": [
@@ -439,6 +437,12 @@
     "fuente": "El Debate",
     "fecha": "2026-12-28T11:53:42+01:00",
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/10/21/6ad8becc3f079.jpeg"
+   },
+   {
+    "titulo": "Frente Amplio, BNG y Podemos se pronuncian contra el ataque \"imperialista\" a Cuba",
+    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcWVqRVEyVWFnQzhqMDl0X1BQSmcwVGlfZ082eUpxUkF5QXlXbHpMWG9PTVhxcUJIY2R6THc2b1R6WVk1SG93dEtab3IxWmIwdlVyWlo2UndjcktFREhIS3JzNmpWVC1ndHMtMmUxeXEtNHdEOWlWU1RJWmc2S21veS1oc09YVVpNQ09BOTljMlNSenRkczJ1ZGU5SzZWMHU2ZU0xZ1c5NlFITU1tTU9uWmNB0gG3AUFVX3lxTE9MdVJyUktrbHY0OWFxM1pSRklaWjhzQ3ptNjZzUXNVdDZwNDJEWkMxbjVQOUtfbUFJbVhKTHV4QzlpYzViOGpFY0RKX0gxWF9SQ1BqTVJ3Mk1GVENXb0xfeERKUjJ3UmxiVm95Ykt6dEpyWHZpTk9DQ3c2VkduSjlrYzNnYnJjdkFzYmRvVWlMaVQ5ZklKRXVvWEtXQ2xlYW9UeTJhdUY2UEtwVUtLeEJPdXVJTVY2RQ?oc=5",
+    "fuente": "ABC",
+    "fecha": "2026-12-28T11:39:46+00:00"
    },
    {
     "titulo": "ERC, EH Bildu y BNG recibirán 471.960 euros anuales por su grupo propio en el Senado",
@@ -465,21 +469,32 @@
     "fuente": "El Debate",
     "fecha": "2026-12-28T03:15:00+00:00",
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/27/6b313643c221f.webp"
-   },
-   {
-    "titulo": "ERC, EH Bildu y BNG unen fuerzas en el Senado para crear un frente soberanista",
-    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2RBSjZRNVE5ck1UbEtWU1JtTTRHWXpqWFBUdnpCQU42d1lsczJyanUxUWdoX0lwdW1tcGt2U1VNSURDRmVrMVFBYjJaSmRvNGJwQzZTc1RxWDVwS2p3a1c5SF9iX2pabXhwZDJCSEVyYldlWnZpeHRqbktKUkZrZGRJNS12RTY5bXZhbzgwMks5SUVpdlFzZUVYc3Y2UE9CYU0wZw?oc=5",
-    "fuente": "El Catalán",
-    "fecha": "2026-12-27T23:00:38+00:00"
    }
   ],
   "CCa": [
    {
-    "titulo": "El Rey abre las consultas para la investidura de Feijóo, en directo | La representante de Coalición Canaria se reúne con Felipe VI",
-    "enlace": "https://theobjective.com/espana/2026-12-28/rey-consultas-investidura-feijoo-en-directo/directo/",
-    "fuente": "The Objective",
-    "fecha": "2026-12-28T09:02:09+00:00",
-    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/felipe-vi-cristina-ibarrola.jpg"
+    "titulo": "El rey recibe a Cristina Valido, de Coalición Canaria, en la ronda de consultas para la investidura",
+    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXpfM1pCRVIzUzlGNER5cS1XS3kya2hid05RckQ0TnljeTgxQmpsSmR4UWUzbDZhWXVrRzBVWDZRRjNBb0UzdTdPbUs1UXZVc2YtOHpHQzNZNkh3LVNTX1J5SUNNN2w3Nzl0VXhoX2FLQ2V2VFJkdTFSaXF4MEtJZUtVdVhJQzczb1pfUEZzcnpxNUdQZ3NfaDlnbTNLTlXSAaQBQVVfeXFMTVhaVEhlZGs2bHFSdnhyc1NPa0IzeU1XTk9pbzk4TTBKZ3NOQWpza1BDN3REUTNCLUd3ZW9ncGprUU1jbmtzN1J1U3MwOXR0ZXNWWDZJOXdacXhycFltRDE0dGxpbGQyWS1DSHdGV0IyRXlES1RPbFlGSWFKSUdJbkRJSU1Xd3RTX2RWcnc5azB6OTJtbGtCSWZoZHIyWFZzWGVFYVg?oc=5",
+    "fuente": "La Provincia",
+    "fecha": "2026-12-28T11:45:43+00:00"
+   },
+   {
+    "titulo": "Coalición Canaria se reúne con el Rey con su apoyo a la investidura de Feijóo aún por decidir",
+    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVRCX3JFVm5UMFVQRFg3bE5uelpLRFk3WTBadTF2aGpFSGdzTHJPNFhTUzB5Wk05WmZ3aE9yYVZCc1ZHSlZHSlBlRjZQNngxRnAzMXVtdlJpU1A3djYwd0VwUU41M0Y1Q0lXR3ZCQ3laanhLaEoybjdsWXh0dTdoV2FOT0JNYlZDcjFqQlZISWJSNnlyckHSAZsBQVVfeXFMUEtPekVaSVhoN0F2MjFUeWVCTEZ3dFZKRzRlMHdISGZFeF9lLTFjWXN3bkFjOE1JYUhTMHl0aGllamM3UFVndEdiX19OZFQ1cHp5NUdNeEN4UUJZdV9rOTFqdGhkSWRzWlJPTGpRZHYxdE02U2FmdVJNOUxqTDEwbnVjSktaWFREV2wwZHltSEV5R1JEY0U1cWg2MTA?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-28T11:19:58+00:00"
+   },
+   {
+    "titulo": "El rey recibe a Cristina Valido, de Coalición Canaria",
+    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWnBPVGRVOEFDSjNEcjdSOWZQZC15TEdDSlZIMENXQm82R0ROZUhMRjFRaUxka1NocDZLR3habmVCWk5KVXlBZ2hqdEtzYjFXc2VNSHdwUWppWWhWZUFHdm5PRmtZR09QaVhUSm1Uc3U5Q0tiV2N0U0JZUWlUX2dkeURiUF9Nb29CS2t3MkZIeVdRS0VOVzJuedIBngFBVV95cUxPekVaUXJ5Ul9NWi1OMXFxV294RkRxMnBubWF5WmFYcG9DaS1lT1F0U0EwRngtR09TbkJkSXRNRFRoOXpzS0xQaVJjNFhmYkRmQjlMNV9OM0hTaXNYdjV0ejAyd0hWalhFYnE4TVRCRF9GcHZlM0hueFRQX1pKeHZKZnU1clpqajIxdkpzcHQ0Z0lkazA1RkhQc0tfTjFzdw?oc=5",
+    "fuente": "ABC",
+    "fecha": "2026-12-28T11:18:35+00:00"
+   },
+   {
+    "titulo": "El rey recibe a Cristina Valido de Coalición Canaria, la única que ya estuvo en otra consulta",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR3NZYVJVdnJRYUJYM1RIRWN3d3E0ZHJ0X25MOV95cEQ5bHMwLWJDMlBYTVVHLXMtNW5TVVkyaUFITmhLaFh2SkhRMGFhSVNsTjVDZ3dpRlRiRmc5RDhyWjV4ZU1LOHBWcklidXhSNXpMajZ1elZBYnBidXBNZFRTYVFnVi1xNUZQLU90dHljaXhoMi1iVERTR2UyYlFkUUdHNnVMMTd1MVFsMzM0ZHlxMW5iNXFsZ0dBdktZV040WExXNmsyNlpiX0t4bUFFSlpwblpHQ0FR0gHWAUFVX3lxTE1oZUxfVElDaFBsenNack9wR0E0bjJnWHVQSFFTTGpJN2V5RWs1aHROYmZZdW5jX2x1dUc1Z1o2NmlDeEJFQk8xQlM1VXdnQ3AtaTVFMXRpRXZFQXVVb3ZsR001bzdfWVRpUmVIVTdRUlJOZENQSTlkaUlINmlvTXN0clF5NjhnY29hQl8wUWFBSk15Zi1sSjNqMnd5dndRVmpOZ09GX1FIZHBYNmpjT2pyS2owMGQ4UkpfREdTbkd2Q25fWnIwNlQyUjZUN2RwaHNvdFpOSHc?oc=5",
+    "fuente": "Ultima Hora",
+    "fecha": "2026-12-28T11:14:00+00:00"
    },
    {
     "titulo": "Pablo Rodríguez apuesta por una alianza entre CC y Ciuca en Telde y sitúa a Peña como candidato",
@@ -496,42 +511,42 @@
   ],
   "UPN": [
    {
-    "titulo": "El Rey inicia con UPN la ronda de consultas para proponer candidato a la presidencia",
-    "enlace": "https://www.lavanguardia.com/politica/20261228/11718064/rey-inicia-upn-ronda-consultas-proponer-candidato-presidencia.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-28T11:17:54+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b3236f323ca1.jpeg"
+    "titulo": "UPN confirma al Rey su voto a favor de Feijóo, a quien pedirá \"reconsiderar\" el recorte de subvenciones a los grupos de la Cámara",
+    "enlace": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-28T12:58:14+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984589815032.jpg"
    },
    {
-    "titulo": "El rey Felipe VI arranca la ronda de consultas con UPN de cara a la investidura del presidente del Gobierno",
-    "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS3RQeDFKNndORTFQM0xpdjh5VGhWM3A5cGkyVXhCdFZiSndrMG8wMHVldmszb01YdVE2eTZVa3FieXpHMkJoM0Q1UEhnaU1fbDYxZzVoSVMxUWo3dklkU2U1Z2dYRnMxWHVYc0tmNnhfdGIzbm1MTXZoSURTZHhNU1Z6VkhVdw?oc=5",
-    "fuente": "Agencia Atlas",
-    "fecha": "2026-12-28T10:11:00+00:00"
+    "titulo": "UPN llamará esta tarde a Feijóo para protestar por el tijeretazo de Álvarez de Toledo a la asignación de los grupos",
+    "enlace": "https://www.elconfidencial.com/espana/2026-12-28/upn-feijoo-tijeretazo-de-alvarez-de-toledo-asignacion-grupos_4494922/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-28T12:58:00+01:00",
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798459250&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    },
    {
-    "titulo": "Felipe VI inicia con UPN la ronda de consultas para proponer candidato a la Presidencia del Gobierno",
-    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcHNoTnRaN3hZX0JGZi1DWmh6Y0Q2VUtGNURqcDBWZ1ZnODVOMXF2UWJSWnVSUnQtUEVmZ0RiSllnNTJUYnBvYWN3ams5ZTRqdU5PdmFHTHZ1NmVJemFYOVlwLTZTaDNoMkdJUmVEaXNjWW5pZDlkTmZmcTAyaU5SNGFxaVEzU1RYNXQxN1lsLXI3M29mMzl2R0JnOFRpOUJNa3N3QkE0SktKTnlCbFl2VDNNSThhdkF3YkNQOGdJczZZTHlURkNQdURONV9wZTFYSExKT1VMVQ?oc=5",
-    "fuente": "Diario de Santiago",
-    "fecha": "2026-12-28T10:06:10+00:00"
+    "titulo": "Ibarrola da su apoyo a Feijóo, pero dice que el sí de UPN no es un \"cheque en blanco\"",
+    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOckF0SGtqeUJMY3o0R0szTzBhNkxENTUyZFJRSTdoUHo1S0lxTUNfYk1vWGduakRmTVVSMDRHaTVLc3BsdUtkaE9VcEFuU2FiaVJJcjYtWGZYSHZJbG44ZTEzWVdXeVNMZXJpTWc0TlVpZTZONjhxX3cyQXhCdFJlSGRSLUVOVjQwNjg2cFM1dTN1b01OampmR3oxa1ZEQdIBowFBVV95cUxOWnYzR3N1VGxEQldObHVpLVYxbE4wbzBUVld5bExfSXNTUDlpQjZWVFdGdjlCd29LYjB6TWQzbHp1VG9DZFFnY2lnVjVkaHZrbDBNeFZ4Umc5MTRqa2JQZXltV3VWNzVMSWxtUGhoWFIyNndoUGdSTmJ0dmdWSWRPZlVWbFE2X3BqcWFOSFctOUFlajJ2SGV4d21jVVpxcGRyVmtZ?oc=5",
+    "fuente": "Noticias de Navarra",
+    "fecha": "2026-12-28T11:50:05+00:00"
    },
    {
-    "titulo": "Felipe VI comienza con UPN las consultas para designar candidato a la Presidencia del Gobierno",
-    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFc0cjl2bzR5U2xIbjA0bHlEXzhvenRVdGNQQ2l1cDN0ak9LTFZYTHFlLWxqb2xJU0s3QjRfOVVRZGJ2Q1p4clAzLVhxVHZYNEdMZkxlWV9RNUxkb3JhaU9BeENTVlZfdW1HdXJMTUxYejRNQ3lxeHBaT0FfRU5jYUFTcm5GSUN3TzBwQXVkSDBBOUZiMW1OLWU5b1NtUTQ1c3ZvdnZtb1k1ak9BLWxnZGtBdVEyZWFZ?oc=5",
-    "fuente": "Teleceuta",
-    "fecha": "2026-12-28T09:53:52+00:00"
+    "titulo": "UPN confirma su apoyo a la investidura de Feijóo tras abrir la ronda de consultas de Felipe VI",
+    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQU9kbVlvckV4S3JRUTRwd2RzakV4V0swM0tWWUZRSDVlb2QxdlMxVnY5c3lpYzBkSFZjTkRFenJibkgzNDljaEFDSTdEbGdIUDladlBkUjhIM3NSb0VmU1gzeGRVR3dabnNWU2RfOFpZZWJCa091dnM3SnhCcGlZLXhQYUxaQ0QwQS0tdjF1aVBMVjc3Ym5MdGNkQW9aVVVJdkU3UFA2MHI0Vk5ZSjRuNWJvSjdxMFhvZWVoVzdQTmdHZVo1cU9fTG81WDdsQdIB0wFBVV95cUxPbkFkSnBZR3VCUk1VcXNqN2I2MHlaUUxCUjB6WmpXdC1FVFdxV1p5c0R2WUlHb1dxbm0tVGNsQmg0WXlzWHRMY3VqWm5DU19JUklzdkdxWnFSczBOajVlN01zbE5EamR1UHk2N29ROFdSR0k1eDZ2V3lkMVNCeTRtS0hYNUdwWmIzaUdaWnZpemI5U2lta0xCbG8wdldpY2Q4UVp2bHFTZjd1R0hydHJTeVlvZTZhaGZMbmFkV0RlTm9fU0IzWHJKTG9nZ05teGF4YU1Z?oc=5",
+    "fuente": "Estrella Digital",
+    "fecha": "2026-12-28T11:49:42+00:00"
    },
    {
-    "titulo": "Ronda de consultas con el Rey, en directo | Felipe VI abre la ronda de consultas con los partidos recibiendo a la presidenta de UPN, Cristina Ibarrola",
-    "enlace": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-28T08:15:53+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b32327436abb5-72991108.jpeg"
+    "titulo": "UPN pedirá a Feijóo que mantenga los fondos de los grupos pequeños y la coordinadora del Mixto",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYjNxamlfbDcxdE43YXR4ZC1MUGc2eFc4VVhfLTY0aG5qTmZXc3czWGcyQmhWeXV6UENvWFp5dHFEUlNmYzhYdzZ1bEtGRkNEX1dURUtYaGh2cW9OX1pFZi1YWVZoOWZ1dmxDQThydUFrd1ZqMENROHRlM3ZFalRvNEM2R2UtM0wzYjNuTi0tWTJkZTh1alRjcjBadVVOS3QtRl9jS3BXTEJuaEZXcGNkRm1wa0NVRVlvTmZDYXhyeFcxN2hnOU55cNIBzgFBVV95cUxNOU91MlVXalFjMDdMdUM2eGhPTTZCdEdqSzNNWGV2U01YMFJYUlV5YV85eVNUQ0M1bk9GdndWbEM3STFCb1hXX25zRlhKRUw3V24xcGhSaUhTRmVqbU1QcUI3b1ZWc081eDl6NmZZVVpUeFhVLXZwOXBHZUtoSnJQV1pSRlVSeUdRa3RsZ2Qtc0l5Wmw5QlJNTk1QaEtueUZQTkZRcjUwYW51VDRzU1ZFblhTa04zQ2hoVEsxMHF0VkFRZlhtR0Uyc2tEbXFsQQ?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-28T11:46:24+00:00"
    },
    {
-    "titulo": "El rey Felipe VI inicia la ronda de consultas con UPN, con el plantón de 5 grupos y sin fecha para una investidura",
-    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHNtbk1iNVc1anFDNmMtYXRDUEUya1FLM0dTcEJ6REdNOUEyeE9vWWtWcUF0SnZZUDNKYjR6UXhFRFlNSHBlWTc5bnA3NmRzTDU0NThoNW9XYy0yVnRlRE1hYVl2Mm9Vdk93WEUwUHEwVHp6VHRnMzYtbXhFWXBBdE43TkpFdEktVGxuZUhrbFAyMUJwbEVqSDhYUzdPYXlVOTVFTDVDc0F4UXNuSlZRdmgxSTNSVmc5WWZjZTFmNW51aEpyc00yZUxKamN1R1ZfdlMyUHpmOUdNaWNBUTBXQVAtY0U?oc=5",
-    "fuente": "Antena 3 Noticias",
-    "fecha": "2026-12-28T05:54:46+00:00"
+    "titulo": "UPN comunica al Rey su apoyo a Feijóo y exigirá cumplir el pacto con el PP en Navarra",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdjZ5WXllRnJWMnVKcFZwY2VacGRTQ21yRnNJcG9BdGItSUdiTGFvS0VabEhfN1p2dzRIQmhLa3hfSjByTi1QQ0dNYkYzYy1BSDRFRUcyM3ZHZm9DWWRGYTYycEZXMlN4STNmVWFLeDgyS3ZodmVzWHo4SnAzSk80RjFLTmZfU3VRQmxfUUozS05MX0Y4bU9PdjJjUGd6MDdwLThqYXp3Yk9UdW51LUNxVVhYYm8temNxYWs5MXVvbWZMU0tkSEdmYnZpSWJmcjVnaURqMNIB2gFBVV95cUxOd1ZSQWh1bzlxRVZYUlpnRUkzT3lDanFpWVJYd3JUZ1VfcUdydTRxU3gyTHllMUN2YTVXZHpzT3pvaWVNbjU1NzlJNmhXWTZ1eU4ycWhYYU51Z2RkeDVlTFc0bzc2VWVlVUZiWmstQjZhY3IyNVJzSV9RN3czMktVSkVNbmNHa05yRDZkdmY5cEhVQmRFb1FDSlJUQTh6S1FDczdUU2hqM256Ymh6blZNeHltRnN3RjBQMGJJRGh2NkZ5ZUdsMmE3YV9xTjJ5MGduN1d6SHhUR2xyZw?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-28T11:42:25+00:00"
    }
   ],
   "AC": [
@@ -564,6 +579,31 @@
   ],
   "AA": [
    {
+    "titulo": "El líder de Adelante Andalucía arremete contra Trump: «Su régimen criminal quiere convertirla en su colonia»",
+    "enlace": "https://okdiario.com/andalucia/lider-adelante-andalucia-arremete-contra-trump-regimen-criminal-quiere-convertirla-colonia-21478410",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-28T12:16:53+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/28/imagen_recortada-2026-12-28t121618.265.jpg"
+   },
+   {
+    "titulo": "Adelante Andalucía se ve recuperando la Alcaldía de Cádiz en 2027, aunque aún no hay cabeza de cartel",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRlpmU0lGS2NHVmJ1NU9YcW5DM2U2cVBvdjJvTUdQTTZDSW5UdWdTeUZwc2FJTVVnWlJ5a0g4cDZDNlB3NUFFenloM3NWejhZVksya2NIUkpZLXRCSkJUREI1eTZvTkRjZ1F0NThOblczeEdmQURGMzhqLW01NC1aSGpxeENSNFF0UlNWRUxsT2ttV2MxYzFMUU5ZR2FMazZMR25hLVJ3YkxzMFpLRnlXQWd0WnRrQVJXN3ZVVTdSZXJlbVM1bWlXZ2ZGaFNqVGt1bVlKcEF3M19QLWdWQzh2bEpR?oc=5",
+    "fuente": "lavozdelsur.es",
+    "fecha": "2026-12-28T11:53:33+00:00"
+   },
+   {
+    "titulo": "Adelante Andalucía aspira a recuperar la Alcaldía de Cádiz en las elecciones de 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeXJPR2hPUU9FN2VlTVNkZVVGZ3pNZ3FXU0VWT3FncUwzazk0ekM5Y0QxdEIxbjZnREVRcXd6SFpvMHhXTWlZNmRtc0ZwQ1QtNndJZ3I2dF9YMlhJUkNiZHpvLVlycDBRcW1Iblc4VE82ZncyaEFvNDdfUXFIWlJia2hjeV9WWXRfZ01GckNSc1I5eGNUblJEUk5jeTdrSEI4clMzX3BOUHBVUEx1em1makV6d2dXUU1wYTRFa3JB0gHDAUFVX3lxTE15WUxtUl84bk5PUElzc3l3TUp3TXk3NG0wQno2NTViQWJuLWRIX1JaMHVBNUF3QkNneUtFX1JlZ0JEQjhzSzZILVV6Mk1aZTd6emNRaTFfLUczOF81VGt2TVI0ZzFUMzllVWE0OTRQcFRyNHBpVktDMjNtQXNDbERnQUROeHhPd1ZkaDU3SkpZWUpLTVdWTG9wdmc1a0swVVRBbThEWnlhbFREbXZEZlBsTHJDT1QzWk0yMThvdlZqYXlHVQ?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-28T11:50:51+00:00"
+   },
+   {
+    "titulo": "José Ignacio García defiende la independencia de Adelante Andalucía en el Congreso: \"No somos el hermano pequeño de nadie\"",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVnduSVJ6bGRlczBiRlk5U2VOZkFwanh5cURpZUtQY1Z6aDJsbUMxOFVFWDZaTy1xWUlsaEtiM2VrZ2pRbk1vQlRiU1VrZGJKbHFuUHVyWm5mSmxZTEhscjJ5azVaSDdmckNHNUtNaDFHYTQ5WkxRbl9obUZ0THpRLTY4U3hKbTZCV1pQaUh3TjdRT0gxY1lUQktEaXhFV0RpWVFraTl0dFbSAa4BQVVfeXFMTW1UZnl3QkZGeEJRRm03QWluS25uTDBnQWZySk5BTjFSWVJIUU1mMmRHMlhJWmQtWFhvaDJiei0wbVJoMU51SmdWN2VDaVY3U0N2aHZmQVpNUHFkQXlKUXdEOFBGeXRYS0U2cklaTWg0cDBucFFpdnpMcUp4RUVjamJzejF0cGE0MGpJeEx3NVNwbjgzREZJR2RXZ0xBZ0tCUFFuRE1KZ19sRzd5Y0Vn?oc=5",
+    "fuente": "El Correo de Andalucía",
+    "fecha": "2026-12-28T11:20:21+00:00"
+   },
+   {
     "titulo": "García defiende \"la independencia política\" de Adelante Andalucía en el Congreso",
     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDB6VW5Ka1FaLVk1aVBHWUdQV0ZZUV8xOVU2T2ZUOG5uWmttT0o3MUpIWXhVX3hWVkZmeU1maVAzeHVHak5XcG1fUm5OdzFJZ3ZPdFZfM21IdDJKWldISU01LTVLUWlWMjd4YThfR0VLNU1xeUpOYTdDRlA4bUZEV3Y5WVpKZVNPXzM5ZWNNd1FrUGNUamYzeXFkWG1QckxuWGUxZzdwcmIwSzdWOUFOVzBXaVo2QzFiNW8xS0V2S3U1MS00?oc=5",
     "fuente": "Europa Press",
@@ -574,32 +614,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDdxOXJVSTZnNHU1MXF0NTVJMER4MFVlbW1WLWRyaDhMLU9wck5VLXZxRVRudWh6V3VxeGJ3MVZJajBlN3Z1MXNGeVRIeEJRNWROajFqQVdTVGU1VFhoZmNnc1BzMm1ES0xidGp4Vl8wOWFDZG9PcWlPMC1XOWdlM1FnS3AyYXlQOHBGRlFWVnVIQ3dtcVZ1RnUyNGhVT3FxTnlaMnowS2dadFZYd05BclZ3TzBXaGfSAbwBQVVfeXFMT3NGRGI5aGU0eXhEa2dNSjRnZTJkWUJETTh4UVJxVi1PRnZXWk5Va0l2MnRGUllzeTAxUm82eEFkR1BFQjRQMXJ6dFFRN3hkTjY5cjh5dzJySFJ0VHVmOG56QWQ4S3RCNlpLSTl6MHJfcXVBdklIbTM3cm5YTl9haWlCekZ0bFBJS2JMSHpmamFqU3dZVHhCT1RDbC1SdVY5R3hTX3R3azJ1a0FjaUg2WDVXWm55UFlEZnJrTl8?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-28T10:02:36+00:00"
-   },
-   {
-    "titulo": "El rey empieza este lunes la ronda para la investidura de Feijóo con el plantón de Adelante Andalucía, EH Bildu, Esquerra, Junts y BNG",
-    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTUlvTFJQbEVBVDVkajZWR0xETVp0NXdOMDNYMEZQbEotUzF5ODczUWp1dHlrcEhoOWdXbkxRVGdKd3lFeEE2RGJMWWJYbmhIY0JRbFJaU0g1RjFpN05uUzhURm00NFNnTlBBTjN5Yl9UTGdVMnBzR1pZZ0N5a2dqb1pNdmd4bzA1UUpjWkxnTTc0bjNFNURJb2FZM3gxNTFCWnd0VmphMTBXRjlkUWNmY0pvNUtVTmgyQktFVHdhZGpKaUJOYmpmbmlLRHBYZEdzQWVJWk1UcVlCcndscGhDZ0JXYURpa2YzQk9oMVB30gHzAUFVX3lxTFBuaHhMMVR2VDI1WnZzWkN2NU5DLWJidWZKU3FBT1d4aGZxNFJyczhxNFBxS1hwNzJ5NVFzajRiQk9aTXpJMndGdUNaWGNQTE1OdmZON0NVcVBlQ0pTSDJZMThTdXoyYmxXMWd6OGNLYm9YNHAzMGFUbUVubHA1Y1VaNzdlX1JlVkZBRXh6bDVXam5zTW1YZ2RwMHJidkxoYTBDVWktZUJxNHdPUUJiQ1N0UHlaVlBOUURWaDVhb0pEcExGUEo5QkF2aE9BOGZNYVJrYzRVRUk0aDNNdFNVLTZOSGdwUjhvOUFxb2VILXNlVlkyUQ?oc=5",
-    "fuente": "Diario Red",
-    "fecha": "2026-12-28T05:00:00+00:00"
-   },
-   {
-    "titulo": "Feijóo pide a las formaciones como Adelante Andalucía que no irán a la ronda del Rey que reconsideren su posición",
-    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1labktZM1gxTDRFYlJYWFBJV3lqUFVDVE5qaUtzUkIwZWpnY21pNHh2QUZYTldzenRmS01wbFpBU0lKdlpOX0ZPbzJBRGl1TUcySGFLbW90V3l0UGtFNkhBZEo5VWdVQVBoRWN4M0kycnhKRlNLclAzSVBQd3VVREljUDR3Vlo4OXAyOXdZSEw5aGpDbzZZ?oc=5",
-    "fuente": "101TV",
-    "fecha": "2026-12-27T17:29:57+00:00"
-   },
-   {
-    "titulo": "Adelante Andalucía debutará en el Congreso boicoteando las consultas del Rey como un partido separatista más",
-    "enlace": "https://www.elespanol.com/espana/politica/20261227/adelante-andalucia-debutara-congreso-boicoteando-consultas-rey-partido-separatista/1003744507892_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-27T05:00:00+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432747.jpg?p=w:1706/h:1280&h=4wPCP5uE"
-   },
-   {
-    "titulo": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
-    "enlace": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
-    "fuente": "El País",
-    "fecha": "2026-12-26T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/BMLVYN2ZUBFRNL4ZXIXGQK6W5I.jpg?auth=a53dd925ad1f92ecd748de001de118e768fa25c60daaa1e7ee5a8d650a526747"
    }
   ]
  },
@@ -620,6 +634,12 @@
   ],
   "PSOE": [
    {
+    "titulo": "¿«El ex concejal del PSOE detenido por el caso Forestalia guardaba un pendrive sobre obras públicas y copias de informes de la UCO»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQXzY1R3hnS1IzZk5ZTDYyOHVqNnRJZmphaXgyUHVXRGpGaG5rZUpLQXZiSVdFVnlIQVFCRXBQTlFKeTVRU1NKbFNXX005T3RlUTJzODNlQWhHWEdoYzhNejlJNFotTGJFTWZseDhQZTRtcU1UMElKOXZnZXRFek5iQ1R0OTNHa0JVVjJMR0hrUjRBNW5VWVZjSmM3bDFldDlBNk9RQnpoU2JnSjlCVTRjTzg4R0MySXgtTWREUlIyU2NLeDNseWh0X19KYklXUHhUbV9qbzRnenFHMWdYaGVDYi1VZ1pCTWlEaU5xaFBmNlBsNmcz?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-28T11:01:40+00:00"
+   },
+   {
     "titulo": "¿«La UCO localiza todos los informes para anular las causas que cercan a Sánchez»? · La Buloteca",
     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3l1NlIySURqMFBEUk16RUd3bE9YM05aUWRXNjBSbkY4cWlTRk9sdlZrdlVEOEVoSlRmUS1vVHAzZ0VKU3l1M21lUG8tdzBIX3ZuUXpWaFhBNmxIVGp1ZXBqa0M4c1U1dUhYUEppNEVVZ2NJNHhxXzl1aXVPbTR3RG1aWUxEanM0SzhkVGV5ZEJ6ZUJxcjg2QU9KZ0pJdXpaTTlKV3JPVnY3R0o5UGJVbF9n?oc=5",
     "fuente": "Maldita.es",
@@ -636,12 +656,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcnVoSDM3N0tsZW0yMm9kZEZ3OHk1QmtQLWhoMmZEUldaaWxhd3M5S2RabUtKQ29KX3NfWTFvSVQ3VVlWaE9yOVZwS0ViVTJiZmF2MUk0bi13ODVvVExuNnV2M3VpbmdrbFpLdkNPVEtuWklZNnJSczF6U09INDcyQmJ5Vk1IdGdqSGpRUWlqRE5lS0NCaGhkNGNoX0RHUlh0SkR1bEhISU5aNEZWUS10cFZuX0hGOVZ2Y1NpN3M2SWJZb19xb3kzVWxneGxfNWV4bGdDb0lzejc0R2xPTjVqUHRVeWU3Y3ZPNHQxYQ?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-24T11:31:12+00:00"
-   },
-   {
-    "titulo": "¿«Pedro Sánchez deja a Feijóo una deuda de 307.089 millones de euros para 2027 sin haberle informado previamente»? · La Buloteca · Maldita.es",
-    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNFR6YmVIMk0tOTJ1QlRKM2dLdlh4aGE3Q2VUNC1tUXpXYnZaaGd5Vzc1a3NWenlxcTAxbF9ZSWtNcUtlRmp4THFueml6SlhkTVB5WG1TTmgybkR4RmNyZE4wMi1fUlFKT09PMmFRQzk0SzZpX3ZZNFYybkZmRTFMNkJfaHBsN3FwRkJzNXBWUDhVZG9RTHd6NDNwNEp4d1NrTWdKd1pERnJzamhtSkZZSGZqYkZaQzNtMjA1VkNZdHhGVzFxcmhPcjhGZ2ZkeWpFWWk4Y2hjaTJodkdO?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-24T10:31:08+00:00"
    }
   ],
   "Vox": [
@@ -706,13 +720,26 @@
     "fecha": "2026-11-30T11:55:13+00:00"
    }
   ],
-  "ERC": [],
+  "ERC": [
+   {
+    "titulo": "¿«Urtasun y un diputado de ERC confiesan en un micro abierto que tenían el pucherazo \"atado\" desde el Consejo de Ministros»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU1YzUDI3dmgyaWw0eVJUbkxJbFBIR3ZucFFscjczSEo1UHdPYW1uREZTZ0hGWEF4ODVWbHFnZGtGS0MzdVh1UVNadms4dFdoOXlfYzZDcXdtTThOWjdoanV2dHp6T2lUTUZuak5FdS1uWXFXQk1BVFhySlg1b3lWLVFyNEkwUUpHOG1sbkdJSnlHdFNYU05kZmNJWlo3UW84cmJnbUtKeHZ2THZ2U0pnZGZGc1BLamw4T0I3Mm9Obl9CSTBpN3QxZFhvY2xJZ2N2Rmt1UWMxQkNpN09VQ0dNMmNaNzhxTUk?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-10T12:26:06+00:00"
+   }
+  ],
   "Junts": [
    {
     "titulo": "¿«España afronta una multa de la UE de cerca de 30 millones por rebajar el delito de malversación para Puigdemont que se pagarán con dinero público»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZWN4ZXVCVjBQLUVCc1U3SFBXNk5WYmhOWmhXMzJ4a2tVYUlVemxpSWhyQ1JRYXJDbF9pM192b19fS25SZ1VOTUpUaE03SURFZ0xQczFiYUw5MGJDcmN4T0l1MTJxRWFQSWVMdjNFVnFoTHBGQ1lzREl0c1lDVklyZWFSWWNDemJiZ2pUX1pMaFJocXFYTVpESGk4dkR6b3dwYWF0amtScVVBazRDUlJnRmpOR3NONU55RUh6NS1FMnBqMHVxcDUyOFJnWE51VU5lcXZma29jREx5QUdtX2ZHbnR5NmUzVTRQd3ZLT1UyeHRHQzdTQkEyaE1RVHU1Um84amFoOWtxQW5wdTQ?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-17T11:55:45+00:00"
+   },
+   {
+    "titulo": "No, OkDiario no ha publicado que Puigdemont se haya reunido \"en secreto con el líder del batallón de Azov para formar a los CDR\": se trata de una página web que se hace pasar por OkDiario",
+    "enlace": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPOEk5VG1LRTRsRGp2bE5ReDV4dlRLc3hoV1dIR19ieGNLY2VjdXVlRXZZTFJGSEZLdmZGdk95dWN6ZTVMVEs3dlNYbXhwLUswSTBpaEVfZGdQVUY4bW43OERId2dpQkdMaWVJWEZjVkhaM0E4dXlWOUEzTUNGbmtZS21QbExYX2Q1N2FyOWliNHJ1UnRlRFMzNmNVSzRVaWlNV3ExMWtOZzNtSUJob3ZXbnlNSnNTU2g1bEZuRjdZclh6c3dzdXBfUGNTV3RvY1RmcWpXTTdJSWJRRmpUdDRfQkVfZjJfcHllTDExZ3NTeW9nbDFFaDcySWh5YXBQWFlibXBfeHBBNWtNR0FBUWZTbExVWkY3ZHZoclYwQ3dvZkV2RVhvNEtKNXpiVktRckVvdzVNQXZlUmVyX1k?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-11T08:00:00+00:00"
    }
   ],
   "Bildu": [
@@ -765,6 +792,12 @@
  },
  "verificaciones_generales": [
   {
+   "titulo": "¿«El ex concejal del PSOE detenido por el caso Forestalia guardaba un pendrive sobre obras públicas y copias de informes de la UCO»? · La Buloteca · Maldita.es",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQXzY1R3hnS1IzZk5ZTDYyOHVqNnRJZmphaXgyUHVXRGpGaG5rZUpLQXZiSVdFVnlIQVFCRXBQTlFKeTVRU1NKbFNXX005T3RlUTJzODNlQWhHWEdoYzhNejlJNFotTGJFTWZseDhQZTRtcU1UMElKOXZnZXRFek5iQ1R0OTNHa0JVVjJMR0hrUjRBNW5VWVZjSmM3bDFldDlBNk9RQnpoU2JnSjlCVTRjTzg4R0MySXgtTWREUlIyU2NLeDNseWh0X19KYklXUHhUbV9qbzRnenFHMWdYaGVDYi1VZ1pCTWlEaU5xaFBmNlBsNmcz?oc=5",
+   "fuente": "Maldita.es",
+   "fecha": "2026-12-28T11:01:40+00:00"
+  },
+  {
    "titulo": "¿«Más Madrid solicita a la ONU auditar la gestión de Ayuso por “graves vulneraciones de derechos humanos” en residencias durante la pandemia»? · La Buloteca · Maldita.es",
    "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWU1yYXNPT0ZZdC16MUxxc2t2RWVFakx4LXQ4WDRlQkl6WTNMVUd0angySVVLMmtOeGhOVXdYaVFEQ29qNWVGSGlaRWkxNjBqdXBMelhnWlIyLW8yRDJQX19IUXJBTFVMY3YyYmZuRW4zN2pyUU9mQVYydzZNRWRDbkVKN0tYYU5LNUxYZ19zSGxfSXlHS1FaN2gtQ1NHc2xMcjVRZDl5ZEduTmFpMjhiRnNpSzROZVZRSTJQblhtRkhJX1RHZ3VDTkV3UW5hREJnaGYza1hxck5VbWdnOWdYRVk3Ql9RelZmV3pMOHhXa3BjeXNMQ1U4dUFicGVoOWc?oc=5",
    "fuente": "Maldita.es",
@@ -805,12 +838,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZ05GTWl1U0lXOU52YWotNWpVQ091MmJSSmdVZm9QU2lfSnprekJha1RCeFRPRncxckxRRU11UWxpR3Jzdlo3UnRZeXZXQ29pYWZPckhtQWNWb3ZlYUk1S3ZzR2VlQWF4YmVURmIxU3VoREZqUWo0QXBQVTdySnVwQ1lPZmhXcmRSUFAwT3JCS0FxYl9KbHhLbFh1aFFLaVhQNXJkM0VDdnpHTnRBaTJJaHhrNnQxN1MwWHRkazVjZ0hzakw5SF91Y1hzS0tHQUpUVDEtcHBuZDg4dXlQc3ktNEFsdFRscjVERWlvUmNka3haUVRHeGdzUjlJOVFXeXhWckFpRXJFZjVLalJGV2x2V0ZqVTY?oc=5",
    "fuente": "Maldita.es",
    "fecha": "2026-12-28T10:48:39+00:00"
-  },
-  {
-   "titulo": "¿Unos 4.000 marroquíes que viven en Nador cobran un sueldo por parte del Gobierno de España?",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmwzNFE0U0YtX0xJckFJRlF6TUVzTmtKeklBallPUUpFeDhhUjFONkdzMmlmSE9UTmdOWGM3VmJmZnlGY1lkRXFHckM1anFJTnV6S01ZNFM0MEhuQzVCbWJCYWgtcHpHR2NwVE5YNjdKYmJRWm9Jc3I1QlBIZGUtX2ZNcXBJNWUxc2c1d1JqbC10S18wY2NoMjJwT0ZiaEpYLV93VnJPSU5iQ0NpTmE4eVZqQUJrTS11N3NzejAybjlCUQ?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-28T10:48:19+00:00"
   }
  ],
  "polemicas": [
