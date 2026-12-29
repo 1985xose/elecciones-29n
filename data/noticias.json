@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T21:01:50+00:00",
+ "actualizado": "2026-12-29T22:01:43+00:00",
  "generales": [
   {
    "titulo": "Última hora política, en directo | El debate de investidura de Alberto Núñez Feijóo se celebrará los días 12 y 13 de enero",
@@ -16,6 +16,13 @@
    "imagen": "https://okdiario.com/img/2026/12/29/manifestacion-izquierda-cuba.jpg"
   },
   {
+   "titulo": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
+   "enlace": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-29T21:01:23+00:00",
+   "imagen": "https://static.eldiario.es/clip/56418dca-bb19-4577-83d4-29b78fe675b8_16-9-discover-aspect-ratio_default_0_x1148y491.jpg"
+  },
+  {
    "titulo": "Jose Carlos Díez, economista, vaticina que va a pasar en las próximas elecciones: “O el PSOE suelta lastre rápido del sanchismo o la hostia en mayo en las municipales va a ser bíblica”",
    "enlace": "https://www.larazon.es/espana/jose-carlos-diez-economista-vaticina-que-pasar-proximas-elecciones-psoe-suelta-lastre-rapido-sanchismo-hostia-mayo-municipales-ser-biblica_202612296b3406c1182d56027dbc816e.html",
    "fuente": "La Razón",
@@ -28,13 +35,6 @@
    "fuente": "Europa Press",
    "fecha": "2026-12-29T19:01:25+00:00",
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229200125_120.jpg"
-  },
-  {
-   "titulo": "Cómo funciona el debate de investidura y qué escenarios hay para PP-Vox",
-   "enlace": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-29T18:35:34+00:00",
-   "imagen": "https://static.eldiario.es/clip/77697a12-4b86-4e3d-834d-c5c201ff0d9d_16-9-discover-aspect-ratio_default_0_x969y296.jpg"
   },
   {
    "titulo": "¿Cómo se desarrollará el debate de investidura de Feijóo?",
@@ -75,6 +75,13 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Bildu celebra que Feijóo rechace reunirse con ellos: «Como diría aquel, nos llena de orgullo y satisfacción»",
+    "enlace": "https://www.eldebate.com/espana/20261229/bildu-celebra-feijoo-rechace-reunirse-ellos-como-diria-aquel-llena-orgullo-satisfaccion_496504.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-29T22:51:23+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b342b4c305fa.r_d.863-551-0.jpeg"
+   },
+   {
     "titulo": "Última hora política, en directo | El debate de investidura de Alberto Núñez Feijóo se celebrará los días 12 y 13 de enero",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
@@ -82,11 +89,16 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/29/F006CE9D-1BAA-44CC-9A4D-16AE6F8E77CD/presidente-alberto-nunez-feijoo-rueda-prensa-ofrecida-este-martes-congreso-diputados_96.jpg?crop=5341,3004,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "El PSOE y la extrema izquierda calientan la calle tras la victoria de Feijóo con una manifestación por el ataque a Cuba",
-    "enlace": "https://okdiario.com/espana/psoe-extrema-izquierda-calientan-calle-victoria-feijoo-manifestacion-ataque-cuba-21487901",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-29T21:47:59+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/29/manifestacion-izquierda-cuba.jpg"
+    "titulo": "RDC: Alberto Núñez Feijóo reclamó una transición democrática en Cuba",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekRlLXItcXNvajJBZFdJQUQtdmZsWXpMUjdqYmZOMWs5bGFlUVZ6ejBlOHh3RnF6S3I0a0NNdVJEMGJaWjdIelJxbXUzTEh5T010WXV5b0s4MkJzc1N5cks0UzFnLWxEcFRkc3Q2bGxvMTZTQXFzMlk4SGE5M09pWkpvZzl2SFZCa2ZTWVpxUXlQV1I1ZTUwazZMMDJxUnRyd1BmcmhMM3AtT1JyZE1ESEdHVTU?oc=5",
+    "fuente": "Perfil",
+    "fecha": "2026-12-29T20:48:45+00:00"
+   },
+   {
+    "titulo": "El rey de España nominó a Alberto Núñez Feijóo como candidato a presidente del Gobierno",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcTl1bmdLZFV0U2RiaVZ4MFd3dl92ZHF2SGxNVWlHdjUzSHNfV2lMQzYtb2I4SWUzMlY5MUhfdDdfcGRmX1BIaGx0bjdGbl9oZzk5OVNTV044UEZLRW1aVEVZWmlIVkJFMG5LOTBja1pkRm1kZEFqOHRBall1UmZ1SGp3WHU2UnllSVF1UDFaWlJmTVJjVGphbjdxeUZ0TXoxTjhBVFA0U3Mwb1VCR0VBRDZrUE9uTWROWFE?oc=5",
+    "fuente": "www.adndigital.com.py",
+    "fecha": "2026-12-29T19:20:58+00:00"
    },
    {
     "titulo": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
@@ -100,18 +112,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjRBMDg3Y215aUdxcFNFY2FZYXJDZUVnQjFVYVNUMnFRYWRlaXZGTDJtVi1GSFVvM2cxQjBZRVUwaVhITXhKQ3pGaUFJUHVGZ1I0bmNhNTBXdjZIZXlWRlVhRVdaYzc1bmZEelRQRkhSUFdpY3Jza1c5NU9yelhaYWxMcHJxXzBzYmxQcnlNVUI3OWp2NWZUYzY3eVlrR2c5M25LS0s3TnR4WkthZ0HSAbMBQVVfeXFMUFlwUjR5RmplWGQ1Z21UMzBBR2pabzhfNmNwTWpPS0FFNjZzVlpQYnhPeVhNZF9DQVprYXpqVzV4N3NVaDFfVTVkLXMzZWlib1lpT0VGVWIxSU9YZnRvWWw1akZLUDFQbXcyb1kteHpUN0hJb19VaGMwNllkQkVsTVJvSndRV1lVaVMxQWxfRW15Skp2ZW51YTRDNExZWGFmN0FDanpQV3NjakxXdlhLdHJOaXM?oc=5",
     "fuente": "Imagen Radio",
     "fecha": "2026-12-29T18:33:07+00:00"
-   },
-   {
-    "titulo": "El rey de España propone a Alberto Núñez Feijóo como candidato a presidente del Gobierno",
-    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVER0OWN4dVpjUlRSUTI5V3FSQ2FhVFpzQmswejVkOXl5UXRFWVVic2tZSUZ5TXdZV0lRRUg2a0lFd1dvZFB1NHcydHdTcU5RRzZzaDdrY3lRbHZVZmRZZFpDTHg3VzdWV253Wnh2Vmo5NGVyV2Y4dWE4VXdHR2psVmNSTWJTUVlSclJzRzB0Vk5fdE9pU1REWVZwY3E3RDVNS3dMQU1iOE5lWjkzNlVxTW11cE00YW4tTzU3MnlhOGhvVVdDRU8xSnFmbFJ0WEhOMFdv?oc=5",
-    "fuente": "Diario de Yucatán",
-    "fecha": "2026-12-29T17:00:03+00:00"
-   },
-   {
-    "titulo": "Elecciones en España: el rey Felipe VI encargó a Alberto Núñez Feijóo formar el gobierno",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYWE0THAxdFBTRGUzQ2xnNFI2S3hBYzBuSlc2ZmYwZzlkcDNvS2ZQcnVKbjkzZ3A5eUpSTlhZRklaVzFWdFZrQVFIejdvc21GVmN6anltektoVkQ3MWJSWHpIbkdIaFJWUlJlZ2NWNi1SMmR5amduWUlUWFdDNmFKaVU2T1JjeXlSZVlpV0hsRlNDYUZuM2duQWM5NFM5eDJaYnF4a0VOSWI3enJsSjN3N2JPa0JHcmxLZ1lYTzVUU2RGWHBybmFmSGNBMTlySXdSVlhldA?oc=5",
-    "fuente": "Radio Mitre",
-    "fecha": "2026-12-29T16:29:29+00:00"
    }
   ],
   "PSOE": [
@@ -121,6 +121,12 @@
     "fuente": "OKdiario",
     "fecha": "2026-12-29T21:47:59+01:00",
     "imagen": "https://okdiario.com/img/2026/12/29/manifestacion-izquierda-cuba.jpg"
+   },
+   {
+    "titulo": "Vicente Vallés: «Pedro Sánchez decidió casi agotar el plazo para constituir las Cortes, alargando innecesariamente estos periodos en los que el viejo Gobierno no termina de irse y el nuevo no llega»",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUjM5Vmh0MTVIQno2dDl4T0NaREpYNkpJbTJnU1VOb3haZHAzc2NrVlJ2SEd6OEJBUDFXb3JJU3FQU2gxc3VoU0w2LUJLbmotLU9hU043amxnWkRLbFFqd2c1UnIyMjduRUVlVGJBMmM4b0JtU2JiVHI4NGhwMnFZT1VDY2JHVDY2X29YOG9vaXlhNlFrQkp6TGM5V2tnRm5HcThIc1FzTTh3ajRWRzYtSlNiQUN3VFnSAbwBQVVfeXFMT1Q0OGEwYS1wNXhDUWFYSHlhQ29TcHZwcUFKSVh4STI1bnlKcU81VkQ0eTh0NnIwVnlUd1FYdElVQzdVOWV3Nk00TnI1WG9JMHd6Z21SUnlibVpDYzh5aTFvTTJWMjRIVEJVbnZSbkRoOTNwekhEanR2VGdGRzN3cVNmVWI0bk41bDU1MWZYZlNiNHBkcVdwU1Y1dFdtNG9CWnlnSDlDeW5zbEZNVXJoU3o5cEhUbTdNbTNmMGk?oc=5",
+    "fuente": "ABC",
+    "fecha": "2026-12-29T21:12:04+00:00"
    },
    {
     "titulo": "Rubén Rozada, el nombre del PSOE para recuperar la Alcaldía de Valencia de Don Juan",
@@ -146,15 +152,15 @@
     "fuente": "La Razón",
     "fecha": "2026-12-29T19:15:13+00:00",
     "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/01/A12AA3E7-1A4B-47AD-AE7D-AC356E846082/exministro-transportes-movilidad-sostenible-oscar-puente_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Vicente Vallés: «Pedro Sánchez decidió casi agotar el plazo para constituir las Cortes, alargando innecesariamente estos periodos en los que el viejo Gobierno no termina de irse y el nuevo no llega»",
-    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUjM5Vmh0MTVIQno2dDl4T0NaREpYNkpJbTJnU1VOb3haZHAzc2NrVlJ2SEd6OEJBUDFXb3JJU3FQU2gxc3VoU0w2LUJLbmotLU9hU043amxnWkRLbFFqd2c1UnIyMjduRUVlVGJBMmM4b0JtU2JiVHI4NGhwMnFZT1VDY2JHVDY2X29YOG9vaXlhNlFrQkp6TGM5V2tnRm5HcThIc1FzTTh3ajRWRzYtSlNiQUN3VFnSAbwBQVVfeXFMT1Q0OGEwYS1wNXhDUWFYSHlhQ29TcHZwcUFKSVh4STI1bnlKcU81VkQ0eTh0NnIwVnlUd1FYdElVQzdVOWV3Nk00TnI1WG9JMHd6Z21SUnlibVpDYzh5aTFvTTJWMjRIVEJVbnZSbkRoOTNwekhEanR2VGdGRzN3cVNmVWI0bk41bDU1MWZYZlNiNHBkcVdwU1Y1dFdtNG9CWnlnSDlDeW5zbEZNVXJoU3o5cEhUbTdNbTNmMGk?oc=5",
-    "fuente": "ABC",
-    "fecha": "2026-12-29T18:13:33+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "El crecimiento de Vox en Madrid y otras claves para las elecciones canarias",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1VKQnNXaXdSaUlGOS1YTC1lYkl6YUlWSlBGdHd5YnlLM0dlMmxiQTZ3WUFOR0dKX21qT1lQWF9oNTExU1VLY3JIT0xOYUxCUUFZcllvTWxCM1ZLWWNSY3NMQml0NjJJYUQyTm9PMDk0QUZLTXFOdWdObDlBVHBKVHZqbm5qTkdsYzJYMExrTURFaVk5Sl9YX0IwNGFNa0Q0WjczUUVLSEo1RE1wYWhvZ1Jla1RNYThT?oc=5",
+    "fuente": "Lancelot Digital",
+    "fecha": "2026-12-29T21:55:02+00:00"
+   },
    {
     "titulo": "Vox, en busca de tener un impacto profundo en el Gobierno de Feijóo mientras no desvela si Abascal entrará o no",
     "enlace": "https://www.lasexta.com/noticias/nacional/vox-busca-tener-impacto-profundo-gobierno-feijoo-mientras-desvela-abascal-entrara_202612296b341222a7447d0a78ce2cd6.html",
@@ -185,13 +191,7 @@
     "titulo": "El Supremo rechaza el recurso de Vox contra los resultados de las elecciones del 29N en Melilla",
     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnJkTm9VTk9rRG5BV1JTUHNueUhyVkNkVWlkci1sdFdOUk9wV0NmWVdLcEJIMkFOYVMxVjhaLWFGaC1jX0dIRVdOVnFpSXBnOGR5Rzl1am9iWWFzWTNsZ1hzTHBIZDBLdjNfYWNtUGgxejU4VEJNLV9qUUstbmNLWlZrMzB5UEtaOTVLN0dJem85VVctT2ljOEZhQ2FqeE9VdFJIU1RVVElGa2RCOG5WY2s3M3ZGQ25UckN6Zm1JRW5oQml2SzFXcTlJYTRQUW42SlFRMEUxTHBvS1Z3eUtjcE5NX1NUQjjSAYMCQVVfeXFMT1I0YjAzVko2SUtVQlFnYjYtZW5NVVU4SGFWX0xZYVVpNXo5aVFOZlJka1dLYkRKZFR1b2FneGNBbzIzOVI5R2dJenB2UFNYa2hiV0J4aFowcHA4OFVYaVk1M0FCcmx5YXBfNHRpdFV1M29XZjNJNV83U0hCVEgxTjdQVmhMVURDcEU1cGRSVklaQW5USS1EWE5VTmdYLV9scmpkUHZPa051bjBVb0ZWOFFUenctNHFhdDlueTRWU1VqZ0dlM1MxbnhOSkxmRUcxNUJWS2xHZlB6UENhSkltYXVfNENoS2dEWUxSSGZ2dU03Y3JQMHY5MElHWVBWUHM1UWZSTQ?oc=5",
     "fuente": "La Voz de Galicia",
-    "fecha": "2026-12-29T18:33:45+00:00"
-   },
-   {
-    "titulo": "Rey de España encarga a Feijóo formar gobierno tras conseguir el respaldo de Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjRBMDg3Y215aUdxcFNFY2FZYXJDZUVnQjFVYVNUMnFRYWRlaXZGTDJtVi1GSFVvM2cxQjBZRVUwaVhITXhKQ3pGaUFJUHVGZ1I0bmNhNTBXdjZIZXlWRlVhRVdaYzc1bmZEelRQRkhSUFdpY3Jza1c5NU9yelhaYWxMcHJxXzBzYmxQcnlNVUI3OWp2NWZUYzY3eVlrR2c5M25LS0s3TnR4WkthZ0HSAbMBQVVfeXFMUFlwUjR5RmplWGQ1Z21UMzBBR2pabzhfNmNwTWpPS0FFNjZzVlpQYnhPeVhNZF9DQVprYXpqVzV4N3NVaDFfVTVkLXMzZWlib1lpT0VGVWIxSU9YZnRvWWw1akZLUDFQbXcyb1kteHpUN0hJb19VaGMwNllkQkVsTVJvSndRV1lVaVMxQWxfRW15Skp2ZW51YTRDNExZWGFmN0FDanpQV3NjakxXdlhLdHJOaXM?oc=5",
-    "fuente": "Imagen Radio",
-    "fecha": "2026-12-29T18:33:07+00:00"
+    "fecha": "2026-12-29T18:36:47+00:00"
    }
   ],
   "Sumar": [
@@ -226,10 +226,10 @@
     "fecha": "2026-12-28T16:30:01+00:00"
    },
    {
-    "titulo": "Maíllo pide movilizarse y que Sánchez se posicione frente al ataque a Cuba",
-    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGswWjZRelEtQ1RjcHhvcUl3MHFsQ3ZkRjZBUXBZTWRJbXhaNnBvbjJDYVFHN3Zub3FxNElFZXB3U0EtMWNEajJsTENRMUVLUXBubU9DVGNaX1ljSURPNTFIeFdwbjJoMnN5SVJGRzNjSFdIV3pXVjZkT1FZOFY3bkE4OU14VmFfeWZKQTZvNUpnd2pMQlU4VjJKV0ZLWlh1c2NVSXRjandKVVFKazVTazR6NNIBuAFBVV95cUxOa3BkWHNuRTVMbHktZ0RDWUFnT1djVUtUdW8xbU1CZzZOakxPamdoRjlSRnk4T1ZieVNPczZMcXBLVWUzNDBNdm1QRnZYZ09FMndlcWNrRTFDdXU2bm1tLXB0eERJQTZQTl9FNG54Sm56T1J0VERpUExodmtCTTFCdzlydVRkVXBXUHdvZkItVWh4UkJjZUVuQTBDY2JqaHFDeHItMG1vUHFIMTVKSWZvOTd3ZVAxdmFP?oc=5",
-    "fuente": "El Diario Vasco",
-    "fecha": "2026-12-28T15:55:22+00:00"
+    "titulo": "Maíllo exige movilización y cuestiona a Sánchez por su postura ante Cuba tras el 29N",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOanc4TmdNcjg5cEVZSzlLeDRZdElLX2JIWU5zazhPRm1DRXR4MFJjdTlPQlB6M1ZxU19lbFRBcW1KN0xCeVpkOVU0UDBRWTJFNmo3bVRRVkI2dEYzUzFGVWhhYjVQUlpEUW5NRkNpNUFwSnp4eDF4QWF6VUViQ2k5MGtvaXQ3ZlBtbU4wVjBDbHllZXRMbkxhU1pDZDJqdTJnUzh6bzdjNWJkLVF1Q25zcWJmYm5FaHRnaHBFNkdraXJpQVI4bkwtZ09CVTNFR0lLVklpZmcwMkhxMWVXYU50NkgxRdIB6AFBVV95cUxQRE9RcDVXN0VlQXBYUHgzMGpOVlJIcDZ1bkIyY2xrMUN1aTBKZ0c4TkxQdm85YUtDRDRPdWN6QVdOR0g0cU1MY1JUTHN2ekM2cjdVMUE1R2JCYmZhTjNZNC11X2N0SXJRSncyXzZNU1puSE9WcVFSdnpmWnF2cmNDdTNXclJINEZxY1kyUERUbndtZzAzaVZSRVZVNGpUa05tR2Q1VXRnVHJub3BZRHB5TmdveGJ4c3NyYzB2MkJFWHpSaWtsOGtXVGg1bjgwbTNiX0lXYWdOOFU0eEJadjVqVE9pTURSUDNa?oc=5",
+    "fuente": "Córdoba Buenas Noticias",
+    "fecha": "2026-12-28T14:58:03+00:00"
    }
   ],
   "Podemos": [
@@ -261,12 +261,6 @@
     "imagen": "https://imagenes.elpais.com/resizer/v2/2PWXB3Q7VBHMNGTAFGJR2L7AEI.jpg?auth=dc06ece2400ba29ae86e4b54a3260ce7aaf33d572e59e7b840ab74fdc5bb4898"
    },
    {
-    "titulo": "El PSOE pide que declaren los empresarios detenidos por financiar a Alvise",
-    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmR6MmZvNWMzcTIxZ1VPbjM5R1kweUltS3laZFdTT2wwRE5tWEMxdFRMTXNtZGd6MkdLLThYTll2bzM0cnNEbEtTUWM3R3k5M1B3akdIcVNtRFpiVGRZQ1BMNjBSR2E1Vnh4Ti1fZ2piWllpeU5sUU9TZWtFN20tbWxPUlNFZVNBYUhzS3dpbXhwR2U4YzBkS0QxOFpMYXc4M29ndTNyWmZpUkNuR1J4R2tSZjRDYmdZbVIyS2IxMGVRY3hR0gHfAUFVX3lxTE1UVnhFX0x4MENnRFg5dXdkYTZfM3RjMDJxcS1GTWR2SllzZDhhWmphel9pTDhkakc2cDRGemhDMUFQY3R4WW9WUnVsNUgyVmdhejJFdEdqbjJYM0hUa2VJaTR1d1ZnZnN2WnJnVnNRWURmT0JSSm9xanBxcEFxWnpZNV9OdGFQYTlaRWFGcko1THpQbmh1dWR2aS1TTUxSc2laTW0tOUtXb0h3ZzY5RTZmOFpmVi1oaHlMV1NUY1A1NTRzLVNPT0pkN2dQSkpuVnNlbE5xYnlNQWxfSDIzQm8?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-29T14:03:00+00:00"
-   },
-   {
     "titulo": "El PSOE pide al Supremo que impute a los financiadores de Alvise y que testifiquen sus antiguos eurodiputados",
     "enlace": "https://www.eldiario.es/politica/psoe-pide-supremo-impute-financiadores-alvise-testifiquen-antiguos-eurodiputados_1_13764147.html",
     "fuente": "elDiario.es",
@@ -295,6 +289,12 @@
     "fecha": "2026-12-29T08:59:00+00:00"
    },
    {
+    "titulo": "Rueda ve al BNG «en estado puro» con el pacto con ERC y Bildu en el Senado e ironiza si «usarán pinganillo»",
+    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcFpVTEdxdnRIS19sVGhSUEYwYmlOR2ZjclMzbWE4MlAwVm84OVVNSjNzM1RmcWZ5S0p1bkR1aDJrMjI4TjBfTnJLamJ1N29PU1lfaUgyVTN1M3dsNGFXNEt2UzRiVzBkN0w2WmRITDdyZlVXSFotV3ZMMl81dERrQ293MS1pUmlXVlJNRFlWbTZnVkVQMjh5d2M2WGhxN2liaEN5NG9wT3FFSkpXSk5vLU5RUVBuMWVfcmxyZkhCV0dmZVdISUhZeHU1ekU2UWlkNmxnMXEwVE5CaFA2enJEcFdQbm1kY1hFZ2VQS0Jlb9IBiwJBVV95cUxQZngwZjhSdWx6c285NlpwNE5XMTFpYjVYSllFZHFSNkhuSTFqWS1HTUl6ejlaZWNHelZWR1NkcDhaVFo4N0NXX0FQUEFmTlhZTnc3cVhjU3BUQW9sc3JoSXljeHFONDljRmh6M3RoY3BIV0xjcUZzTm9jVjc0RDZvdWhaZVpWSXJ0aE1aeVdrUzFWUHU2NXpTdFBsTkNwNFhSUVNWRjJNYXJxek1KNjFrSHdMdnhQaTBVc3pfU0lETVlJRXkzcmxHbHd2SHEzcFNLUU5fMHZ0ZWJTcF8xQjJvSnRfcF8yZ3lQV1FZOUZIaEFVUmtzcG5fVHdTcm1iS2laT2lyMlZYcUlzT3M?oc=5",
+    "fuente": "La Voz de Galicia",
+    "fecha": "2026-12-29T05:07:41+00:00"
+   },
+   {
     "titulo": "Rufián pregunta a Abascal qué diría si Trump interviniera en Ceuta y Melilla para contentar a Mohamed VI",
     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0QtWUtpOENFc2ZJT3JvV0xUSEVRaThHSDFOZmpZT01wakQ2TS15ajliMmtMeVE5c1RNMjJ1Vk5kTVJvQ1ZMMUJvRWhUc25lOW9yc1NFWS16d3RQYU5US0pQN2tNRmRIczAzNnZudXA3YTgzUXplMVVQVzdMVjdjcF83TW1Vd3hLSmUxS09LVmRDNEJwUnRSdm5QeTBaN3htdUJDTjEzYVhQX25OTHVaX2JLazJ6X1h1US1FQUNqdUZTbkU4Yi0yM2R3Ujdja2tOTUVUeWJ30gHbAUFVX3lxTE1UdF94bWlnUlZpS3VpWnBXR1RGamo4WS12OFlRZkJpakk2TGhoREFVVG1EdHZ4QnNKb3ZkdzdPa2NwMEl2cjE2WlFzXzBMYXI5V2Y1c0l3N3ItRFhrMjRqNDFzMjhEbjNwTjhiWm0zTlk3enFoSEpkUXptSUlUbmhidzVlWWZWdHF0ZVRBdEVfTlBEWkVBN2w2QXBvQVMteEUyb3A0VDRoTXBXZVpqUU9ZbXV0ZVVxVWcyZlBCT0dnR2Z4eEhIQVFocktxcU9UOGFwOVNxcGVqeWNwUQ?oc=5",
     "fuente": "Demócrata",
@@ -305,12 +305,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVN4UWI0eEVMX0RrcXp2cmxiSjBiaFVhZ0h1SnlmejV4Z0M2cVlDY3VTMmZJQkEwTjQzZUNGQUR0MENja295UlVsYVoxb1dTX01ycENsa0Q1YnhUd1I3NVRxM0h4V3VoMUI0REtta0VlZVJ5RnNTX2Fhc2hienM0X1Eyall4bzktMGFJTVJUQ1ZjZ3YzdmRCbFZJQktvMGJNWHNmd016YmVxUWpPb1NDR2ln0gG3AUFVX3lxTE1ldWNZczJhQ3daM2hrczlwTDlkS3pCa0IxUENWal9hSGJhd0dUaTBMZHFMNUFHelRxVTI5UmFoNExTN2pCcGpfR2dFdW9YN3RudG5WZ3lFQ1lxTzFubXRkV3dSQjZwazlPWnNPNm9IQ2ZnSGJlUTAxM01BNkpIMmptUFdNNHZqaTFBY0IwTHZyMzVMb1NvXzR6bTlnNlc4V2t2TTVZTEF0dXRpNkRlUmhnX1NBcUhsQQ?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-28T14:04:24+00:00"
-   },
-   {
-    "titulo": "ERC, EH Bildu y BNG recibirán 471.960 euros al año por su grupo propio en el Senado",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZlhUczAyZVl0VkFfcUpBb1NBSlJHRTZ0OUMtMzc3V0VubHhqeDRrZmhxUmJkS0lRWG4zLTV2WnU1a25UdnlsM05OSWlELXlHa1F4SHVhVW5VdFJEMXN2MmlnMWRWZDJjd3NVWTZjZm1wLXJjNlRNRnBiX3ZLa1NZS3NJSmpqTloyTkVNSVRSVy16eUhZXzgzYkk0QXQ2VHdZejU2Q0R5ZFhIZ3NhbHM3akxwOC1jaUhzZU5xSXJHWWo?oc=5",
-    "fuente": "upday News",
-    "fecha": "2026-12-28T10:55:07+00:00"
    }
   ],
   "Junts": [
@@ -325,15 +319,16 @@
     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSi0zRlE5Y3gtVTRYVlJmWE5yQ3RXZ25MVzFVVzQtVW55YVNNOGNMMEJVcDEtRmExaEI1STktTDZtSEt3QnNfMVhWbGNrS1VBRkF3TzZnVVhQbGRqQjJOSVJRSmtTakNidlhuUGxUTm4wTzFVN1cxUzNnRUQ2NGpYQ2IxMVBybUFaLUVwaXRqU3BUUUJmOTVDV1B3eGxLOWFKYVduSXAxSzgtcUlyaG8wRHFiNGU1U2RJUXVXRWhpdXV3Q3BN0gHKAUFVX3lxTE1RUkROYW9NZk0yN3ZnZ2w3dTBnMDh5aVhpbUZyUGJhTFQwVzB4SDdRc2VBMmJBeVNuS1ZnLTFYNGJiSTh1TElIZmhybGZqcTRzMm1vOFFDTHVXZEpMYmM1WmZFOGc3WDNOOGJ3OU5QZjNITFZFei0teFBSUnpfLUhrU0lYdTdCSXk1TDlJRnl5SU00Qm1rUzJ6VDJaczZmWXVoQVJTWkxIb0p6eUo0OVd5ZzY3ellzdVViMENfVDBOTFpPd19iSVlFRGc?oc=5",
     "fuente": "Crónica Global",
     "fecha": "2026-12-29T05:00:00+00:00"
-   },
-   {
-    "titulo": "Junts replantea su candidatura en Barcelona tras volver Puigdemont",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHh1SU01RVlHbVJaandlNzNqQlRfYzQxVHBiWXo5OTBHTWZBWDZTd29IWFpKMWlCWkJqVUtWTzBkZFNzSTFTUFlsQmR4c0JaYzdMY19aUXdxU1hwSlUxOFJXd0RIVlFidUh0SU9nWUlRYWZRQWZpN2xHQ242YV9fZFdDUlpaanJ5RW1wdE0zcjlKRWlaQnZCMDJtSmJIRGhiSjRoTWoxR0pSbzdKVGc?oc=5",
-    "fuente": "Dosya Haber",
-    "fecha": "2026-12-28T21:50:00+00:00"
    }
   ],
   "Bildu": [
+   {
+    "titulo": "Bildu celebra que Feijóo rechace reunirse con ellos: «Como diría aquel, nos llena de orgullo y satisfacción»",
+    "enlace": "https://www.eldebate.com/espana/20261229/bildu-celebra-feijoo-rechace-reunirse-ellos-como-diria-aquel-llena-orgullo-satisfaccion_496504.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-29T22:51:23+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b342b4c305fa.r_d.863-551-0.jpeg"
+   },
    {
     "titulo": "Oskar Matute recibe con \"orgullo y satisfacción\" el veto de Feijóo a reunirse con EH Bildu y le tilda de \"portavoz del bloque reaccionario\"",
     "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMmk1M1BQTWpESHpqd3o4c2I0TXFwZjNtN1JROHRCZzNQMlpaSHdOaVpOQXpFS0YzNUF1eXZUWHNUUm1TREdpZnBpYXJvTHRWMzl1RlNKQ1NaUlFjZGplQ3pHT25JOW05d3Zob3Q1eUNkOUNDRF9uUFA2NWFCMUZKbmhlYXN3NUhSWHJSSWJIMWlnUDFxaHo0LWNVUXB4WlpTQk8wQ2MyWGpzM0x1N0p2TnF2ZlhnbnBORXpSLWFDcnRPSGJ3dklwR25fbEk1ZVB4WDdFR29ub0NnV0xtSjZ1dDdGOU1KakhHSDRRQzk2SXp6Zy04VXl0ZFZ1MEIwOTFKdUNEVkYtYjlCdw?oc=5",
@@ -364,12 +359,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUEY2SkRwUnBTT1Bzd2NRWnFmdWZlRS0wazZJeGpYQjc5MVM1cmdfbk5mZEtWWTZJWXYyUGY3ZS1rS3ZjR01uWVlsa05aaDV6WV9oR3NtMDJENVBBQVdxWVBfeUhIYzNuM29qY2lrek5BMW8xekxsek81VUFwVnFYc2ZGNnhpYl9BczBxTFVCZmxKY3d2U2pvSnAzXzJ5OHBJSnlNUDZYWENxQUVyQlRiT3BPN1RYVWdGYTdIcVZMWGdYTW4ydk1nRA?oc=5",
     "fuente": "ORAIN",
     "fecha": "2026-12-29T17:27:38+00:00"
-   },
-   {
-    "titulo": "EH Bildu roza ya la mayoría absoluta de cara a las elecciones forales de Gipuzkoa, según el Sociómetro",
-    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTklQS3FTcndVaUdCclJ1X3lCNHpaUHZaeFZWQ054d0hHa3N6bWVhTnVTOVUwWm5LMERLYXhrOHl1Z1JKWnNzN2JlbDRaN0RIVHVmVmsyVWxCRWxwaUV0VXlUN08xUVpYanI4eHlweXp6TVFBVC1XQ0hvN25YemJnNkZGSU4wak9NREVJaDlpTU5qRkMwekVzbV9jZUdHWjdPT044T1AzaGxIVnREdjBVa1FpYUpIdkpSakpfMkxpMNIBxAFBVV95cUxOS3NIWVMtSWFSMTBHZGM0bDk3QXdjVVgtd3lIYTQ5Rmx1X1ZMbUVSS29iR0FPUWYwTENWMjVzVnptMWFleGVUMTB3NUdfQWdQbnRQSWwtWmNIYlRXaHRzVVAwclA5UU53bVJEQlNldGZVM0NKbkdlM2tzVVZJTE53clNiOVU3S0kxV3BrZ2VOUmcza2otWGlFMklyMDczcEJuUFhYV2dYZUxVSnhXejdQMW84NzZFbzNHNEFFWXpqcWJPNTdK?oc=5",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-29T16:54:26+00:00"
    }
   ],
   "PNV": [
@@ -450,6 +439,12 @@
   ],
   "CCa": [
    {
+    "titulo": "Eloy Martín será el candidato de Coalición Canaria a la Alcaldía de El Paso",
+    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3U1TFk0UEZCX3J0NXpTdDJJLV9PU2pnWUVBWUJiYUpaLWNsQ2J3ZlhDU1RhNDhteXNKTWJFX0FqN05mR05IN0VOc3gzR1hWa0pPOGhvS011RzRJUVo2WFM1WF9NVnE0SWg5NGtab0ZRU3VDS1I5bzNKdUZmc1g2bTlsTER2a0NNbUhPV1cwUmxvRzRjQk4wZzhvc1dHSUhJWnNTTU9hc2ZWUHNld2RONWRFUU5KR1dIWGJVS3FreDR1MVVXZ1l5QzlrN292NXPSAdQBQVVfeXFMTlhfRjRXSHdSV2FtOWI4QnBycGV5Uml6cVFfRmVXZVFxamxubXJRR283QWtMNGdsS3VlZm9jLXoxTkFtTE80YnlfSG91VkFVMHdpTzA4TkVvSUZCbkdsSDdrZ3RJOS1vVG0ya3hqVmd6Z2k1aU1DTHhPVkptbUlpR3BxOEtvdGdrbFkyVDVGeE9teC1MM2dnMjVaTUU4VnRLTnpTa1RZS1JtS3prZ2c0WWhOWHlPdnB3allvbjVLNnlRTnNNR0xUbnRRWVJ1ZWZYSVRHV1o?oc=5",
+    "fuente": "elDiario.es",
+    "fecha": "2026-12-29T21:23:06+00:00"
+   },
+   {
     "titulo": "La dimisión del consejero de Canarias Manuel Miranda resquebraja el Gobierno de Coalición Canaria",
     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONTBRQThLN3ozMFpwYkhUS3BxdmlMMi1BcUxLd0pHZWVFeHVhQzlMUDJEVGdyZFdEeU9JcnZLbjZHc1BDMGlpNkt5QVRjTk9sb1RKMnRSOGdaWjRKaDRRYVhxcjR0VTFvQS1Pc1pQX2pHeS1ZNHlKWUMwSkhtM1c5QjVxR2YzS2hBMUx3UlBUTQ?oc=5",
     "fuente": "MONCLOA.COM",
@@ -478,12 +473,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2hCN0I4MnhqUndBVXN2c2hZODVqeUlIcFl1QVVwQlM4Wmk5V3I1cmpGcjAyYTJnN2w5blBBM2ZJSFNodXN3Ry1JSC1Ba2NWRVdnQnpCZHY0bkNwZEFWX1dSSEt3bi04a2xYUjZtVlJYLXp5OThGaTJIR0RzeTMtdDBJUDZ2UVpXMTNnVEpXUnpKNzBqVXcwMjdB?oc=5",
     "fuente": "tvlapalma.com",
     "fecha": "2026-12-29T09:32:35+00:00"
-   },
-   {
-    "titulo": "Yaiza Cáceres Lorenzo será la candidata de Coalición Canaria a la alcaldía de Tijarafe",
-    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0JkSnBVODA2MEM5QU1UUTBOSzVmWjJXY21HWE1RN0JZQmxzOWUwNmxpWnEtS3g4QVpwNTRRM0ZjVElTRVRoY3UxM3VhQmJxNW5ZVkxOTmJ3ei00NVh5MXAyYlNxR3ZSZThwWDZRN3FONkp2VVVWd0J1cERIenZJTXg5WmRpSnNmRG84cllGTUVhZDVOR3Q5X1I5WjNKcWpaWlJ2OENVNTB1TDRJRGxFRWxKSEQwdU0tTDZtZVVBbUZyVEUwU0M5NFJtSVpBNHROclRGZ3dOcUhHNFct0gHwAUFVX3lxTE1zUnE4MTVYNFkzVGY5cHZKN0FYb0RZQnFVb3ppMUZ6Smx1dFVwdnpSUjR2dG4zY1BzVVBtS1REM2Y3SmNYTTJQTWZnZUNUcDNrSDlwTmNqYU14YzhYc1ZOWkpVV3JZQTc5X3ZXaDhFTUFVTWJHQWg4OFJITTFabUhfekJUc08zMld3XzBPM1JUWFZiNXRWOFNJU1R4SW54eHNQWnBCb3VYMVMtQUNkaW5wQXBVVGdPd283R0F5ZjA3UDljWGo5eVF0eEI0Yy04NEt4UmFKUnZjYWpTaVo2MTA1WHhGR3FsMjhvb0RDZWZJdQ?oc=5",
-    "fuente": "Cadena SER",
-    "fecha": "2026-12-29T09:05:39+00:00"
    }
   ],
   "UPN": [
@@ -571,6 +560,12 @@
     "fecha": "2026-12-29T07:49:32+00:00"
    },
    {
+    "titulo": "José Ignacio García defiende la independencia de Adelante Andalucía en el Congreso: \"No somos el hermano pequeño de nadie\"",
+    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa3VVbGpQTUVzSUxPVEV3aFN0RllGOW5aT2Y0QkRKa1M0ZXEyeVE3c21lbk1KNE5GbG5ORFRqalpWNGhkQmJwSk9lMWJSTWVrTXJIRTh3a0tCTjVPblEyeThjQmtESzJxUFBRN1l5NXlHQ044alVkVC1aa0xDYXVmX0hROUhpRGViaDBaZzN2UDZlTlcyd1Y2R2NtQ1RLVmpzdXJZOWxLNm0wSFF5RFpLMmdB0gGyAUFVX3lxTFBrdVVsalBNRXNJTE9URXdoU3RGWUY5blpPZjRCREprUzRlcTJ5UTdzbWVuTUo0TkZsbk5EVGpqWlY0aGRCYnBKT2UxYlJNZWtNckhFOHdrS0JONU9uUTJ5OGNCa0RLMnFQUFE3WXk1eUdDTjhqVWRULVprTENhdWZfSFE5SGlEZWJoMFpnM3ZQNmVOVzJ3VjZHY21DVEtWanN1clk5bEs2bTBIUXlEWksyZ0E?oc=5",
+    "fuente": "Diario Córdoba",
+    "fecha": "2026-12-28T21:53:43+00:00"
+   },
+   {
     "titulo": "Adelante Andalucía y BNG forman grupo propio en el Congreso con portavocías rotatorias y libertad para votar diferente",
     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQellUd1JwcURLMHRlN2pONS0waExJTmdweGZKRmhjVzB1MkwxVm43YXlnbHJpODNHWW9rTmtZS0Q3REJ6M2Nhc2dfS1UzQ0Y2VEFWT25WVmx5em9nQWNYZ0NZN3JzdDZXWWhmWlhFR1JTWlkzMlVTWmR4WkZJTm5sOE13cHh1UWR3TWg5R05wUGhldzZSdzU4V3BwdGF1eFA1R0FoRzRSay00SldzNzFOSGNMSzlfamY4ek5MY05scWp3ZWs3Zi1XTDRQRTlNU25EV1lEZ1k3NFllcW1mZW5FTmdsb9IB6AFBVV95cUxPczhkZEF5aTVsUUlTc016RVQyQkEwVXFVT09IM1ByVHp0R3ZFaFBuZEJLTjE5TVZfR1pnbVUyQW0xQlU0elU5UC1qTW85dUJha2p4ekhjU2dLQkFzMUYxVHB3cTVVdlB3UU85X3dhRXViZURxV0NXS3AyWEM3aHR6Q1p1bktWWUh6YUR3UDZvUDNqVHlLeURqLXRxVU1rMzVpYWpNM2ZpVUp5UW9OSzFSdkQwTEV3cEJjRXcwZ1FUT3BrdmNmSU1EazcydTM2cUFGenk4dUlpcG02MEktRlhLN2Vpa3FaekMt?oc=5",
     "fuente": "elDiario.es",
@@ -581,12 +576,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOenV0dTV6NG9XSldmQVJhMThmTWJIcWdnYktRU0RQNlhqU1Y4Zm5OdDFSam11MTZFdG8tNmpRbk03RjZHVHZfOU4tMl9yQXZrd1Z3c0lBb2hNMm9zNUgyRUtOT1dVOXhMSS1jMlEzMUJGaGlaNnBXT3plNTJWRHhvZVFsTzRNQ0xCNElTVXRvWDVWVGZHVzhFamItTk5YNFdOb255cEJOTThPVGwwVERxRjZjZTRkRTlXOTVkY28zdGpwMnpJR1l1eTFqYnNIZTV0dlpaQnktUlkycmFMeTJnc0p1SWM2N05WbHVRR1hTR0k3aFJzNElzdEJzb0wxZWVPcU03UEd3?oc=5",
     "fuente": "DIARIO Bahía de Cádiz",
     "fecha": "2026-12-28T15:59:40+00:00"
-   },
-   {
-    "titulo": "Adelante Andalucía da plantón a Felipe VI en su debut en el Congreso: Así es su líder, el jerezano José Ignacio García",
-    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQalJMcXRZQmJORGVyeFRnYWk5eHBVbDJFT0ZCcXdpcko0SjMzOVN4TzlaVTZKeGZYY3RmWnFIUzJiUjZkd2I4YjR6QWZlUmM2QlA3UnpfSXFoSVBZeUdyNGVLRFRpRDBiOVprY0NpTDBtbTlwRnp0VXMxcklueERHSm5mOE1Pci03ckVjbVZKWU9HZnY5eUloXzVCeUdEemFiUjlKMlJuRU5DNnQtX1Iwa2dGQlNIdDVmMVRXVVdEaXBlOEpwb1ZTc2E2bw?oc=5",
-    "fuente": "El Cierre Digital",
-    "fecha": "2026-12-28T13:47:36+00:00"
    }
   ]
  },
@@ -600,6 +589,12 @@
    }
   ],
   "PSOE": [
+   {
+    "titulo": "¿«PP y Coalición Canaria van a juicio por negarse a presentar las facturas de los 300 millones que dio Pedro Sánchez para ayudar al pueblo canario que aún siguen sin ayuda»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUWZyRXM3clFydXhXVFBoUnJvWGFaSFZweVpiWWtCd0NYdFdfel9XY3Iyd1VTd2hjdWdaeEhXQjRUWEJMNkZLcExUemd4NF9WWXZBbnJwcUtCc2R2WEpfQmdZZ2VkNVY0dVF0d3A4U0swaHdZbXRUUmJxN21TUWFhSEpHSkpjWENUSjZRWGlMTGg0Rm94Z2RYVDhDbmRkbkZSVTQzUXlYcGlmSDRvVVNrN1FncXFHUTNic3dkOXlSUlJSanE5R1c2aUtPRm1kX0pUY20yTzBmN3kzcGlRM2JXTFQ0OEIwRlRCVFMyQkdqaVZERzBNUXFZYUxaa2ZyX3ZHRS1Ka21DeWNpeXUtbHJoT2poMVhBczhPbzFZbTN1NE5wdkFnWDZkaTlzbw?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-29T16:36:45+00:00"
+   },
    {
     "titulo": "¿«España ocupa el puesto 16 de 27 de la UE en crecimiento de la renta mediana real, que subió un 13,6% entre 2018 y 2025, desde que gobierna Pedro Sánchez»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbms4SHdjVi1GUWhocW9tbjV5TC1SMjItUlBzMjRZZ3ZQUDZrMVlGQ2xjUmNkQnVwUTB4ZEFIRE5rd1JGWTZ3SzBPTW1ydzR2ZFp6MThzU0JxX2t3di16bmZBY2lyVklfcWhGaU9BVkx1T2J2SXpyc2ZCcmV5VVJBUHNEMF9ac24tcEE2YzdhR0lHTFFHa1ZFZnpSbmc1RzUwSEt2VXpLMTF6eG0zOTdaLUNUMEV1TEhTOTdnTWlGSHdGSXVqbFQwamtSak9UU3hTNHB2MjVEaHFBcVA1blJfMnFndUJQZGxrNkFLMkxOMjFmYlBpTDd1UndiWmpMVXFyU0VrYXFUTnhoc0ZiUEpNbw?oc=5",
@@ -617,12 +612,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUVVTUmhkbWw4ZXlQaFJnTzVSMXVkX3NXcHYzM05RcWpDWmoyWklVcUxMcnp1Sy0xLUFHVkdMUXVTTGdRVlBfelZCMlR1ci1iTzdwaDRhSUZFR1pSWVE1YzJ2OUw1UDZUeE9tclQwVlZzbTc3YVpYOXktelZ2aGlUVG9hVHdnS2ZkU0Jmb3dzaDdvWFdHZXpCeWNEZC11OWthZWhlZnAtaXRqNHFjak9mOXhLZHp0Zmp4RVZlUzB5QjdOSlU?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-28T14:04:58+00:00"
-   },
-   {
-    "titulo": "¿«El ex concejal del PSOE detenido por el caso Forestalia guardaba un pendrive sobre obras públicas y copias de informes de la UCO»? · La Buloteca · Maldita.es",
-    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQXzY1R3hnS1IzZk5ZTDYyOHVqNnRJZmphaXgyUHVXRGpGaG5rZUpLQXZiSVdFVnlIQVFCRXBQTlFKeTVRU1NKbFNXX005T3RlUTJzODNlQWhHWEdoYzhNejlJNFotTGJFTWZseDhQZTRtcU1UMElKOXZnZXRFek5iQ1R0OTNHa0JVVjJMR0hrUjRBNW5VWVZjSmM3bDFldDlBNk9RQnpoU2JnSjlCVTRjTzg4R0MySXgtTWREUlIyU2NLeDNseWh0X19KYklXUHhUbV9qbzRnenFHMWdYaGVDYi1VZ1pCTWlEaU5xaFBmNlBsNmcz?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-28T11:01:40+00:00"
    }
   ],
   "Vox": [
@@ -745,6 +734,12 @@
    "fecha": "2026-12-29T18:58:52+00:00"
   },
   {
+   "titulo": "¿«PP y Coalición Canaria van a juicio por negarse a presentar las facturas de los 300 millones que dio Pedro Sánchez para ayudar al pueblo canario que aún siguen sin ayuda»? · La Buloteca · Maldita.es",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUWZyRXM3clFydXhXVFBoUnJvWGFaSFZweVpiWWtCd0NYdFdfel9XY3Iyd1VTd2hjdWdaeEhXQjRUWEJMNkZLcExUemd4NF9WWXZBbnJwcUtCc2R2WEpfQmdZZ2VkNVY0dVF0d3A4U0swaHdZbXRUUmJxN21TUWFhSEpHSkpjWENUSjZRWGlMTGg0Rm94Z2RYVDhDbmRkbkZSVTQzUXlYcGlmSDRvVVNrN1FncXFHUTNic3dkOXlSUlJSanE5R1c2aUtPRm1kX0pUY20yTzBmN3kzcGlRM2JXTFQ0OEIwRlRCVFMyQkdqaVZERzBNUXFZYUxaa2ZyX3ZHRS1Ka21DeWNpeXUtbHJoT2poMVhBczhPbzFZbTN1NE5wdkFnWDZkaTlzbw?oc=5",
+   "fuente": "Maldita.es",
+   "fecha": "2026-12-29T16:36:45+00:00"
+  },
+  {
    "titulo": "El Parlamento Europeo no ha recibido la renuncia de Irene Montero un mes después de anunciar su dimisión",
    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PcE5GdHNoS250dDZKZGRaenk0eEV3QWE2V2RTbHluUlJJY1VBNDhSS2pmaGNlVkdSdHI0MHZ1LUhMX09NYmZIRVJvcERvMmppcHVNZ3JzZGF3ci1yR05FM2ZvN3doWjBHZkZpZHRfWlNKZVE?oc=5",
    "fuente": "Newtral",
@@ -773,12 +768,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY1drUnJrekx0VnBDcEtjMnloVWJrbEIzbXZoQ3laamZfWGF6QUI0SU1WUWtSeEdkdDhxRWw2NUZjQ3Zia0VYbUNXQUNsSW9pVzNoNWNVSUVpUVV6amFORFVkRlA4RmUzRHNOQUtFaWZtT3BYa2kzbk9qNTIzRzhWYV8ySTBsb2tmbUhrQmNMV2Z5S2hDTGpkenl3bkp1d2JDcWg3YWUzRDZWaEY2R3BSTlEyNllnZThFSVdMcFVtVUxtRjFNOGR0N2VSeWFWSUgtRHlQQnJtMXNsYW04WWhIOTExeGJzZVU2VThERHV3?oc=5",
    "fuente": "Maldita.es",
    "fecha": "2026-12-28T19:01:14+00:00"
-  },
-  {
-   "titulo": "¿«España ocupa el puesto 16 de 27 de la UE en crecimiento de la renta mediana real, que subió un 13,6% entre 2018 y 2025, desde que gobierna Pedro Sánchez»? · La Buloteca · Maldita.es",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbms4SHdjVi1GUWhocW9tbjV5TC1SMjItUlBzMjRZZ3ZQUDZrMVlGQ2xjUmNkQnVwUTB4ZEFIRE5rd1JGWTZ3SzBPTW1ydzR2ZFp6MThzU0JxX2t3di16bmZBY2lyVklfcWhGaU9BVkx1T2J2SXpyc2ZCcmV5VVJBUHNEMF9ac24tcEE2YzdhR0lHTFFHa1ZFZnpSbmc1RzUwSEt2VXpLMTF6eG0zOTdaLUNUMEV1TEhTOTdnTWlGSHdGSXVqbFQwamtSak9UU3hTNHB2MjVEaHFBcVA1blJfMnFndUJQZGxrNkFLMkxOMjFmYlBpTDd1UndiWmpMVXFyU0VrYXFUTnhoc0ZiUEpNbw?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-28T15:05:44+00:00"
   }
  ],
  "polemicas": [
