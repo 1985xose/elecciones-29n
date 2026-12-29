@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-29T03:02:05+00:00",
+ "actualizado": "2026-12-29T04:01:53+00:00",
  "generales": [
+  {
+   "titulo": "Puigdemont ya se deja notar: Junts le mueve la silla al candidato de Xavier Trias a la alcaldía de Barcelona",
+   "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-29/puigdemont-vuelto-junts-silla-candidato-barcelona_4488199/",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-29T05:00:00+01:00",
+   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798516852&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+  },
   {
    "titulo": "Vox busca un candidato para Cibeles que pise los barrios y haga «buena dupla» con Moñino",
    "enlace": "https://www.abc.es/espana/madrid/vox-busca-candidato-cibeles-pise-barrios-haga-20261229012131-nt.html",
@@ -37,13 +44,6 @@
    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/28/6b329ec17e7ad.jpeg"
   },
   {
-   "titulo": "Feijóo pide \"contención\" y Abascal apoya \"cualquier acción\" que devuelva la libertad a Cuba",
-   "enlace": "https://www.elconfidencial.com/espana/2026-12-28/estados-unidos-bombardeo-cuba-1tps_4494916/",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-28T14:24:00+01:00",
-   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798510872&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
-  },
-  {
    "titulo": "El alcalde de Algeciras destaca el \"orgullo\" del \"paso\" dado y \"la unión\" de los 12 concejales del PP",
    "enlace": "https://www.larazon.es/andalucia/alcalde-algeciras-destaca-orgullo-paso-dado-union-12-concejales_202612286b324523182d56027dbafc85.html",
    "fuente": "La Razón",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Las minorías del Congreso pasan revista ante el Rey: solo UPN confirma su \"sí\" a Feijóo",
-    "enlace": "https://www.larazon.es/espana/minorias-congreso-pasan-revista-rey-solo-upn-confirma-feijoo_202612296b32c216ca3ee244ee0e7ba2.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-29T03:31:21+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/28/E5F6FEC5-A2E8-47E9-BF23-4EDBAFB1890B/96.jpg?crop=3120,1755,x0,y306&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "El precedente de Feijóo para elegir portavoces parlamentarios: en 2023 esperó a que hubiera Gobierno",
+    "enlace": "https://www.eldebate.com/espana/20261229/precedente-feijoo-elegir-portavoces-parlamentarios-2023-espero-hubiera-gobierno_496001.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-29T04:25:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b327c7822c0d.r_d.963-434-0.jpeg"
    },
    {
     "titulo": "Última hora política, en directo | El rey recibe a Vox, PSOE y PP antes de encargar previsiblemente la formación de gobierno a Feijóo",
@@ -116,11 +116,23 @@
   ],
   "PSOE": [
    {
-    "titulo": "Anticorrupción analiza los pagos bajo sospecha del PSOE a sus abogados",
-    "enlace": "https://www.larazon.es/espana/anticorrupcion-analiza-pagos-sospecha-psoe-sus-abogados_202612296b33142f182d56027dbbad51.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-29T03:00:15+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2025/09/08/697894E3-AC13-4165-8E30-8976C6CD1E51/leire-diez-comparece-senado_96.jpg?crop=1015,571,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Historia de un desagravio: el ‘regalo’ de Sánchez a Málaga con la fuerte subida del peaje de una autopista",
+    "enlace": "https://www.eldebate.com/espana/andalucia/malaga/20261229/historia-desagravio-regalo-sanchez-malaga-fuerte-subida-peaje-autopista_495787.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-29T04:20:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b100e48dfaae.r_d.1046-475-0.jpeg"
+   },
+   {
+    "titulo": "Morant aboca al PSOE a una crisis única en España ante las próximas elecciones municipales",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOENxRTFWalAwVXZkeHJmN3BsNzQySWhSVExXUkhCRmlzNjI5MjhiUUhGX19jeVVWLVRhZGhxNFBuSjF6OFoyMWVpcHRWTVowZ0NIS3RDc2xJNnc3ejh6WGxMODlCLTRvckxZV3AwMTVIYXM4OHdNc2RWbElEQnR4Z1g5VDV2ZUZzT3lpaVlSdkIxOUFITkdsUlJ0T0xtVlJxcDg1VHlXczF2NlhEcU9PQ3ZyQ24xV2lfeUhNaEVRSG5JU2p0c3BFQTNUeDRWUS1BUUVQdGpjMjliTU9QUlRfenNn0gHnAUFVX3lxTFBYa0tTSEo2bkpMVzFNTG1IMWpUSnFxc3I2UDdBZVFLN2YyTTh1eXFINm5jNkRXZzNCWDV0cVJSaWo2OFpqMl9ZZjdPaENoOTIwN3RWeGVCZHNkemFVcWt3cTI4aXFiSjl3REM0aEJYVXA3NnpqWTRHZmhxT1VncjV2d3Q5N05UcFMwck1MOVBBQ3hrcktTam9SUlFvRnNsR3dGYU9ZYks0UDR6NlVRSktXVGpFRnVEUjFxT3hsYnJIZFNtYjBRT1BKeUZ4cjZPUkkwUjJMckZOMHV5WjdoTVZzVFVYVW9ONA?oc=5",
+    "fuente": "El Debate",
+    "fecha": "2026-12-29T03:30:00+00:00"
+   },
+   {
+    "titulo": "Vicente Vallés: «Pedro Sánchez decidió casi agotar el plazo para constituir las Cortes, alargando innecesariamente estos periodos en los que el viejo Gobierno no termina de irse y el nuevo no llega»",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUjM5Vmh0MTVIQno2dDl4T0NaREpYNkpJbTJnU1VOb3haZHAzc2NrVlJ2SEd6OEJBUDFXb3JJU3FQU2gxc3VoU0w2LUJLbmotLU9hU043amxnWkRLbFFqd2c1UnIyMjduRUVlVGJBMmM4b0JtU2JiVHI4NGhwMnFZT1VDY2JHVDY2X29YOG9vaXlhNlFrQkp6TGM5V2tnRm5HcThIc1FzTTh3ajRWRzYtSlNiQUN3VFnSAbwBQVVfeXFMT1Q0OGEwYS1wNXhDUWFYSHlhQ29TcHZwcUFKSVh4STI1bnlKcU81VkQ0eTh0NnIwVnlUd1FYdElVQzdVOWV3Nk00TnI1WG9JMHd6Z21SUnlibVpDYzh5aTFvTTJWMjRIVEJVbnZSbkRoOTNwekhEanR2VGdGRzN3cVNmVWI0bk41bDU1MWZYZlNiNHBkcVdwU1Y1dFdtNG9CWnlnSDlDeW5zbEZNVXJoU3o5cEhUbTdNbTNmMGk?oc=5",
+    "fuente": "ABC",
+    "fecha": "2026-12-29T03:10:10+00:00"
    },
    {
     "titulo": "Última hora política, en directo | El rey recibe a Vox, PSOE y PP antes de encargar previsiblemente la formación de gobierno a Feijóo",
@@ -140,27 +152,21 @@
     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTdiYnUxeVpTWjY5ZWxWRml4Ny1lbFNtWUhMeHpndThRM0t1WkxkQU9EUXA0dFlaR1d2eDNCekV3UkRUcUZoZHBJM3pNcXp4VlpEN1ZOQlhLSDlkZVc3RU1uSnRzUkN6aEhMTjllZG5LY2dKMkI0YmJKbFZVOTdUaGw1Z3E1RmNWMlEtOEdIcw?oc=5",
     "fuente": "Diario de Sevilla",
     "fecha": "2026-12-28T18:51:16+00:00"
-   },
-   {
-    "titulo": "PSOE Madrid elecciones mayo: se desmarca de Pilar Trinidad y del exdelegado del Gobierno",
-    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX05JQ19BeWhRZjU5bFZ0elR2Qm1MVzN4TElyU2k1dzdDRnVoWDBTbGY3NTNpQ2d6NU1LdVBsTmQ4WnltQ0dZd01RRmZRaEo1ZVhnMVB0b19SOWZIV2JfVmEwY3N3dmlBVEtXcWxzQV8tRS1GSENJVF8xZElEaV84RXNzd1o0b3c?oc=5",
-    "fuente": "MONCLOA.COM",
-    "fecha": "2026-12-28T16:01:47+00:00"
-   },
-   {
-    "titulo": "La mudanza de las hijas de Pedro Sánchez a Moncloa: “Fuimos los cuatro y Turka, nuestra perra, a pasar una tarde, para que se fueran familiarizando con una forma de vivir sin duda extraña para unas niñas normales”",
-    "enlace": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNd2xIaFpJMkdFa3otelAyblppZ1lXRDMwdDFFSHNyeURxMENqanVIb0k4aV9VRHRQVGtweEpjbUhlU0Z3bVl0ZkJpcDlRdjhmbWZxeDFfRnJiTXFmWkl2a21vbVNWUFh1Sk4wRng1TFJkU3JMaUNZUVhpaFBaa2xPOWpycEFUZHE2SWdTX1U1Y3Z1cVFvYzR4MUl4aDlaRUlhODVsM1hnSFlWdzdJYThrUEhJYS03Sm1DRUdYVlhXRTFpTnpQWGhaNWEtaUJWc2hvcjA2TDRESS1DdVF6Wmg4QlFxN29yNjZqRlQ3LVNJUlRZMkNGa1FCdEFZWG9LZFJoMmp4ZGt2aUZfNHFnQnhETTZzcC13UzVvNFZ6OWY5dk1WMXFNNmYxOXd3NlZvOEhsdkJLTXNRblIwNHRHenZV?oc=5",
-    "fuente": "Lecturas",
-    "fecha": "2026-12-28T14:00:00+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "El presidente del Parlament (Vox) acusa a los partidos que han plantado al Rey de «despreciar la legalidad»",
-    "enlace": "https://okdiario.com/baleares/presidente-del-parlament-vox-acusa-partidos-que-han-plantado-rey-despreciar-legalidad-21480816",
-    "fuente": "OKdiario",
-    "fecha": "2026-12-29T04:00:15+01:00",
-    "imagen": "https://okdiario.com/img/2026/12/28/imagen_recortada-2026-12-28t165619.812.jpg"
+    "titulo": "Republicanos y separatistas intentan convencer al Rey de que el peligro para España es Vox",
+    "enlace": "https://www.eldebate.com/espana/20261229/republicanos-separatistas-intentan-convencer-rey-peligro-espana-vox_496128.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-29T04:25:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32acdd1d1c2.r_d.1484-732-0.jpeg"
+   },
+   {
+    "titulo": "Vox Baleares prepara la salida política de Bestard y no cuenta con él como candidato",
+    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb1JXUFpoSlhkeU9pRTQzTzhfb0M2aDBwT2UwdDBTSGVRY2pEcVdfRWVnRWVZUGRRZHpEWEVuNzR4b3R1Szhxcm9OVE1yZy1TMzF1dVFUYS1fRzU4Z3hsbG9aR3lYb29oaEZWZ2NnQUlWU2dGdlFfSVgyWVFHZTJFNmZBRm03dGt5VlVtYjl3TGRDd0Z5QncwcG0wakwyRzRpRF9xN1V3cXVVTW11NDk5WnlrRlVWbjk3QWhacmZOcC1UcmNNU2VWNWhQUQ?oc=5",
+    "fuente": "Ultima Hora",
+    "fecha": "2026-12-29T03:45:11+00:00"
    },
    {
     "titulo": "Vox busca un candidato para Cibeles que pise los barrios y haga «buena dupla» con Moñino",
@@ -188,15 +194,16 @@
     "fuente": "20minutos",
     "fecha": "2026-12-28T20:14:09+01:00",
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/28/6b32b3ca21a4d4-00365825.r_d.994-550.jpeg"
-   },
-   {
-    "titulo": "El Rey abre este lunes las consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
-    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbWhITkxNSEZzVE5hZ0c0R3ZBdWpSMG02dFJXcDU1RncyaTNwT3liOHZ3NzF1dGJrMzd1aElRZ1RQbXY0OXJicVVhdkdFbF9lYXY3VGZXenV1a2tHY3FVYXI4NkMwZlhnQlBmd3lLVU8wUWNrTWEyM1ZQbFotNFhtVVlvMU9pQTJOZlNwdThWdEFpX2xyQXJwdUJCTmZvVmdlZFVjMzN3LXZVWWhPTEtHNjVQa3VOQWNON2VxNWxGZXBRcmRxZms4OEE5Tk16RDlDcExGdkx1V0xadw?oc=5",
-    "fuente": "PressDigital",
-    "fecha": "2026-12-28T18:50:00+00:00"
    }
   ],
   "Sumar": [
+   {
+    "titulo": "El legado de Barrié de la Maza en Galicia que Yolanda Díaz no puede borrar",
+    "enlace": "https://www.eldebate.com/espana/galicia/20261229/legado-barrie-maza-galicia-yolanda-diaz-no-puede-borrar_495893.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-29T04:20:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/11/21/6b0190658081a.webp"
+   },
    {
     "titulo": "Antonio Maíllo condena el ataque de Estados Unidos a Cuba: ''Es un acto criminal de guerra que destroza el derecho internacional''",
     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxON1J3QjZReXFDY3hQNV9mYXQ1SXAzMmtQSTFZVGpWSVAzUEg0VVBYSEhndzIwZl9mdVpkYTRLcno4V0JVdTJ4a0J6NmJmQ1g3bGV4NWZOeHkxR0J6Yl9pR05uX0Q1ZURpYzIzZk1Rald5VV9JUEFuRDQ2QlJsaU1hM3BpaEUwTmNJUWV1Y3MwbzJPMzlKZkFZZ0lPanNyZVpsVzhiTlNxaThZcXZFc3JnY2xKMmVnOWVnQUNwcE5PaXlfd3FwM0YyNjFKcVczalFGUkgyRV9tbHpxVHJyUkJEN0hrUUFVTmdhMFlYeS1LRFpKZWhTRHhqeTJjZ1VDeDBvSEpIeHVIdXJ5bWw3Q2Jna9IBpAJBVV95cUxPRGUyM1JXOWg0d1pQeURoaTJieGluU09wMUxWVUVUdmhsTThsYWNPd3BSYXpGZkFVVXpKZnVyVlRXOTl2eVNoa3VkWVBxRWdIOFBCSHBCVG9CMTVMOFpJV2locWZMQlhWX0ZfdUxMSFJ6aEx4RTVJejlYSXd2b2htekl5aE5mODN1X1VEaHJuWEc5d2dnNG5HbFYxTVk3OG52LXVJbTQ2d3B4S0dGbG5CcUVyclYzaGNLSGdEbTFiS0d1VzF3Rjdpa0JMRDVvT0RhMlUtaVZjclhIZU1oa0tIb1E1NG4zR2N3UHFZWjhJUXFMNzBhWHpQaGJQdkJXbnNnN2RfUUFXMmt6b1ZPYTdPWWQwNm5KUkRNbWZtUWpCLTlfOG9P?oc=5",
@@ -226,12 +233,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZEJCUEdCUS1wNW0zWlJmOWNBRVIzS1pfN2JFX1pmYVpWQV92bDB4dWdEWHdnaWduZnlLbURmTTlqYTRxcXdnSEcyMTZNQmpma1dPQTZwdF82MzdWTHg2UUlVOTZsdFZqb05YakRnQ1V0NG5qQTZnSU9SUi1xd1BDQWs4SU1KTlFBdXhabXk2bmFXZmF2amxSaDBlZkJueV9BZWNHYVFFMXBiOXpzQjhfanlaaU15RElwR2pxQlJQS3rSAcYBQVVfeXFMTzBLbDVTWjJwNHBQaW9tbW9ZREs5WHpXX3lxWXBfZ3UwLUFwd2poZV9VSnFJb010cTFqbkhyUEtrVEVzcjRNSWFyQmFqdlJURURzaWswZHpCM1pCWlhGa1V2WTB6SlFRZDVxcnB0YmlMMkJZS1ZLcEN2WnZXM29HUDVvbTdLY0tvU3BONzdDOUE3aENwelZuTzJiSzB2N2NfQVdiYnhqcnZEVmNCYVJmcTlyWWVNYmd2QmFOTF96bTZiYVh6aXRB?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-28T12:34:38+00:00"
-   },
-   {
-    "titulo": "Más Madrid señala a Mariola Vargas por la inseguridad y los retrasos en Villalba",
-    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0xVWVNyeGw5UWhtUmo1Wm9lS3BLVU5vamZMMnJWS19FNERrcXRud1pUNXNxQnFKWjhEdFVXVXVoOV9aUC1QOE1Vc1BNaFgzSl9pWUIzaG5uMXlVZGJ2ZnZuRWlpLWlRY0FFeDJTMnNqWUxYSGFfN3NtaDFRRUNFV1BUS2J1UnNoYVY3RGcyZ0p1bnpabThiUmNKalJXYjFZeFF6SVIzUzFSSWJ4bFRXaHFsa1pWNUpDWFVR?oc=5",
-    "fuente": "La Voz de la Sierra",
-    "fecha": "2026-12-28T11:46:42+00:00"
    }
   ],
   "Podemos": [
@@ -259,6 +260,13 @@
   ],
   "ERC": [
    {
+    "titulo": "El independentismo y los radicales catalanes ponen en su diana a Cayetana Álvarez de Toledo y a Rufián",
+    "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-29/independentismo-catalan-diana-politica-cayetana-alvarez-toledo-rufian_4494908/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-29T05:00:00+01:00",
+    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/6bb/9b2/6bb9b2394a02d5917fbbde7e539acaf3/la-intelectual-liberal-creyente-del-parlamentarismo-y-nemesis-de-armengol.jpg?mtime=1797947018"
+   },
+   {
     "titulo": "Illa, ERC, Junts y los Comunes condenan el ataque de Trump a Cuba y reclaman una salida diplomática",
     "enlace": "https://www.eldebate.com/espana/cataluna/20261228/illa-erc-junts-comunes-condenan-ataque-trump-cuba-reclaman-salida-diplomatica_496017.html",
     "fuente": "El Debate",
@@ -272,6 +280,12 @@
     "fecha": "2026-12-28T15:48:48+00:00"
    },
    {
+    "titulo": "Rueda ve al BNG «en estado puro» con el pacto con ERC y Bildu en el Senado e ironiza si «usarán pinganillo»",
+    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcFpVTEdxdnRIS19sVGhSUEYwYmlOR2ZjclMzbWE4MlAwVm84OVVNSjNzM1RmcWZ5S0p1bkR1aDJrMjI4TjBfTnJLamJ1N29PU1lfaUgyVTN1M3dsNGFXNEt2UzRiVzBkN0w2WmRITDdyZlVXSFotV3ZMMl81dERrQ293MS1pUmlXVlJNRFlWbTZnVkVQMjh5d2M2WGhxN2liaEN5NG9wT3FFSkpXSk5vLU5RUVBuMWVfcmxyZkhCV0dmZVdISUhZeHU1ekU2UWlkNmxnMXEwVE5CaFA2enJEcFdQbm1kY1hFZ2VQS0Jlb9IBiwJBVV95cUxQZngwZjhSdWx6c285NlpwNE5XMTFpYjVYSllFZHFSNkhuSTFqWS1HTUl6ejlaZWNHelZWR1NkcDhaVFo4N0NXX0FQUEFmTlhZTnc3cVhjU3BUQW9sc3JoSXljeHFONDljRmh6M3RoY3BIV0xjcUZzTm9jVjc0RDZvdWhaZVpWSXJ0aE1aeVdrUzFWUHU2NXpTdFBsTkNwNFhSUVNWRjJNYXJxek1KNjFrSHdMdnhQaTBVc3pfU0lETVlJRXkzcmxHbHd2SHEzcFNLUU5fMHZ0ZWJTcF8xQjJvSnRfcF8yZ3lQV1FZOUZIaEFVUmtzcG5fVHdTcm1iS2laT2lyMlZYcUlzT3M?oc=5",
+    "fuente": "La Voz de Galicia",
+    "fecha": "2026-12-28T15:24:58+00:00"
+   },
+   {
     "titulo": "Rufián critica a Feijóo y Abascal por sus reacciones al ataque de EEUU a Cuba",
     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVN4UWI0eEVMX0RrcXp2cmxiSjBiaFVhZ0h1SnlmejV4Z0M2cVlDY3VTMmZJQkEwTjQzZUNGQUR0MENja295UlVsYVoxb1dTX01ycENsa0Q1YnhUd1I3NVRxM0h4V3VoMUI0REtta0VlZVJ5RnNTX2Fhc2hienM0X1Eyall4bzktMGFJTVJUQ1ZjZ3YzdmRCbFZJQktvMGJNWHNmd016YmVxUWpPb1NDR2ln0gG3AUFVX3lxTE1ldWNZczJhQ3daM2hrczlwTDlkS3pCa0IxUENWal9hSGJhd0dUaTBMZHFMNUFHelRxVTI5UmFoNExTN2pCcGpfR2dFdW9YN3RudG5WZ3lFQ1lxTzFubXRkV3dSQjZwazlPWnNPNm9IQ2ZnSGJlUTAxM01BNkpIMmptUFdNNHZqaTFBY0IwTHZyMzVMb1NvXzR6bTlnNlc4V2t2TTVZTEF0dXRpNkRlUmhnX1NBcUhsQQ?oc=5",
     "fuente": "Demócrata",
@@ -282,21 +296,16 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZlhUczAyZVl0VkFfcUpBb1NBSlJHRTZ0OUMtMzc3V0VubHhqeDRrZmhxUmJkS0lRWG4zLTV2WnU1a25UdnlsM05OSWlELXlHa1F4SHVhVW5VdFJEMXN2MmlnMWRWZDJjd3NVWTZjZm1wLXJjNlRNRnBiX3ZLa1NZS3NJSmpqTloyTkVNSVRSVy16eUhZXzgzYkk0QXQ2VHdZejU2Q0R5ZFhIZ3NhbHM3akxwOC1jaUhzZU5xSXJHWWo?oc=5",
     "fuente": "upday News",
     "fecha": "2026-12-28T10:55:07+00:00"
-   },
-   {
-    "titulo": "ERC, EH Bildu y BNG recibirán 471.960 euros anuales por su grupo propio en el Senado",
-    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODFfTWZTWnppMXBkYjFkdFNTUGFYRVVKc1VvTEJOaC1KVkxrb09xUkRmV0JwbVFPb1M0eGNXMTVpamJ0VDA3MDNaRnFQTC1LQlVFS3lVQWxiOWJHbGoyVjBoSUM3VDVUMm5FUGU5UlJiZ0N3NlNnbXdYNDQzQjRGR1ViN0d2ZUgwLTAxb21BMDZBSDhvWDJTaEVjem9qbmR5b3pfV28xaDRpc1VXNUhuRHRzWkgzbWN3ckxtcWE3aGhFTTZRM0c1NXBwLXAtcEo1VGfSAdcBQVVfeXFMTjF1M1lzX2dvUUk1SlBFNHU2M3hxNmpyUzRTTFJHSkowNWt3YkczMTRBdFdYcHczRFhVTkhsQ1pmTDVIOFhjNUI0UjdOcWQ2R0hPR2d6cjRhd3U2YThTcEhwZFVxcEg2UHMwMG9QVnMwLXlpSWRfVzNsMTZXQzFFMHAtT294RW9yZ240TkN6M09FRlJfNnNHRW5rdmJOeTd0T2gzREZBS2p6R19lV2ZNa1dsOFZnY0YxUERBUlBFbE5kb3RCX3pRdlZWMmgwTUVLX3ZkWGR1UE0?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-28T10:42:24+00:00"
-   },
-   {
-    "titulo": "Rufián recupera su \"¡Viva Cuba!\" en el Congreso tras el bombardeo de Trump: \"Porque Cuba es un símbolo\"",
-    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeS1QZmpDZWdReEliMmZ1Y3cyLWVUbmt6NFEwWjVhVXZKSk5sS0lfTDJubUM3aXNEV1Jlc2JqYVprZlBVMF9DV1J0Mm14MlE3eExDZnhicHg3YzJqRVc5QlZvUk05MDF6MEFoQXkzYXFGOTZsN1ZFSWh4WmRHQVJfLVBxcmhLX0ZRajdfekU4d0JfRW41OHZIemp1LWhJRHBKSjJpV1V6cFVsYTdtYnNhTUpiNVk3SzdvOWVLRXR5V0JZTWh5SUF0a18wSdIB0AFBVV95cUxNMnk0bENtLWNIME5VWmFrSWdHdEdrQlJoUllBVGI5eU1QZDJiT1pXY01zcGN6WGFkczlaWmk2VjQxTWdxYUZlM1NjQTk4Y3FlUFk2d2tkTWl3VjhiaURoTURZSHJfMk5DVVVKOVRNSi1FUGFaVzA3UWpIT0tZSm5IVzN4bEpXeVR0V2d3enBoUExNMXhuLW5DaG1PODh1NG03eU5mOF92ZEl0XzB2aEE2cW5WU0I0Z01KazVnbTV5MTFzMlVqSFNvNzliYlpzM0J4?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-28T09:06:39+00:00"
    }
   ],
   "Junts": [
+   {
+    "titulo": "Puigdemont ya se deja notar: Junts le mueve la silla al candidato de Xavier Trias a la alcaldía de Barcelona",
+    "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-29/puigdemont-vuelto-junts-silla-candidato-barcelona_4488199/",
+    "fuente": "El Confidencial",
+    "fecha": "2026-12-29T05:00:00+01:00",
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798516852&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   },
    {
     "titulo": "Junts desaparecerá del Ayuntamiento de Altafulla y mira a 2027 con Josep Fernàndez como alcaldable",
     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMENEYmpja3pvbkx0OGJQbkI3REVlRnE2SmN4M04zN201aWIwVTREQUlIOFN5ZUpNb2dFNmYtcTJ1N21TRlp2MjJuX1FrRldweTdwak0yTFVKVHlzQlBhUXVWMGp0QzVwWnFfYUx5cER4MHEtMFFXc1RRMUtNanJUTFdUU2piOTF5RlU1N1kwc3F3UmdYV1Z2cUhYcHhiUnRjSm10dWpfV0pid2Q2MXFkNWl6RFlZamsyQ0xGY1hNTXBjX2xsRkx2RtIBzgFBVV95cUxNblRCQWNWM01LVWtJWUQxR2lNOXhOU1RmTTZTOTQyN3ZOUkVxdU1sMnNKUFZIYTIwLTc2MnRtaHQwN0d4dExqLS1vMENWY1Jyanh2cVpQNUZwQ0FrTFZlYXcxeGVVblFDZWxCQk1yR0J2b2J4SlNIQ3hLZFJuRElLc1J3aWVmc21nS0FNaWRaYlFYVk5jRlZhaUFhSkFTeWktUnFKazdKRm0tcHMwV0NqYU53dHZyS0VlSUlZMlg3RWdCX1FnZUF3cEYyNGpydw?oc=5",
@@ -311,23 +320,10 @@
     "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/28/sant-pol-mar-Ruc420OwgXIy4HZjgaTs14K-1200x840@diario_abc.jpeg"
    },
    {
-    "titulo": "Illa, ERC, Junts y los Comunes condenan el ataque de Trump a Cuba y reclaman una salida diplomática",
-    "enlace": "https://www.eldebate.com/espana/cataluna/20261228/illa-erc-junts-comunes-condenan-ataque-trump-cuba-reclaman-salida-diplomatica_496017.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-28T15:53:41+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/10/09/6ac8ea5b3d892.jpeg"
-   },
-   {
     "titulo": "Junts condena el ataque de Estados Unidos a Cuba y alerta de un precedente para el orden mundial",
     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjdfRkkxSXV6cGdfbmM1elZ6QlRVV005OXY2NmZOdFBUeFJwbnZNTUNBNEV4TVdQT2NzSXNVY0VHdl8tN3k1dFY4a1czY013T3dLazRpSVpwalpPUnF5eEJyTDVyNUVzdVRWQWRnX3dSdWFyRXgzRVJDRXBuZ2VYeHVGcjJ1ZkoxdVg3eTlGRWNuTUF1RmEzUGthVUR0eW9hWkFoT1NBZzltRmJCWUZzR1lKWkRjTzZPVVp1VWwtNGM1R0lKUGNLVjk4QdIB0AFBVV95cUxQTGhETkpNV0dKWEg4OUdKR1VKSHlaNjA4OW1ncFNHczJoTU5sN29MVUxYZ0JGWUF2aEtXdTBvcGJHbWFZUm9USV9xWUk0U1lYWGZxelNvRWNNcENXc05OM1FIN2g3TzdHUmFDVEE4YjVIdXJGcHk4NERUbjdfZDNyZ0E4eVhac2M3SWVBSEZkc0lnNzRJeWdrdlhCSTZkX19pU3RQMnlNeFRJVjNXaWpUQXdZSHNHVHVzNFEtUTJ3cEo2SzlwbWhfZUNnck5tN1po?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-28T13:40:48+00:00"
-   },
-   {
-    "titulo": "El rey empieza este lunes la ronda para la investidura de Feijóo con el plantón de Adelante Andalucía, EH Bildu, Esquerra, Junts y BNG",
-    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTUlvTFJQbEVBVDVkajZWR0xETVp0NXdOMDNYMEZQbEotUzF5ODczUWp1dHlrcEhoOWdXbkxRVGdKd3lFeEE2RGJMWWJYbmhIY0JRbFJaU0g1RjFpN05uUzhURm00NFNnTlBBTjN5Yl9UTGdVMnBzR1pZZ0N5a2dqb1pNdmd4bzA1UUpjWkxnTTc0bjNFNURJb2FZM3gxNTFCWnd0VmphMTBXRjlkUWNmY0pvNUtVTmgyQktFVHdhZGpKaUJOYmpmbmlLRHBYZEdzQWVJWk1UcVlCcndscGhDZ0JXYURpa2YzQk9oMVB30gHzAUFVX3lxTFBuaHhMMVR2VDI1WnZzWkN2NU5DLWJidWZKU3FBT1d4aGZxNFJyczhxNFBxS1hwNzJ5NVFzajRiQk9aTXpJMndGdUNaWGNQTE1OdmZON0NVcVBlQ0pTSDJZMThTdXoyYmxXMWd6OGNLYm9YNHAzMGFUbUVubHA1Y1VaNzdlX1JlVkZBRXh6bDVXam5zTW1YZ2RwMHJidkxoYTBDVWktZUJxNHdPUUJiQ1N0UHlaVlBOUURWaDVhb0pEcExGUEo5QkF2aE9BOGZNYVJrYzRVRUk0aDNNdFNVLTZOSGdwUjhvOUFxb2VILXNlVlkyUQ?oc=5",
-    "fuente": "Diario Red",
-    "fecha": "2026-12-28T05:00:00+00:00"
    },
    {
     "titulo": "Puigdemont escoge una nueva guardia pretoriana para reprogramar a Junts",
@@ -431,10 +427,10 @@
     "fecha": "2026-12-28T15:24:58+00:00"
    },
    {
-    "titulo": "Rueda ve al BNG \"en estado puro\" con el pacto con ERC y EH Bildu en el Senado e ironiza si \"usarán pinganillo\"",
-    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNay1BV0RNS3NzWGtIWkVuTEowdVZxOGVwaG1BQ0J3SktlaGNWUE1XZ2J4VWZYdGdHSlplTGtaTVM5S0FxM2VmSjNzbTI0SmduY0dGT3RRMGJoRVI2LTMzYVFRZDhLQTFKWlV5NEdMRUVRWjY0dGwxTkE0d1pUM0I1VWN4ZzdDTDRlazBjQUpzWUxmc1lxZUNXQmlKU3NoYnpkeWp1Mm42eWRhNnZJMnJjekUxUEl1dXp1cmJuTE92eEhiYVRBVTAwbHVJZkl1TVlWVGZDQUJhSjREdw?oc=5",
-    "fuente": "Europa Press",
-    "fecha": "2026-12-28T14:13:33+00:00"
+    "titulo": "Rueda critica al BNG por su alianza con ERC y Bildu en el Senado",
+    "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdFBWT3hrdzh0dnpjYkdJQ0JVa21pdVhZRWxWaW9QVHZPUy1JYXJFMDNKQmJaVEVjTU5TMEpjNVBNZ0ZIcHdoZm5mOFc0WjZuVjJaUFlWN0dKM1JjNXdLbjNSbFFHemtQV2czZUhnQ0lZeGtjUWc5UmtqaVhZYzAxQVZoZ1o2bE9sRXpzQnpmcEdIUzBwWW5pU1BpMmdfS2U0cFJrN1dyZFJjWDlOb25jelM4bnRNcVRKa3VFbVB3bzN2MVJER0s5ODlabUpQcHlSdnB3UERjbTROU3ZWeG5CaXNiaElLRXNfTHI1MVpERmZsZ0tZa0lSdjExUG1TWHhoVUxPTHlmT242bEJzaHd4SdIBlgJBVV95cUxNZkZtaGNaMTF6UExCUk0xLV85TEJZZ2FNNXRqbHlnVmxuNXFOcnZHQkI1M3ZXQ3M4U3FwS0FiY2JxeDBMMk55Sm4yemsyQVNWQ0xIazRXeFE3azNaMTF0U256ZGZWQzdCUHRvRXF0ZDN2cDdWZlhFZmtIZ3ZHcGFJbnlsTGlKOEltSW4yR1JUblJYS0l3b3RnMXdaaXYwaF9kV1hmTEpvcVVOazhVZTZrT2N3aG9xVXpXUUdQNkNyemxMTllGcTExSUxTeW1Ed2dEam55dERKa2M5eVBELXJFUHN2VE51dlZCYkFsaU1ZeTdIelFDYmtBUEo5MUMwYk16QmRMaVR2emZ1MlpKdVdybXFOdTBNQQ?oc=5",
+    "fuente": "ALERTA El Diario de Cantabria",
+    "fecha": "2026-12-28T15:21:44+00:00"
    },
    {
     "titulo": "Ampliación | El BNG condena la intervención de Estados Unidos en Cuba y pide actuar al Gobierno",
@@ -443,17 +439,16 @@
     "fecha": "2026-12-28T12:08:21+00:00"
    },
    {
-    "titulo": "ERC, Bildu y BNG ingresarán casi medio millón al año gracias a su alianza para formar grupo en el Senado",
-    "enlace": "https://www.eldebate.com/espana/20261228/erc-bildu-bng-ingresaran-casi-medio-millon-ano-gracias-alianza-formar-grupo-senado_495856.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-28T11:53:42+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/10/21/6ad8becc3f079.jpeg"
-   },
-   {
     "titulo": "Frente Amplio, BNG y Podemos se pronuncian contra el ataque \"imperialista\" a Cuba",
     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcWVqRVEyVWFnQzhqMDl0X1BQSmcwVGlfZ082eUpxUkF5QXlXbHpMWG9PTVhxcUJIY2R6THc2b1R6WVk1SG93dEtab3IxWmIwdlVyWlo2UndjcktFREhIS3JzNmpWVC1ndHMtMmUxeXEtNHdEOWlWU1RJWmc2S21veS1oc09YVVpNQ09BOTljMlNSenRkczJ1ZGU5SzZWMHU2ZU0xZ1c5NlFITU1tTU9uWmNB0gG3AUFVX3lxTE9MdVJyUktrbHY0OWFxM1pSRklaWjhzQ3ptNjZzUXNVdDZwNDJEWkMxbjVQOUtfbUFJbVhKTHV4QzlpYzViOGpFY0RKX0gxWF9SQ1BqTVJ3Mk1GVENXb0xfeERKUjJ3UmxiVm95Ykt6dEpyWHZpTk9DQ3c2VkduSjlrYzNnYnJjdkFzYmRvVWlMaVQ5ZklKRXVvWEtXQ2xlYW9UeTJhdUY2UEtwVUtLeEJPdXVJTVY2RQ?oc=5",
     "fuente": "ABC",
     "fecha": "2026-12-28T11:39:46+00:00"
+   },
+   {
+    "titulo": "ERC, EH Bildu y BNG recibirán 471.960 euros al año por su grupo propio en el Senado",
+    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZlhUczAyZVl0VkFfcUpBb1NBSlJHRTZ0OUMtMzc3V0VubHhqeDRrZmhxUmJkS0lRWG4zLTV2WnU1a25UdnlsM05OSWlELXlHa1F4SHVhVW5VdFJEMXN2MmlnMWRWZDJjd3NVWTZjZm1wLXJjNlRNRnBiX3ZLa1NZS3NJSmpqTloyTkVNSVRSVy16eUhZXzgzYkk0QXQ2VHdZejU2Q0R5ZFhIZ3NhbHM3akxwOC1jaUhzZU5xSXJHWWo?oc=5",
+    "fuente": "upday News",
+    "fecha": "2026-12-28T10:55:07+00:00"
    }
   ],
   "CCa": [
@@ -554,12 +549,6 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-12-26T23:29:17+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
-   },
-   {
-    "titulo": "La ‘prioridad lingüística’ de Aliança Catalana: pedirán C1 de catalán para descuentos en transporte o ayudas",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdzZoeUpTbDRvb2VhRWRMbFVNYVlTUGtoUms3aW81Q1FXX0RTNGUzTXhuc1BETlhKVlhrWDA4M0ROdDJtQ010S0VmRF9ZNXRTUG40aVJLeEdhZF9RWmNUODVUQWRRYXN4NU9DaW5tYUVSMkVrTjlpWUpHN2lzR25MQmY5dW8tY3psWEMtaXlRNVRoQldxVDV0M3NLczc3M2t3dzhPdkVmcnlFWnpWZkkxNG5qU3RiZWs0SklTLWhOU2xuVnNPM2NoRHlaSmYtVC1vOE9XLUFSX3lLQjZPQ3o4UHl30gHnAUFVX3lxTE5nTGJVU29TLWFZc0NVa2l3eFk3WUxtVmIwWi1FWFhsckhnSEU4dGh3dGhXVTNkdmpDS0lBLUxlaGZBSUYySGFKZEdNUXYyVVBITjdfM09LX29WbTVTSXA2MVJ3dHFrd21mZlhodHpwNHlWVkp1azN4MzlLWktjMWlvc1hBM0ZTeVRGOGszSlRmU29VZnJjZC0zNXFDb1lSNWE3TVdPS1A1QnZMTm9GTmkxSWk1YzFiRm5ZWDNYVW00UmkxcnZCX3gwa0pyQzBKTHllQVNDcW1Ma2FHdGdURTZDS1hkNnFKNA?oc=5",
-    "fuente": "El Debate",
-    "fecha": "2026-12-26T03:30:00+00:00"
    }
   ],
   "AA": [
@@ -703,6 +692,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcVRST1ZQNnQzNkVDbkt5TFhSRG9KaUVhT1N6Xy15VFdqTXg3dzhaQzVZbDRhb0c4SkRGSlViLU1SclBMejlWZjJmZXQzZ0dOelZnVkVvU2gxRWhFQm4yQlFVbGFReVNKYjhBaGN4TERucXl0NkJiVmdvaVZVelZqNHBkV213X2ljOFhydlJ4VDc0YWdnbGpBempBZVpSRjlJbVRTV2xfWFdwcE55OU1Cam9wNFZtQ3YxQmYyMVRIQmJKTnRhSXBrRFpWVC1NaGVoemtPcnppeFp6Qk9lVWRhQW1xR1FyRllJS0N2NEVCeExmTlJaYll5NWxsa3BJdWYweEVGQl9JWFpHV180ZHRDcTFPRWttU1NsUmdF?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-18T14:10:42+00:00"
+   },
+   {
+    "titulo": "¿«Se Acabó la Fiesta (SALF), el partido de Alvise Pérez, firmó en 2026 un compromiso con la Federación Andaluza de Caza después de asegurar que nunca apoyaría iniciativas basadas en la crueldad animal»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQSmNVWDlJLWE0TnZzTXVWVmx1bTgwNHVpOUc3WWdxRXV3aW1hSFc1b05lZkpldExtVVh6QTFNMGFCOEZpM0pHUF81TVRYZmJsYWVVeVRLZWtBUUl3MmJHek9mZWpkZ1RBZzN4QnkyRnlwRkY0cDlYdlg0cHpTTFFhTUU1bUY4QVR0SUx1YjhsN0Q1NGl2SEZMUXVxQ2l6bDZ6a2MwTVB5Ui1ndHVFVVFwV25LM293YmpNdHBaak5NWUpnUTJGcHRhVV8ydWJzenlZQkJINy1qMWtGaHE5eXRLWkJYN0s2blRxMlpkWVhVX0ZLR284YUFHNFdlNElxY1dQYXktNGZTdkNwLXJYY3lIUmQtUERVSU5kbG04dy00SE9sM2pwVlN3Z3BaaTczbVRyTHhMblBfRWhUVGZ4MGNQaWxieENXUldaczZqRw?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-11-30T11:55:13+00:00"
    }
   ],
   "ERC": [
