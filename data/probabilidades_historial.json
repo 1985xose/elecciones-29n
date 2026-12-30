@@ -1933,5 +1933,29 @@
    "CCa": 1,
    "Podemos": 0
   }
+ },
+ {
+  "fecha": "2026-12-31",
+  "escenarios": {
+   "pp": 0,
+   "pp_vox": 0.7891,
+   "izq_socios": 0.0883
+  },
+  "bloqueo": 0.1226,
+  "p50": {
+   "PP": 134,
+   "PSOE": 117,
+   "BNG": 2,
+   "Bildu": 9,
+   "Vox": 52,
+   "ERC": 12,
+   "Sumar": 9,
+   "Junts": 5,
+   "PNV": 3,
+   "AA": 5,
+   "SALF": 0,
+   "CCa": 1,
+   "Podemos": 0
+  }
  }
 ]
