@@ -1,12 +1,26 @@
 {
- "actualizado": "2026-12-31T04:02:04+00:00",
+ "actualizado": "2026-12-31T05:02:01+00:00",
  "generales": [
+  {
+   "titulo": "El PP lamenta que Sánchez quiera \"mantener un muro que los españoles quieren derribar\" al visitar la tumba de Azaña",
+   "enlace": "https://www.elespanol.com/espana/politica/20261231/pp-lamenta-sanchez-quiera-mantener-muro-espanoles-quieren-derribar-visitar-tumba-azana/1003744512024_0.html",
+   "fuente": "El Español",
+   "fecha": "2026-12-31T05:00:00+01:00",
+   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435201.jpg?p=w:1706/h:960&h=js85nccq"
+  },
   {
    "titulo": "Pérez Reverte, escritor, sobre Sánchez: \"No ha leído ni a Maquiavelo, ni a Bodino, ni a Spinoza, es evidente, pero lo tiene en los genes\"",
    "enlace": "https://www.elconfidencial.com/espana/madrid/2026-12-31/perez-reverte-maquiavelo-spinoza-genes-1qrt_4493413/",
    "fuente": "El Confidencial",
    "fecha": "2026-12-31T04:45:00+01:00",
-   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798689612&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798692340&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+  },
+  {
+   "titulo": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
+   "enlace": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html",
+   "fuente": "El País",
+   "fecha": "2026-12-31T04:30:01+00:00",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UMWUREF6LFGJHASA3S2Z7MGO3M.jpg?auth=956930c4a88194da63e64d186a4282532c21d314e2e7eda0163ad7af2471c0fc"
   },
   {
    "titulo": "El fenómeno Borja Sanjuán revienta las listas electorales del PSOE en Valencia",
@@ -14,13 +28,6 @@
    "fuente": "El Debate",
    "fecha": "2026-12-31T04:30:00+01:00",
    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b23d1d50a419.r_d.2998-2000-0.jpeg"
-  },
-  {
-   "titulo": "Última hora política, en directo | El Gobierno de Page ofrece \"diálogo y colaboración\" a Feijóo y le exigirá que \"respete\" los intereses de Castilla-La Mancha",
-   "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-31T00:00:15+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/02/0C24C0B2-D1EA-4730-B8E5-E2A099E1428F/presidente-castilla-mancha-emiliano-garcia-page-presentacion-libro-luces-emergencia-este-miercoles-libreria-madrid_96.jpg?crop=5424,3051,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "Javier Fernández, líder del PSOE de Sevilla: «María Jesús Montero quiere guiar el partido hasta el congreso regional y me parece bien»",
@@ -35,13 +42,6 @@
    "fuente": "La Vanguardia",
    "fecha": "2026-12-30T17:44:51+01:00",
    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b3534b7b623e.jpeg"
-  },
-  {
-   "titulo": "Montero afea las «amenazas» del PP tras la entrevista «manipulada» de Feijóo en Canal Sur",
-   "enlace": "https://theobjective.com/espana/politica/2026-12-30/montero-afea-pp-entrevista-feijoo-canal-sur/",
-   "fuente": "The Objective",
-   "fecha": "2026-12-30T16:10:41+00:00",
-   "imagen": "https://theobjective.com/wp-content/uploads/2026/12/maria-jesu-s-montero.jpg"
   },
   {
    "titulo": "La Justicia confirma 65 días de suspensión para Samuel Vázquez, el policía portavoz de Vox que rozó un escaño el 29N",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "El barrio aislado entre tres de las principales carreteras de Madrid que enfrenta a PP y PSOE",
-    "enlace": "https://www.eldebate.com/espana/madrid/20261231/barrio-aislado-entre-tres-principales-carreteras-madrid-enfrenta-pp-psoe_496684.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-31T04:30:00+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b34fcf5129f7.r_d.774-417-0.png"
+    "titulo": "La cúpula de RTVE pide ayuda a la patronal de las TV públicas europeas para que le apoye frente a la renovación que planea Feijóo",
+    "enlace": "https://okdiario.com/economia/cupula-rtve-pide-ayuda-patronal-tv-publicas-europeas-que-apoye-frente-renovacion-que-planea-feijoo-21493925",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-31T05:45:34+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/30/la-cupula-de-rtve-interior.jpg"
    },
    {
     "titulo": "Última hora política, en directo | El Gobierno de Page ofrece \"diálogo y colaboración\" a Feijóo y le exigirá que \"respete\" los intereses de Castilla-La Mancha",
@@ -115,18 +115,24 @@
   ],
   "PSOE": [
    {
+    "titulo": "La Audiencia autoriza que el juez Pedraz investigue el móvil de Juanma Serrano, ex jefe de gabinete de Sánchez y pieza clave en la cloaca",
+    "enlace": "https://okdiario.com/espana/audiencia-autoriza-que-juez-pedraz-investigue-movil-juanma-serrano-ex-jefe-gabinete-sanchez-pieza-clave-cloaca-21495316",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-31T05:45:15+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/30/la-sala-de-lo-penal-autoriza-que-pedraz-interior.jpg"
+   },
+   {
     "titulo": "Pérez Reverte, escritor, sobre Sánchez: \"No ha leído ni a Maquiavelo, ni a Bodino, ni a Spinoza, es evidente, pero lo tiene en los genes\"",
     "enlace": "https://www.elconfidencial.com/espana/madrid/2026-12-31/perez-reverte-maquiavelo-spinoza-genes-1qrt_4493413/",
     "fuente": "El Confidencial",
     "fecha": "2026-12-31T04:45:00+01:00",
-    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798689612&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798692340&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    },
    {
-    "titulo": "El barrio aislado entre tres de las principales carreteras de Madrid que enfrenta a PP y PSOE",
-    "enlace": "https://www.eldebate.com/espana/madrid/20261231/barrio-aislado-entre-tres-principales-carreteras-madrid-enfrenta-pp-psoe_496684.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-31T04:30:00+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b34fcf5129f7.r_d.774-417-0.png"
+    "titulo": "El zaragozano Miguel Dalmau, en la dirección del PSOE en el Senado",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUm5hVE9Vb0hUaFkyZENfd3JIWHlIN0hXYzBSNThJNTZSbm83S0dxUjYyM1RNQWNNdUQzdGJsSENodWR0OGNvOVZBbnFZOWVzZTBreGtXc29OOXphYU1tcGNMTzNoU0xSaXhibTNmUlFxWkhEVkhxZG5lekFmTEh5VzdMVVljbFcydG9ad2Rqek4wOHI1T2dwWUhBN05aWjBWdWc3V1JiQ18xWkp40gGyAUFVX3lxTFBiX3NNalQwVVlOTGtmZGpBM0JOVzlmZWo0bkVRRVpPUEdIQktYRHItTUZleU9lbzRtTDM4YXNIdHJlV2ZITWVSSVRtQmdLUkRmb2VaRkFTb2R2aGFxdTZQNWl2V0JRb3YwcV92b2F2XzBLS3dfN0JDUmpmb2tWNzRTakZGVzl4dFgyT3VxM1JUMkxKV01qY3liLWlNY1Y1UWhJOTVFekRRRGREUGJ2ODZUSnc?oc=5",
+    "fuente": "El Periódico de Aragón",
+    "fecha": "2026-12-31T04:30:48+00:00"
    },
    {
     "titulo": "El PP de Arteixo anuncia acciones penales contra el PSOE tras la polémica por el voto en las elecciones generales",
@@ -146,15 +152,16 @@
     "fuente": "elDiario.es",
     "fecha": "2026-12-30T20:53:18+00:00",
     "imagen": "https://static.eldiario.es/clip/6c24cc49-659a-4b64-9f3f-c91f8de22717_16-9-discover-aspect-ratio_default_0_x1009y417.jpg"
-   },
-   {
-    "titulo": "Antonio Gato estudia presentarse a las primarias del PSOE para ser candidato a la Alcaldía de Valladolid",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWmw0Mmx0ZlNxelpxem5FQ0tGOFFQbWJBY1l0M0ZGOVZCdW14TGQ4S0U5Y3ZzdFlnZW1ySVd0Q2VMNi1UdnZsUFJFNDdGeHE4ZnhxZVNJbGxEeDY1Q1ZZZWctTURnT0tXbDBLZXdDa0ZKYVp5Q25fZDZndGdHSmJDMmtyOUxpZlpuaWhGSFNyYXZWQkVuSWdEdU92NDlzaU1BS1hFbDBwLU0zZlJtOVFQRnphV19taFo1S3VUeWxhLTk3dkRtT1RHQmJQN1RoN0NKMnM3QS1FMHE4NmhIMVdTclZZONIB6AFBVV95cUxNTVZIaWd3MDNoMGhNaFJ4LXdQcjg4UjltTzU5OWoyLWlndDF6eXhXemxMVFhYMkU0WVdtWnZudkNhSlVDUHN1NjE5UDh2R245RHFFU0o2N3RUWEstMFI3cUxwOG1QNmRCeFdmbF9CQnRsY3NoT2VKLVBKUTdtcE5MYnRPQ0U1TElac3ltTXlOUm9RZWpkWkdFWFNJcU1VN29GSHJGU2RNNzZXUDREbzZZeHA4MEVma19wSDlYekp6UVdsTjZzXzg1QXBXamZkQXR1Q3B6M1ZINW55MDZhcHFfM003bEhqRDND?oc=5",
-    "fuente": "Valladolid Plural",
-    "fecha": "2026-12-30T20:00:14+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
+    "enlace": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html",
+    "fuente": "El País",
+    "fecha": "2026-12-31T04:30:01+00:00",
+    "imagen": "https://imagenes.elpais.com/resizer/v2/UMWUREF6LFGJHASA3S2Z7MGO3M.jpg?auth=956930c4a88194da63e64d186a4282532c21d314e2e7eda0163ad7af2471c0fc"
+   },
    {
     "titulo": "Vox marca las líneas desde las consejerías de Desregulación para 2027: menos burocracia y recorte del gasto",
     "enlace": "https://www.eldebate.com/espana/20261231/vox-marca-lineas-desde-consejerias-desregulacion-2027-menos-burocracia-recorte-gasto_490379.html",
@@ -175,13 +182,6 @@
     "fecha": "2026-12-31T00:24:14+00:00"
    },
    {
-    "titulo": "Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox e intenta sumar a algún partido más",
-    "enlace": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-30T20:53:17+00:00",
-    "imagen": "https://static.eldiario.es/clip/b9f2bc57-4307-4d63-a9ae-a49f94cb6361_16-9-discover-aspect-ratio_default_1158886.jpg"
-   },
-   {
     "titulo": "Vox mantiene la incógnita sobre si entrarán en el gobierno: \"No puedo hablar de porcentajes, pero vamos a dejarlo en la mitad\"",
     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeHBkcnB4RTZZcHZMNURpWUZybUtKaEhnZkNZUUI3OUx5M2JETXktSXlBQkY0cWhLdnJyNWVsbWVRYTBWbzNubGpoYkVKaHRBODUxU1NaeEdLcHBKWWRyZ0N5bFF1eGRfc2tHSFRzYmF4NTR6SVppLWJtQnhxeGpnZXdjc1VOTEgyYjhLMVA2UVU4bG4zTWdzTzVyX0hZcTNDd0NtZEZHOVB4aGV2ZWxJbWxWajVSTUdIR0dpV0E4OFc1T1phdU5uLUxabEQtNkdoVXAwR2dFeU45WENlcTc3d2Q1VjJRS2ZleFA5c0Q4eTY0V2xoUXdobkpkQVLSAfwBQVVfeXFMUFdmQVpGcmdBeXB1enRPUlVNTkFWeEVBUHg1MWNoMXRmWk11eE8yT0RtbVBtX1ZNWEZabE42UldXdmJXbmNZSE1iWm1EOTlwWVlWNDJqd3FoTy1yN2w0dE40RzV0SUU0YUpMUW5sVnRWYk1TNGNtU2JrNm5rQmlZRTZMS1pGdllONU93aDdzb2l5Q2dGZnlBZGpNaVZMYWZ6RkJTY1hmZ0c2TzVhZG1MRGxyUFh6SVlndDlRbElPdUl2cm9DTWlxZUxyVzhFS3RtWHozcFJzaUxsclkwbGFFN0lqNldOSHNSUkczNTJFaFFoSEVWb2FMUDVFNFhF?oc=5",
     "fuente": "Antena 3 Noticias",
@@ -200,6 +200,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc2pZcHRPbF91cm9XRXUxaVlFSEhJUmhFcnFsdnVnUldZcWN3OXVfUTIzYkY4b294Nk9KRzMzUE5MVDB5bnJXdXFDbTRUTXZoa2hxcUgzVlpPTUxiTlU0d0RDaGpRSTAwYUNucGk0RWVWM2loc0g0SEhVMVhTMXBGMVRkbjY0VkxobEs2X2VWYjJEMzQ2RmVUZHNWXzF1MlY3VGs0N1lPOVdqc1pvRGxMZkw4bGtpQWFyM1hsRXd1elQxeFA3bkdmaFNfaVhqNG5jekHSAeYBQVVfeXFMTUlzUnJLaHRNNTE1QmxjWHJVZEFVWmhDOVg3M1Vxb0xFM1ZHVGJ2N0tjNG13UVN2NjRla1daRC0xNS1MRlVGWU56a2NBRGZUVGNBX2x0UDA4ekQxM3dCR3JWSFFMTFpvM0tIdGw2aTVjOGt0MTNEcnI4SzVaZS1oOWFrbklJSHZaOWlMYUdPQmNXU2U0M000ZmlKbG5tVEJ0SUlJRlFGWVFxQ2VtbkJYNjcyMFQ0RjRfbmM5YmZtbko1ckhlVURJWVlVb0xSQ0lPM2lyb3JEakRjSTB5dWJoUk81dW9mb2c?oc=5",
     "fuente": "Cadena SER",
     "fecha": "2026-12-30T11:24:38+00:00"
+   },
+   {
+    "titulo": "La reforma laboral de Yolanda Díaz inicia el año con más trabas y penalizaciones para la contratación en las empresas",
+    "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNaUJrS05vaVZtemVzS25TaGRWSnNOVmVFQjRVNWR1cFJEdEw5bzJuSXNLTndUNXh5a2dBbEd1NEotbUlpeWVGT3hFT1hVOG9EeUlUS0NMUDlwOGY2cWEtNmVTYUlGLXJaYTdhZDFjRW0tRVFHTm5GR1BIMjFDbnE2S1gtbWthTkwtcjRrNVp0RGVfMG9oTzAzOURYSWlNWjEtdGY0SnpoYlB2OGF1VjlteDRORk1oMXRkYU95dEhJUEZ5aWVxOVNHMUVRUUhVSWg3aHlwVS1maGtZOE04MllPeEd4bksta2ZWYUs2NGZ1eWt2WWhrdFY0UmtVNXduS2JYVHRuVW5PeHF3MGZqZ3RyQjRqWXF1d9IBqgJBVV95cUxNeHBWQ3hBT1lHbmFuYm5vWExvUWUycmQyMFZCMTIzV1FEUDlYUS1HRU9oTlk3TV8wYS10dy1CZGQ4SkJIQlVfNzY2UHpveGZvRFFEUlhOT1doZzdycTZjZlJvNVR1anFXTEwwVE01cEhsZ01iT0JzcVVmc2dLUjRYSk1KeTRYeXNYRjcxWU1TUTVkRHdhU1QyaEctdXp4M2NONFl4Y256NnRacTZhbVlCX1ZDMGZhWEcySWxjenZHNTJ5LVVpdEE2QVZ5T1pic2RwRUYwRF9FUkpwdk1hNXlXREtrN2ZiRHpRQkFhc3JvbzFsUE5mbjRxcjVySHhvRVpfMHZVNUFEemFEZW96LTF2QUhwckpMVFZ0dVdxX0JHUFdjZXEzZlNTMURR?oc=5",
+    "fuente": "La Razón",
+    "fecha": "2026-12-30T09:21:09+00:00"
    }
   ],
   "Podemos": [
@@ -226,18 +232,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjk2NlJjYjJvU1V3ZHI0TEFYZkRWZWZRV2xJTlVnRm5BVGtyZE9ta0FWWEt2bHhQNVY3M05lc0d5bW1DdG5FT1NGQmlhOVBBUEhmQU9jejFCLVQ3MWR0cmtBVDY4c2QyNmNGdmZIX0R2cWtWdWljb1RUb1FEdDA3WlZBTlp2ekJJOTdBYl9TSXBfZ0l4VHVzWmpwWWdhUzZuUFpVQWVBMjA?oc=5",
     "fuente": "e-noticies.cat",
     "fecha": "2026-12-30T14:05:00+00:00"
-   },
-   {
-    "titulo": "Irene Montero sigue como eurodiputada un mes después de anunciar su marcha: un cargo con un sueldo de 11.000 € al mes",
-    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN3RDM1kwdlRiU0FYaEQ2X1J5cEZjVHFGVC1oeUdJUDFjaGptbGpLTDdsSVZSQmZSRmpNQ2xXSzMyRGFacU5CSmFfdkJ6Mi1PYXlpaGk1X0FsZzR4TDNlWFhVYmlvMTdNZ0RCYUE5ZWdjTXJ5U3U3NVFHcV9fZjE4ZVY4VWR6S2p1NnpEOHJWNEp6X2czWDQxUENIVnpUSzFpSGY4d0hUek5jYXdCVE9FbA?oc=5",
-    "fuente": "EDATV News",
-    "fecha": "2026-12-30T13:00:00+00:00"
-   },
-   {
-    "titulo": "Irene Montero continúa siendo eurodiputada un mes después de anunciar que abandonaría la política",
-    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTFcwdTJmbjNISF9VQW1lNFJwN3NuVVkxUE9LalJMV2gwcm4xY2FPdDFEaFZfYWlBUHBSQ2R1VWxkQzFtNW9MS0VWclpjXzNpSFlzeTczb01rT1ZRRm50QVdlejBFQnd5TGZzT2twVXlTdTZCY3YzV1g2MmZfVW9qbmtmRFNLVWtSSjRvZjZZX24zS0VEakliaU91dndEQS1wemxIWTRWc3FVZ0kzZlFralV6Y2tLc21HaHRWcG8zTnk5M2NBNURvZ3ROYTd6QTjSAdQBQVVfeXFMUFZ6aTRHVlVlbVUwenQycmQtTEdaOEJpLUhaakFUZi0zdVhSdjVJY1JIaDhyLTlGU3lIRHJTRVdBUzQwTHNoaURrcmJBb0d2RGVnMGdQTjM1WmFUY05peHRKb01KLV9RYUlXVjdBOWtIaVY5Q1pLYUlSWVRtb2dueHRRd1ZaXzkzb3lEdDNxMHNmalFQNzZlT1YxUG1PeWtQbmZJcmMzMVl5S2dDQlNEZmF5R3BleXpMMHBoRUs4WTNaX1ViNkQ1NTBhS19rMVBvTndSZ08?oc=5",
-    "fuente": "OkDiario",
-    "fecha": "2026-12-30T12:47:55+00:00"
    }
   ],
   "SALF": [
@@ -313,31 +307,6 @@
    }
   ],
   "Bildu": [
-   {
-    "titulo": "La encuesta municipal de Bilbao mantiene al PNV en 12 concejales y eleva a EH Bildu de 6 a 9",
-    "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQYkpsZ3VycFg5dW5NY3pTNi1XRW5DYVFaaF9YUzFYdWZLYW1DMFhyc0NVckRySUZtUnJZVG9PU0N4Qnk5N2REUmY0QVZiVEE0bXp1QWpmbHQyaV9QeDVOZTlrN1BLWGlOanBwV1o3YUZNanR2WVNVdXlRUWE?oc=5",
-    "fuente": "MONCLOA.COM",
-    "fecha": "2026-12-30T17:04:51+00:00"
-   },
-   {
-    "titulo": "Encuesta de Bilbao: el PNV gana con 12 y EH Bildu sube a 9",
-    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNDV4cGZ1bVd2azRMQ0FSLUFfSEFBUElaSzh4WTZXN1hJd2N6aTNobUZQQ3p6anZPcHRYeEJDQnhTYnRaTkpYUkxnelFTbmJvbWJQU2FUZE83RW1kR1V2RjlNeHJFZEJZdFJYRFpiODdoVnVOUVNhVnp3dlFFck4zQU9EdWZJbzBXb2o5N05MaUNqM3BBR1E?oc=5",
-    "fuente": "BilbaoHiria",
-    "fecha": "2026-12-30T13:11:18+00:00"
-   },
-   {
-    "titulo": "Una encuesta encargada por el Ayuntamiento apunta a un importante ascenso de EH Bildu en Bilbo",
-    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORkVlUmFTaWlzOUdpT0FkQ3d2QUE3eU9UU1haU0pBa3EtZGEwNTZDcXpobVhHeDhwcG1UcEhpYzd5RW15Y1VqSHNMUmZFQVRWVHdnZ2tiTXlpMUNHZHZBd3N4QnFsUmE0TXV0M0RoMmdTSW85S3RDYjQxbWxkVV82dkhvYW5WTEw5Nm5Wa181elN4Vk9EQVhHTzI1STdkYkRVX2pMNTN3OGRFQ1JnSzUxTFZCUXhyTUNOZUI5ZEJTZG1qblFtd05qcUxjS0xyTmxoamhPNWRxT03SAdgBQVVfeXFMTkZFZVJhU2lpczlHaU9BZEN3dkFBN3lPVFNYWlNKQWtxLWRhMDU2Q3F6aG1YR3g4cHBtVHBIaWM3eUVteWNVakhzTFJmRUFUVlR3Z2drYk15aTFDR2R2QXdzeEJxbFJhNE11dDNEaDJnU0lvOUt0Q2I0MW1sZFVfNnZIb2FuVkxMOTZuVmtfNXpTeFZPREFYR08yNUk3ZGJEVV9qTDUzdzhkRUNSZ0s1MUxWQlF4ck1DTmVCOWRCU2Rtam5RbXdOanFMY0tMck5saGpoTzVkcU9N?oc=5",
-    "fuente": "naiz:",
-    "fecha": "2026-12-30T13:09:11+00:00"
-   },
-   {
-    "titulo": "Otegi alerta de que PP y Vox impulsarán en 2027 políticas «contra los derechos»",
-    "enlace": "https://theobjective.com/espana/politica/2026-12-30/otegi-pp-vox-derechos/",
-    "fuente": "The Objective",
-    "fecha": "2026-12-30T12:15:26+00:00",
-    "imagen": "https://theobjective.com/wp-content/uploads/2026/02/Arnaldo-Otegi.jpg"
-   },
    {
     "titulo": "Otegi traslada a los vascos un mensaje \"de absoluta tranquilidad\" ante las políticas del \"bloque reaccionario\" para 2027",
     "enlace": "https://www.europapress.es/euskadi/noticia-otegi-traslada-vascos-mensaje-absoluta-tranquilidad-politicas-bloque-reaccionario-2027-20261230130253.html",
@@ -484,6 +453,12 @@
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2bdf2e45d71.r_d.960-313-0.jpeg"
    },
    {
+    "titulo": "Ripoll rehace las bases de la oposición a policía local en la que participa la hija de Orriols tras un informe de Interior",
+    "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeC1Ic2JwS3IzQ2MzRFVacVluSWRFTTFGYnppamE4X3M5MVpxYzRsZUZnYnlab3RWMDZWVHdVRWNRbUNRX3dpbUpKS245WmRUYnZfTjk1MElQM3BtOXZ4SEF0ekc3VzZ3Rm1FbnQtSUxTLXJxN29ibWRyaDlJWVF1VmZRTl9zeFMyaU1hLXR3UWFmOGVUQkF1NXBGSUlFT1lCYVp3bjFBdVJSQnBlTC1FYm1rUmFZdi1MSWtnbmpZSy1pcGRValZ6Rkh6TWhaUHEtcEFIZ1JQbWZTZjFkVnJlYkJ0eXJmMWhJeG8zbUlOZktwOU5kNDZyYlRhSmt1d0NaR2hzOdIBmAJBVV95cUxOd2c0S1gybzltY1BHMGZxd1p4ZjFIQXNJcUZ5ZXkyeWhXd0thWmNFdUFucnBoSDhLUXpRTlhLUTB1R0V2TUhrQUtDbVZTSWZjakNNSEtFOEprRjNQTmFCOEtLWDk4SDRPbldCQ0RqNWM4c2FYQXF1M3NxYW1QaDJxb2ozREFTeFg3Q1gxemUtdTZfMmdmWmFsNkstRndLeW43ZmExQkdnU1V6TjhEV1lCbVJiRDAtdVBLTVdOdU1rOG1FUmxOdEtpN0tTNGJfUTY1MUZFT0g1NGZ4M0lISmZrWDNZbXF1NjFzbWZteUhqTGdUb3kzckVhNy1uc3NVNmlQdzJNUFhyM09EN19BREYyMGNybEdjdFU3?oc=5",
+    "fuente": "EL PAÍS",
+    "fecha": "2026-12-31T04:15:00+00:00"
+   },
+   {
     "titulo": "Cayetana y Orriols: una coincidencia entre dos concepciones antagónicas de España",
     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV3BsaUhFN2lnWWJ3cV8ySkpZLUU1c3VuRHhTN0NCVlRYWU11dnRiRmFpYktocnV4amFrMXBNWS1RZU1oZGxxNnJMMElDY2g3czhvendPTjA4ZUZrUkFyLXhrLWp3NEJnRHNuSkJBcXlsNGJVbmEtbnpkSWVQR3Nlek1hOXpGcXZtb3hUUHZYOEhvZTg0TTNPbHl1anY0S1ZzUGc4Mm9qektQZDlxVnFqN0dtR3Bmakl6eXc?oc=5",
     "fuente": "El Liberal.cat",
@@ -589,10 +564,10 @@
   ],
   "SALF": [
    {
-    "titulo": "¿«Este audio muestra que Juanma Moreno y Feijóo intentaron tapar un caso de agresión sexual que destapó Alvise Pérez»? · La Buloteca · Maldita.es",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3ZBN0htazdHQWtaMWZoc084OVdRRkM1MWNNUGprTDFKd18wNUJ0eXVuZmEzc3dsUWlub0FmSHRudm9FbEhCREpJSzlMXzRQenhtb2pLR3NCSXk2OWFuV21kS0hkQ2E3cUg0elVGaXB5OHdveEN0dV9wVmxYTTdtWERiamdqWHliWVVFWmRxTUhPdER4elRzQ3RkSmhxSHpBM2ROSGxrWWlKNVFuMnh3VU5YVHBHbkFVbVg5MmdDUVM2MTlRTFB5OXBmTURiZlhQa0JXaEZJVTlnWmtEdHJVMHFR?oc=5",
+    "titulo": "¿«La Policía Nacional detiene a tres personas por presunta financiación ilegal del partido SALF de Alvise Pérez tras una operación abierta del Tribunal Supremo»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcVRST1ZQNnQzNkVDbkt5TFhSRG9KaUVhT1N6Xy15VFdqTXg3dzhaQzVZbDRhb0c4SkRGSlViLU1SclBMejlWZjJmZXQzZ0dOelZnVkVvU2gxRWhFQm4yQlFVbGFReVNKYjhBaGN4TERucXl0NkJiVmdvaVZVelZqNHBkV213X2ljOFhydlJ4VDc0YWdnbGpBempBZVpSRjlJbVRTV2xfWFdwcE55OU1Cam9wNFZtQ3YxQmYyMVRIQmJKTnRhSXBrRFpWVC1NaGVoemtPcnppeFp6Qk9lVWRhQW1xR1FyRllJS0N2NEVCeExmTlJaYll5NWxsa3BJdWYweEVGQl9JWFpHV180ZHRDcTFPRWttU1NsUmdF?oc=5",
     "fuente": "Maldita.es",
-    "fecha": "2026-12-14T10:53:25+00:00"
+    "fecha": "2026-12-18T08:00:00+00:00"
    }
   ],
   "ERC": [
@@ -773,13 +748,6 @@
    "fuente": "Antena 3",
    "fecha": "2026-12-24T10:19:43+00:00",
    "partido": "ERC"
-  },
-  {
-   "titulo": "¿Harán caso los alcaldes de Junts al veto de Rull a Aliança Catalana?",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONjczSVlfMm9IS2x1MjJac2F1OW4zTEJWOWNOemZxV1FldVh3Nnh0bG1tOEJITWJLdGYycWtCdlNqNk1zT2xrdGoydm1ybmt6RXpiZmtvUTFGYVJvMGw0ZjM4RXlxSGcyeC1nT1JmOW1xdEljVHBqdUhJOWx5dWVsMnRQd0VQeDQ3d0UxSmpyQXEzMGFZSzdERGFyZ05wcTRYSkhZNzFSZWxRZ2NZ?oc=5",
-   "fuente": "El Triangle",
-   "fecha": "2026-12-24T04:39:19+00:00",
-   "partido": "Junts"
   }
  ],
  "medios": [
