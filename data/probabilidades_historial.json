@@ -1957,5 +1957,29 @@
    "CCa": 1,
    "Podemos": 0
   }
+ },
+ {
+  "fecha": "2027-01-01",
+  "escenarios": {
+   "pp": 0,
+   "pp_vox": 0.79,
+   "izq_socios": 0.0887
+  },
+  "bloqueo": 0.1213,
+  "p50": {
+   "PP": 135,
+   "PSOE": 117,
+   "BNG": 2,
+   "Bildu": 9,
+   "Vox": 52,
+   "ERC": 12,
+   "Sumar": 9,
+   "Junts": 5,
+   "PNV": 3,
+   "AA": 5,
+   "SALF": 0,
+   "CCa": 1,
+   "Podemos": 0
+  }
  }
 ]
