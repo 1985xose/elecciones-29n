@@ -1,9 +1,9 @@
 {
  "encuestas": {
   "ok": true,
-  "hora": "2027-01-01T04:01:15+00:00",
+  "hora": "2027-01-01T05:01:11+00:00",
   "mensaje": "669 encuestas leídas, 0 nuevas",
-  "ultima_buena": "2027-01-01T04:01:15+00:00",
+  "ultima_buena": "2027-01-01T05:01:11+00:00",
   "detalle": {
    "ignoradas": [],
    "apartadas": [],
@@ -15,25 +15,25 @@
  },
  "simulacion": {
   "ok": true,
-  "hora": "2027-01-01T04:02:06.984Z",
+  "hora": "2027-01-01T05:01:56.680Z",
   "mensaje": "10000 repeticiones, faltan -33 días",
-  "ultima_buena": "2027-01-01T04:02:06.984Z",
+  "ultima_buena": "2027-01-01T05:01:56.680Z",
   "detalle": {
    "partidos": 13
   }
  },
  "noticias": {
   "ok": true,
-  "hora": "2027-01-01T04:02:32+00:00",
-  "mensaje": "10 titulares del día, 82 por partido, 12 polémicas",
-  "ultima_buena": "2027-01-01T04:02:32+00:00",
+  "hora": "2027-01-01T05:02:34+00:00",
+  "mensaje": "10 titulares del día, 81 por partido, 12 polémicas",
+  "ultima_buena": "2027-01-01T05:02:34+00:00",
   "detalle": {
    "medios": 18
   }
  },
  "telegram": {
   "activo": true,
-  "hora": "2027-01-01T04:02:32+00:00"
+  "hora": "2027-01-01T05:02:34+00:00"
  },
  "avisado": {},
  "fiabilidad": {
