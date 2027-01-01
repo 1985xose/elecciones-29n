@@ -1,6 +1,13 @@
 {
- "actualizado": "2027-01-01T03:01:56+00:00",
+ "actualizado": "2027-01-01T04:02:07+00:00",
  "generales": [
+  {
+   "titulo": "Encuestas electorales en la Comunidad Valenciana: PP y Vox revalidarán la mayoría absoluta en las autonómicas del 23M",
+   "enlace": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/encuestas-electorales-comunidad-valenciana-pp-vox-revalidaran-mayoria-absoluta-autonomicas-23m_496269.html",
+   "fuente": "El Debate",
+   "fecha": "2027-01-01T04:00:00+01:00",
+   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/29/6b338ed83b768.jpeg"
+  },
   {
    "titulo": "Ayuso llama a la reconstrucción nacional: «Somos la España de siempre, con más ganas que nunca»",
    "enlace": "https://okdiario.com/espana/ayuso-llama-reconstruccion-nacional-somos-espana-siempre-mas-ganas-que-nunca-21497684",
@@ -21,13 +28,6 @@
    "fuente": "ABC",
    "fecha": "2026-12-31T19:09:30+01:00",
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/1522131640-kw6B-U4011341023951PB-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "Frente Amplio abre la puerta a sumarse al plantón a Feijóo: lo decidirán los partidos que lo integran en una reunión",
-   "enlace": "https://www.elespanol.com/espana/politica/20261231/frente-amplio-abre-puerta-sumarse-planton-feijoo-decidiran-partidos-integran-reunion/1003744512942_0.html",
-   "fuente": "El Español",
-   "fecha": "2026-12-31T16:56:41+01:00",
-   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435753.jpg?p=w:1706/h:960&h=SKD7lpxA"
   },
   {
    "titulo": "Frente Amplio decidirá en su próxima Mesa de partidos si acude a la ronda de contactos de Feijóo",
@@ -75,11 +75,11 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "Feijóo excluye a Bildu de la ronda de contactos para su investidura, que comenzará el 7 de enero",
-    "enlace": "https://www.larazon.es/espana/feijoo-abrira-7-enero-ronda-contactos-investidura-que-excluye-bildu_202612316b3621d1ca3ee244ee111288.html",
-    "fuente": "La Razón",
-    "fecha": "2027-01-01T01:58:51+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/31/42B7520D-61F6-42A1-B301-18F84442FD77/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Los retos de Feijóo en 2027: las reformas inmediatas que impulsará",
+    "enlace": "https://www.eldebate.com/espana/20270101/retos-feijoo-2027-reformas-inmediatas-impulsara_493182.html",
+    "fuente": "El Debate",
+    "fecha": "2027-01-01T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b34d89ab3ba2.r_d.1196-486-0.jpeg"
    },
    {
     "titulo": "Feijóo estrena su «tiempo nuevo» con los barones del PP: Clavijo exige compromisos ante las elecciones de mayo",
@@ -116,11 +116,11 @@
   ],
   "PSOE": [
    {
-    "titulo": "Entrambasaguas: «Sánchez teme que sus nuevos vecinos le reciban con abucheos y caceroladas»",
-    "enlace": "https://www.eldebate.com/espana/20270101/entrambasaguas-sanchez-teme-nuevos-vecinos-le-reciban-abucheos-caceroladas_496822.html",
+    "titulo": "El PSOE andaluz despide 2026 levantado en armas contra Montero por temor a perder sus últimos restos",
+    "enlace": "https://www.eldebate.com/espana/andalucia/20270101/psoe-andaluz-despide-2026-levantado-armas-contra-montero-temor-perder-ultimos-restos_496877.html",
     "fuente": "El Debate",
-    "fecha": "2027-01-01T02:45:00+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/30/6b35553b53d41.jpeg"
+    "fecha": "2027-01-01T04:30:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/31/6b362577bba7f.jpeg"
    },
    {
     "titulo": "Barómetro laSexta | Un cambio de gobierno, tragedias ferroviarias, corrupción en el PSOE y el Mundial de fútbol como grandes noticias del 2026",
@@ -157,18 +157,18 @@
   ],
   "Vox": [
    {
+    "titulo": "Encuestas electorales en la Comunidad Valenciana: PP y Vox revalidarán la mayoría absoluta en las autonómicas del 23M",
+    "enlace": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/encuestas-electorales-comunidad-valenciana-pp-vox-revalidaran-mayoria-absoluta-autonomicas-23m_496269.html",
+    "fuente": "El Debate",
+    "fecha": "2027-01-01T04:00:00+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/29/6b338ed83b768.jpeg"
+   },
+   {
     "titulo": "La \"insultante\" medida de PP y Vox en Castilla y León: obligan a víctimas de violencia machista a solicitar la firma de su agresor para las ayudas a sus hijos",
     "enlace": "https://www.lasexta.com/noticias/nacional/insultante-medida-vox-castilla-leon-obligan-victimas-violencia-machista-solicitar-firma-agresor-ayudas-sus-hijos_202612316b369bef187d0d4959c59771.html",
     "fuente": "laSexta",
     "fecha": "2026-12-31T19:16:15+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/02/20/6D8EB403-772F-4FF5-A9FD-2CA287A6EB6C/son-casos-aislados-violencia-estructural-diez-victimas-terrorismo-machista-solo-mes-medio_96.jpg?crop=6000,3375,x0,y317&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
-    "enlace": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-31T19:09:51+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987393981430.jpg"
    },
    {
     "titulo": "El nuevo Gobierno de PP y Vox marcará el 2027, un año con elecciones municipales y autonómicas, en el que se prevén grandes cambios con la ultraderecha en el poder",
@@ -355,10 +355,9 @@
    },
    {
     "titulo": "El independentismo cierra 2026 en horas bajas, con un regreso descafeinado de Puigdemont y con Orriols al acecho",
-    "enlace": "https://www.eldebate.com/espana/cataluna/20261231/independentismo-cierra-2026-horas-bajas-regreso-descafeinado-puigdemont-orriols-acecho_496763.html",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSVBkZ1A5MTdVQUlFVnRsY2dzSm9PcDFad3VyTEx6dTlwVzFuVUo3dlhCR3c4N0J2SkpIaWhzSTJ3b2dMbksyYVRmb0R5MHg0Skk5cGlBOGhReEZzWkJvSGNZVnYwZ0hYOHFHNXF1eXkzb2NkaVhsd0F6RkM4eHJlWTJjS0tBVTJ5bjJqTnJEY0UtV20xNHRNZU5ndUxVQ19yWUxFMGxtVmxKT0lsOGZieHdZaGowQnJBVHN2bktSWVFvdFJWci10MDNMel9tZXFkd05BbWdxX0ZvNHNncVJQRUln0gHnAUFVX3lxTE1ucUg0VUdGYmN3TjJkUk1tZ3ktZVdZVTlmYS1PalFWY3VVekowRWFnNkVUem9kVHF6S1FqY1QweC1mYksyQ01IS0JIVHphZExRRGM4OFRReXd1WDZBSjJncUpOdlktZU42d0Z6R0tRSHNhR1A5dlh3WENrT3V1clc1czl4N25EWjI1cFVmSVFraHZLUWROSl9rWXVPNjkyNGRVTmZQS2sxMm1zUUdYYjdRTUlUeUlOZHc1QzRBM2kxUUowcjlvZGREdVVubnNkeFpPYW53VDNNVWEzZ01WWjVTaU9adHMxYw?oc=5",
     "fuente": "El Debate",
-    "fecha": "2026-12-31T04:30:00+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2bdf2e45d71.r_d.960-313-0.jpeg"
+    "fecha": "2026-12-31T03:30:00+00:00"
    }
   ],
   "Bildu": [
@@ -569,17 +568,16 @@
     "fecha": "2026-12-31T06:30:13+00:00"
    },
    {
-    "titulo": "El independentismo cierra 2026 en horas bajas, con un regreso descafeinado de Puigdemont y con Orriols al acecho",
-    "enlace": "https://www.eldebate.com/espana/cataluna/20261231/independentismo-cierra-2026-horas-bajas-regreso-descafeinado-puigdemont-orriols-acecho_496763.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-31T04:30:00+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2bdf2e45d71.r_d.960-313-0.jpeg"
-   },
-   {
     "titulo": "Ripoll rehace las bases de la oposición a policía local en la que participa la hija de Orriols tras un informe de Interior",
     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeC1Ic2JwS3IzQ2MzRFVacVluSWRFTTFGYnppamE4X3M5MVpxYzRsZUZnYnlab3RWMDZWVHdVRWNRbUNRX3dpbUpKS245WmRUYnZfTjk1MElQM3BtOXZ4SEF0ekc3VzZ3Rm1FbnQtSUxTLXJxN29ibWRyaDlJWVF1VmZRTl9zeFMyaU1hLXR3UWFmOGVUQkF1NXBGSUlFT1lCYVp3bjFBdVJSQnBlTC1FYm1rUmFZdi1MSWtnbmpZSy1pcGRValZ6Rkh6TWhaUHEtcEFIZ1JQbWZTZjFkVnJlYkJ0eXJmMWhJeG8zbUlOZktwOU5kNDZyYlRhSmt1d0NaR2hzOdIBmAJBVV95cUxOd2c0S1gybzltY1BHMGZxd1p4ZjFIQXNJcUZ5ZXkyeWhXd0thWmNFdUFucnBoSDhLUXpRTlhLUTB1R0V2TUhrQUtDbVZTSWZjakNNSEtFOEprRjNQTmFCOEtLWDk4SDRPbldCQ0RqNWM4c2FYQXF1M3NxYW1QaDJxb2ozREFTeFg3Q1gxemUtdTZfMmdmWmFsNkstRndLeW43ZmExQkdnU1V6TjhEV1lCbVJiRDAtdVBLTVdOdU1rOG1FUmxOdEtpN0tTNGJfUTY1MUZFT0g1NGZ4M0lISmZrWDNZbXF1NjFzbWZteUhqTGdUb3kzckVhNy1uc3NVNmlQdzJNUFhyM09EN19BREYyMGNybEdjdFU3?oc=5",
     "fuente": "EL PAÍS",
     "fecha": "2026-12-31T04:15:00+00:00"
+   },
+   {
+    "titulo": "El independentismo cierra 2026 en horas bajas, con un regreso descafeinado de Puigdemont y con Orriols al acecho",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSVBkZ1A5MTdVQUlFVnRsY2dzSm9PcDFad3VyTEx6dTlwVzFuVUo3dlhCR3c4N0J2SkpIaWhzSTJ3b2dMbksyYVRmb0R5MHg0Skk5cGlBOGhReEZzWkJvSGNZVnYwZ0hYOHFHNXF1eXkzb2NkaVhsd0F6RkM4eHJlWTJjS0tBVTJ5bjJqTnJEY0UtV20xNHRNZU5ndUxVQ19yWUxFMGxtVmxKT0lsOGZieHdZaGowQnJBVHN2bktSWVFvdFJWci10MDNMel9tZXFkd05BbWdxX0ZvNHNncVJQRUln0gHnAUFVX3lxTE1ucUg0VUdGYmN3TjJkUk1tZ3ktZVdZVTlmYS1PalFWY3VVekowRWFnNkVUem9kVHF6S1FqY1QweC1mYksyQ01IS0JIVHphZExRRGM4OFRReXd1WDZBSjJncUpOdlktZU42d0Z6R0tRSHNhR1A5dlh3WENrT3V1clc1czl4N25EWjI1cFVmSVFraHZLUWROSl9rWXVPNjkyNGRVTmZQS2sxMm1zUUdYYjdRTUlUeUlOZHc1QzRBM2kxUUowcjlvZGREdVVubnNkeFpPYW53VDNNVWEzZ01WWjVTaU9adHMxYw?oc=5",
+    "fuente": "El Debate",
+    "fecha": "2026-12-31T03:30:00+00:00"
    },
    {
     "titulo": "Cayetana y Orriols: una coincidencia entre dos concepciones antagónicas de España",
