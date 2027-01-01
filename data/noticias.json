@@ -1,6 +1,20 @@
 {
- "actualizado": "2027-01-01T05:01:56+00:00",
+ "actualizado": "2027-01-01T06:01:49+00:00",
  "generales": [
+  {
+   "titulo": "¿Quién será el ministro catalán de Feijóo?",
+   "enlace": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html",
+   "fuente": "La Vanguardia",
+   "fecha": "2027-01-01T06:00:00+01:00",
+   "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/27/6b098c802e389.jpeg"
+  },
+  {
+   "titulo": "El censo de las autonómicas cierra en Nochevieja con miles de electores todavía suspendidos por el Supremo",
+   "enlace": "https://www.infolibre.es/politica/censo-autonomicas-cierra-nochevieja-miles-electores-todavia-suspendidos-supremo_1_2243652.html",
+   "fuente": "infoLibre",
+   "fecha": "2027-01-01T05:01:36+00:00",
+   "imagen": "https://static.infolibre.es/clip/f994a252-998f-4d24-9e77-2c5390786907_16-9-aspect-ratio_default_0.jpg"
+  },
   {
    "titulo": "Encuestas electorales en la Comunidad Valenciana: PP y Vox revalidarán la mayoría absoluta en las autonómicas del 23M",
    "enlace": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/encuestas-electorales-comunidad-valenciana-pp-vox-revalidaran-mayoria-absoluta-autonomicas-23m_496269.html",
@@ -14,13 +28,6 @@
    "fuente": "OKdiario",
    "fecha": "2026-12-31T21:15:24+01:00",
    "imagen": "https://okdiario.com/img/2026/12/31/ayuso-discurso-madrid.jpg"
-  },
-  {
-   "titulo": "La \"insultante\" medida de PP y Vox en Castilla y León: obligan a víctimas de violencia machista a solicitar la firma de su agresor para las ayudas a sus hijos",
-   "enlace": "https://www.lasexta.com/noticias/nacional/insultante-medida-vox-castilla-leon-obligan-victimas-violencia-machista-solicitar-firma-agresor-ayudas-sus-hijos_202612316b369bef187d0d4959c59771.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-31T19:16:15+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/02/20/6D8EB403-772F-4FF5-A9FD-2CA287A6EB6C/son-casos-aislados-violencia-estructural-diez-victimas-terrorismo-machista-solo-mes-medio_96.jpg?crop=6000,3375,x0,y317&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
    "titulo": "Ayuso recibirá el 2027 en Ecuador",
@@ -58,13 +65,6 @@
    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/c1b/903/c1b90365378250d1de5ab9d1da828fe3/abascal-confirma-su-voto-a-favor-de-la-investidura-de-feijoo-y-apuesta-por-un-marco-comun-en-politica-exterior.jpg?mtime=1798541528"
   },
   {
-   "titulo": "ERC, Junts, BNG y Compromís no acudirán a la cita con Feijóo antes de la investidura",
-   "enlace": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-12-31T09:30:04+01:00",
-   "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b349eac0c89c.jpeg"
-  },
-  {
    "titulo": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
    "enlace": "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html",
    "fuente": "20minutos",
@@ -74,6 +74,13 @@
  ],
  "partidos": {
   "PP": [
+   {
+    "titulo": "¿Quién será el ministro catalán de Feijóo?",
+    "enlace": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2027-01-01T06:00:00+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/27/6b098c802e389.jpeg"
+   },
    {
     "titulo": "Los retos de Feijóo en 2027: las reformas inmediatas que impulsará",
     "enlace": "https://www.eldebate.com/espana/20270101/retos-feijoo-2027-reformas-inmediatas-impulsara_493182.html",
@@ -99,13 +106,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEtBRUZzdTY5ZTBSejUxZkY2TC12Q191dU1JZDhuVnpKYlZfYnNrb0trNkd4cjhDRDdVTEstc3lDTXlmTE54SDFQQkRCc0JLQ04yYmR5TUNQRFpRQWc1U01jTnREcWI0TUFsbmR5REJBREluTVRMNTlMMTBaVG9QMkp2T18tdUo4SFRiTV9IVVNMTlZlaGtzNUloS2R4aG5XZUcyNW11Nkxwb291R3BOU0530gHGAUFVX3lxTE11MGtZUDlXaVliNzM0VFc0TnNqbkcxZWFuMWx1UjdiVU0tM2h5MjA0S2Jaa2RqOVBLLUhBQzZtOTczM2RWTjZfdWI3TUFBMkx1MzZ4U1hZSUhrc0F0Wnc2YzVqLTFxbENqazlFdkF6OVg5T1k5V3ZhbWZneUdvVmktVUxla0RqSVktUFg5Yjg3Wm9VNkNNTVNxc3N3RktEZTB5dVh4ZUhYTC1kV1MzVzhIaTV5OUJQQkoyeU9zczNvZWJNd1ZSZw?oc=5",
     "fuente": "EL PAÍS",
     "fecha": "2026-12-31T19:55:00+00:00"
-   },
-   {
-    "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
-    "enlace": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
-    "fuente": "Europa Press",
-    "fecha": "2026-12-31T17:07:16+00:00",
-    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231180716_120_v2.jpg"
    },
    {
     "titulo": "El nuevo Gobierno de PP y Vox marcará el 2027, un año con elecciones municipales y autonómicas, en el que se prevén grandes cambios con la ultraderecha en el poder",
@@ -227,12 +227,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUFEeXJoOGpvRTl2b09tdXRJT1lNUU1DM1p0WGlPSXY3MFhyR3liMEhiYklsdDRfeE83MFpRQlhuSnB2ZFBudXUtWWJHX3RLU0lvTGlCYUF2MkRGRDhoOGg0TEpmdW5nYW94Q1diaHJLVkFrOVJheWJMRVZQYUc0N3piUWw?oc=5",
     "fuente": "MONCLOA.COM",
     "fecha": "2026-12-31T11:32:32+00:00"
-   },
-   {
-    "titulo": "Sumar Galicia pide elecciones anticipadas ante el giro político hacia la ultraderecha",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpJaFpPWUZreFFobnNoNlNMbDRNLWw3Vll4djdRb3FGUmNNRVVScjRiVEFWZE9BQXdIdDltOFBQeFZsNmVsVFdDRzJfSi1rWm5PTHAwZUlYMkczNEw1cmNKZUMxSWVoWnBLWVhhcl8tRmt3UGR1c0ZzR1Rldy1IRmFZTkx3dHRnQlAtYmZIRllIbHJ3SFdfMFp1OHQxeF9BMXp4ZFdJTXFpcUdydjhBT09VNnRtb1VQRTh2cjc4ZDg?oc=5",
-    "fuente": "GaliciaXa",
-    "fecha": "2026-12-31T00:35:13+00:00"
    }
   ],
   "Podemos": [
@@ -241,18 +235,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdy1TVWd1RUVfcU5Sc3JDRnNMaFAyWVBIWUowSC1xYVlmam1RYXdXQkxNOFE1VXUzMWQ5T0UydU9rVUZ3RmNMZzJPcXUtczdBZmFfSUZsY2V6Tm9rRGM4U0VRWFNhdHpuRTdvUmhnZDctbEpOWHVTczRWTDQxMGZscUNSZXdmRXVpZ0Q0?oc=5",
     "fuente": "Catalunya Diari",
     "fecha": "2026-12-31T09:06:00+00:00"
-   },
-   {
-    "titulo": "Irene Montero sigue como eurodiputada tras anunciar su retirada",
-    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUdMQ0VETVQ1c2RBV3BLLVBMVm5YTmtLUm1fRzhOSXRUazdRQVZGYUoxa3VMZXMxVUNFeUdLTnBleFR4dWtveFFRc1ktcl9aeFluV3I0VGZzT2Nmb3N1ZHlTQTV6VWhwY0lpUlowT1IxZUVIaUFjYjNWQXplN2lCTVY4V3lMX1lvNTNDc1hoUXdUeWlHUVdkZ04zMUtYOENTdXdjWlZuSDd2UQ?oc=5",
-    "fuente": "Fuentes Informadas",
-    "fecha": "2026-12-31T03:08:17+00:00"
-   },
-   {
-    "titulo": "La izquierda se fractura en Málaga ante las municipales de 2027: IU apuesta por Toni Morillas sin Podemos y Adelante Andalucía va por libre",
-    "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTlgtaXFLc3dUTTVRWWVhR2NUZjZVZmRYT0pvcGpKRUVuRl82NzJDemVsZUNzbC02R1FDY0k4bkRRNEpqTGZEd2pHMEdTVktZOVRrMWxSME9jTDRCbkJuWnZsU3o5bUxzTHZQaEd3Zzhsdkl5OTdLcFZ4T3E3Rlg4dGI0SHdVM1dxYXZNR3dvakZOZVpWbTZEYlY5eDRTVEdqenJoN3dqTFo2QWNjbWxlM1VXU2YtTGJqVm1mUS1GbFhfM2E3aDRPenJaalBsT1hjeDRIWThiUjBIcEg3X2o1ZHFKTDdEV1ZPOFNEMWEyTGljVEk0MGpYQVBOR3NJWW5URFNiSEFTODZzUWg1QjRlN0kxZy15bmFBTmNNWklB?oc=5",
-    "fuente": "El Constitucional",
-    "fecha": "2026-12-30T18:29:43+00:00"
    }
   ],
   "SALF": [
@@ -350,16 +332,16 @@
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b349eac0c89c.jpeg"
    },
    {
+    "titulo": "Feijóo pone en marcha una ronda de contactos con los grupos parlamentarios, menos con Bildu, BNG, Esquerra, Junts y Compromís, a partir del 7 de enero",
+    "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONndib1pkRTJBZUlkaVRKNFdkNWRRR2xRZkFXdEh0TXZhNDVORE1rRjJFMjEzelFuTzBxcE5OdGpJTExSVGQ2N1NGVnJUYUJjb3puLTlRZC1ZRi1aYXdXaUJPLTZfYktYMnRkUWNvLTk5MkZCWlIyUXFJeVhoRXY4Z0ltV1laVUd6UkhJX0FjTzg4c0RMdkR4TS1qR1phVVlQMDVHcVZpNXRLVl9zTVJtTUpZV0RySWZ0LU45QzlkSzNCN0RwQ3k1VXNXbkdmbFdkYTNrWmVRQjlfSTN0eGN6dUYyRjItd3RQc0HSAeoBQVVfeXFMUGdaZzBDUnE1QTdZQWtvTjZsN3o3cFVWRndwb05BU0lrQTY3UTdqQUFkWGkxcHU0aXRPYmNuVHJ6ZVlUZjNzOEstSFJ3bGRpUTJRRE5jemxyQnNTVjNkd19rN2doQXdMNkhiSEhESzZTY3NDWmdrSS1NM214X0NLTFFmYzYyUTVJOTRiMjhqODNlemhuSlBWRTRySmJfaVpSSi1GdjlZRGMyaU1WbUo5MlFfWm9vUWs4cmxIN3JSeVBrcnpSNzQzcWZFZmhhVDlaRzFBR3R5LWw5SndrUHY1SnJXUjhyWk5Wc1RR?oc=5",
+    "fuente": "Antena 3 Noticias",
+    "fecha": "2026-12-31T08:56:33+00:00"
+   },
+   {
     "titulo": "El independentismo cierra 2026 en horas bajas, con un regreso descafeinado de Puigdemont y con Orriols al acecho",
     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSVBkZ1A5MTdVQUlFVnRsY2dzSm9PcDFad3VyTEx6dTlwVzFuVUo3dlhCR3c4N0J2SkpIaWhzSTJ3b2dMbksyYVRmb0R5MHg0Skk5cGlBOGhReEZzWkJvSGNZVnYwZ0hYOHFHNXF1eXkzb2NkaVhsd0F6RkM4eHJlWTJjS0tBVTJ5bjJqTnJEY0UtV20xNHRNZU5ndUxVQ19yWUxFMGxtVmxKT0lsOGZieHdZaGowQnJBVHN2bktSWVFvdFJWci10MDNMel9tZXFkd05BbWdxX0ZvNHNncVJQRUln0gHnAUFVX3lxTE1ucUg0VUdGYmN3TjJkUk1tZ3ktZVdZVTlmYS1PalFWY3VVekowRWFnNkVUem9kVHF6S1FqY1QweC1mYksyQ01IS0JIVHphZExRRGM4OFRReXd1WDZBSjJncUpOdlktZU42d0Z6R0tRSHNhR1A5dlh3WENrT3V1clc1czl4N25EWjI1cFVmSVFraHZLUWROSl9rWXVPNjkyNGRVTmZQS2sxMm1zUUdYYjdRTUlUeUlOZHc1QzRBM2kxUUowcjlvZGREdVVubnNkeFpPYW53VDNNVWEzZ01WWjVTaU9adHMxYw?oc=5",
     "fuente": "El Debate",
     "fecha": "2026-12-31T03:30:00+00:00"
-   },
-   {
-    "titulo": "Puigdemont",
-    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVFREaDBCQjVVUlhWcFMyMmo4alFFeTM2ZFZXb0xVSzFDcnRyNk5mendBVWhmQi00NWZDOHliUzBEcXBvWnpBbTVxOFg4M1JvSU1yUjN3XzBHWGktdjBXVDBjYy1KaFdialRUSDlicUUtS05WaFBLNzcxVGEtZWZwc3ZIVFZMY3phT0dlU0RYc2p1ZTjSAZgBQVVfeXFMT0dfLWIxX294U0JKVGVSRlliMXJaQnhCR2pJbjFyUHdPWDJnbFpudW9OV2JTbTFYYkhLQ2pnR2dobDVJLXpPMTdaaV94SG1udEhJNWpudXNSendmMnpoZTEyYUdyaGJ1UThEdlNzM1Q3bFFxckhyVVFkT09wT0tkVXByU0hvdnZBWi14YkpLMXpBU0ljRXFMQ3c?oc=5",
-    "fuente": "Hoy",
-    "fecha": "2026-12-31T00:00:00+00:00"
    }
   ],
   "Bildu": [
