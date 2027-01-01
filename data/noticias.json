@@ -1,12 +1,19 @@
 {
- "actualizado": "2027-01-01T20:01:53+00:00",
+ "actualizado": "2027-01-01T21:01:45+00:00",
  "generales": [
   {
    "titulo": "Última hora política, en directo | El Congreso ultima detalles organizativos antes de la investidura constituyendo los grupos y el reparto de escaños",
    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
    "fuente": "laSexta",
-   "fecha": "2027-01-01T21:00:17+01:00",
+   "fecha": "2027-01-01T22:00:15+01:00",
    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/24/1F1994ED-047E-4F30-B0CC-C7ABBB187E44/bancada-salir-elegida-como-nueva-presidenta-congreso-cayetana-alvarez-toledo-sesion-constitutiva-congreso-diputados-xvi-legislatura_96.jpg?crop=6000,3375,x0,y313&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "Los progresistas del Poder Judicial temen que Feijóo impulse una reforma que les deje fuera de los nombramientos del Supremo",
+   "enlace": "https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html",
+   "fuente": "elDiario.es",
+   "fecha": "2027-01-01T20:54:33+00:00",
+   "imagen": "https://static.eldiario.es/clip/4cb0a22f-3ebf-4666-880b-8512147f8aa8_16-9-discover-aspect-ratio_default_0_x972y675.jpg"
   },
   {
    "titulo": "Una de las profesoras expedientadas en Santiago editó y difundió el vídeo de los alumnos con la bandera independentista gallega",
@@ -14,13 +21,6 @@
    "fuente": "ABC",
    "fecha": "2027-01-01T19:10:55+01:00",
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2027/01/01/caniza-RZn1uf8J5oymerazpA7AIOI-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "Cinco presidentes autonómicos del PP y tres del PSOE se subirán el sueldo en 2027",
-   "enlace": "https://www.eldebate.com/espana/20270101/cinco-presidentes-autonomicos-pp-tres-psoe-subiran-sueldo-2027_497255.html",
-   "fuente": "El Debate",
-   "fecha": "2027-01-01T19:04:36+01:00",
-   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37ea89d54cc.r_d.1161-554-0.jpeg"
   },
   {
    "titulo": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "La agenda internacional de Feijóo: de recuperar la \"confianza y respeto\" de Trump a consejos europeos y citas clave con países como Marruecos o Ucrania",
-    "enlace": "https://www.lasexta.com/noticias/nacional/agenda-internacional-feijoo-recuperar-confianza-respeto-trump-consejos-europeos-citas-clave-paises-como-marruecos-ucrania_202701016b37f4b1ca3ee244ee129d38.html",
-    "fuente": "laSexta",
-    "fecha": "2027-01-01T19:47:13+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/05/15857D61-575B-46BB-A976-0349030EF57C/alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "El diputado regional del PP Dani Molina, distinguido con la Medalla de Oro al Mérito Deportivo",
+    "enlace": "https://www.abc.es/espana/castilla-la-mancha/diputado-regional-pp-dani-molina-distinguido-medalla-20270101210416-nt.html",
+    "fuente": "ABC",
+    "fecha": "2027-01-01T21:35:05+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2027/01/01/1485686068-ROSyKSFwAc53PinboI90QNI-1200x840@diario_abc.jpg"
    },
    {
-    "titulo": "Cinco presidentes autonómicos del PP y tres del PSOE se subirán el sueldo en 2027",
-    "enlace": "https://www.eldebate.com/espana/20270101/cinco-presidentes-autonomicos-pp-tres-psoe-subiran-sueldo-2027_497255.html",
-    "fuente": "El Debate",
-    "fecha": "2027-01-01T19:04:36+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37ea89d54cc.r_d.1161-554-0.jpeg"
+    "titulo": "Los progresistas del Poder Judicial temen que Feijóo impulse una reforma que les deje fuera de los nombramientos del Supremo",
+    "enlace": "https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html",
+    "fuente": "elDiario.es",
+    "fecha": "2027-01-01T20:54:33+00:00",
+    "imagen": "https://static.eldiario.es/clip/4cb0a22f-3ebf-4666-880b-8512147f8aa8_16-9-discover-aspect-ratio_default_0_x972y675.jpg"
    },
    {
     "titulo": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
@@ -116,6 +116,12 @@
   ],
   "PSOE": [
    {
+    "titulo": "MILENIO. . #LoMásVisto2026 | “¡Misión cumplida. Se va Pedro Sánchez!”, celebró Santiago Abascal, líder del partido ultraderechista Vox, ante sus simpatizantes tras los resultados de las elecciones generales de España, en las que su fuerza política registró el mayor crecimiento de votos.",
+    "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRUk1cjhOckdLSVR6VTdaSDJWdGxMRWo4T0tiaktzbXNTTXZiMEoxanBVdm1QOUxiSnIyYWd2ZFI3b0VQdWlyVjNBc0M2d29ON2hZby1JWWVkTGlzSnJKcFRPdFBGSklYV0VvYmJ6bGp1SW9qNGdnSlZpdlRHTjBhUlNqdlNzekhRbkFkS1JLTnpqdTJncHBPZFNPREpMNFV0MEJZOFgzeExNNGFEYzRWeHJVeXVTaURManJ2d0FMelUyekNwN3FvaVNZWm9uRWZfeEZVLWVxQW1DNTVHM2hRcUhuUjA4YlBRN3ZBUXlWbXVTNFlQbGNjLU1ZcjY4UQ?oc=5",
+    "fuente": "Facebook",
+    "fecha": "2027-01-01T20:46:49+00:00"
+   },
+   {
     "titulo": "Exaltación de Madrid, recados a los profesores en huelga y comparaciones con Cuba o Venezuela por el adiós de Sánchez: así ha sido el discurso de Ayuso por Navidad",
     "enlace": "https://www.lasexta.com/noticias/nacional/exaltacion-madrid-recados-profesores-huelga-comparaciones-cuba-venezuela-adios-sanchez-asi-sido-discurso-ayuso-navidad_202701016b3801f0ca3ee244ee12acf8.html",
     "fuente": "laSexta",
@@ -123,11 +129,11 @@
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2027/01/01/65C2044D-0D6E-45D4-A417-36D3FE984444/exaltacion-madrid-recados-profesores-huelga-comparaciones-cuba-venezuela-adios-sanchez-asi-sido-discurso-ayuso-navidad_96.jpg?crop=1920,1080,x0,y10&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Cinco presidentes autonómicos del PP y tres del PSOE se subirán el sueldo en 2027",
-    "enlace": "https://www.eldebate.com/espana/20270101/cinco-presidentes-autonomicos-pp-tres-psoe-subiran-sueldo-2027_497255.html",
-    "fuente": "El Debate",
-    "fecha": "2027-01-01T19:04:36+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37ea89d54cc.r_d.1161-554-0.jpeg"
+    "titulo": "Santiago Abascal llama a «recuperar» Ceuta tras haber sido «abandonada por Sánchez»",
+    "enlace": "https://theobjective.com/espana/politica/2027-01-01/abascal-recuperar-ceuta-sanchez/",
+    "fuente": "The Objective",
+    "fecha": "2027-01-01T20:29:27+00:00",
+    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/abascal-1.jpg"
    },
    {
     "titulo": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
@@ -147,15 +153,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYTcxbHRuVXZYOF9RTk9nek5nVFN4WWVOOFViRFZ3SWx2ME9CdGlPc2g5SEtDdTEwNVRGTmxHLWVSTEVRd3VHajJIZWQ2ejM5eEJZeEJwcGFtMWxkbDhrdktiTER3MHpIczhURkprQVFiRjZoaVRLYkNpVEk2R3FtRXdUY0VDQThvQmZfMWdMelR0ODU0cEtrVG1iOFRpZw?oc=5",
     "fuente": "EDATV News",
     "fecha": "2026-12-31T16:00:00+00:00"
-   },
-   {
-    "titulo": "La respuesta del PSOE al PP por el cierre por Navidad de las instalaciones deportivas de Vila-real: «Solo se interesan por los clubs cuando llegan elecciones»",
-    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMnp4TUhNNzZhNExoMjNnMHBjdVNwYURsZ2R3MVhnLXRpU3JHQVNNc2FWMEpFdjdFek1KMWJGd3kzenQ4WWtqUmN1bnJybmM5QmdFbi15cGQxeW91X2V2Szh5Z1NJdEhlb3BPOU5SVmFhWUVjTHVWUElSUjRHYVVRNzlpdlNtblVLcU9VLXp1ZXcwWTlCbmR4RjFnTE11SzRfZXBsSnEzbGFVOVkyZVA4Q2FXNi0zQ1dpS0hXSWQtSVB0VGpKUVNIY200U3haeWtzQXdPYXZ3anNoZGhsLTRQbXd1NlNpODBhOXZvQ3JocHJTdU56Z2dB0gH8AUFVX3lxTFAwQ19RWHRKU3J2X3B2Q1RKSm1Ma3FrTUxuQU0zMDVJN2dMWUZfSFVES1l2ZF95WEd3R1hLS0NicS00YUp6OFoyakxLeHFmaXlzOTlMZVRia01IOHlGT21aREJ5eklWOExOZEVab2lrUWs0dkllLTJ5dlFxNHJnTDN1NEwwRUxsQUF5ZTRhWlJJc1E2VjQ5bEk1ZGhFZU9Ka3RxOG94a0RWdEx3RldEQnlDVzhkZFBUNEJ6M0dzX1hCcTdMVFJDdXg4X2JFekpHeE9yZ1F3aEdZMjg3NlgyTTBTWjhKMHJmbjJ0dFhJeEtrY2NkMFdjTG9wSjdndw?oc=5",
-    "fuente": "El Periódico Mediterráneo",
-    "fecha": "2026-12-31T15:06:30+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "MILENIO. . #LoMásVisto2026 | “¡Misión cumplida. Se va Pedro Sánchez!”, celebró Santiago Abascal, líder del partido ultraderechista Vox, ante sus simpatizantes tras los resultados de las elecciones generales de España, en las que su fuerza política registró el mayor crecimiento de votos.",
+    "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRUk1cjhOckdLSVR6VTdaSDJWdGxMRWo4T0tiaktzbXNTTXZiMEoxanBVdm1QOUxiSnIyYWd2ZFI3b0VQdWlyVjNBc0M2d29ON2hZby1JWWVkTGlzSnJKcFRPdFBGSklYV0VvYmJ6bGp1SW9qNGdnSlZpdlRHTjBhUlNqdlNzekhRbkFkS1JLTnpqdTJncHBPZFNPREpMNFV0MEJZOFgzeExNNGFEYzRWeHJVeXVTaURManJ2d0FMelUyekNwN3FvaVNZWm9uRWZfeEZVLWVxQW1DNTVHM2hRcUhuUjA4YlBRN3ZBUXlWbXVTNFlQbGNjLU1ZcjY4UQ?oc=5",
+    "fuente": "Facebook",
+    "fecha": "2027-01-01T20:46:49+00:00"
+   },
    {
     "titulo": "Abascal empieza el 2027 atacando a Sánchez y llamando a \"recuperar\" Ceuta: \"Esa ciudad abandonada\"",
     "enlace": "https://www.lasexta.com/noticias/nacional/abascal-empieza-2027-atacando-sanchez-llamando-recuperar-ceuta-esa-ciudad-abandonada_202701016b37e68cca3ee244ee128ada.html",
@@ -189,13 +195,6 @@
     "fuente": "El Debate",
     "fecha": "2027-01-01T15:29:54+00:00",
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/11/29/6b0ca717cb164.jpeg"
-   },
-   {
-    "titulo": "2027: Vox, del ajuste de cuentas interno al dilema de entrar en Moncloa con el PP",
-    "enlace": "https://www.larazon.es/espana/2027-vox-ajuste-cuentas-interno-dilema-entrar-moncloa_202701016b378e08ca3ee244ee121cd2.html",
-    "fuente": "La Razón",
-    "fecha": "2027-01-01T11:29:12+00:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/29/64B27FC5-F83F-4FB1-A831-4CECC2CEAE3E/96.jpg?crop=8000,4500,x0,y418&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    }
   ],
   "Sumar": [
