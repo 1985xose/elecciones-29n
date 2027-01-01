@@ -1,6 +1,20 @@
 {
- "actualizado": "2027-01-01T09:01:44+00:00",
+ "actualizado": "2027-01-01T10:01:55+00:00",
  "generales": [
+  {
+   "titulo": "María Jesús Montero, ajena a los resultados electorales, ve al PSOE andaluz con una base \"muy sólida\"",
+   "enlace": "https://www.larazon.es/andalucia/maria-jesus-montero-ajena-resultados-electorales-psoe-andaluz-base-muy-solida_202701016b3776b8182d56027dbf038c.html",
+   "fuente": "La Razón",
+   "fecha": "2027-01-01T10:49:44+01:00",
+   "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/29/7B6D61DD-99FD-49BA-93D1-5AA51BC7928E/96.jpg?crop=7008,3942,x0,y365&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "Gabriel Rufián, sobre la inmigración en España: «Hay un problema de multirreincidencia. Decirlo no me hace racista, me hace más realista»",
+   "enlace": "https://www.abc.es/espana/cataluna/gabriel-rufian-sobre-inmigracion-espana-problema-multirreincidencia-20270101101500-nt.html",
+   "fuente": "ABC",
+   "fecha": "2027-01-01T10:15:07+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/27/newspaint-1795765124195-1200x840-kLlE-RzK56CYvj3vaKv1VsJyF3yJ-1200x840@diario_abc.jpg"
+  },
   {
    "titulo": "¿Quién será el ministro catalán de Feijóo?",
    "enlace": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html",
@@ -23,20 +37,6 @@
    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/29/6b338ed83b768.jpeg"
   },
   {
-   "titulo": "La \"insultante\" medida de PP y Vox en Castilla y León: obligan a víctimas de violencia machista a solicitar la firma de su agresor para las ayudas a sus hijos",
-   "enlace": "https://www.lasexta.com/noticias/nacional/insultante-medida-vox-castilla-leon-obligan-victimas-violencia-machista-solicitar-firma-agresor-ayudas-sus-hijos_202612316b369bef187d0d4959c59771.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-31T19:16:15+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/02/20/6D8EB403-772F-4FF5-A9FD-2CA287A6EB6C/son-casos-aislados-violencia-estructural-diez-victimas-terrorismo-machista-solo-mes-medio_96.jpg?crop=6000,3375,x0,y317&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "Frente Amplio abre la puerta a sumarse al plantón a Feijóo: lo decidirán los partidos que lo integran en una reunión",
-   "enlace": "https://www.elespanol.com/espana/politica/20261231/frente-amplio-abre-puerta-sumarse-planton-feijoo-decidiran-partidos-integran-reunion/1003744512942_0.html",
-   "fuente": "El Español",
-   "fecha": "2026-12-31T16:56:41+01:00",
-   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435753.jpg?p=w:1706/h:960&h=SKD7lpxA"
-  },
-  {
    "titulo": "Frente Amplio decidirá en su próxima Mesa de partidos si acude a la ronda de contactos de Feijóo",
    "enlace": "https://www.europapress.es/nacional/noticia-frente-amplio-decidira-proxima-mesa-partidos-si-acude-ronda-contactos-feijoo-20261231162026.html",
    "fuente": "Europa Press",
@@ -44,11 +44,11 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231162026_120.jpg"
   },
   {
-   "titulo": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
-   "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-31T14:16:46+01:00",
-   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095981137.jpg"
+   "titulo": "El arzobispo de Oviedo lanza un último mensaje del año apoyando al próximo Gobierno: “Dibuja un necesario nuevo horizonte”",
+   "enlace": "https://elpais.com/espana/2026-12-31/el-arzobispo-de-oviedo-lanza-un-ultimo-mensaje-del-ano-apoyando-al-proximo-gobierno-dibuja-un-necesario-nuevo-horizonte.html",
+   "fuente": "El País",
+   "fecha": "2026-12-31T14:26:05+00:00",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RAE2XPRQOJAABDY3WVXQGWAQSY.jpg?auth=8adddc62f85cdc45055b3abf5afd1fba68e627f8f00e2a260bdc250e223b6471"
   },
   {
    "titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
+    "titulo": "Con el Papa, Ayuso, Morante o jugando al balonmano: Feijóo publica una recopilación de fotos para despedir 2026",
+    "enlace": "https://www.eldebate.com/espana/20270101/papa-ayuso-morante-jugando-balonmano-feijoo-publica-recopilacion-fotos-despedir-2026_497121.html",
+    "fuente": "El Debate",
+    "fecha": "2027-01-01T10:58:07+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b3777330f066.r_d.1053-449-0.jpeg"
+   },
+   {
     "titulo": "Última hora política, en directo | Frente Amplio decidirá en su próxima Mesa de partidos si acude a la ronda de contactos de Feijóo",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
-    "fecha": "2027-01-01T10:00:25+01:00",
+    "fecha": "2027-01-01T10:55:22+01:00",
     "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/31/CA6BF684-26C6-4427-ABC6-DD052C79AB0F/representante-frente-amplio-ada-colau_96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "Última hora de la actualidad política, en directo hoy: siguen las negociaciones entre PP y Vox para un gobierno de coalición",
-    "enlace": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-siguen-negociaciones-pp-vox-gobierno-coalicion-3-21500025",
-    "fuente": "OKdiario",
-    "fecha": "2027-01-01T09:47:23+01:00",
-    "imagen": "https://okdiario.com/img/2027/01/01/v2-animacion-directo-nacional-3.gif"
    },
    {
     "titulo": "¿Quién será el ministro catalán de Feijóo?",
@@ -116,11 +116,11 @@
   ],
   "PSOE": [
    {
-    "titulo": "El PSOE andaluz despide 2026 levantado en armas contra Montero por temor a perder sus últimos restos",
-    "enlace": "https://www.eldebate.com/espana/andalucia/20270101/psoe-andaluz-despide-2026-levantado-armas-contra-montero-temor-perder-ultimos-restos_496877.html",
-    "fuente": "El Debate",
-    "fecha": "2027-01-01T04:30:00+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/31/6b362577bba7f.jpeg"
+    "titulo": "María Jesús Montero, ajena a los resultados electorales, ve al PSOE andaluz con una base \"muy sólida\"",
+    "enlace": "https://www.larazon.es/andalucia/maria-jesus-montero-ajena-resultados-electorales-psoe-andaluz-base-muy-solida_202701016b3776b8182d56027dbf038c.html",
+    "fuente": "La Razón",
+    "fecha": "2027-01-01T10:49:44+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/29/7B6D61DD-99FD-49BA-93D1-5AA51BC7928E/96.jpg?crop=7008,3942,x0,y365&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
@@ -169,13 +169,6 @@
     "fecha": "2026-12-31T19:45:23+00:00"
    },
    {
-    "titulo": "La \"insultante\" medida de PP y Vox en Castilla y León: obligan a víctimas de violencia machista a solicitar la firma de su agresor para las ayudas a sus hijos",
-    "enlace": "https://www.lasexta.com/noticias/nacional/insultante-medida-vox-castilla-leon-obligan-victimas-violencia-machista-solicitar-firma-agresor-ayudas-sus-hijos_202612316b369bef187d0d4959c59771.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-31T19:16:15+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/02/20/6D8EB403-772F-4FF5-A9FD-2CA287A6EB6C/son-casos-aislados-violencia-estructural-diez-victimas-terrorismo-machista-solo-mes-medio_96.jpg?crop=6000,3375,x0,y317&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
     "titulo": "El nuevo Gobierno de PP y Vox marcará el 2027, un año con elecciones municipales y autonómicas, en el que se prevén grandes cambios con la ultraderecha en el poder",
     "enlace": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOMkY0OVdqRVVCQXQ1WENsZWJUZEV5RTliaG5TektrTFp0SHVJRm02bnU4WHRXSG9kNGVfdzEyN3BmUTFsNl9WX3pLcDV5OWpFNTJINFV1WS1BTERCV2QzQTZFOTU4ZF9RLTZ6Zi1YNFFOUG1zeER2VGR2VDJXRWZjYlRPcjhfS3Vkel9LbDJhdzRweThJRDl6NkxaYkR3cFpISUhyY2ZPaTV3MWtId3Q0LWpMU0xicHpsbXN4Ql9lVEstbDdiQ2I3NHFjZ2JKTXg4R1dUT3hlVEJscmxVSHBVOFpNMkxxUnhDSjBZUmZpTFFvNUhmWXJXMnZlTlF5dUlXR0hZWnFSWW5haWlFeUhRSU16RlBfZlNXUUpXZkJCdjRoelRIYTV3R2VYeFBUOFlQWTJNT3Z6NVphcG5o0gHQAkFVX3lxTFBlMERoTHlFQjBCVlBXbHk0UEo4Z0RIQS16SnVzZVpUdW15MS1FOVNMSU9sd083VjVNeGJrbERVV3A0T0t3S3ZoUWJVY1NXRVdHODNWanhmM0pJeDBnQUZEeUNaa01pTUZqWjNNSkRsMm5QTUFBZnBfVlJHaEhGeU40R2dYc3cwVFdnSmszQ08zU0szZW1YM1FUTVlvaHQtRXQ0YWJPakdlaG9YLUJmeTY4UGNmSTItbXBwaWdSclNHSmV2aVY5UFBGRVFBLVplWXpvempZaDJ5X2U3WENCWmE4S3oyYjdsaXhRbWU1MHAzcElBS1djU01hVDMtcmVpWno1SE9Hd3htM0swenN5UWpHd1dnQVJxa0tuc0N5ZlVMVTk5MXNJOGpNVHRKRi05SVdXbWhZNGh3V05iczc3TVUzOHhmWjhTb0dDWjE1RnVfQw?oc=5",
     "fuente": "Cadena SER",
@@ -193,6 +186,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlZRYnZVaThnYkNmRk5wMHlUc1VrVE5UWHZqY3hTVlVjUTBTZFFvUDV5M09MeWFnRE9LcEVXcXZNc2cwaUxxVVdnaV9maXZvTmFxTFlwVjJUaVFIb292eU5OSXhEM0tfM0lqajA1YW5FYzlOUmdfVGZKeENpQjlaUkVPM3I4RnRTaXNNX3FBMDYzU1YweFpKMnY5Nm5yeUJaYkFnTDZHOUtiUFF3LXBVVnZ6Wi0zRE1RelE?oc=5",
     "fuente": "La Voz de Ibiza",
     "fecha": "2026-12-31T10:48:45+00:00"
+   },
+   {
+    "titulo": "Paula Badanelli asegura que Vox se afirmó como \"la alternativa real\" este 2026",
+    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVdwMjZHem0walJwUmRtYnlMSnZyWlMtaTBIZHRqek43U3ZMNWFTTWdWQ1ZFUFIwMm1Ob0huVW81cEZQdFk2QWhYRzcxcE1zOGVXRS1XcXBBNFdYTXJMM3ZVSnBET2RmcXJzVVFvMUVKTEw5OHpEd1pPRTBKMjlfM1pKU2h0ejBkX1ktQzhQdXl3d19BY3RHTXpxREFydnZyT052RUJ30gGrAUFVX3lxTFBIeVJ3TFhJeVFkMnhNc2hxeTRaZHlmRlkxZ1Z3dDNmdzBnaHJCQmFIZEx4cGVBQkp3UC12dGdaYTV0ZkJQUm5PZ3AtdkE3ajlZUGlnZ1RCY3lxREF6amFCZFNyYXRHSEl2Rmh2NEtMUy11WE5qNzdpRDZnbkhHT2RsbkJYSEdVcTdOejFCdWtqTEdUZS1laWRJcjV6NWF4M0VTU25XcTBrQ1JDRQ?oc=5",
+    "fuente": "Córdoba Buenas Noticias",
+    "fecha": "2026-12-31T08:06:57+00:00"
    }
   ],
   "Sumar": [
@@ -252,18 +251,11 @@
   ],
   "ERC": [
    {
-    "titulo": "Feijóo choca con el muro de la izquierda radical que arropa a Bildu: Compromís, BNG y ERC le plantarán y Colau lo piensa",
-    "enlace": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-31T20:30:00+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435819.jpg?p=w:1706/h:960&h=Hq81KVtC"
-   },
-   {
-    "titulo": "Los coqueteos del PP con Vox y el veto de Feijóo a Bildu para su ronda de contactos encuentra el 'no' de Compromís, BNG y ERC",
-    "enlace": "https://www.lasexta.com/noticias/nacional/veto-feijoo-bildu-ronda-contactos-encuentra-compromis-bng-erc-ademas-reproche-psoe_202612316b369704182d56027dbe7385.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-31T18:55:16+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/3715C1D5-E7AD-45C3-BC5E-970B65EE18B6/presidente-partido-popular-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Gabriel Rufián, sobre la inmigración en España: «Hay un problema de multirreincidencia. Decirlo no me hace racista, me hace más realista»",
+    "enlace": "https://www.abc.es/espana/cataluna/gabriel-rufian-sobre-inmigracion-espana-problema-multirreincidencia-20270101101500-nt.html",
+    "fuente": "ABC",
+    "fecha": "2027-01-01T10:15:07+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/27/newspaint-1795765124195-1200x840-kLlE-RzK56CYvj3vaKv1VsJyF3yJ-1200x840@diario_abc.jpg"
    },
    {
     "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
@@ -277,9 +269,23 @@
     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT1AyOU5ZSnhSOEZET2xibkNEc1ZaMWw1MXR3ZnRkZ2x2eXJaYzFhdGxSRzRQeERXN3dBMUFDVHViMEVNZVQxeS1yWFdpN0d2ZFZ4a01XMThZVldhTF8yZlhUakdrdXNPVFRMUjQwX2JNOXdLSnNfdEFYUGhrYkxXT3pYM1NzdS03dVpWUlYyaG84WGRjY3BXR0xCNjhVRkxIYy1ydEVjamw4TWw5WGFDUnB2VTVTbGJ4cVpnMHZfaHVMUlJybFJGa0dtajRlOV9j0gHQAUFVX3lxTFBURW9kTHg2cFFXTncxMWR1OVl1R2NES1FLWldvZVkwRHRPSHRPNExXdDFaQTJKTDA0aDVCa0M4eGwyZ25DZTVrNl9xNm9tWW9mekRUWDczV016b0NTMzR4TG9OdEFZY2JGR3VnTHQxQTZOeWE0cTQ3RWRQaXhCYjI3d2dlalhQdFc5bWVidFRBN3ItSFg3a2dwd2N0UEFpU09ja0NGSkU0TVhiWWx5WDVyV244SFMtcWMzWGxwbXB5YU1mMWpRN0E4SW10UXh2WU0?oc=5",
     "fuente": "Ultima Hora",
     "fecha": "2026-12-31T13:52:47+00:00"
+   },
+   {
+    "titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+    "enlace": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+    "fuente": "elDiario.es",
+    "fecha": "2026-12-31T12:04:22+00:00",
+    "imagen": "https://static.eldiario.es/clip/04e8c6ad-0983-433c-87b9-09628e64177f_16-9-discover-aspect-ratio_default_0_x1023y429.jpg"
    }
   ],
   "Junts": [
+   {
+    "titulo": "Junts rechaza el veto a Bildu en la ronda de contactos y no se verá con Feijóo",
+    "enlace": "https://www.larazon.es/espana/junts-rechaza-veto-bildu-ronda-contactos-vera-feijoo_202701016b376bb4ca3ee244ee120212.html",
+    "fuente": "La Razón",
+    "fecha": "2027-01-01T10:03:20+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/28/C383ADC1-6419-47DE-8B4E-CB393A850A19/96.jpg?crop=1920,1080,x0,y97&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
    {
     "titulo": "Junts tampoco se reunirá con Feijóo y alega que defiende los derechos nacionales de Cataluña y la lengua",
     "enlace": "https://www.eldebate.com/espana/20270101/junts-tampoco-reunira-feijoo-alega-defiende-derechos-nacionales-cataluna-lengua_497101.html",
@@ -311,34 +317,21 @@
     "fuente": "La Vanguardia",
     "fecha": "2026-12-31T09:30:04+01:00",
     "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b349eac0c89c.jpeg"
-   },
-   {
-    "titulo": "El independentismo cierra 2026 en horas bajas, con un regreso descafeinado de Puigdemont y con Orriols al acecho",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSVBkZ1A5MTdVQUlFVnRsY2dzSm9PcDFad3VyTEx6dTlwVzFuVUo3dlhCR3c4N0J2SkpIaWhzSTJ3b2dMbksyYVRmb0R5MHg0Skk5cGlBOGhReEZzWkJvSGNZVnYwZ0hYOHFHNXF1eXkzb2NkaVhsd0F6RkM4eHJlWTJjS0tBVTJ5bjJqTnJEY0UtV20xNHRNZU5ndUxVQ19yWUxFMGxtVmxKT0lsOGZieHdZaGowQnJBVHN2bktSWVFvdFJWci10MDNMel9tZXFkd05BbWdxX0ZvNHNncVJQRUln0gHnAUFVX3lxTE1ucUg0VUdGYmN3TjJkUk1tZ3ktZVdZVTlmYS1PalFWY3VVekowRWFnNkVUem9kVHF6S1FqY1QweC1mYksyQ01IS0JIVHphZExRRGM4OFRReXd1WDZBSjJncUpOdlktZU42d0Z6R0tRSHNhR1A5dlh3WENrT3V1clc1czl4N25EWjI1cFVmSVFraHZLUWROSl9rWXVPNjkyNGRVTmZQS2sxMm1zUUdYYjdRTUlUeUlOZHc1QzRBM2kxUUowcjlvZGREdVVubnNkeFpPYW53VDNNVWEzZ01WWjVTaU9adHMxYw?oc=5",
-    "fuente": "El Debate",
-    "fecha": "2026-12-31T03:30:00+00:00"
    }
   ],
   "Bildu": [
+   {
+    "titulo": "Junts rechaza el veto a Bildu en la ronda de contactos y no se verá con Feijóo",
+    "enlace": "https://www.larazon.es/espana/junts-rechaza-veto-bildu-ronda-contactos-vera-feijoo_202701016b376bb4ca3ee244ee120212.html",
+    "fuente": "La Razón",
+    "fecha": "2027-01-01T10:03:20+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/28/C383ADC1-6419-47DE-8B4E-CB393A850A19/96.jpg?crop=1920,1080,x0,y97&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
    {
     "titulo": "Hazte Oír denuncia a Bildu por la presunta malversación de más de 12 millones de euros públicos",
     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZHd5MlFodzFmelJkWVFnSG5sc2x4RmZVYm11ZmhGa2tPSnBpOXdvUjV3SVBxcC1Qb1ljVEtENlVEUjlUOHZsQlVsdlIySzZKZ3FVR0s3RlBtd01feV9xRExVdVdCbVpNQndZRXJ2eHp6UTdvQ2tJRk1lZUYtS1hWdHNQbXBwU3E1NjhiVEt2RmJfZjJ4YmI5d3dJMG1EWjNxV243bl9DdVRpRDdabXpnMUJtaVREMFY5?oc=5",
     "fuente": "El Diario Vasco",
     "fecha": "2027-01-01T06:00:23+00:00"
-   },
-   {
-    "titulo": "Feijóo choca con el muro de la izquierda radical que arropa a Bildu: Compromís, BNG y ERC le plantarán y Colau lo piensa",
-    "enlace": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-31T20:30:00+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435819.jpg?p=w:1706/h:960&h=Hq81KVtC"
-   },
-   {
-    "titulo": "Los coqueteos del PP con Vox y el veto de Feijóo a Bildu para su ronda de contactos encuentra el 'no' de Compromís, BNG y ERC",
-    "enlace": "https://www.lasexta.com/noticias/nacional/veto-feijoo-bildu-ronda-contactos-encuentra-compromis-bng-erc-ademas-reproche-psoe_202612316b369704182d56027dbe7385.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-31T18:55:16+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/3715C1D5-E7AD-45C3-BC5E-970B65EE18B6/presidente-partido-popular-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "El PP desdeña la agenda de Pradales y EH Bildu mira a las elecciones",
@@ -352,6 +345,13 @@
     "fuente": "20minutos",
     "fecha": "2026-12-31T13:12:53+01:00",
     "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0cb00a39b2c9-12974932.jpeg"
+   },
+   {
+    "titulo": "ERC no acudirá a la ronda de consultas de Feijóo por el veto a Bildu: \"Ningún partido debería aceptarlo\"",
+    "enlace": "https://www.europapress.es/nacional/noticia-erc-no-acudira-ronda-consultas-feijoo-veto-bildu-ningun-partido-deberia-aceptarlo-20261231125732.html",
+    "fuente": "Europa Press",
+    "fecha": "2026-12-31T11:57:32+00:00",
+    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231125732_120.jpg"
    },
    {
     "titulo": "El BNG, ERC y Compromís rechazan acudir a la ronda de contactos de Feijóo por su veto a EH Bildu",
@@ -389,9 +389,9 @@
    },
    {
     "titulo": "El PP desdeña la agenda de Pradales y EH Bildu mira a las elecciones",
-    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1lublNkVkgtMmJ1bmM5MGZzVmMtY0lpRG5Sa291cmk3eEszMjFDcXFscTB5S0lQcU9nNkdGWnhnYTA4LVRFMnJaRVA2VnVyZ0FiT0dzTEZuVzR2ekxQdExtNzJ5Yy1xUVlOQjVDcVFNZnJWNDdSY1EycEtBTmx5QWRJQVVjNVVyUDk3NWF0WWJ1T1NGQk9MQnEyODZPTFRZcm1hZFZ2VWJtblcwZ0R3S3kyeUrSAboBQVVfeXFMUHJOVXFxLXZ2XzhBZmlKcnlJalgzaDdNdk9EdnIwdkg3b0NWY0hhYi00dnJjU0pFZUltTlVpY1pzUUpKSHo1NTB4SXQ1NnR5aGY0a0dFek9Qc1ExR19NRVJOZHpQRFpjY2RLNDdFcTJUem5hSTYyY0daaDFMSDh2dzBlQldYSVd1c1JXbm5UWWFaN0cwNG9CTmtOYy1BbUpUamRvVjJsVmwtMUV2M3doRHhZT3VORE9UU1NR?oc=5",
-    "fuente": "Diario de Noticias de Álava",
-    "fecha": "2026-12-31T15:06:22+00:00"
+    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnFleGhFWDJJcGthUWpxWGVkckdJTGgzRDVRZlQxREtLY2JraWJwQktXN19zQ3ZDQ1Itb2dTVFl6VlJCczZsNHNkSzNReGotN2kxNnNwWmhBQ2hwRjNhQnZBOWNiNExBb01oN0E0bE5YUGpQN3NHUFBTSWdBbXNpTUFKSkhVU0c1V0pyemE5LXJheS0ycDlQazdJS2plU2JHa01CajZ30gGrAUFVX3lxTE5XU0tMZVFDUFVhM0JUelRqYkZVeTFzY2lnOVpMRHlZUmhWWXBLcUo5c2RaTTlaV1BweTdGVTFVdGRMVzlwX1BFT1ZZXzZTc0NhaXNwMFh3Q1VWTVFMbmktTVZqUC1rOG0zQ2ZmX0VhTUVfd216dU5veHpic0ltSWJoSEl3ZW5lbjc2UFQwdlg2Qy1nOWJyQ3RremN4QlM3d3ptcXV0T3dMM0NpYw?oc=5",
+    "fuente": "Deia",
+    "fecha": "2026-12-31T15:06:23+00:00"
    },
    {
     "titulo": "El PNV destaca las certezas y el modelo de país expuestos por Pradales en su mensaje de fin de año",
@@ -402,18 +402,17 @@
   ],
   "BNG": [
    {
+    "titulo": "El BNG pide que se retiren las sanciones a docentes por incumplir la neutralidad ideológica",
+    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV216LXNpU2ZrTVlTOUdjdjFHbXZnSUNHWldOU1c4cjQtN0JEdGNzRnBXZmNCTmw1TTFWeHVCYTlfT1ZNNm9hVG00bzA3NXM4LVRybU56emFMOG5oM2Fhc0tWUTFWLTBDODFWR1c1ZDBhQ19GdUR0eldMZTJ3ZWRoVXhGem1jOUZNdkNSRkt1bHhGTU5UR3F4S2k4NXFJWnQyakE0UW9PZ3Zzblp4eTF2TVd1Q1BiTnZ6aG5OSVRCbXFWUER1Y202OGFIeUVDWjA3X2RSLW50RXpVTjZXNWdDMXByUVdfUVRZ0gGEAkFVX3lxTE9pX2w4eFJvLUFSV2NjWkVjN0tGZ3lVbWhLR09Gek1UeFFKZm9tQVkyLXlha3JGbnI3RmxGeWhmbGhXYzlzVGFLN1gxVG9KTVNMVk1ySkw0QjlEZjRDSmt6cGdtekE1LXg5cEtENGhKVk90Q04wNld6OUxoSzA2bTFVZGlNOUFKeERVd2ViTk9RSFFtc2lMQ0RVTWY2NmN2dHlIcnBEM0daVGNaR1BKX05LdW1JbGxrOHUxWnhZMk1xb3g3cmYzMThzRE9LazNSYkZmcUxDRDN1eEJQeEY2VUVBLWp4N0dyQ1dYU3dtQmtUS2F5Y3pOOElQTjR0bHpyaVBnU2Rv?oc=5",
+    "fuente": "La Voz de Galicia",
+    "fecha": "2027-01-01T04:25:46+00:00"
+   },
+   {
     "titulo": "Feijóo choca con el muro de la izquierda radical que arropa a Bildu: Compromís, BNG y ERC le plantarán y Colau lo piensa",
     "enlace": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html",
     "fuente": "El Español",
     "fecha": "2026-12-31T20:30:00+01:00",
     "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435819.jpg?p=w:1706/h:960&h=Hq81KVtC"
-   },
-   {
-    "titulo": "Los coqueteos del PP con Vox y el veto de Feijóo a Bildu para su ronda de contactos encuentra el 'no' de Compromís, BNG y ERC",
-    "enlace": "https://www.lasexta.com/noticias/nacional/veto-feijoo-bildu-ronda-contactos-encuentra-compromis-bng-erc-ademas-reproche-psoe_202612316b369704182d56027dbe7385.html",
-    "fuente": "laSexta",
-    "fecha": "2026-12-31T18:55:16+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/3715C1D5-E7AD-45C3-BC5E-970B65EE18B6/presidente-partido-popular-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
     "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
@@ -760,6 +759,13 @@
  ],
  "polemicas": [
   {
+   "titulo": "De la posible imputación de Sánchez a la investigación contra Zapatero: los frentes judiciales del PSOE este 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbms4WXZOYVU0Rzc4OWZRVFYyVzh0WWVpMVVVb1NxSGNFVTU4emQ1WlJhRGNkaXlnMlBnb1Q2Rld5VDl3NHRnM2tCbDR3LS0weTNhRjBEVXBZaFFSSlFHQ0pENzJ1TEstN1F0M0djdWdsRHFDSGwxejZjNlZYRmdlU0ZDZ0MtSlVDY2JwRVdwUnBobzJxR2ZXcmNwblBMLWJZR0psRFZGNVI1QmhSWm9IM1czZ0J6UV85VUFNTy15aUZHcENEUDVxMUhwNEg3MDVPSV9EalJZMnlrT0dpSnE3eEthUmtlZldvWkpNeUdTVE1iWjg?oc=5",
+   "fuente": "Artículo 14",
+   "fecha": "2027-01-01T03:25:00+00:00",
+   "partido": "PSOE"
+  },
+  {
    "titulo": "Vox y la Iglesia, rumbo a un choque por la política migratoria del próximo Gobierno",
    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeEVXb05rbmx3a3dUQ21ScFd2QU9JdEFseFV3WWxMaV96Q09OUVd3OVpfZ2NiNFJ0aTNNYzczbXRneUJKOWRKQi0ySVl5bHIxdHh1aDNlTTlZX1FKTEVSU0xvcnM1ZlRiY25sYW15RFl1R0tuQXZwaUZBaHRQemhpelJVWE5nVWtJMzRhY1Z2QzRNN1F5RWRmanhTZ050c0xCV3hTcWZWODBCZnBuMnlTYnhHb0xoc2lpdkFEZmlYNNIBxAFBVV95cUxOVHctMnVFS2VvQlVicXdtd2doNDJDVFl3eGMzU2oyaVJXY3NJanpIazJ1M19ldVdkLWNsSDJqQ2NTa1UyaVRiTEZXeTdYc0R3eW53LTNrTndnTk1lWnZlWURtbVNVSkFCNV9ucHdCMlhqWU04VGxjb0MwNk5Gcy1BNE5kRFpnaHllbVVJa092YnM5NW5IaVlCRUM4R2o2Qko0YjR4YlNYcFJ0bkduZDBaN1lvVFg1R3BiYjBMY3ZsTVNpZ2dH?oc=5",
    "fuente": "MUNDIARIO",
@@ -776,11 +782,10 @@
   },
   {
    "titulo": "Los coqueteos del PP con Vox y el veto de Feijóo a Bildu para su ronda de contactos encuentra el \"no\" de Compromís, BNG y ERC",
-   "enlace": "https://www.lasexta.com/noticias/nacional/veto-feijoo-bildu-ronda-contactos-encuentra-compromis-bng-erc-ademas-reproche-psoe_202612316b369704182d56027dbe7385.html",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRjN1SEpzbE4ydGR2d3MxZ1d3ZGswQm1VRFNMLTlTMkZzSXd5a0dQRG1aYTlXMU5XMkxpNnJ6ZlJZQzA3b2dhazRkZVZpellsNEhoVVUxN1JwZWFGaEZtb2VtNm5BSUUxZmVLZDQtOEdUUmhzRTltRkhCa3A2Z3JFVWU1b1IwZDRNZm8zVjBOX1U5Qk11QkZFcTctUFk2VEI2UFFZMEpUNV9Hc2RoN0t0N1h6N1kwM0dscWJkX21zN2NKMjFmWm0yektNcnhRWTlIcjJPTWxONURmTm5RYW44aVlWUkNVYWNUaHJWWFk3YXNIQkdR0gH0AUFVX3lxTE1uWUJKa0M1LW4zR19RSVkwdkJiZGJvWHAzOVJVRUthNmhfY3QzSGRxdW5hRnA5MDJuclBBZDlLX3JLczBNeG5TeGZlNW9BT0FNbjIxcXNYbjVFTHpUY2hRNGxONzRESVUwOUZGRUg5R2lMUzFxczNMOVUwcnZiNWQ4MmpNNVBfQnFGNW83SXFSc1JDZnc5dWRKV3F0WFdha3k2LXdzaWZ1R05GcUNBREUzTzlvdmYzZHo5eGU4V2Z6ZVpkUXBwTUZjN1RNVEJJY25Pa3FwNW9aakZuTG0wcUxPSjJJUnR2QmtXWWxsZUM0VXJtOVU?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-12-31T17:55:16+00:00",
-   "partido": "Vox",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/3715C1D5-E7AD-45C3-BC5E-970B65EE18B6/presidente-partido-popular-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   "partido": "Vox"
   },
   {
    "titulo": "ERC, BNG y Compromís no irán a la ronda de consultas con Feijóo por el veto a Bildu y por considerar que es una \"propuesta hipócrita\"",
