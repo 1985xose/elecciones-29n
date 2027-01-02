@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T16:01:59+00:00",
+ "actualizado": "2027-01-02T17:01:52+00:00",
  "generales": [
   {
    "titulo": "Última hora política, en directo | El Congreso ultima detalles organizativos antes de la investidura constituyendo los grupos y el reparto de escaños",
@@ -21,6 +21,13 @@
    "fuente": "ABC",
    "fecha": "2027-01-02T13:52:25+01:00",
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/SanchezBegonayPSOE-RHgYOthPVtxIaCMM5BoyjrJ-1200x840@diario_abc.JPG"
+  },
+  {
+   "titulo": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para frenar su programa nuclear",
+   "enlace": "https://www.20minutos.es/nacional/feijoo-pide-contencion-tras-los-ataques-iran-una-negociacion-real-para-frenar-su-programa-nuclear_7079757_0.html",
+   "fuente": "20minutos",
+   "fecha": "2027-01-02T12:56:41+01:00",
+   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/14/6b201bd66b5702-29801048.r_d.595-146.jpeg"
   },
   {
    "titulo": "Miguel Ángel Revilla se aferra al control de su partido pese al último varapalo electoral",
@@ -55,7 +62,7 @@
    "enlace": "https://www.elconfidencial.com/espana/cataluna/2027-01-02/comunes-municipales-cero-autocritica-colau_4496057/",
    "fuente": "El Confidencial",
    "fecha": "2027-01-02T05:00:00+01:00",
-   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798905028&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798909244&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
   },
   {
    "titulo": "Lo prometido sigue siendo deuda: lo que iba a llegar en 2026 y no llegó",
@@ -63,23 +70,22 @@
    "fuente": "infoLibre",
    "fecha": "2027-01-01T18:20:25+00:00",
    "imagen": "https://static.infolibre.es/clip/65f8de83-e6f8-447c-b738-4173935f3f76_16-9-aspect-ratio_default_0.jpg"
-  },
-  {
-   "titulo": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
-   "enlace": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
-   "fuente": "20minutos",
-   "fecha": "2027-01-01T16:09:01+01:00",
-   "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2badaf6a63d0-60061665.jpeg"
   }
  ],
  "partidos": {
   "PP": [
    {
-    "titulo": "De Pedro Sánchez a Feijóo: las emotivas reacciones de los políticos a la muerte de Raúl Cimas: \"Hay gente que se muere y a todo el mundo le da pena\"",
-    "enlace": "https://www.larazon.es/sociedad/pedro-sanchez-feijoo-emotivas-reacciones-politicos-muerte-raul-cimas-hay-gente-que-muere-todo-mundo-pena-b50m_202701026b391ec5a7447d0a78d222fb.html",
+    "titulo": "Julio Ariza advierte a Abascal del riesgo de diluir a Vox en un Gobierno con Feijóo",
+    "enlace": "https://www.larazon.es/espana/julio-ariza-advierte-abascal-riesgo-diluir-vox-gobierno-feijoo_202701026b3922ebca3ee244ee1348f4.html",
     "fuente": "La Razón",
-    "fecha": "2027-01-02T16:59:01+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/08/10/4622BAAF-F55B-41BF-931B-06562BD6BCDD/raul-cimas_96.jpg?crop=1920,1080,x0,y899&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "fecha": "2027-01-02T17:16:43+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/28/D8343A46-DDAE-448B-8D4E-AD958299A7D8/96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "PSOE anuncia voto negativo a la investidura de Feijóo",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVS1GdWFYUE9BNUpvMDB0RUZwMFpGRF9MRnRLS2xqZC1Ec3NkMkYxYVFXc24wc3hZdmJicUNZN2Rhb1VyRC0zbnphaEVySGtPelNORUpBRTRiMU5fTGZsUnE3NUl0cEU4V2RrN1ZNWmFGanFsMHZHck81cHNKVUpyRGh0dTlHdFdWQmpNOG83RUJyUQ?oc=5",
+    "fuente": "El Periódico de Ceuta",
+    "fecha": "2027-01-02T16:48:03+00:00"
    },
    {
     "titulo": "Feijóo lamenta la muerte del humorista Raúl Cimas",
@@ -106,21 +112,21 @@
     "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOZnFzV2VDMTAtTmIzU0p6bWpYTk9xd1VkeHU1Mkk3OEtKRXREYm5xakp5d3Zod0JqT2xJOEpVTDkxbW92ZnpNNjRhQ1JlbmN3VVZxVFhOMjF6bGJIR3l5NllwV1F1YXFvQ0VhLU5wWHlKVWNyNHp6Y0ZTVWYzSVBQTkVWazh5NzBwSU1FT2NOcWQ3MlN0THhINkd1cU9oeXFsaVR6Z0dzSEJuMnoyLTFmazZieFJfUzFxTm1zcTlFd0NnUlBMOEkwci05ZlRpX1RRZjNWT1FXOER1aThnOHBraTRCLUdTODh2elBmc2tkTG5LQ0dGdWp2aUlIMUMxZDUxbkM2UWloMmxaOXVwaFFiM1lMWGllUzRKZWhlWTlMTQ?oc=5",
     "fuente": "El Constitucional",
     "fecha": "2027-01-02T12:51:29+00:00"
-   },
-   {
-    "titulo": "Feijóo pide \"contención y evitar una nueva escalada\" en la guerra de Irán tras la nueva ofensiva de EEUU e Israel",
-    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeG5mOVBQLUdCNXRRVnE3b251a2RxZUVRZC0yb3pKbV9vNGZ4Z0FlQ0NNZVI2N0pjRktfaHpibVRtTTVNdHVsbHhUbENsVGJhRWRYTlpuUXhxWm9Ebk5pX2JpZGd4Q25rQTloazkzVkQ3M1BscG1wVkROb2tHaDh0NTZvU0hIYTVyOG9YWjNpLVpic0dhdUdrUG1UckVkVTRVbVUxVl9LQlNZdUZRcF9YQUQxUlVmNE1DYm9lUmZOMUdVTEp3UUFUVXpLZ1dmMVFOZ0g5eTJyajRYMHJ3eVpYXzEybS1zMWgyYXJzOHJ6ZEpGVTc5cjVoRNIBjAJBVV95cUxOVWhpckRLN0pSSkEtNHJjZV9yN3VITHV5SU9Cdk9TSjY3bnIxUnJtX0Jkc2ZuajJ1NzRoN0pweGpJa1pBM2x2dDhCZkZsdDBDN2lSNURON1hsTE94TVczZEdOb3BGYVVINzFFWXNvRU42UnZ6eURYTUlQRkZSSzRNZlZ0Ynh6Z2VBemU3ck14V3p0S0lSeV96Tmk0TV9SRUhCV19reUdXdTFkM0gzODRuNHZ5RHItRFVXcjlUWW9HVXdJWVBMWFVoOVhCLUxuNmVqdDlEMC1leHlkTWtwQ1ZENV9RRTdhMkszWVM5M251UV9VeVY2cHQwc3hYTGdwRXI0OU9ZLUFfLS1WYU11?oc=5",
-    "fuente": "Cadena SER",
-    "fecha": "2027-01-02T12:16:39+00:00"
    }
   ],
   "PSOE": [
    {
-    "titulo": "De Pedro Sánchez a Feijóo: las emotivas reacciones de los políticos a la muerte de Raúl Cimas: \"Hay gente que se muere y a todo el mundo le da pena\"",
-    "enlace": "https://www.larazon.es/sociedad/pedro-sanchez-feijoo-emotivas-reacciones-politicos-muerte-raul-cimas-hay-gente-que-muere-todo-mundo-pena-b50m_202701026b391ec5a7447d0a78d222fb.html",
-    "fuente": "La Razón",
-    "fecha": "2027-01-02T16:59:01+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/08/10/4622BAAF-F55B-41BF-931B-06562BD6BCDD/raul-cimas_96.jpg?crop=1920,1080,x0,y899&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "Sánchez vuelve a desentenderse del ataque de Trump a Irán",
+    "enlace": "https://www.abc.es/espana/sanchez-vuelve-desentenderse-ataque-trump-iran-20270102163656-nt.html",
+    "fuente": "ABC",
+    "fecha": "2027-01-02T17:28:24+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2027/01/02/1514490239-RqJioe8EiY8QRWcQn9dOMPJ-1200x840@diario_abc.jpg"
+   },
+   {
+    "titulo": "PSOE anuncia voto negativo a la investidura de Feijóo",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVS1GdWFYUE9BNUpvMDB0RUZwMFpGRF9MRnRLS2xqZC1Ec3NkMkYxYVFXc24wc3hZdmJicUNZN2Rhb1VyRC0zbnphaEVySGtPelNORUpBRTRiMU5fTGZsUnE3NUl0cEU4V2RrN1ZNWmFGanFsMHZHck81cHNKVUpyRGh0dTlHdFdWQmpNOG83RUJyUQ?oc=5",
+    "fuente": "El Periódico de Ceuta",
+    "fecha": "2027-01-02T16:48:03+00:00"
    },
    {
     "titulo": "Vox critica la \"equidistancia\" de Sánchez con Irán y se pone del lado de \"los iraníes que quieren vivir en libertad\"",
@@ -128,6 +134,12 @@
     "fuente": "Europa Press",
     "fecha": "2027-01-02T14:33:34+00:00",
     "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20270102153334_120.jpg"
+   },
+   {
+    "titulo": "Almería confirma dos escaños para PP, PSOE y Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTlsUzNXdU1HZzlWRE1xR01kb2I4ZEpteVZNdWFGck5NUG5oYmNGWjNGT1h2bzgwX3didnkxVGN5M01kN09adkNfS1pmbWRtaVhVNG53QkdpUlF1Qmx5N3JLRlVuZFRhTW51RDk4YmNqYndscXFTVHRsZVVHNUYzbmE3am1fUzUyeDNOV1JXc3JjQU1URDhveEJqWHYta1N6WWRleEc0Y0R0T0c0VjRxc2ljVUVnM3NYMlM5ejhyZ2RRUEZMblU1VnhwVHdDc0U5YUE?oc=5",
+    "fuente": "Noticias de Almería",
+    "fecha": "2027-01-02T13:33:55+00:00"
    },
    {
     "titulo": "El PSOE se juega 21 millones de financiación en las elecciones de mayo tras perder Moncloa",
@@ -140,27 +152,21 @@
     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObjI0VFRPSU9jWnFyTVRJTnhud0FOY0p3QTUzMjlRMzlJbncyOE83Vlc1bFVNUU9tMlBjeXd2eGNSU0p5YU5rakd6eDB5VWgyZndUUzR0TlVTRHFGUW1UT0VmTnFxTjRWTEFIM082aWVLUUZRVlp6RW1GQlYxdUIwTE54YW0wUFVFX3A4LUVzLVhOR3NXa1l5aEdBSkpSeUV50gGmAUFVX3lxTE8yLVFRSllvVExITWVMVURUZ19UX2FGcmsxWmpxRFBWb0IzSVJ1enJXY0N5VlUwQVNVM09wMVZUT0czcnZSMUg3dTNKbXFFbzBhZXp5Q19DODZ5azRmdjBkWG03eEpIWF9Tak9aNnplSDhHTnVFek5VMVBNc2ZuSmM0aWtmc1Y4Wk44dHp4SmZzTFVaR09WY2VrcFYwSzBTUW1hNkxpUFE?oc=5",
     "fuente": "El Correo de Andalucía",
     "fecha": "2027-01-02T11:27:13+00:00"
-   },
-   {
-    "titulo": "Montero apuesta por una mujer al frente del PSOE tras la dimisión de Sánchez quien permanecerá \"en segundo plano\"",
-    "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS1FENzA3Mk82RTJvOE5RRW91OFpReUdSckVaeHIyODM2TG5hdUhscV9JNTdjQWNiNkxod0p6MkoxdlhPdDczNC1adWJQMS1kZjAwVE1sSENETEh5UGZiWWFmUmRIellnVWozZFdSX04yYWp1SjUtRWg4VUw4dTdSZHpfcTk4XzBsdFpRWG9tWkR0SDByRDdndWd4cURVLUpQTHgxQldLQjNPY0tOY2JlTTRDUXFJQ0xnYkVTQzdWYUZOd3VMNzNtRDNaX0pUeUxFOHl3cmVFM3JwbG1IUVNDcjU5TWJXUHJvQjZzdjNXcDhlQdIB9wFBVV95cUxOTEdveDVGM3ZDNWdWT1E4R25VNzFDVzREZ21FbVN2RUc1eHd4Z2ViYXVyQmJBMlh0OUltQXEyLVpWM0Eyel94ajctNHpudmVDMGkwTkRrQmxYN2dHTWRzekMzbno3a1RCMEwzNFpFdE5PaW9xTkMyclJKczB0UVUtdU50djZ4Yng2dDVxalRFVE5UZmZ5b2dsRW8wdzl3SlU4UVR2WlNMM19XNG9hUXotQmpXbXIyTjNpSGpiQ0F2LXdYaDhib3dUWHIzZFFWcUZHNzIxZDdKVTVpQl9YT01YVDdOeFJZY2F6WjQzQ3lkS3VxUDBhQU5R?oc=5",
-    "fuente": "Diario en Positivo",
-    "fecha": "2027-01-02T10:03:29+00:00"
-   },
-   {
-    "titulo": "Montero prevé que Sánchez siga en segundo plano y prefiere una mujer al frente del PSOE",
-    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHkwWWRYLXBPRnRjQld5VndwRHlWQ0VuRkppS3RyTnhseDlfSGxqNTBjcjFhWFhOS0JKcmRHU0d1ZWp5N2xXT2FOeklNaC10MERQczZ1LUdTbjVTQlZ0NXkzN2d1UTdfZHJON2lDeWhfQ1VZaElBTWtsUzZxbXRmcmI3WkNESjV6VEZ0T0VxUnB4LS1OQzI4SGI5dTVhWllZZC16ZnhRWEljR1I3cnVpcDFLRHdCMk53SUZZcndGQdIBxAFBVV95cUxQZ2ViVXNNX1ZsOWRTbHVpcE9ZM2REQnBfVjRsbXFaYTh1S1J2dnlzenZpeVdfbHdCaHpWaGV6VmZDZmlOVjR1UjlKWVJxcks5MWlLdUpRV1UyQ3RzT3Ayejd6UkJDUDFVbENjeENWVHE0N1ROS3daUEtXV1YyQ2s2anNLanNnSHNpaGVCM0Jyemp1bjV0bUk0TFpLaXBPNnRLUHQzS296WV9EejRfajJCTVJDZklWUGNnWEMwVFVQbmlET2Js?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2027-01-02T09:54:32+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "Vox arremete contra el régimen de los ayatolás y se posiciona «del lado de los iraníes que quieren vivir en libertad»",
-    "enlace": "https://www.eldebate.com/espana/20270102/vox-arremete-contra-regimen-ayatolas-posiciona-lado-iranies-quieren-vivir-libertad_497397.html",
-    "fuente": "El Debate",
-    "fecha": "2027-01-02T15:09:01+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0d7ff146cfb.r_d.1635-632-0.jpeg"
+    "titulo": "Julio Ariza advierte a Abascal del riesgo de diluir a Vox en un Gobierno con Feijóo",
+    "enlace": "https://www.larazon.es/espana/julio-ariza-advierte-abascal-riesgo-diluir-vox-gobierno-feijoo_202701026b3922ebca3ee244ee1348f4.html",
+    "fuente": "La Razón",
+    "fecha": "2027-01-02T17:16:43+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/28/D8343A46-DDAE-448B-8D4E-AD958299A7D8/96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Ketty Garat apunta a un giro en las negociaciones entre PP y Vox: \"Se está enfriando esa posibilidad\"",
+    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSnBzNTdJNVdodXR3LWUyM0QxT0UwOVoyNXlrTkNWM0dDMDBlampvY24yNFlpV2lheWtlVW5lcGU4cERVT1AxUTJKU042NFB0enFJbFBuRXZuX3Fpd2wwdm1LUXp0VXU5UWFFdFhwZ0JNVVRGdWc2aWtQZlBwZ2Z1eWdSMmlLTEdCRzl6M19GbTJ6ZG1yUnBoVG84LVhGZ1N6c1d2bi1Ld2FIb0FxeGl4bFpPSkN1TDNPa0gxVEc3RmRCaEgwOHJiaE5lUWpnN1VMNGhZQVlRb2J4TkdRN2VKUlJObXHSAeQBQVVfeXFMTjZHNHI4WlFxNFpveDBrSXVUUWFEelo2T1doNVZsbkRTcTYyTU9CYm9DNkt4OHJjVFF2NG5rY1c1Z1p2c3NieGlycU9mazdwQjQ4NlpEbF9QaEdjdXdGNEFfYl8wWUMwcDFJMjBTT3I1Z2w4WC15WDhCRXRUVGVWRmdES0JCUWp2R3ZIeUF3SVlUU1lkUVctSzhTdGZhckk1cFRrQ05zRTJsM2FlRVo2cTNmNHl3WjM5d1h3enNkQmhHaV9Ea2ExMHZaTWIyNExHLUFHWUhoeWI1SzFQdDhaV24yTVdQ?oc=5",
+    "fuente": "Onda Cero",
+    "fecha": "2027-01-02T16:32:50+00:00"
    },
    {
     "titulo": "Vox critica la \"equidistancia\" de Sánchez con Irán y se pone del lado de \"los iraníes que quieren vivir en libertad\"",
@@ -170,29 +176,22 @@
     "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20270102153334_120.jpg"
    },
    {
-    "titulo": "El hipotético gobierno en solitario de Feijóo, ¿lo sería como eventual portavoz de Vox?",
-    "enlace": "https://www.nuevatribuna.es/actualidad/pp-vox-hipotetico-gobierno-solitario-feijoo-seria-como-portavoz-ultraderecha/20270102135226257981.html",
-    "fuente": "Nueva Tribuna",
-    "fecha": "2027-01-02T13:52:26+01:00",
-    "imagen": "https://www.nuevatribuna.es/media/nuevatribuna/images/2025/07/10/2025071015213299484.jpg"
+    "titulo": "Vox pide un comité para vigilar el pacto con el PP",
+    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNHZmX1dsVXh0MjlwcXJFUnhhNWpFU2Z1ZHNyMGNBa21FU3M2RnJwdkMtNkdpbkZEQzZpU3N5dHB0TVdXV256VEFTNkdteE92SGtBNHBGVm1NQWN3Q21HeVlFMjI2dXlkRWhNNnNqb29pMXYzS2Vud01sRlQzck9NUTd3Mmc3MGc1dk15OE1kTFBEeUdhVHhMb1lqX3BvQQ?oc=5",
+    "fuente": "PressDigital",
+    "fecha": "2027-01-02T14:17:00+00:00"
+   },
+   {
+    "titulo": "Almería confirma dos escaños para PP, PSOE y Vox",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTlsUzNXdU1HZzlWRE1xR01kb2I4ZEpteVZNdWFGck5NUG5oYmNGWjNGT1h2bzgwX3didnkxVGN5M01kN09adkNfS1pmbWRtaVhVNG53QkdpUlF1Qmx5N3JLRlVuZFRhTW51RDk4YmNqYndscXFTVHRsZVVHNUYzbmE3am1fUzUyeDNOV1JXc3JjQU1URDhveEJqWHYta1N6WWRleEc0Y0R0T0c0VjRxc2ljVUVnM3NYMlM5ejhyZ2RRUEZMblU1VnhwVHdDc0U5YUE?oc=5",
+    "fuente": "Noticias de Almería",
+    "fecha": "2027-01-02T13:33:55+00:00"
    },
    {
     "titulo": "Javier Cortés admite que Vox no está libre de corrupción y pide actuar si surge un caso",
     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVNUWFVYcm9qelpUTlROQ1dtUWdvOHpxbnlfOXI3TGx0dDBYTVJ0NTJoMk9aWk5kQkFCU2RqaFExcTVBdXZ0VG04QW9ZZlVhS0ZSQUxvTFlDZzNiWl9jbGMtX0FBRWpyblhaZHpxWjRGS0ZYVGc0a3ZNYlI3eF85azNOX2pEWnZ0emJKRzRlMDdXWTFzV0huTGx3Ulk0SXExYlhINDlrQTVjU1lmVldFWkdHVjhYOHRLcExDR2Nwc9IBxAFBVV95cUxNVGFuLUxpTE5MeEVld3F0d2VfRi1oeUh4Z2JheS1iTkNBSzFoVUJ2aVBKN2dvX2Z6dnRYRDBrd05UbGVXZXRKc0N1NHl1RVp1ZEZNdGNkRGxxcTB0VnhQNG5jMFNlVTBDWHFzVGN3Y3lUdDBGODBlRDBpMG1NSkxFVUthTFlXbkk0S2kwTjRnNlBqWmpQaE1IbHdmaHlVWG5VOTNoVG5FVDlodElUbFpCMjdDNXI1RjFUUFhHSzIxRVhvQlZz?oc=5",
     "fuente": "Demócrata",
     "fecha": "2027-01-02T09:38:33+00:00"
-   },
-   {
-    "titulo": "La importante decisión de Abascal tras su éxito en las elecciones: el rey Felipe ya lo sabe",
-    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1Y0MXZYQWVFamhteDVrU1EwTWZmdEN0X3lYWGt4NFdCXzBYMXY3dHBLTnpKbGFhTzE2V0lxRmk5RDFGclktcER0VFVxR1gtd1I5X3p2bEFsbnhORHJvdHlXY1AyMmxmUDBremVSMURNWkZCUzlfeFhDRVV1dVBtaEVjd05fWlZ1RHNOVk1mSmctZGtpNl9FNUIxRjBOZzNZUXRGU1pBZzkwU0V0STUzdk93?oc=5",
-    "fuente": "e-noticies.cat",
-    "fecha": "2027-01-02T07:15:00+00:00"
-   },
-   {
-    "titulo": "Vox mira a la Fiscalía y a las elecciones de sus socios para dibujar su liderazgo europeo",
-    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenNDbjNZSWQtQnRkbWxyLUJIZlhwU3UtYWRDTHJIYUhkLXQzNFZZdUUtd1BCbTdSNlhOVGtqczE2eFpIWGI2VnM0MlJfOUZRQWVOWGloTjFweVlMTmM5S0RwY3NsLVFkMXdWbDVNOHNDdlk3LUZiSEhEaHF5UWxrRXFFVWNOMGx5MFZhR2s0aU94bllKa3IwVmw4amhwX1puSUlXRVM4b2FmeFo4WGEtQ3dR0gG3AUFVX3lxTFAyS0lidXlIRUwzX3laSGRsZzFzSjFrNWIyR1BUamd2X2dWeW0wbE9fWmE0M0dwbmZ6TGtYUnNsTjFMeGU5YWhCLURMVnM5V2gtbkQ2aUhUUEpDaFBpSXRRQkF4aDdrQUw0V2JMdmM4aktDNTVzOHhrT05IZVBnT2FrUno0d2J2YVlDOWFJcExPQlNpUzVqdGloR0trVHB4NmhnWHF4emtVSU9CU1Y5QVdZV2laSWVmRQ?oc=5",
-    "fuente": "Elplural.com",
-    "fecha": "2027-01-02T05:00:00+00:00"
    }
   ],
   "Sumar": [
@@ -216,14 +215,7 @@
     "fecha": "2027-01-01T15:00:11+00:00"
    }
   ],
-  "Podemos": [
-   {
-    "titulo": "Irene Montero e Ione Belarra condenan los bombardeos en Irán y critican a Europa y España",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQekVvazlWZi1ta0FVLWhidGxaM3FGdGpGQmF4UkVEeEI1NV9hcTVCTUVvRE0wZjZzaEhVOGxUVlNDVzVjcGozTEExcEdFUF8wQXFVeWtlU3VtdF9aZjU0c3h0LWpsS3oybTREUVJ4U3loLXh1RzJGTExrbC14UTItWVN1NDlXc0FaUThxRkhvTE9hTm15RUhaeE5OR3FRSHNUZnppTWhoNDNlQmFTOVJrUWR6MFhsZWctZ0syS1BZeXpRZ9IBxwFBVV95cUxOYW9XazBQb1VzN3VFTm1XYmp0REJWREpJOHJFVnB6eXRqZ0FNOVFQbF9FZWFOejIyN2ZpdkVJZFdBX1djaGZmVmZtM0xST1dTY2hmTFk1SWJrcjl6QTdwZWJIUk1FUUpWcFRRYnpyRDF6NUZWOG8zRWVWQm1TbmwtRmI0NVZ2OW5qRDhNajNoZU4xbHUxb09JQ1hZcFBfeElZZWxlTkE1dTk2aEZiUDREbWVYRGMtT1FZckRLbGdmbzRpOXBhejJz?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2027-01-02T13:18:27+00:00"
-   }
-  ],
+  "Podemos": [],
   "SALF": [],
   "ERC": [
    {
@@ -513,6 +505,12 @@
   ],
   "AA": [
    {
+    "titulo": "Adelante Andalucía constituye su asamblea local en Utrera y elige su primera dirección",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcjJydXhoTDlPZGJtOVVuUUYtSUh5ak1IYXpLQlN1YTd1Ump2WWU4NFF3WW02NnNSTEtJWnNEcV9qZjZrUklaSS15SVFpMm0wT2FTQzNtYnY2N2QwX2xjdTlLZTNHc011MENLTHVoRUJOUFljTnI0Q0YyVEZaS2VVQzlmdlRtdHR4MTdDSkRnNGY5b2VKbEFkdXlCRlM5MTIzOWstVXpWN1J6R2tvSHBFY1NMOWtDQ0lmT3RXREtuQml1M0swTnA0ZU5KQjRDeFYydHVEMVExaVc2b0Q1LUlZTlJRUQ?oc=5",
+    "fuente": "www.utreraweb.com",
+    "fecha": "2027-01-02T16:52:55+00:00"
+   },
+   {
     "titulo": "Adelante Andalucía mira a las municipales tras quedar como cuarta fuerza en Huelva el 29-N",
     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWlYyUzl5Vk9fN1h3d2VJcVl6dE1KQVBPUHRGWXIwWGRIMDBOYllLMUdzczI4Ri1nYl9DbkVCZERnTmJudk5nTlY2NU10SjFFS1laUk5HVW5kNFdYYzQybjNsMWNfTWo1RzZ3TTRfN3Q2WU45TV9zejhVWk40VTd5QnJjYUxBYVp5X0JBZDVEQUtVLVVldkFTVlhQNXJxQ2NUVW9yRUZDZVAxbkwyWHptVzRJTDM3WUZ5WDU2MmR2NnZCcFlIVjhqTlBWeW7SAdIBQVVfeXFMT2NqdnpZV0R0cDNqemV0cUlQSXNBTUxtdi1SdFVhcTZkRWlUM01DdlVhbkNMWGJxaEdBVHpia3E3OFFBZmpsUXVSSzlSZGY5QTIwZDExQ3ctR21WY0tRZEU1SUw5Z3VBMXZTdVBPMHRGZTJheDlhZEtGdm1YX3p4LU5lQTNMQ2RGc0VlVFpTaW5CVEVRUHlDN0h0UmlEc3laMnlIR3ZDeVZWcmFRcjVUNXRUTWFZUzN5SmVqMDM3VFVfTDBMajkzcnpSdExfWFNHbnBR?oc=5",
     "fuente": "HuelvaHoy",
@@ -616,6 +614,12 @@
    }
   ],
   "SALF": [
+   {
+    "titulo": "¿«La Policía Nacional detiene a tres personas por presunta financiación ilegal del partido SALF de Alvise Pérez tras una operación abierta del Tribunal Supremo»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcVRST1ZQNnQzNkVDbkt5TFhSRG9KaUVhT1N6Xy15VFdqTXg3dzhaQzVZbDRhb0c4SkRGSlViLU1SclBMejlWZjJmZXQzZ0dOelZnVkVvU2gxRWhFQm4yQlFVbGFReVNKYjhBaGN4TERucXl0NkJiVmdvaVZVelZqNHBkV213X2ljOFhydlJ4VDc0YWdnbGpBempBZVpSRjlJbVRTV2xfWFdwcE55OU1Cam9wNFZtQ3YxQmYyMVRIQmJKTnRhSXBrRFpWVC1NaGVoemtPcnppeFp6Qk9lVWRhQW1xR1FyRllJS0N2NEVCeExmTlJaYll5NWxsa3BJdWYweEVGQl9JWFpHV180ZHRDcTFPRWttU1NsUmdF?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-18T08:00:00+00:00"
+   },
    {
     "titulo": "¿«Se Acabó la Fiesta (SALF), el partido de Alvise Pérez, firmó en 2026 un compromiso con la Federación Andaluza de Caza después de asegurar que nunca apoyaría iniciativas basadas en la crueldad animal»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQSmNVWDlJLWE0TnZzTXVWVmx1bTgwNHVpOUc3WWdxRXV3aW1hSFc1b05lZkpldExtVVh6QTFNMGFCOEZpM0pHUF81TVRYZmJsYWVVeVRLZWtBUUl3MmJHek9mZWpkZ1RBZzN4QnkyRnlwRkY0cDlYdlg0cHpTTFFhTUU1bUY4QVR0SUx1YjhsN0Q1NGl2SEZMUXVxQ2l6bDZ6a2MwTVB5Ui1ndHVFVVFwV25LM293YmpNdHBaak5NWUpnUTJGcHRhVV8ydWJzenlZQkJINy1qMWtGaHE5eXRLWkJYN0s2blRxMlpkWVhVX0ZLR284YUFHNFdlNElxY1dQYXktNGZTdkNwLXJYY3lIUmQtUERVSU5kbG04dy00SE9sM2pwVlN3Z3BaaTczbVRyTHhMblBfRWhUVGZ4MGNQaWxieENXUldaczZqRw?oc=5",
@@ -798,13 +802,6 @@
    "partido": "PSOE"
   },
   {
-   "titulo": "El PSOE pide al Supremo que avance en la investigación sobre la financiación de SALF",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZmhPZ0hRU29YV0E0ZUN2MzJDdlFDZURzNWt4Wm8yZmNfNTkxdHNHZE9Na1RMQUlhQVZkLV9YdUNTMkZtMlNCNnlWU0RLYXp4ZGxHNThfSVlFcTdCNkdEZENIZ3ZMNGtIdlJxX1RTUFdBTXBIanRyWndhOFBKaG5RUXhOTk5VdjR3dVAtbGI2QnhZZ3BPYkFBZmp5aV9TaDJUMUVyM3dLRUo1alRhaldMcVZsTEM0ZFBlX0FqZGdlUjZvZktWaW1WV1lEOFZmd3JzekE?oc=5",
-   "fuente": "La Crónica del Parque",
-   "fecha": "2026-12-30T23:25:19+00:00",
-   "partido": "SALF"
-  },
-  {
    "titulo": "Elma Saiz responde al veto de Cayetana Álvarez de Toledo a las lenguas cooficiales en el Congreso: acusa a PP y Vox de \"alejarse de la realidad\"",
    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPejBOcTV6a3VxWk1zLVg2RVRHeEpUNS02MzNjUFAyS19QMFZKY3E2VFMzY2xKOVFyUldmckx0djBrQUVSQnE1QUlVVlZjelZTcTN2N2FlX3RSalc3bUxyeFJkbXQ2RHVFaDlFVlZsV1RtUFQ3TzNZS2FmMHNhUnVXLXVsRXo0REdHSng3RzA2TVpVWEE5dklITA?oc=5",
    "fuente": "El Confidencial",
@@ -817,6 +814,13 @@
    "fuente": "Cadena SER",
    "fecha": "2026-12-30T09:07:21+00:00",
    "partido": "Vox"
+  },
+  {
+   "titulo": "El PSOE pide al juez indagar en la \"procedencia real\" de la financiación del partido de Alvise tras el arresto de varios empresarios",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV2Fvd3NLODFzRGVtYmhud3V1UXRWeHh1cG9zTFhid09pa1ZKR3plb1JLMzItRHpad2JhOGFPR1o4VE9xcUFxZUlLc1BrbkI3NXdkblVfdnE1UzR2SVBqM1FjWXRjcVAzaFBPR0YxQ3d1dVVpT1p0X0Ntc0FrUzgyaDNrY1BrT2x2SEtqb1NsQlE2Smk1R1BleDlVb211SVVPQnFlU2ZVV2gtSXBXdHdCME9udERzRUhtWXZmdzBhMnNkYkow0gHEAUFVX3lxTFA5UlZaS0dQR2x4dlR0NzU4Nl8wdjNKdkdqTTJMNGlpY3FXNzRBSEc2b3JPcDVYbngxakdBZXJDREV0ZnI3cmc1aVZWSVNSQzFXZ3ZaWlVhOFR4QVJ3b2pfMWdrdmhmTTh1QTBHdlR5ZW9PZFlaRlp0N3hJRFNIX3BpSFpEUmNCQ2phOTBhaTdoVUNCMTZJWXBfaWkzSXJIN1NsSE9zMFg4bGFDSDdFV09sUFFlWmt3clVfTFNsMjR4Z0djVUw?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-29T13:26:14+00:00",
+   "partido": "SALF"
   }
  ],
  "medios": [
@@ -842,10 +846,6 @@
   },
   {
    "nombre": "El Salto",
-   "grupo": "izquierda"
-  },
-  {
-   "nombre": "Nueva Tribuna",
    "grupo": "izquierda"
   },
   {
